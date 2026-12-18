@@ -1,0 +1,58 @@
+{
+  "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+  "advanced": {
+    "admin_label": "module.meta.adminLabel",
+    "animation": "module.decoration.animation",
+    "box_shadow": {
+      "default": "module.decoration.boxShadow"
+    },
+    "borders": {
+      "default": "module.decoration.border"
+    },
+    "disabled_on": "module.decoration.disabledOn",
+    "display_conditions": "module.decoration.conditions",
+    "filters": {
+      "default": "module.decoration.filters"
+    },
+    "margin_padding": "module.decoration.spacing",
+    "module": "module.advanced.htmlAttributes",
+    "overflow": "module.decoration.overflow",
+    "position_fields": "module.decoration.position",
+    "scroll": "module.decoration.scroll",
+    "sticky": "module.decoration.sticky",
+    "text": "module.advanced.text",
+    "transform": "module.decoration.transform",
+    "transition": "module.decoration.transition",
+    "z_index": "module.decoration.zIndex",
+    "interactions": "module.decoration.interactions",
+    "fonts": {
+      "label": "FilterText.decoration.font"
+    }
+  },
+  "css": {
+    "after": "css.*.after",
+    "free_form": "css.*.freeForm",
+    "before": "css.*.before",
+    "main_element": "css.*.mainElement"
+  },
+  "module": {
+    "module_css_class": "module.advanced.htmlAttributes.class",
+    "events_filter": "title.innerContent.*",
+    "custom_label_text": "title.innerContent.*",
+    "show_alphabetical_order": "show_alphabetical_order.innerContent.*",
+    "filter_multiple_select": "filter_multiple_select.innerContent.*",
+    "date_range_format": "date_range_format.innerContent.*",
+    "filter_fullwidth": "show_display_inline.innerContent.*",
+    "filter_option_show": "filter_option_show.innerContent.*",
+    "show_display_inline": "show_display_inline.innerContent.*",
+    "show_dropdown_icon": "show_dropdown_icon.innerContent.*",
+    "custom_filter_font_icon": "icon.innerContent.*",
+    "search_search_criteria": "search_search_criteria.innerContent.*",
+    "search_description_logic": "search_description_logic.innerContent.*",
+    "search_button_text": "search_button_text.innerContent.*",
+    "filter_fullwidth_search": "show_display_inline.innerContent.*"
+  },
+  "valueExpansionFunctionMap": {
+    "events_filter": "convertFilterOptionNames"
+  }
+}

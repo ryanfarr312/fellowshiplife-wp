@@ -1,0 +1,4425 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Divi Events Calendar\nReport-Msgid-Bugs-To: https://wordpress.org/support/plugin/divi-event-calendar-module\nPOT-Creation-Date: 2026-11-03 20:00+0000\nPO-Revision-Date: 2026-11-03 20:00+0000\nLast-Translator: Pee-Aye Creative\nLanguage-Team: Finnish\nLanguage: fi\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Domain: decm-divi-event-calendar-module\n"
+
+msgid " @ "
+msgstr " klo "
+
+msgid " All Day Event "
+msgstr " Koko päivän tapahtuma "
+
+msgid " Custom Range "
+msgstr " Mukautettu aikaväli "
+
+msgid " Details Excerpt Text"
+msgstr " Tietojen oteteksti"
+
+msgid " Hybrid Event"
+msgstr " Hybriditapahtuma"
+
+msgid " Next 30 Days "
+msgstr " Seuraavat 30 päivää "
+
+msgid " Next 7 Days "
+msgstr " Seuraavat 7 päivää "
+
+msgid " Next Month "
+msgstr " Ensi kuukausi "
+
+msgid " Outlook 365"
+msgstr " Outlook 365"
+
+msgid " Outlook Live"
+msgstr " Outlook Live"
+
+msgid " Reset "
+msgstr " Nollaa "
+
+msgid " This Month "
+msgstr " Tämä kuukausi "
+
+msgid " Today "
+msgstr " Tänään "
+
+msgid " Tomorrow "
+msgstr " Huomenna "
+
+msgid " by "
+msgstr " – "
+
+msgid " here"
+msgstr " täältä"
+
+msgid "%s Icon"
+msgstr "%s-kuvake"
+
+msgid "%s Label"
+msgstr "%s-nimiö"
+
+msgid "&laquo; "
+msgstr "&laquo; "
+
+msgid "&laquo; Older Entries"
+msgstr "&laquo; Aiemmat tapahtumat"
+
+msgid "- Sold Out"
+msgstr "– Loppuunmyyty"
+
+msgid "1"
+msgstr "1"
+
+msgid "1 Column"
+msgstr "1 sarake"
+
+msgid "10"
+msgstr "10"
+
+msgid "2"
+msgstr "2"
+
+msgid "2 Columns"
+msgstr "2 saraketta"
+
+msgid "2023"
+msgstr "2023"
+
+msgid "2024"
+msgstr "2024"
+
+msgid "2025"
+msgstr "2025"
+
+msgid "2026"
+msgstr "2026"
+
+msgid "2027"
+msgstr "2027"
+
+msgid "2028"
+msgstr "2028"
+
+msgid "2029"
+msgstr "2029"
+
+msgid "2030"
+msgstr "2030"
+
+msgid "2031"
+msgstr "2031"
+
+msgid "2032"
+msgstr "2032"
+
+msgid "2033"
+msgstr "2033"
+
+msgid "3"
+msgstr "3"
+
+msgid "3 Columns"
+msgstr "3 saraketta"
+
+msgid "4"
+msgstr "4"
+
+msgid "4 Columns"
+msgstr "4 saraketta"
+
+msgid "5"
+msgstr "5"
+
+msgid "6"
+msgstr "6"
+
+msgid "7"
+msgstr "7"
+
+msgid "8"
+msgstr "8"
+
+msgid "9"
+msgstr "9"
+
+msgid "A content delivery network (CDN) is hosting some files required for this module to function in an effort to provide the best performance as possible. However, due to GDPR laws you may be required to use locally hosted files instead. In this case, you can enable this setting to disable the CDN and activate the locally hosted code in the plugin instead."
+msgstr "Sisällönjakeluverkko (CDN) jakelee osan tämän moduulin tarvitsemista tiedostoista suorituskyvyn vuoksi. GDPR-säädökset voivat kuitenkin edellyttää paikallisesti ylläpidettyjä tiedostoja. Tällä asetuksella voit poistaa CDN:n käytöstä ja käyttää lisäosan paikallisia tiedostoja."
+
+msgid "Abbreviated"
+msgstr "Lyhennetty"
+
+msgid "Accordion"
+msgstr "Haitari"
+
+msgid "Accordions"
+msgstr "Haitarit"
+
+msgid "Active Dot Navigation"
+msgstr "Aktiivinen pistenavigointi"
+
+msgid "Active Dot Navigation Color"
+msgstr "Aktiivisen pistenavigoinnin väri"
+
+msgid "Active Filter Border"
+msgstr "Aktiivisen suodattimen reuna"
+
+msgid "Active Filter Box Shadow Settings"
+msgstr "Aktiivisen suodattimen varjoasetukset"
+
+msgid "Active Filters"
+msgstr "Aktiiviset suodattimet"
+
+msgid "Active Filters Background Color"
+msgstr "Aktiivisten suodattimien taustaväri"
+
+msgid "Active Filters Box Shadow"
+msgstr "Aktiivisten suodattimien varjo"
+
+msgid "Active Filters Margin"
+msgstr "Aktiivisten suodattimien ulkomarginaali"
+
+msgid "Active Filters Padding"
+msgstr "Aktiivisten suodattimien sisävara"
+
+msgid "Add Custom Api key"
+msgstr "Lisää mukautettu API-avain"
+
+msgid "Add Filter"
+msgstr "Lisää suodatin"
+
+msgid "Add New Filter"
+msgstr "Lisää uusi suodatin"
+
+msgid "Add To Calendar"
+msgstr "Lisää kalenteriin"
+
+msgid "Add To Calendar Button"
+msgstr "Lisää kalenteriin -painike"
+
+msgid "Add To Calendar Button Links"
+msgstr "Lisää kalenteriin -painikkeen linkit"
+
+msgid "Add To Calendar Button Text"
+msgstr "Lisää kalenteriin -painikkeen teksti"
+
+msgid "Add To Calendar Buttons"
+msgstr "Lisää kalenteriin -painikkeet"
+
+msgid "Add To Calendar Link"
+msgstr "Lisää kalenteriin -linkki"
+
+msgid "Add To Calendar Links"
+msgstr "Lisää kalenteriin -linkit"
+
+msgid "Add To Calendar Text"
+msgstr "Lisää kalenteriin -teksti"
+
+msgid "Add a background color to the days of the week."
+msgstr "Lisää taustaväri viikonpäiville."
+
+msgid "Add a background color to the days on the calendar."
+msgstr "Lisää taustaväri kalenterin päiville."
+
+msgid "Add and customize the border for the Details image with all the standard border settings."
+msgstr "Lisää ja mukauta tietojen kuvan reuna tavallisilla reuna-asetuksilla."
+
+msgid "Add and customize the border for the calendar month navigation with all the standard border settings."
+msgstr "Lisää ja mukauta kalenterin kuukausinavigoinnin reuna tavallisilla reuna-asetuksilla."
+
+msgid "Add and customize the border for the event callout box with all the standard border settings."
+msgstr "Lisää ja mukauta tapahtuman korostuslaatikon reuna tavallisilla reuna-asetuksilla."
+
+msgid "Add and customize the border for the event details with all the standard border settings."
+msgstr "Lisää ja mukauta tapahtuman tietojen reuna tavallisilla reuna-asetuksilla."
+
+msgid "Add and customize the border for the past events message with all the standard border settings."
+msgstr "Lisää ja mukauta menneiden tapahtumien viestin reuna tavallisilla reuna-asetuksilla."
+
+msgid "Add and customize the border for the past events notice with all the standard border settings."
+msgstr "Lisää ja mukauta menneiden tapahtumien ilmoituksen reuna tavallisilla reuna-asetuksilla."
+
+msgid "Add and customize the border for the upcoming events with all the standard border settings."
+msgstr "Lisää ja mukauta tulevien tapahtumien reuna tavallisilla reuna-asetuksilla."
+
+msgid "Add and customize the box shadow for the event callout box with all the standard box shadow settings."
+msgstr "Lisää ja mukauta tapahtuman korostuslaatikon varjo tavallisilla varjoasetuksilla."
+
+msgid "Add and customize the box shadow for the event details with all the standard box shadow settings."
+msgstr "Lisää ja mukauta tapahtuman tietojen varjo tavallisilla varjoasetuksilla."
+
+msgid "Add and customize the box shadow for the event featured image with all the standard box shadow settings."
+msgstr "Lisää ja mukauta tapahtuman artikkelikuvan varjo tavallisilla varjoasetuksilla."
+
+msgid "Add and customize the box shadow for the event location map with all the standard box border settings."
+msgstr "Lisää ja mukauta tapahtumapaikan kartan reuna tavallisilla reuna-asetuksilla."
+
+msgid "Add and customize the box shadow for the event location map with all the standard box shadow settings."
+msgstr "Lisää ja mukauta tapahtumapaikan kartan varjo tavallisilla varjoasetuksilla."
+
+msgid "Add and customize the box shadow for the individual events with all the standard box shadow settings."
+msgstr "Lisää ja mukauta yksittäisten tapahtumien varjo tavallisilla varjoasetuksilla."
+
+msgid "Add and customize the box shadow for the organizer featured image with all the standard box shadow settings."
+msgstr "Lisää ja mukauta järjestäjän artikkelikuvan varjo tavallisilla varjoasetuksilla."
+
+msgid "Add and customize the box shadow for the past events notice with all the standard box shadow settings."
+msgstr "Lisää ja mukauta menneiden tapahtumien ilmoituksen varjo tavallisilla varjoasetuksilla."
+
+msgid "Add and customize the box shadow for the venue featured image with all the standard box shadow settings."
+msgstr "Lisää ja mukauta tapahtumapaikan artikkelikuvan varjo tavallisilla varjoasetuksilla."
+
+msgid "Additional Fields"
+msgstr "Lisäkentät"
+
+msgid "Adjust the grayscale filter to change the color saturation of the event location map."
+msgstr "Säädä harmaasävysuodatinta, joka muuttaa tapahtumapaikan kartan värikylläisyyttä."
+
+msgid "Adjust the height of the event map."
+msgstr "Säädä tapahtumakartan korkeutta."
+
+msgid "Adjust the size of the details icons."
+msgstr "Säädä tietojen kuvakkeiden kokoa."
+
+msgid "Adjust the size of the details icons. Leave empty to inherit the details text size. Divi variables and fluid units are supported."
+msgstr "Säädä tietojen kuvakkeiden kokoa. Jätä tyhjäksi, jos haluat käyttää tietojen tekstikokoa. Divi-muuttujat ja joustavat yksiköt ovat tuettuja."
+
+msgid "Adjust the spacing around the inside of the View buttons."
+msgstr "Säädä näkymäpainikkeiden sisävaraa."
+
+msgid "Adjust the spacing around the inside of the active event filters."
+msgstr "Säädä aktiivisten tapahtumasuodattimien sisävaraa."
+
+msgid "Adjust the spacing around the inside of the days of the week"
+msgstr "Säädä viikonpäivien sisävaraa"
+
+msgid "Adjust the spacing around the inside of the days of the week."
+msgstr "Säädä viikonpäivien sisävaraa."
+
+msgid "Adjust the spacing around the inside of the event callout box."
+msgstr "Säädä tapahtuman korostuslaatikon sisävaraa."
+
+msgid "Adjust the spacing around the inside of the event details."
+msgstr "Säädä tapahtuman tietojen sisävaraa."
+
+msgid "Adjust the spacing around the inside of the event featured image."
+msgstr "Säädä tapahtuman artikkelikuvan sisävaraa."
+
+msgid "Adjust the spacing around the inside of the event filter."
+msgstr "Säädä tapahtumasuodattimen sisävaraa."
+
+msgid "Adjust the spacing around the inside of the event filters dropdown text."
+msgstr "Säädä tapahtumasuodattimien pudotusvalikon tekstin sisävaraa."
+
+msgid "Adjust the spacing around the inside of the event filters dropdown."
+msgstr "Säädä tapahtumasuodattimien pudotusvalikon sisävaraa."
+
+msgid "Adjust the spacing around the inside of the individual events."
+msgstr "Säädä yksittäisten tapahtumien sisävaraa."
+
+msgid "Adjust the spacing around the inside of the navigation buttons."
+msgstr "Säädä navigointipainikkeiden sisävaraa."
+
+msgid "Adjust the spacing around the inside of the numeric pagination."
+msgstr "Säädä numeerisen sivutuksen sisävaraa."
+
+msgid "Adjust the spacing around the inside of the past events message."
+msgstr "Säädä menneiden tapahtumien viestin sisävaraa."
+
+msgid "Adjust the spacing around the inside of the upcoming events."
+msgstr "Säädä tulevien tapahtumien sisävaraa."
+
+msgid "Adjust the spacing around the outside of the View buttons."
+msgstr "Säädä näkymäpainikkeiden ulkoväliä."
+
+msgid "Adjust the spacing around the outside of the active event filters."
+msgstr "Säädä aktiivisten tapahtumasuodattimien ulkoväliä."
+
+msgid "Adjust the spacing around the outside of the event callout box."
+msgstr "Säädä tapahtuman korostuslaatikon ulkoväliä."
+
+msgid "Adjust the spacing around the outside of the event details."
+msgstr "Säädä tapahtuman tietojen ulkoväliä."
+
+msgid "Adjust the spacing around the outside of the event featured image."
+msgstr "Säädä tapahtuman artikkelikuvan ulkoväliä."
+
+msgid "Adjust the spacing around the outside of the event filter."
+msgstr "Säädä tapahtumasuodattimen ulkoväliä."
+
+msgid "Adjust the spacing around the outside of the event filters dropdown."
+msgstr "Säädä ulkoväliä: tapahtuma suodattimet pudotusvalikko."
+
+msgid "Adjust the spacing around the outside of the individual events."
+msgstr "Säädä yksittäisten tapahtumien ulkoväliä."
+
+msgid "Adjust the spacing around the outside of the navigation buttons."
+msgstr "Säädä navigointipainikkeiden ulkoväliä."
+
+msgid "Adjust the spacing around the outside of the past events message."
+msgstr "Säädä menneiden tapahtumien viestin ulkoväliä."
+
+msgid "Adjust the spacing around the outside of the upcoming events."
+msgstr "Säädä tulevien tapahtumien ulkoväliä."
+
+msgid "Adjust the vertical spacing between stacked event detail items (Date, Time, Venue, etc.)."
+msgstr "Säädä pinottujen tapahtumatietojen (päivämäärä, aika, tapahtumapaikka jne.) pystysuuntaista väliä."
+
+msgid "Adjust the width of the button column using a 12-column grid (1–12)."
+msgstr "Säädä painikesarakkeen leveyttä 12 sarakkeen ruudukossa (1–12)."
+
+msgid "Adjust the width of the callout column using a 12-column grid (1–12)."
+msgstr "Säädä korostussarakkeen leveyttä 12 sarakkeen ruudukossa (1–12)."
+
+msgid "Adjust the width of the details column using a 12-column grid (1–12)."
+msgstr "Säädä tietosarakkeen leveyttä 12 sarakkeen ruudukossa (1–12)."
+
+msgid "Adjust the width of the event featured image. Use 100% to fill the card width (recommended for 1-column layouts)."
+msgstr "Säädä tapahtuman artikkelikuvan leveyttä. Käytä arvoa 100 %, jos haluat kuvan täyttävän kortin leveyden (suositus yhden sarakkeen asetteluissa)."
+
+msgid "Adjust the width of the event map."
+msgstr "Säädä tapahtumakartan leveyttä."
+
+msgid "Adjust the width of the image column using a 12-column grid (1–12)."
+msgstr "Säädä kuvasarakkeen leveyttä 12 sarakkeen ruudukossa (1–12)."
+
+msgid "Admin Label"
+msgstr "Ylläpidon nimiö"
+
+msgid "Afternoon"
+msgstr "Iltapäivä"
+
+msgid "Align To Bottom"
+msgstr "Tasaa alas"
+
+msgid "Align the next events link. When both buttons share the same alignment, they group together on that side."
+msgstr "Tasaa seuraavien tapahtumien linkki. Jos molemmilla painikkeilla on sama tasaus, ne ryhmittyvät samalle puolelle."
+
+msgid "Align the previous events link. When both buttons share the same alignment, they group together on that side."
+msgstr "Tasaa aiempien tapahtumien linkki. Jos molemmilla painikkeilla on sama tasaus, ne ryhmittyvät samalle puolelle."
+
+msgid "Align your button to the left, right or center of the module."
+msgstr "Tasaa painike moduulin vasempaan reunaan, oikeaan reunaan tai keskelle."
+
+msgid "Alignment"
+msgstr "Tasaus"
+
+msgid "All Categories"
+msgstr "Kaikki kategoriat"
+
+msgid "All Day"
+msgstr "Koko päivä"
+
+msgid "All Day Event"
+msgstr "Koko päivän tapahtuma"
+
+msgid "All Events"
+msgstr "Kaikki tapahtumat"
+
+msgid "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the carousel. Specific Events lets you enter event post IDs separated by commas. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range."
+msgstr "Kaikki tapahtumat on oletus, joka näyttää kaikki tapahtumat. Dynaamiset tapahtumat sijoittaa moduulin Divi Theme Builder -asetteluun, jotta tapahtumat vaihtuvat mallipohjan mukaan. Liittyvät tapahtumat piilottaa yksittäisellä tapahtumasivulla nykyisen tapahtuman ja näyttää siihen liittyvät tapahtumat. Nostetut tapahtumat näyttää vain nostetut tapahtumat karusellissa. Tietyt tapahtumat antaa kirjoittaa tapahtumien tunnukset pilkuilla erotettuna. Mukautettu tapahtumavalinta antaa valita tapahtumat valintaruuduilla kategorian, järjestäjän, tapahtumapaikan ja aikavälin mukaan."
+
+msgid "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the feed. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range."
+msgstr "Kaikki tapahtumat on oletus, joka näyttää kaikki tapahtumat. Dynaamiset tapahtumat sijoittaa moduulin Divi Theme Builder -asetteluun, jotta tapahtumat vaihtuvat mallipohjan mukaan. Liittyvät tapahtumat piilottaa yksittäisellä tapahtumasivulla nykyisen tapahtuman ja näyttää siihen liittyvät tapahtumat. Nostetut tapahtumat näyttää vain nostetut tapahtumat. Mukautettu tapahtumavalinta antaa valita tapahtumat valintaruuduilla kategorian, järjestäjän, tapahtumapaikan ja aikavälin mukaan."
+
+msgid "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the feed. Specific Events lets you enter event post IDs separated by commas. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range."
+msgstr "Kaikki tapahtumat on oletus, joka näyttää kaikki tapahtumat. Dynaamiset tapahtumat sijoittaa moduulin Divi Theme Builder -asetteluun, jotta tapahtumat vaihtuvat mallipohjan mukaan. Liittyvät tapahtumat piilottaa yksittäisellä tapahtumasivulla nykyisen tapahtuman ja näyttää siihen liittyvät tapahtumat. Nostetut tapahtumat näyttää vain nostetut tapahtumat syötteessä. Tietyt tapahtumat antaa kirjoittaa tapahtumien tunnukset pilkuilla erotettuna. Mukautettu tapahtumavalinta antaa valita tapahtumat valintaruuduilla kategorian, järjestäjän, tapahtumapaikan ja aikavälin mukaan."
+
+msgid "Apple Calendar"
+msgstr "Apple-kalenteri"
+
+msgid "Apple Calendar Link Text"
+msgstr "Apple-kalenterilinkin teksti"
+
+msgid "Apply"
+msgstr "Käytä"
+
+msgid "Apply Button"
+msgstr "Käytä-painike"
+
+msgid "Apply a grayscale filter to change the event location map to black and white."
+msgstr "Käytä harmaasävysuodatinta, jotta tapahtumapaikan kartta muuttuu mustavalkoiseksi."
+
+msgid "April"
+msgstr "huhtikuu"
+
+msgid "Ascending"
+msgstr "Nouseva"
+
+msgid "August"
+msgstr "elokuu"
+
+msgid "Autoplay"
+msgstr "Automaattinen toisto"
+
+msgid "Autoplay Speed"
+msgstr "Automaattisen toiston nopeus"
+
+msgid "Background"
+msgstr "Tausta"
+
+msgid "Background Color"
+msgstr "Taustaväri"
+
+msgid "Blockquote"
+msgstr "Lainaus"
+
+msgid "Both Past & Future"
+msgstr "Sekä menneet että tulevat"
+
+msgid "Both Title & Content"
+msgstr "Sekä otsikko että sisältö"
+
+msgid "Button"
+msgstr "Painike"
+
+msgid "Button Alignment"
+msgstr "Painikkeen tasaus"
+
+msgid "Button Column Width"
+msgstr "Painikesarakkeen leveys"
+
+msgid "Button Link Target"
+msgstr "Painikkeen linkin kohde"
+
+msgid "Button Link URL"
+msgstr "Painikkeen linkin URL"
+
+msgid "Button Text"
+msgstr "Painikkeen teksti"
+
+msgid "By default, the module will use the the same date format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP date format here."
+msgstr "Oletuksena moduuli käyttää samaa päivämäärän muotoa kuin WordPressin asetuksissa (Asetukset > Yleiset). Voit ohittaa sen kirjoittamalla tähän PHP-päivämäärän muodon."
+
+msgid "By default, the module will use the the same time format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP time format here."
+msgstr "Oletuksena moduuli käyttää samaa ajan muotoa kuin WordPressin asetuksissa (Asetukset > Yleiset). Voit ohittaa sen kirjoittamalla tähän PHP-ajan muodon."
+
+msgid "Calendar"
+msgstr "Kalenteri"
+
+msgid "Calendar Background Color"
+msgstr "Kalenterin taustaväri"
+
+msgid "Calendar Days"
+msgstr "Kalenteripäivät"
+
+msgid "Calendar Days Border Color"
+msgstr "Kalenteripäivien reunaviivan väri"
+
+msgid "Calendar Days Border Width"
+msgstr "Kalenteripäivien reunaviivan leveys"
+
+msgid "Calendar Days Padding"
+msgstr "Kalenteripäivien sisävara"
+
+msgid "Calendar Days Text Color Picker"
+msgstr "Kalenteripäivien tekstin värivalitsin"
+
+msgid "Calendar Thumbnail"
+msgstr "Kalenterin pikkukuva"
+
+msgid "Calendar Thumbnail Alignment"
+msgstr "Kalenterin pikkukuvan tasaus"
+
+msgid "Calendar Thumbnail Height"
+msgstr "Kalenterin pikkukuvan korkeus"
+
+msgid "Calendar Thumbnail Width"
+msgstr "Kalenterin pikkukuvan leveys"
+
+msgid "Calendar Thumbnails"
+msgstr "Kalenterin pikkukuvat"
+
+msgid "Calendars Days"
+msgstr "Kalenteripäivät"
+
+msgid "Calendars Days Background Color"
+msgstr "Kalenteripäivien taustaväri"
+
+msgid "Callout"
+msgstr "Korostus"
+
+msgid "Callout Alignment"
+msgstr "Korostuksen tasaus"
+
+msgid "Callout Background Color"
+msgstr "Korostuksen taustaväri"
+
+msgid "Callout Box"
+msgstr "Korostuslaatikko"
+
+msgid "Callout Box Date Format"
+msgstr "Korostuslaatikon päivämäärän muoto"
+
+msgid "Callout Box Day of the Week Format"
+msgstr "Korostuslaatikon viikonpäivän muoto"
+
+msgid "Callout Box Month Format"
+msgstr "Korostuslaatikon kuukauden muoto"
+
+msgid "Callout Box Shadow Settings"
+msgstr "Korostuslaatikon varjoasetukset"
+
+msgid "Callout Box Time Format"
+msgstr "Korostuslaatikon ajan muoto"
+
+msgid "Callout Box Year Format"
+msgstr "Korostuslaatikon vuoden muoto"
+
+msgid "Callout Box year Format"
+msgstr "Korostuslaatikon vuoden muoto"
+
+msgid "Callout Column Width"
+msgstr "Korostussarakkeen leveys"
+
+msgid "Callout Date"
+msgstr "Korostuksen päivämäärä"
+
+msgid "Callout Date Text"
+msgstr "Korostuksen päivämääräteksti"
+
+msgid "Callout Day Of The Week"
+msgstr "Korostuksen viikonpäivä"
+
+msgid "Callout Day Of The Week As Range"
+msgstr "Korostuksen viikonpäivä aikavälinä"
+
+msgid "Callout Day Of The Week Text"
+msgstr "Korostuksen viikonpäiväteksti"
+
+msgid "Callout Margin"
+msgstr "Korostuksen ulkomarginaali"
+
+msgid "Callout Month"
+msgstr "Korostuksen kuukausi"
+
+msgid "Callout Month Text"
+msgstr "Korostuksen kuukausiteksti"
+
+msgid "Callout On Image, Details"
+msgstr "Korostus kuvan päällä, tiedot"
+
+msgid "Callout On Image, Details, Button"
+msgstr "Korostus kuvan päällä, tiedot, painike"
+
+msgid "Callout Padding"
+msgstr "Korostuksen sisävara"
+
+msgid "Callout Time"
+msgstr "Korostuksen aika"
+
+msgid "Callout Time Text"
+msgstr "Korostuksen aikateksti"
+
+msgid "Callout Year"
+msgstr "Korostuksen vuosi"
+
+msgid "Callout Year Text"
+msgstr "Korostuksen vuositeksti"
+
+msgid "Callout box Date Format"
+msgstr "Korostuslaatikon päivämäärän muoto"
+
+msgid "Callout, Details, Image"
+msgstr "Korostus, tiedot, kuva"
+
+msgid "Callout, Details, Image, Button"
+msgstr "Korostus, tiedot, kuva, painike"
+
+msgid "Callout, Image, Details"
+msgstr "Korostus, kuva, tiedot"
+
+msgid "Callout, Image, Details, Button"
+msgstr "Korostus, kuva, tiedot, painike"
+
+msgid "Cancel"
+msgstr "Peruuta"
+
+msgid "Cancel Button"
+msgstr "Peruuta-painike"
+
+msgid "Canceled"
+msgstr "Peruttu"
+
+msgid "Canceled Event Notice Text"
+msgstr "Perutun tapahtuman ilmoitusteksti"
+
+msgid "Caption"
+msgstr "Kuvateksti"
+
+msgid "Carousel"
+msgstr "Karuselli"
+
+msgid "Carousel Navigation Controls"
+msgstr "Karusellin navigointisäätimet"
+
+msgid "Carousel Options"
+msgstr "Karusellin asetukset"
+
+msgid "Categories"
+msgstr "Kategoriat"
+
+msgid "Category"
+msgstr "Kategoria"
+
+msgid "Category Label"
+msgstr "Kategorian nimiö"
+
+msgid "Category Links Target"
+msgstr "Kategorialinkkien kohde"
+
+msgid "Checkout Button"
+msgstr "Kassapainike"
+
+msgid "Checkout Container"
+msgstr "Kassan säiliö"
+
+msgid "Checkout Fields"
+msgstr "Kassan kentät"
+
+msgid "Checkout Links"
+msgstr "Kassan linkit"
+
+msgid "Checkout Text"
+msgstr "Kassan teksti"
+
+msgid "Checkout Title"
+msgstr "Kassan otsikko"
+
+msgid "Choose Month"
+msgstr "Valitse kuukausi"
+
+msgid "Choose Year"
+msgstr "Valitse vuosi"
+
+msgid "Choose a End date to customize which events show in the feed."
+msgstr "Valitse päättymispäivä, jonka mukaan syötteen tapahtumat rajataan."
+
+msgid "Choose a border color for the days of the week."
+msgstr "Valitse viikonpäivien reunaviivan väri."
+
+msgid "Choose a border color for the days on the calendar."
+msgstr "Valitse kalenteripäivien reunaviivan väri."
+
+msgid "Choose a color for the horizontal line next to the month separator heading."
+msgstr "Valitse kuukausierottimen otsikon vieressä olevan vaakaviivan väri."
+
+msgid "Choose a color for the icons in the event details."
+msgstr "Valitse tapahtuman tietojen kuvakkeiden väri."
+
+msgid "Choose a color for the label text in the event details."
+msgstr "Valitse tapahtuman tietojen nimiötekstin väri."
+
+msgid "Choose a color for the link text in the event details."
+msgstr "Valitse tapahtuman tietojen linkkitekstin väri."
+
+msgid "Choose a custom icon for this additional field. Uses the default additional-field icon when empty and Show Labels/Icons includes icons."
+msgstr "Valitse tälle lisäkentälle oma kuvake. Jos kenttä on tyhjä ja nimiöt tai kuvakkeet ovat käytössä, käytetään lisäkentän oletuskuvaketta."
+
+msgid "Choose a method of pagination you would like to use to load additional events. You can choose to use a standard Paged pagination or a Load More Button."
+msgstr "Valitse, miten lisätapahtumat ladataan. Voit käyttää tavallista sivutusta tai Lataa lisää -painiketta."
+
+msgid "Choose a specific month as the first month a visitor will see in the calendar when they view the page. If you only want to show this specific month without viewing others, you can disable the navigation buttons."
+msgstr "Valitse kuukausi, jonka kävijä näkee ensimmäisenä kalenterissa. Jos haluat näyttää vain tämän kuukauden, poista navigointipainikkeet käytöstä."
+
+msgid "Choose a start date to customize which events show in the carousel."
+msgstr "Valitse alkamispäivä, jonka mukaan karusellin tapahtumat rajataan."
+
+msgid "Choose a start date to customize which events show in the feed."
+msgstr "Valitse alkamispäivä, jonka mukaan syötteen tapahtumat rajataan."
+
+msgid "Choose an Image"
+msgstr "Valitse kuva"
+
+msgid "Choose an end date to customize which events show in the carousel."
+msgstr "Valitse päättymispäivä, jonka mukaan karusellin tapahtumat rajataan."
+
+msgid "Choose an icon for the overlay."
+msgstr "Valitse peitteen kuvake."
+
+msgid "Choose an icon to display in event filters."
+msgstr "Valitse kuvake, joka näytetään tapahtumasuodattimissa."
+
+msgid "Choose an icon to display on the first pagination button."
+msgstr "Valitse kuvake ensimmäiseen sivutuspainikkeeseen."
+
+msgid "Choose an icon to display on the last pagination button."
+msgstr "Valitse kuvake viimeiseen sivutuspainikkeeseen."
+
+msgid "Choose an icon to display on the next events link."
+msgstr "Valitse kuvake seuraavien tapahtumien linkkiin."
+
+msgid "Choose an icon to display on the previous events link."
+msgstr "Valitse kuvake aiempien tapahtumien linkkiin."
+
+msgid "Choose an option for displaying the website link."
+msgstr "Valitse, miten verkkosivuston linkki näytetään."
+
+msgid "Choose how long you want multi-day events to display in the feed."
+msgstr "Valitse, kuinka kauan monipäiväiset tapahtumat näkyvät syötteessä."
+
+msgid "Choose how many events you want to skip in the feed. This is helpful if you want to feature one event at the top in a different module or style, then add a second module and start with the second event by inputting the number 1."
+msgstr "Valitse, kuinka monta tapahtumaa ohitetaan syötteen alusta. Tästä on hyötyä, jos nostat yhden tapahtuman erillisellä moduulilla ja haluat toisen moduulin alkavan toisesta tapahtumasta kirjoittamalla luvun 1."
+
+msgid "Choose how results are narrowed when visitors apply more than one filter. AND shows events matching every active filter. OR shows events matching any active filter."
+msgstr "Valitse, miten tuloksia rajataan, kun kävijä käyttää useaa suodatinta. JA näyttää tapahtumat, jotka täyttävät kaikki aktiiviset suodattimet. TAI näyttää tapahtumat, jotka täyttävät minkä tahansa aktiivisen suodattimen."
+
+msgid "Choose how to limit events by date."
+msgstr "Valitse, miten tapahtumia rajataan päivämäärän mukaan."
+
+msgid "Choose the alignment of the event featured image and details. Note that the alignment is sometimes dependent on the number of columns chosen."
+msgstr "Valitse tapahtuman artikkelikuvan ja tietojen tasaus. Tasaus riippuu joskus valittujen sarakkeiden määrästä."
+
+msgid "Choose the criteria for showing the order of events in a single day grid from top to bottom. "
+msgstr "Valitse, millä perusteella saman päivän tapahtumat järjestetään ylhäältä alas. "
+
+msgid "Choose the criteria used to define which events are related to the current event."
+msgstr "Valitse ehdot, joilla määritetään nykyiseen tapahtumaan liittyvät tapahtumat."
+
+msgid "Choose the default time range per page for showing events in the list view."
+msgstr "Valitse listanäkymän oletusaikaväli sivua kohden."
+
+msgid "Choose the horizontal alignment of the callout box."
+msgstr "Valitse vaakasuuntainen tasaus korostuslaatikko."
+
+msgid "Choose the layout orientation of the filters."
+msgstr "Valitse suodattimien suunta."
+
+msgid "Choose the number of columns for the events layout on each device."
+msgstr "Valitse sarakkeiden määrä tapahtuma-asettelulle kullakin laitteella."
+
+msgid "Choose the number of columns for the list layout on each device."
+msgstr "Valitse lista-asettelun sarakkeiden määrä kullakin laitteella."
+
+msgid "Choose the number of columns you want to use to display your events. Note that the number of columns is sometimes dependent on the alignment options chosen."
+msgstr "Valitse, monellako sarakkeella tapahtumat näytetään. Sarakkeiden määrä riippuu joskus valitusta tasauksesta."
+
+msgid "Choose the number of events that load each time the load more button is clicked."
+msgstr "Valitse, kuinka monta tapahtumaa ladataan kullakin Lataa lisää -painikkeen napsautuksella."
+
+msgid "Choose the order of events in the feed."
+msgstr "Valitse tapahtumien järjestys syötteessä."
+
+msgid "Choose the point for ongoing events in the feed."
+msgstr "Valitse, miten käynnissä olevat tapahtumat käsitellään syötteessä."
+
+msgid "Choose the start and end date  of events in the feed."
+msgstr "Valitse syötteen tapahtumien alku- ja päättymispäivä."
+
+msgid "Choose the total number of events to show in the feed. Remember, you can use pagination options as well for the website visitor to load more events."
+msgstr "Valitse, kuinka monta tapahtumaa syötteessä näytetään. Kävijä voi ladata lisää tapahtumia myös sivutuksella."
+
+msgid "Choose the type of layout you want to use to display your events."
+msgstr "Valitse asettelu, jolla tapahtumat näytetään."
+
+msgid "Choose to Filter Single & Multi  in the  event feed."
+msgstr "Valitse, suodatetaanko tapahtumasyötteessä yksi vai useita vaihtoehtoja."
+
+msgid "Choose to a equal heights of events."
+msgstr "Valitse, tasataanko tapahtumien korkeudet."
+
+msgid "Choose to abbreviate the event time zone."
+msgstr "Valitse, lyhennetäänkö tapahtuman aikavyöhyke."
+
+msgid "Choose to add a link to the organizer website."
+msgstr "Valitse, lisätäänkö linkki järjestäjän verkkosivustoon."
+
+msgid "Choose to add a link to the venue website."
+msgstr "Valitse, lisätäänkö linkki tapahtumapaikan verkkosivustoon."
+
+msgid "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details."
+msgstr "Valitse, lisätäänkö nimiö tai kuvake jokaisen tapahtumatiedon eteen. Asetus toimii parhaiten, kun tapahtuman tiedot on pinottu."
+
+msgid "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details. Labels and icons also apply to Events Calendar Pro Additional Fields when an event has them."
+msgstr "Valitse, lisätäänkö nimiö tai kuvake jokaisen tapahtumatiedon eteen. Asetus toimii parhaiten, kun tapahtuman tiedot on pinottu. Nimiöt ja kuvakkeet koskevat myös Events Calendar Pron lisäkenttiä, jos tapahtumalla on niitä."
+
+msgid "Choose to add links to the categories to link to their own archive pages."
+msgstr "Valitse, lisätäänkö kategorioihin linkit niiden arkistosivuille."
+
+msgid "Choose to add links to the location venue address link."
+msgstr "Valitse, lisätäänkö linkki tapahtumapaikan osoitteeseen."
+
+msgid "Choose to add links to the organizer email addresses to link to their mailto URL."
+msgstr "Valitse, lisätäänkö järjestäjän sähköpostiosoitteisiin mailto-linkit."
+
+msgid "Choose to add links to the organizers to link to their own archive pages."
+msgstr "Valitse, lisätäänkö järjestäjiin linkit niiden arkistosivuille."
+
+msgid "Choose to add links to the series names to link to their own archive pages"
+msgstr "Valitse, lisätäänkö sarjojen nimiin linkit niiden arkistosivuille"
+
+msgid "Choose to add links to the tags to link to their own archive pages."
+msgstr "Valitse, lisätäänkö avainsanoihin linkit niiden arkistosivuille."
+
+msgid "Choose to add links to the venues to link to their own archive pages."
+msgstr "Valitse, lisätäänkö tapahtumapaikkoihin linkit niiden arkistosivuille."
+
+msgid "Choose to align the button to the bottom of the event card."
+msgstr "Valitse, tasataanko painike tapahtumakortin alareunaan."
+
+msgid "Choose to align the button to the bottom."
+msgstr "Valitse, tasataanko painike alas."
+
+msgid "Choose to align the event featured image to the left, center, or right."
+msgstr "Valitse, tasataanko tapahtuman artikkelikuva vasemmalle, keskelle vai oikealle."
+
+msgid "Choose to align the event filters to the left, center, or right."
+msgstr "Valitse, tasataanko tapahtumasuodattimet vasemmalle, keskelle vai oikealle."
+
+msgid "Choose to align the pagination to the left, center, or right."
+msgstr "Valitse, tasataanko sivutus vasemmalle, keskelle vai oikealle."
+
+msgid "Choose to align the website button to the bottom."
+msgstr "Valitse, tasataanko verkkosivustopainike alas."
+
+msgid "Choose to allow filtering by selecting only single items or by selecting multiple items with checkboxes."
+msgstr "Valitse, saako suodattaa vain yhden vaihtoehdon vai useita valintaruuduilla."
+
+msgid "Choose to change the order of the location items to move the postal code in front of the locality."
+msgstr "Valitse, siirretäänkö postinumero paikkakunnan eteen."
+
+msgid "Choose to contine the carousel rotation even on mouse hover."
+msgstr "Valitse, jatkuuko karusellin vaihto myös hiiren osoittaessa."
+
+msgid "Choose to disable or replace the links to the single event page."
+msgstr "Valitse, poistetaanko vai korvataanko linkit yksittäiselle tapahtumasivulle."
+
+msgid "Choose to disable the event calendar title from linking to the single event page."
+msgstr "Valitse, poistetaanko kalenterin otsikon linkki yksittäiselle tapahtumasivulle."
+
+msgid "Choose to disable the event featured image from linking to the single event page."
+msgstr "Valitse, poistetaanko tapahtuman artikkelikuvan linkki yksittäiselle tapahtumasivulle."
+
+msgid "Choose to disable the event more info button from linking to the single event pages."
+msgstr "Valitse, poistetaanko lisätietoja-painikkeen linkki yksittäisille tapahtumasivuille."
+
+msgid "Choose to disable the event title from linking to the single event page."
+msgstr "Valitse, poistetaanko tapahtuman otsikon linkki yksittäiselle tapahtumasivulle."
+
+msgid "Choose to disable the event title from linking to the single event page., image, and button"
+msgstr "Valitse, poistetaanko tapahtuman otsikon, kuvan ja painikkeen linkki yksittäiselle tapahtumasivulle."
+
+msgid "Choose to display a list of events to which a specific user has confirmed attendance."
+msgstr "Valitse, näytetäänkö luettelo tapahtumista, joihin tietty käyttäjä on vahvistanut osallistumisensa."
+
+msgid "Choose to display events based on when the event is happening relative to the current date."
+msgstr "Valitse, näytetäänkö tapahtumat sen mukaan, milloin ne ovat suhteessa tähän päivään."
+
+msgid "Choose to display the checkout experience."
+msgstr "Valitse, näytetäänkö kassa."
+
+msgid "Choose to group the events by month with headings showing the month and year."
+msgstr "Valitse, ryhmitelläänkö tapahtumat kuukausittain otsikoilla, joissa näkyy kuukausi ja vuosi."
+
+msgid "Choose to hide any events from the previous month and next month from appearing in the current month view."
+msgstr "Valitse, piilotetaanko edellisen ja seuraavan kuukauden tapahtumat nykyisestä kuukausinäkymästä."
+
+msgid "Choose to hide past events from showing in the calendar."
+msgstr "Valitse, piilotetaanko menneet tapahtumat kalenterista."
+
+msgid "Choose to hide the comma that shows after each category when more than one category is added."
+msgstr "Valitse, piilotetaanko pilkku, joka näytetään jokaisen kategorian jälkeen, kun kategorioita on useita."
+
+msgid "Choose to hide the comma that shows after each tag when more than one tag is added."
+msgstr "Valitse, piilotetaanko pilkku, joka näytetään jokaisen avainsanan jälkeen, kun avainsanoja on useita."
+
+msgid "Choose to hide the hour intervals in the Week and Day views by time range."
+msgstr "Valitse, piilotetaanko tunnit viikko- ja päivänäkymissä aikavälin mukaan."
+
+msgid "Choose to hide the time for all day events."
+msgstr "Valitse, piilotetaanko aika koko päivän tapahtumilta."
+
+msgid "Choose to hide the time for events that span more than one day."
+msgstr "Valitse, piilotetaanko aika tapahtumilta, jotka kestävät useamman päivän."
+
+msgid "Choose to limit how far in the past and future events should load in the calendar."
+msgstr "Valitse, kuinka kauas menneisyyteen ja tulevaisuuteen tapahtumia ladataan kalenterissa."
+
+msgid "Choose to limit the length of the event title that shows in the calendar days."
+msgstr "Valitse, rajoitetaanko kalenteripäivissä näkyvän tapahtuman otsikon pituutta."
+
+msgid "Choose to make the More Info button fullwidth."
+msgstr "Valitse, tehdäänkö Lisätietoja-painikkeesta täysleveä."
+
+msgid "Choose to make the Website button fullwidth."
+msgstr "Valitse, tehdäänkö verkkosivustopainikkeesta täysleveä."
+
+msgid "Choose to make the entire event clickable instead of just the title, image, and button"
+msgstr "Valitse, tehdäänkö koko tapahtumasta napsautettava pelkän otsikon, kuvan ja painikkeen sijaan"
+
+msgid "Choose to make the more info button fullwidth."
+msgstr "Valitse, tehdäänkö lisätietoja-painikkeesta täysleveä."
+
+msgid "Choose to only show featured events in the calendar."
+msgstr "Valitse, näytetäänkö kalenterissa vain nostetut tapahtumat."
+
+msgid "Choose to only show the month and year of multi-day events once."
+msgstr "Valitse, näytetäänkö monipäiväisten tapahtumien kuukausi ja vuosi vain kerran."
+
+msgid "Choose to prevent the user from navigating or viewing months beyond the selected number of past or future months limit."
+msgstr "Valitse, estetäänkö kävijää selaamasta kuukausia, jotka ovat valitun menneiden tai tulevien kuukausien rajan ulkopuolella."
+
+msgid "Choose to search keywords by the event title only, or by any keywords in both the event title and event content."
+msgstr "Valitse, haetaanko vain tapahtuman otsikosta vai sekä otsikosta että sisällöstä."
+
+msgid "Choose to show a colon after the labels text."
+msgstr "Valitse, näytetäänkö kaksoispiste nimiötekstin jälkeen."
+
+msgid "Choose to show a dropdown icon on the filter item."
+msgstr "Valitse, näytetäänkö pudotusvalikon kuvake suodattimessa."
+
+msgid "Choose to show a list of all confirmed event attendees."
+msgstr "Valitse, näytetäänkö luettelo kaikista vahvistetuista osallistujista."
+
+msgid "Choose to show a notice if the event is marked as a virtual and/or hybrid event."
+msgstr "Valitse, näytetäänkö ilmoitus, jos tapahtuma on merkitty virtuaali- tai hybriditapahtumaksi."
+
+msgid "Choose to show all recurring events in the calendar. "
+msgstr "Valitse, näytetäänkö kaikki toistuvat tapahtumat kalenterissa. "
+
+msgid "Choose to show all recurring events in the feed."
+msgstr "Valitse, näytetäänkö kaikki toistuvat tapahtumat syötteessä."
+
+msgid "Choose to show an overlay color over the event featured image."
+msgstr "Valitse, näytetäänkö peiteväri tapahtuman artikkelikuvan päällä."
+
+msgid "Choose to show canceled and postponed events in the calendar. A badge will be displayed on the event."
+msgstr "Valitse, näytetäänkö perutut ja siirretyt tapahtumat kalenterissa. Tapahtumaan tulee merkki."
+
+msgid "Choose to show canceled and postponed events in the feed. A badge will be displayed on the event."
+msgstr "Valitse, näytetäänkö perutut ja siirretyt tapahtumat syötteessä. Tapahtumaan tulee merkki."
+
+msgid "Choose to show either future or past events in the feed."
+msgstr "Valitse, näytetäänkö syötteessä tulevia vai menneitä tapahtumia."
+
+msgid "Choose to show hybrid events in the calendar. A badge will be displayed on the event."
+msgstr "Valitse, näytetäänkö hybriditapahtumat kalenterissa. Tapahtumaan tulee merkki."
+
+msgid "Choose to show hybrid events in the feed. A badge will be displayed on the event."
+msgstr "Valitse, näytetäänkö hybriditapahtumat syötteessä. Tapahtumaan tulee merkki."
+
+msgid "Choose to show month separators between events from different months in list layout."
+msgstr "Valitse, näytetäänkö kuukausierottimet lista-asettelussa eri kuukausien tapahtumien välissä."
+
+msgid "Choose to show or hide Events Calendar Pro additional fields on this module."
+msgstr "Valitse, näytetäänkö vai piilotetaanko Events Calendar Pron lisäkentät tässä moduulissa."
+
+msgid "Choose to show or hide event instructors in the feed details."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman kouluttajat syötteen tiedoissa."
+
+msgid "Choose to show or hide the  callout box date."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikon päivämäärä."
+
+msgid "Choose to show or hide the  callout box day of the week."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikon viikonpäivä."
+
+msgid "Choose to show or hide the  callout box time."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikon aika."
+
+msgid "Choose to show or hide the  callout box year."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikon vuosi."
+
+msgid "Choose to show or hide the  callout month."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikon kuukausi."
+
+msgid "Choose to show or hide the Collapse Filters."
+msgstr "Valitse, näytetäänkö vai piilotetaanko suodattimien tiivistys."
+
+msgid "Choose to show or hide the Facebook Live video."
+msgstr "Valitse, näytetäänkö vai piilotetaanko Facebook Live -video."
+
+msgid "Choose to show or hide the Google Meet meeting link."
+msgstr "Valitse, näytetäänkö vai piilotetaanko Google Meet -kokouksen linkki."
+
+msgid "Choose to show or hide the Microsoft Teams meeting link."
+msgstr "Valitse, näytetäänkö vai piilotetaanko Microsoft Teams -kokouksen linkki."
+
+msgid "Choose to show or hide the Webex meeting video."
+msgstr "Valitse, näytetäänkö vai piilotetaanko Webex-kokouksen video."
+
+msgid "Choose to show or hide the YouTube Live video."
+msgstr "Valitse, näytetäänkö vai piilotetaanko YouTube Live -video."
+
+msgid "Choose to show or hide the YouTube live video."
+msgstr "Valitse, näytetäänkö vai piilotetaanko YouTube Live -video."
+
+msgid "Choose to show or hide the Zoom meeting video."
+msgstr "Valitse, näytetäänkö vai piilotetaanko Zoom-kokouksen video."
+
+msgid "Choose to show or hide the add to calendar button and links."
+msgstr "Valitse, näytetäänkö vai piilotetaanko Lisää kalenteriin -painike ja linkit."
+
+msgid "Choose to show or hide the button that toggles the day view."
+msgstr "Valitse, näytetäänkö vai piilotetaanko painike, jolla vaihdetaan päivänäkymään."
+
+msgid "Choose to show or hide the button that toggles the list view."
+msgstr "Valitse, näytetäänkö vai piilotetaanko painike, jolla vaihdetaan listanäkymään."
+
+msgid "Choose to show or hide the button that toggles the month view."
+msgstr "Valitse, näytetäänkö vai piilotetaanko painike, jolla vaihdetaan kuukausinäkymään."
+
+msgid "Choose to show or hide the button that toggles the week view."
+msgstr "Valitse, näytetäänkö vai piilotetaanko painike, jolla vaihdetaan viikkonäkymään."
+
+msgid "Choose to show or hide the button to add the event to your Google Calendar."
+msgstr "Valitse, näytetäänkö vai piilotetaanko painike, jolla tapahtuma lisätään Google-kalenteriin."
+
+msgid "Choose to show or hide the button to export the event Apple iCal."
+msgstr "Valitse, näytetäänkö vai piilotetaanko painike, jolla tapahtuma viedään Applen iCaliin."
+
+msgid "Choose to show or hide the callout box Time."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko aika."
+
+msgid "Choose to show or hide the callout box date as range."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko päivämäärä as alue."
+
+msgid "Choose to show or hide the callout box date."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko päivämäärä."
+
+msgid "Choose to show or hide the callout box day of the week."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko viikonpäivä."
+
+msgid "Choose to show or hide the callout box month."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko kuukausi."
+
+msgid "Choose to show or hide the callout box time."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko aika."
+
+msgid "Choose to show or hide the callout box year."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko vuosi."
+
+msgid "Choose to show or hide the callout box."
+msgstr "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko."
+
+msgid "Choose to show or hide the carousel navigation dots."
+msgstr "Valitse, näytetäänkö vai piilotetaanko karusellin navigointipisteet."
+
+msgid "Choose to show or hide the carousel next and previous navigation arrows."
+msgstr "Valitse, näytetäänkö vai piilotetaanko karusellin seuraava- ja edellinen-nuolet."
+
+msgid "Choose to show or hide the comma after the country."
+msgstr "Valitse, näytetäänkö vai piilotetaanko pilkku maan jälkeen."
+
+msgid "Choose to show or hide the comma after the locality."
+msgstr "Valitse, näytetäänkö vai piilotetaanko pilkku paikkakunnan jälkeen."
+
+msgid "Choose to show or hide the comma after the location country."
+msgstr "Valitse, näytetäänkö vai piilotetaanko pilkku maan jälkeen."
+
+msgid "Choose to show or hide the comma after the location locality."
+msgstr "Valitse, näytetäänkö vai piilotetaanko pilkku paikkakunnan jälkeen."
+
+msgid "Choose to show or hide the comma after the location postal code."
+msgstr "Valitse, näytetäänkö vai piilotetaanko pilkku postinumeron jälkeen."
+
+msgid "Choose to show or hide the comma after the location state/province."
+msgstr "Valitse, näytetäänkö vai piilotetaanko pilkku osavaltion tai maakunnan jälkeen."
+
+msgid "Choose to show or hide the comma after the location street address."
+msgstr "Valitse, näytetäänkö vai piilotetaanko pilkku katuosoitteen jälkeen."
+
+msgid "Choose to show or hide the comma after the postal code."
+msgstr "Valitse, näytetäänkö vai piilotetaanko pilkku postinumeron jälkeen."
+
+msgid "Choose to show or hide the comma after the state/province."
+msgstr "Valitse, näytetäänkö vai piilotetaanko pilkku osavaltion tai maakunnan jälkeen."
+
+msgid "Choose to show or hide the comma after the street address."
+msgstr "Valitse, näytetäänkö vai piilotetaanko pilkku katuosoitteen jälkeen."
+
+msgid "Choose to show or hide the description of the event."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman kuvaus."
+
+msgid "Choose to show or hide the entire tooltip."
+msgstr "Valitse, näytetäänkö vai piilotetaanko koko työkaluvihje."
+
+msgid "Choose to show or hide the event Organizer."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman järjestäjä."
+
+msgid "Choose to show or hide the event RSVP."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman ilmoittautuminen."
+
+msgid "Choose to show or hide the event category."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman kategoria."
+
+msgid "Choose to show or hide the event date."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman päivämäärä."
+
+msgid "Choose to show or hide the event description. The event description is the text written within the backend text editor of the single event pages using the classic WordPress editor. This Show Event Description setting is intended for simple text descriptions and is not recommended in most cases. Instead, you should use the Divi Post Content module, which is much more suited for showing content from pages build with Gutenberg or the Divi Builder."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman kuvaus. Kuvaus on teksti, joka on kirjoitettu yksittäisen tapahtuman klassisella WordPress-editorilla. Tämä asetus on tarkoitettu lyhyille tekstikuvauksille, eikä sitä suositella useimmissa tapauksissa. Käytä sen sijaan Divin Post Content -moduulia, joka sopii paremmin Gutenbergilla tai Divi Builderilla tehtyjen sivujen sisältöön."
+
+msgid "Choose to show or hide the event end date."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman päättymispäivä."
+
+msgid "Choose to show or hide the event end time."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman päättymisaika."
+
+msgid "Choose to show or hide the event excerpt."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman ote."
+
+msgid "Choose to show or hide the event featured image."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman artikkelikuva."
+
+msgid "Choose to show or hide the event image thumbnails in the month view of the calendar."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumakuvien pikkukuvat kalenterin kuukausinäkymässä."
+
+msgid "Choose to show or hide the event location Google Map link."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan Google-karttalinkki."
+
+msgid "Choose to show or hide the event location State."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan osavaltio."
+
+msgid "Choose to show or hide the event location country in the tooltip."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan maa työkaluvihjeessä."
+
+msgid "Choose to show or hide the event location country."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan maa."
+
+msgid "Choose to show or hide the event location locality in the tooltip."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan paikkakunta työkaluvihjeessä."
+
+msgid "Choose to show or hide the event location locality."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan paikkakunta."
+
+msgid "Choose to show or hide the event location map. Remember to have an active Google Maps API key entered in the Divi Theme Options."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan kartta. Muista lisätä toimiva Google Maps API -avain Divin teema-asetuksiin."
+
+msgid "Choose to show or hide the event location postal code in the tooltip."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan postinumero työkaluvihjeessä."
+
+msgid "Choose to show or hide the event location postal code."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan postinumero."
+
+msgid "Choose to show or hide the event location state/province."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan osavaltio tai maakunta."
+
+msgid "Choose to show or hide the event location street address in the tooltip."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan katuosoite työkaluvihjeessä."
+
+msgid "Choose to show or hide the event location street address."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan katuosoite."
+
+msgid "Choose to show or hide the event location."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman sijainti."
+
+msgid "Choose to show or hide the event more info button."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman lisätietoja-painike."
+
+msgid "Choose to show or hide the event organizer email address."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman järjestäjän sähköpostiosoite."
+
+msgid "Choose to show or hide the event organizer phone number."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman järjestäjän puhelinnumero."
+
+msgid "Choose to show or hide the event organizer website."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman järjestäjän verkkosivusto."
+
+msgid "Choose to show or hide the event organizer."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman järjestäjä."
+
+msgid "Choose to show or hide the event price."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman hinta."
+
+msgid "Choose to show or hide the event series icon."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumasarjan kuvake."
+
+msgid "Choose to show or hide the event series label."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumasarjan nimiö."
+
+msgid "Choose to show or hide the event series name."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumasarjan nimi."
+
+msgid "Choose to show or hide the event tags."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman avainsanat."
+
+msgid "Choose to show or hide the event ticket."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman lippu."
+
+msgid "Choose to show or hide the event time zone."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman aikavyöhyke."
+
+msgid "Choose to show or hide the event time."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman aika."
+
+msgid "Choose to show or hide the event title."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman otsikko."
+
+msgid "Choose to show or hide the event venue Website."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan verkkosivusto."
+
+msgid "Choose to show or hide the event venue phone number."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan puhelinnumero."
+
+msgid "Choose to show or hide the event venue."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikka."
+
+msgid "Choose to show or hide the event website URL."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtuman verkkosivuston osoite."
+
+msgid "Choose to show or hide the featured events in the feed."
+msgstr "Valitse, näytetäänkö vai piilotetaanko nostetut tapahtumat syötteessä."
+
+msgid "Choose to show or hide the link for adding the event to the the export .ics calendar."
+msgstr "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma viedään .ics-tiedostona."
+
+msgid "Choose to show or hide the link for adding the event to the the visitor Apple Calendar."
+msgstr "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma lisätään kävijän Apple-kalenteriin."
+
+msgid "Choose to show or hide the link for adding the event to the the visitor Google Calendar."
+msgstr "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma lisätään kävijän Google-kalenteriin."
+
+msgid "Choose to show or hide the link for adding the event to the the visitor Outlook calendar."
+msgstr "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma lisätään kävijän Outlook-kalenteriin."
+
+msgid "Choose to show or hide the link for adding the event to the the visitor's Apple Calendar."
+msgstr "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma lisätään kävijän Apple-kalenteriin."
+
+msgid "Choose to show or hide the link for adding the event to the the visitor's Google Calendar."
+msgstr "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma lisätään kävijän Google-kalenteriin."
+
+msgid "Choose to show or hide the link for adding the event to the the visitor's Outlook calendar."
+msgstr "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma lisätään kävijän Outlook-kalenteriin."
+
+msgid "Choose to show or hide the location country."
+msgstr "Valitse, näytetäänkö vai piilotetaanko sijainti maa."
+
+msgid "Choose to show or hide the location locality."
+msgstr "Valitse, näytetäänkö vai piilotetaanko sijainti paikkakunta."
+
+msgid "Choose to show or hide the location postal code."
+msgstr "Valitse, näytetäänkö vai piilotetaanko sijainti postinumero."
+
+msgid "Choose to show or hide the location state/province."
+msgstr "Valitse, näytetäänkö vai piilotetaanko sijainti osavaltio/maakunta."
+
+msgid "Choose to show or hide the location street address."
+msgstr "Valitse, näytetäänkö vai piilotetaanko sijainti katuosoite."
+
+msgid "Choose to show or hide the number of RSVP places left."
+msgstr "Valitse, näytetäänkö vai piilotetaanko jäljellä olevien ilmoittautumispaikkojen määrä."
+
+msgid "Choose to show or hide the number of rsvp left."
+msgstr "Valitse, näytetäänkö vai piilotetaanko jäljellä olevien ilmoittautumispaikkojen määrä."
+
+msgid "Choose to show or hide the number of tickets left."
+msgstr "Valitse, näytetäänkö vai piilotetaanko jäljellä olevien lippujen määrä."
+
+msgid "Choose to show or hide the organizer featured image."
+msgstr "Valitse, näytetäänkö vai piilotetaanko järjestäjän artikkelikuva."
+
+msgid "Choose to show or hide the past event notice. If enabled, the notice will show in this module when the event has passed."
+msgstr "Valitse, näytetäänkö vai piilotetaanko menneen tapahtuman ilmoitus. Jos käytössä, ilmoitus näytetään tässä moduulissa, kun tapahtuma on päättynyt."
+
+msgid "Choose to show or hide the prepositions and dividers in the event details. This setting is best used with the option to stack event details."
+msgstr "Valitse, näytetäänkö vai piilotetaanko prepositiot ja erottimet tapahtuman tiedoissa. Asetus toimii parhaiten, kun tapahtuman tiedot on pinottu."
+
+msgid "Choose to show or hide the text and link to purchase tickets."
+msgstr "Valitse, näytetäänkö vai piilotetaanko lipunoston teksti ja linkki."
+
+msgid "Choose to show or hide the text and link to respond to the RSVP."
+msgstr "Valitse, näytetäänkö vai piilotetaanko ilmoittautumisen teksti ja linkki."
+
+msgid "Choose to show or hide the upcoming event time above the title."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tulevan tapahtuman aika otsikon yläpuolella."
+
+msgid "Choose to show or hide the venue featured image."
+msgstr "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan artikkelikuva."
+
+msgid "Choose to show protected content only to registered event attendees."
+msgstr "Valitse, näytetäänkö suojattu sisältö vain rekisteröityneille osallistujille."
+
+msgid "Choose to show the attendee registration."
+msgstr "Valitse, näytetäänkö osallistujarekisteröinti."
+
+msgid "Choose to show the date in the callout box as a date range for any events that are more than one day."
+msgstr "Valitse, näytetäänkö korostuslaatikon päivämäärä aikavälinä, jos tapahtuma kestää useamman päivän."
+
+msgid "Choose to show the date in the callout box as a date range for multi-day events."
+msgstr "Valitse, näytetäänkö korostuslaatikon päivämäärä aikavälinä monipäiväisissä tapahtumissa."
+
+msgid "Choose to show the day of the week in the callout box as a range for any events that are in more than one day of the week."
+msgstr "Valitse, näytetäänkö korostuslaatikon viikonpäivät aikavälinä, jos tapahtuma ulottuu usealle viikonpäivälle."
+
+msgid "Choose to show the day of the week in the callout box as a range for multi-day events."
+msgstr "Valitse, näytetäänkö korostuslaatikon viikonpäivät aikavälinä monipäiväisissä tapahtumissa."
+
+msgid "Choose to show the event RSVP link to the single event page if the event has a RSVP associated with it."
+msgstr "Valitse, näytetäänkö ilmoittautumislinkki yksittäiselle tapahtumasivulle, jos tapahtumaan voi ilmoittautua."
+
+msgid "Choose to show the event category filter options inline horizontally as buttons instead of a dropdown."
+msgstr "Valitse, näytetäänkö tapahtumakategorioiden suodatin vaakasuorina painikkeina pudotusvalikon sijaan."
+
+msgid "Choose to show the event details below the calendar on Phone sizes instead of in the tooltip."
+msgstr "Valitse, näytetäänkö tapahtuman tiedot kalenterin alla puhelinleveydellä työkaluvihjeen sijaan."
+
+msgid "Choose to show the event status as a notice if it is canceled or postponed."
+msgstr "Valitse, näytetäänkö tapahtuman tila ilmoituksena, jos tapahtuma on peruttu tai siirretty."
+
+msgid "Choose to show the event venue name below the event title."
+msgstr "Valitse, näytetäänkö tapahtumapaikan nimi tapahtuman otsikon alla."
+
+msgid "Choose to show the filter dropdown options in alphabetical order."
+msgstr "Valitse, näytetäänkö suodattimen pudotusvalikon vaihtoehdot aakkosjärjestyksessä."
+
+msgid "Choose to show the filter item as 100% width of the content area. Otherwise, it will show inline."
+msgstr "Valitse, näytetäänkö suodatin sisältöalueen täytenä leveytenä. Muuten se näytetään rivissä."
+
+msgid "Choose to show the months in the callout box as a range for any events that are in more than one month."
+msgstr "Valitse, näytetäänkö korostuslaatikon kuukaudet aikavälinä, jos tapahtuma ulottuu usealle kuukaudelle."
+
+msgid "Choose to show the months in the callout box as a range for multi-month events."
+msgstr "Valitse, näytetäänkö korostuslaatikon kuukaudet aikavälinä, jos tapahtuma ulottuu usealle kuukaudelle."
+
+msgid "Choose to show the reason for the canceled or postponed event."
+msgstr "Valitse, näytetäänkö perutun tai siirretyn tapahtuman syy."
+
+msgid "Choose to show the success message after successful checkout."
+msgstr "Valitse, näytetäänkö onnistumisviesti onnistuneen kassan jälkeen."
+
+msgid "Choose to show the time in the callout box as a range for any events that are in more than one time."
+msgstr "Valitse, näytetäänkö korostuslaatikon aika aikavälinä, jos tapahtumalla on useita aikoja."
+
+msgid "Choose to show the time in the callout box as a range for any events that have a start and end time."
+msgstr "Valitse, näytetäänkö korostuslaatikon aika aikavälinä, jos tapahtumalla on alku- ja päättymisaika."
+
+msgid "Choose to show the time in the callout box as a range for events with different start and end times."
+msgstr "Valitse, näytetäänkö korostuslaatikon aika aikavälinä, jos alku- ja päättymisaika eroavat."
+
+msgid "Choose to show the year in the callout box as a range for any events that are in more than one year."
+msgstr "Valitse, näytetäänkö korostuslaatikon vuodet aikavälinä, jos tapahtuma ulottuu usealle vuodelle."
+
+msgid "Choose to show the year in the callout box as a range for multi-year events."
+msgstr "Valitse, näytetäänkö korostuslaatikon vuodet aikavälinä, jos tapahtuma ulottuu usealle vuodelle."
+
+msgid "Choose to show virtual events in the calendar. A badge will be displayed on the event."
+msgstr "Valitse, näytetäänkö virtuaalitapahtumat kalenterissa. Tapahtumaan tulee merkki."
+
+msgid "Choose to show virtual events in the feed. A badge will be displayed on the event."
+msgstr "Valitse, näytetäänkö virtuaalitapahtumat syötteessä. Tapahtumaan tulee merkki."
+
+msgid "Choose to stack each of the event details on their own lines instead of showing them in the default sentence format."
+msgstr "Valitse, pinotaanko tapahtuman tiedot omille riveilleen virkemuodon sijaan."
+
+msgid "Choose to stack each of the labels/icons on their own lines above the event detail instead of on the left."
+msgstr "Valitse, pinotaanko nimiöt ja kuvakkeet omille riveilleen tapahtumatiedon yläpuolelle vasemman reunan sijaan."
+
+msgid "Choose to stack the list layout columns on Tablet."
+msgstr "Valitse, pinotaanko lista-asettelun sarakkeet tabletissa."
+
+msgid "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display event categories for the current category or page. This will also work on the single event pages and for the Theme Builder search results page!"
+msgstr "Valitse, otetaanko moduulin dynaaminen sisältö käyttöön. Sen avulla moduulin voi sijoittaa Divi Theme Builder -asetteluun, jotta se näyttää nykyisen kategorian tai sivun tapahtumakategoriat. Tämä toimii myös yksittäisillä tapahtumasivuilla ja Theme Builderin hakutulossivulla."
+
+msgid "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display events for the current category or page."
+msgstr "Valitse, otetaanko moduulin dynaaminen sisältö käyttöön. Sen avulla moduulin voi sijoittaa Divi Theme Builder -asetteluun, jotta se näyttää nykyisen kategorian tai sivun tapahtumat."
+
+msgid "Choose to turn on or off dynamic content which allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment."
+msgstr "Valitse, otetaanko dynaaminen sisältö käyttöön. Sen avulla moduulin voi sijoittaa Divi Theme Builder -asetteluun, jotta tapahtumat vaihtuvat mallipohjan mukaan."
+
+msgid "Choose to use pagination for showing additional events."
+msgstr "Valitse, käytetäänkö sivutusta lisätapahtumien näyttämiseen."
+
+msgid "Choose to use pagination for showing additional events.."
+msgstr "Valitse, käytetäänkö sivutusta lisätapahtumien näyttämiseen."
+
+msgid "Choose to use the module to show an archive of past events instead of upcoming events."
+msgstr "Valitse, näytetäänkö moduulilla menneiden tapahtumien arkisto tulevien tapahtumien sijaan."
+
+msgid "Choose whether an event stays visible until it ends, or is hidden as soon as it has started."
+msgstr "Valitse, pysyykö tapahtuma näkyvissä päättymiseensä asti vai piilotetaanko se heti alkamisen jälkeen."
+
+msgid "Choose whether the category links open in the same window or a new tab."
+msgstr "Valitse, avautuvatko kategorialinkit samaan ikkunaan vai uuteen välilehteen."
+
+msgid "Choose whether the category links open in the same window or new tab."
+msgstr "Valitse, avautuvatko kategorialinkit samaan ikkunaan vai uuteen välilehteen."
+
+msgid "Choose whether the category page links open in the same window or new tab."
+msgstr "Valitse, avautuvatko kategoriasivujen linkit samaan ikkunaan vai uuteen välilehteen."
+
+msgid "Choose whether the custom single event page link opens in the same window or new tab."
+msgstr "Valitse, avautuuko mukautettu yksittäisen tapahtuman linkki samaan ikkunaan vai uuteen välilehteen."
+
+msgid "Choose whether the days of the week should be abbreviated to show the full name."
+msgstr "Valitse, näytetäänkö viikonpäivät lyhennettyinä vai koko nimellä."
+
+msgid "Choose whether the location venue address link open in the same window or new tab."
+msgstr "Valitse, avautuuko tapahtumapaikan osoitelinkki samaan ikkunaan vai uuteen välilehteen."
+
+msgid "Choose whether the organizer links open in the same window or new tab."
+msgstr "Valitse, avautuvatko järjestäjälinkit samaan ikkunaan vai uuteen välilehteen."
+
+msgid "Choose whether the organizer website link opens in the same window or a new tab."
+msgstr "Valitse, avautuuko järjestäjän verkkosivustolinkki samaan ikkunaan vai uuteen välilehteen."
+
+msgid "Choose whether the tag links open in the same window or new tab."
+msgstr "Valitse, avautuvatko avainsanalinkit samaan ikkunaan vai uuteen välilehteen."
+
+msgid "Choose whether the venue links open in the same window or new tab."
+msgstr "Valitse, avautuvatko tapahtumapaikkalinkit samaan ikkunaan vai uuteen välilehteen."
+
+msgid "Choose whether the venue website link opens in the same window or a new tab."
+msgstr "Valitse, avautuuko tapahtumapaikan verkkosivustolinkki samaan ikkunaan vai uuteen välilehteen."
+
+msgid "Choose whether the website link opens in the same window or new tab."
+msgstr "Valitse, avautuuko verkkosivuston linkki samaan ikkunaan vai uuteen välilehteen."
+
+msgid "Choose whether the website links open in the same window or new tab."
+msgstr "Valitse, avautuvatko verkkosivustolinkit samaan ikkunaan vai uuteen välilehteen."
+
+msgid "Choose whether to show the postal code before the locality."
+msgstr "Valitse, näytetäänkö postinumero ennen paikkakuntaa."
+
+msgid "Choose which content to show in the except."
+msgstr "Valitse, mikä sisältö näytetään otteessa."
+
+msgid "Choose which content to show in the excerpt."
+msgstr "Valitse, sisältö to näytä in ote."
+
+msgid "Choose which day of the week should be the first day in the calendar view."
+msgstr "Valitse, mikä viikonpäivä on kalenterinäkymän ensimmäinen päivä."
+
+msgid "Choose which days of the week to show or hide in the calendar. All days show by default. Selecting a day will disable it from showing in the calendar."
+msgstr "Valitse, mitkä viikonpäivät näytetään tai piilotetaan kalenterissa. Oletuksena näytetään kaikki päivät. Valittu päivä piilotetaan kalenterista."
+
+msgid "Choose which event categories you would like to show in the feed."
+msgstr "Valitse, mitkä tapahtumakategoriat näytetään syötteessä."
+
+msgid "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right."
+msgstr "Valitse, mitkä osat sisällytetään lista-asetteluun. Jokainen osa on oma sarake tapahtuman sisällä. Osat näytetään vasemmalta oikealle."
+
+msgid "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right."
+msgstr "Valitse, mitkä osat sisällytetään lista-asetteluun. Jokainen osa on oma sarake tapahtuman sisällä. Osat näytetään vasemmalta oikealle."
+
+msgid "Choose which options to show in the filter. Please make sure to match the future or past setting in the Events Feed module. "
+msgstr "Valitse, mitkä vaihtoehdot näytetään suodattimessa. Varmista, että valinta vastaa tapahtumasyötemoduulin tulevien tai menneiden asetusta. "
+
+msgid "Choose which registered WordPress image size to load for event featured images. Smaller sizes improve feed performance; Image Width still controls display size."
+msgstr "Valitse, mitä rekisteröityä WordPress-kuvakokoa ladataan tapahtuman artikkelikuville. Pienemmät koot nopeuttavat syötettä. Kuvan leveys määrittää yhä näyttökoon."
+
+msgid "Choose which specific month you want to show."
+msgstr "Valitse, mikä kuukausi näytetään."
+
+msgid "Choose which specific year you want to show."
+msgstr "Valitse, mikä vuosi näytetään."
+
+msgid "Choose which view is set by default."
+msgstr "Valitse, mikä näkymä on oletuksena."
+
+msgid "City"
+msgstr "Kaupunki"
+
+msgid "City "
+msgstr "Kaupunki "
+
+msgid "Clear filter"
+msgstr "Tyhjennä suodatin"
+
+msgid "Collapse Filters"
+msgstr "Tiivistä suodattimet"
+
+msgid "Collapse Filters By Default"
+msgstr "Tiivistä suodattimet oletuksena"
+
+msgid "Collapse Filters Icon Color"
+msgstr "Suodattimien tiivistyskuvakkeen väri"
+
+msgid "Collapse Filters Icon Font Size"
+msgstr "Suodattimien tiivistyskuvakkeen fonttikoko"
+
+msgid "Collapse Filters Text"
+msgstr "Suodattimien tiivistyksen teksti"
+
+msgid "Columns"
+msgstr "Sarakkeet"
+
+msgid "Confirmation Links"
+msgstr "Vahvistuslinkit"
+
+msgid "Confirmation List"
+msgstr "Vahvistusluettelo"
+
+msgid "Confirmation Text"
+msgstr "Vahvistusteksti"
+
+msgid "Connection"
+msgstr "Yhteys"
+
+msgid "Connection ID"
+msgstr "Yhteyden tunnus"
+
+msgid "Container"
+msgstr "Säiliö"
+
+msgid "Content"
+msgstr "Sisältö"
+
+msgid "Content Container"
+msgstr "Sisältöalue"
+
+msgid "Continue Autoplay On Hover"
+msgstr "Jatka automaattista toistoa osoitettaessa"
+
+msgid "Control the size of the icon by increasing or decreasing the font size."
+msgstr "Säädä kuvakkeen kokoa suurentamalla tai pienentämällä fonttikokoa."
+
+msgid "Cost"
+msgstr "Hinta"
+
+msgid "Cost "
+msgstr "Hinta "
+
+msgid "Could not load additional field settings. Save the page and reload the Visual Builder, or check that you are logged in as an editor."
+msgstr "Lisäkenttien asetuksia ei voitu ladata. Tallenna sivu ja lataa Visual Builder uudelleen, tai tarkista, että olet kirjautunut muokkaajana."
+
+msgid "Country"
+msgstr "Maa"
+
+msgid "Country "
+msgstr "Maa "
+
+msgid "Cover"
+msgstr "Kansi"
+
+msgid "Current Calendar Day"
+msgstr "Nykyinen kalenteri päivä"
+
+msgid "Current Calendar Day Background Color"
+msgstr "Nykyisen kalenteripäivän taustaväri"
+
+msgid "Current Calendar Day Text Color"
+msgstr "Nykyisen kalenteripäivän tekstin väri"
+
+msgid "Current Category"
+msgstr "Nykyinen kategoria"
+
+msgid "Current Page Number Background Color"
+msgstr "Nykyisen sivunumeron taustaväri"
+
+msgid "Current Page Number Text Color"
+msgstr "Nykyisen sivunumeron tekstin väri"
+
+msgid "Current View Button"
+msgstr "Nykyinen näkymäpainike"
+
+msgid "Current View Button Background Color"
+msgstr "Nykyisen näkymäpainikkeen taustaväri"
+
+msgid "Current View Button Text Color"
+msgstr "Nykyisen näkymäpainikkeen tekstin väri"
+
+msgid "Currently Full"
+msgstr "Täynnä"
+
+msgid "Custom Events Selection"
+msgstr "Mukautettu tapahtumavalinta"
+
+msgid "Custom Single Event Page Link Target"
+msgstr "Mukautetun yksittäisen tapahtuman sivun linkin kohde"
+
+msgid "Custom Single Event Page Link URL"
+msgstr "Mukautettu yksittäisen tapahtuman sivun URL"
+
+msgid "Custom Website Link Custom Text"
+msgstr "Mukautettu verkkosivusto linkki mukautettu teksti"
+
+msgid "Custom Website Link Text"
+msgstr "Mukautettu verkkosivustolinkin teksti"
+
+msgid "Custom text for the More Info button in Event Feed module"
+msgstr "Lisätietoja-painikkeen mukautettu teksti tapahtumasyötemoduulissa"
+
+msgid "Customize and style the Details title text with all the standard font and text settings."
+msgstr "Mukauta tietojen otsikkoteksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the Placeholder  text with all the standard font and text settings."
+msgstr "Mukauta paikkamerkkiteksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the active event filters label text with all the standard font and text settings."
+msgstr "Mukauta aktiivisten tapahtumasuodattimien nimiöteksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the active event filters with all the standard border settings."
+msgstr "Mukauta aktiivisten tapahtumasuodattimien reuna tavallisilla reuna-asetuksilla."
+
+msgid "Customize and style the active event filters with all the standard box shadow settings."
+msgstr "Mukauta aktiivisten tapahtumasuodattimien varjo tavallisilla varjoasetuksilla."
+
+msgid "Customize and style the calendar Heading text with all the standard font and text settings."
+msgstr "Mukauta kalenterin otsikkoteksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the days of the week text with all the standard font and text settings."
+msgstr "Mukauta viikonpäivien teksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the days on the calendar number text with all the standard font and text settings."
+msgstr "Mukauta kalenteripäivien numeroteksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the event details text with all the standard font and text settings."
+msgstr "Mukauta teksti (tapahtuman tiedot) tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the event excerpt text with all the standard font and text settings."
+msgstr "Mukauta tapahtuman oteteksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the event filters dropdown text with all the standard box shadow settings."
+msgstr "Mukauta tapahtumasuodattimien pudotusvalikon tekstin varjo tavallisilla varjoasetuksilla."
+
+msgid "Customize and style the event filters dropdown text with all the standard font and text settings."
+msgstr "Mukauta tapahtumasuodattimien pudotusvalikon teksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the event filters dropdown with all the standard box shadow settings."
+msgstr "Mukauta tapahtumasuodattimien pudotusvalikon varjo tavallisilla varjoasetuksilla."
+
+msgid "Customize and style the event filters label text with all the standard font and text settings."
+msgstr "Mukauta tapahtumasuodattimien nimiöteksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the event filters with all the standard border settings."
+msgstr "Mukauta tapahtumasuodattimien reuna tavallisilla reuna-asetuksilla."
+
+msgid "Customize and style the event filters with all the standard box shadow settings."
+msgstr "Mukauta tapahtumasuodattimien varjo tavallisilla varjoasetuksilla."
+
+msgid "Customize and style the event pagination text with all the standard font and text settings."
+msgstr "Mukauta tapahtumien sivutusteksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the event results message text with all the standard font and text settings."
+msgstr "Mukauta tapahtumien tulosviestin teksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the event title text with all the standard font and text settings."
+msgstr "Mukauta tapahtuman otsikkoteksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the lable text with all the standard font and text settings."
+msgstr "Mukauta nimiöteksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize and style the upcoming events text with all the standard font and text settings."
+msgstr "Mukauta tulevien tapahtumien teksti tavallisilla fontti- ja tekstiasetuksilla."
+
+msgid "Customize the label and icon for each Events Calendar Pro additional field. Leave the label empty to use the default from Events → Settings → Additional Fields."
+msgstr "Mukauta jokaisen Events Calendar Pron lisäkentän nimiö ja kuvake. Jätä nimiö tyhjäksi, jos haluat käyttää oletusta kohdasta Tapahtumat → Asetukset → Lisäkentät."
+
+msgid "Customize the text shown on the first pagination button."
+msgstr "Mukauta ensimmäisen sivutuspainikkeen teksti."
+
+msgid "Customize the text shown on the last pagination button."
+msgstr "Mukauta viimeisen sivutuspainikkeen teksti."
+
+msgid "Customize which events show in the feed by category. All events will show by default unless one or more categories are selected."
+msgstr "Valitse, mitkä tapahtumat näytetään syötteessä kategorian mukaan. Oletuksena näytetään kaikki tapahtumat, ellei yhtä tai useampaa kategoriaa ole valittu."
+
+msgid "Customize which events show in the feed by category. All events will show by default unless one or more organizer are selected."
+msgstr "Valitse, mitkä tapahtumat näytetään syötteessä järjestäjän mukaan. Oletuksena näytetään kaikki tapahtumat, ellei yhtä tai useampaa järjestäjää ole valittu."
+
+msgid "Customize which events show in the feed by category. All events will show by default unless one or more veneues are selected."
+msgstr "Valitse, mitkä tapahtumat näytetään syötteessä tapahtumapaikan mukaan. Oletuksena näytetään kaikki tapahtumat, ellei yhtä tai useampaa tapahtumapaikkaa ole valittu."
+
+msgid "Customize which events show in the feed by organizer. All events will show by default unless one or more organizers are selected."
+msgstr "Valitse, mitkä tapahtumat näytetään syötteessä järjestäjän mukaan. Oletuksena näytetään kaikki tapahtumat, ellei yhtä tai useampaa järjestäjää ole valittu."
+
+msgid "Customize which events show in the feed by tag. All events will show by default unless one or more categories are selected."
+msgstr "Valitse, mitkä tapahtumat näytetään syötteessä avainsanan mukaan. Oletuksena näytetään kaikki tapahtumat, ellei suodatinta ole valittu."
+
+msgid "Customize which events show in the feed by venue. All events will show by default unless one or more venues are selected."
+msgstr "Valitse, mitkä tapahtumat näytetään syötteessä tapahtumapaikan mukaan. Oletuksena näytetään kaikki tapahtumat, ellei yhtä tai useampaa tapahtumapaikkaa ole valittu."
+
+msgid "Cutoff Point For Multi-Day Events"
+msgstr "Monipäiväisten tapahtumien katkaisukohta"
+
+msgid "Cutoff Point For Ongoing Events"
+msgstr "Käynnissä olevien tapahtumien katkaisukohta"
+
+msgid "Date"
+msgstr "Päivämäärä"
+
+msgid "Date Format"
+msgstr "Päivämäärän muoto"
+
+msgid "Date Label"
+msgstr "Päivämäärän nimiö"
+
+msgid "Date Range"
+msgstr "Aikaväli"
+
+msgid "Date Range "
+msgstr "Aikaväli "
+
+msgid "Date Range End"
+msgstr "Aikavälin loppu"
+
+msgid "Date Range Start"
+msgstr "Aikavälin alku"
+
+msgid "Date Selection Type"
+msgstr "Päivämäärävalinnan tyyppi"
+
+msgid "Date Time Seprator"
+msgstr "Päivämäärän ja ajan erotin"
+
+msgid "Day"
+msgstr "Päivä"
+
+msgid "Day "
+msgstr "Päivä "
+
+msgid "Day of the Week Name"
+msgstr "Viikonpäivän nimi"
+
+msgid "Days View"
+msgstr "Päivänäkymä"
+
+msgid "Days of Week Background Color"
+msgstr "Viikonpäivien taustaväri"
+
+msgid "Days of Week Border Color"
+msgstr "Viikonpäivien reunaviivan väri"
+
+msgid "Days of Week Border Width"
+msgstr "Viikonpäivien reunaviivan leveys"
+
+msgid "Days of the Week"
+msgstr "Viikonpäivät"
+
+msgid "Days of the Week Padding"
+msgstr "Viikonpäivien sisävara"
+
+msgid "December"
+msgstr "joulukuu"
+
+msgid "Default"
+msgstr "Oletus"
+
+msgid "Default View"
+msgstr "Oletusnäkymä"
+
+msgid "Descending"
+msgstr "Laskeva"
+
+msgid "Description"
+msgstr "Kuvaus"
+
+msgid "Description Heading Text"
+msgstr "Kuvauksen otsikkoteksti"
+
+msgid "Description Length"
+msgstr "Kuvauksen pituus"
+
+msgid "Description Match Logic"
+msgstr "Kuvauksen osumaehto"
+
+msgid "Description Text"
+msgstr "Kuvausteksti"
+
+msgid "Detail Item Spacing"
+msgstr "Tietorivien väli"
+
+msgid "Details"
+msgstr "Tiedot"
+
+msgid "Details "
+msgstr "Tiedot "
+
+msgid "Details Background Color"
+msgstr "Tietojen taustaväri"
+
+msgid "Details Box Shadow Settings"
+msgstr "Tietojen varjoasetukset"
+
+msgid "Details Column Width"
+msgstr "Tiedot sarake leveys"
+
+msgid "Details Date Format"
+msgstr "Tietojen päivämäärän muoto"
+
+msgid "Details Excerpt"
+msgstr "Tietojen ote"
+
+msgid "Details Excerpt Text"
+msgstr "Tietojen oteteksti"
+
+msgid "Details Icon"
+msgstr "Tiedot kuvake"
+
+msgid "Details Icon Color"
+msgstr "Tietojen kuvakkeen väri"
+
+msgid "Details Icon Size"
+msgstr "Tietojen kuvakkeen koko"
+
+msgid "Details Image"
+msgstr "Tietojen kuva"
+
+msgid "Details Label"
+msgstr "Tietojen nimiö"
+
+msgid "Details Label Color"
+msgstr "Tietojen nimiön väri"
+
+msgid "Details Labels"
+msgstr "Tietojen nimiöt"
+
+msgid "Details Labels Text"
+msgstr "Tietojen nimiöteksti"
+
+msgid "Details Link"
+msgstr "Tiedot linkki"
+
+msgid "Details Link Color"
+msgstr "Tietojen linkin väri"
+
+msgid "Details Margin"
+msgstr "Tietojen ulkomarginaali"
+
+msgid "Details Padding"
+msgstr "Tietojen sisävara"
+
+msgid "Details Start Date Format"
+msgstr "Tietojen alkamispäivän muoto"
+
+msgid "Details Text"
+msgstr "Tietojen teksti"
+
+msgid "Details Time Format"
+msgstr "Tietojen ajan muoto"
+
+msgid "Details Title"
+msgstr "Tietojen otsikko"
+
+msgid "Details Title Text"
+msgstr "Tietojen otsikkoteksti"
+
+msgid "Details, Image"
+msgstr "Tiedot, kuva"
+
+msgid "Disable Days Of The Week"
+msgstr "Poista viikonpäiviä käytöstä"
+
+msgid "Disable Event Button Link"
+msgstr "Poista tapahtuman painikelinkki käytöstä"
+
+msgid "Disable Event Calendar Title Link"
+msgstr "Poista kalenterin otsikkolinkki käytöstä"
+
+msgid "Disable Event Image Link"
+msgstr "Poista tapahtuman kuvalinkki käytöstä"
+
+msgid "Disable Event Title Link"
+msgstr "Poista tapahtuman otsikkolinkki käytöstä"
+
+msgid "Disable Links"
+msgstr "Poista linkit käytöstä"
+
+msgid "Disable Navigation"
+msgstr "Poista navigointi käytöstä"
+
+msgid "Display a button linking to the event website URL. Only appears when the event has a website URL."
+msgstr "Näytä painike, joka vie tapahtuman verkkosivustolle. Näkyy vain, jos tapahtumalla on verkkosivuston osoite."
+
+msgid "Display the event RSVP information."
+msgstr "Näytä tapahtuman ilmoittautumistiedot."
+
+msgid "Display the event tickets information."
+msgstr "Näytä tapahtuman lippujen tiedot."
+
+msgid "Divi Events Calendar"
+msgstr "Divi-tapahtumakalenteri"
+
+msgid "Divi Events Calendar "
+msgstr "Divi-tapahtumakalenteri "
+
+msgid "Divi Events Calendar requires The Events Calendar to be installed and active. You can download "
+msgstr "Divi-tapahtumakalenteri vaatii, että The Events Calendar on asennettu ja käytössä. Voit ladata sen "
+
+msgid "Dot Navigation"
+msgstr "Pistenavigointi"
+
+msgid "Dot Navigation Color"
+msgstr "Pistenavigoinnin väri"
+
+msgid "Duration"
+msgstr "Kesto"
+
+msgid "Dynamic Event Content"
+msgstr "Dynaaminen tapahtumasisältö"
+
+msgid "Dynamic Events"
+msgstr "Dynaamiset tapahtumat"
+
+msgid "Dynamic Events For Series"
+msgstr "Dynaamiset tapahtumat sarjalle"
+
+msgid "Easily integrate The Events Calendar plugin into Divi using our custom event modules to display beautiful highly-customizable grids, calendars, lists, and single event pages with incredible options and features for selecting, displaying, and styling events in the Visual Builder."
+msgstr "Yhdistä The Events Calendar -lisäosa Diviin omilla tapahtumamoduuleilla. Niillä voit näyttää muokattavia ruudukoita, kalentereita, listoja ja yksittäisiä tapahtumasivuja sekä valita, esittää ja tyylitellä tapahtumia Visual Builderissa."
+
+msgid "Elements"
+msgstr "Elementit"
+
+msgid "Enable Category Links"
+msgstr "Ota käyttöön kategorialinkit"
+
+msgid "Enable Location Address Link"
+msgstr "Ota käyttöön sijainnin osoitelinkki"
+
+msgid "Enable Organizer Email Address Link"
+msgstr "Ota käyttöön järjestäjän sähköpostilinkki"
+
+msgid "Enable Organizer Links"
+msgstr "Ota käyttöön järjestäjälinkit"
+
+msgid "Enable Organizer Website Link"
+msgstr "Ota käyttöön järjestäjän verkkosivustolinkki"
+
+msgid "Enable Series Links"
+msgstr "Ota käyttöön sarjalinkit"
+
+msgid "Enable Tag Links"
+msgstr "Ota käyttöön avainsanalinkit"
+
+msgid "Enable Venue Links"
+msgstr "Ota käyttöön tapahtumapaikkalinkit"
+
+msgid "Enable Venue Website Link"
+msgstr "Ota käyttöön tapahtumapaikan verkkosivustolinkki"
+
+msgid "Enable an overlay on the feature image."
+msgstr "Ota peite käyttöön artikkelikuvassa."
+
+msgid "Enable the ability to drag the carousel slides on touch screens."
+msgstr "Ota käyttöön karusellin diojen vetäminen kosketusnäytöillä."
+
+msgid "Enable the ability to drag the carousel slides using a mouse."
+msgstr "Ota käyttöön karusellin diojen vetäminen hiirellä."
+
+msgid "Enable this feature to customize the appearance of the button"
+msgstr "Ota tämä käyttöön, jos haluat mukauttaa painikkeen ulkoasua"
+
+msgid "Enable this feature to customize the appearance of the button."
+msgstr "Ota tämä käyttöön, jos haluat mukauttaa painikkeen ulkoasua."
+
+msgid "End Date"
+msgstr "Päättymispäivä"
+
+msgid "End Time For Hidden Time Range"
+msgstr "Piilotetun aikavälin päättymisaika"
+
+msgid "Enter a custom URL to use instead of the default single event page link."
+msgstr "Kirjoita mukautettu URL-osoite, jota käytetään yksittäisen tapahtumasivun oletuslinkin sijaan."
+
+msgid "Enter a custom label for the module to show in the Divi Builder."
+msgstr "Kirjoita moduulille oma nimiö, joka näkyy Divi Builderissa."
+
+msgid "Enter a module connection identification keyword to link the functionality of multiple modules together."
+msgstr "Kirjoita yhteyden tunnus, jolla usean moduulin toiminta yhdistetään."
+
+msgid "Enter a number of months to set the limit on how far in the future events should load and show in the calendar."
+msgstr "Kirjoita kuukausien määrä, joka rajaa, kuinka kaukaa tulevaisuudesta tapahtumia ladataan ja näytetään kalenterissa."
+
+msgid "Enter a number of months to set the limit on how far in the past events should load and show in the calendar."
+msgstr "Kirjoita kuukausien määrä, joka rajaa, kuinka kaukaa menneisyydestä tapahtumia ladataan ja näytetään kalenterissa."
+
+msgid "Enter a number to set the maximum limit of events from each recurring events series to show in the feed at one time."
+msgstr "Kirjoita luku, joka rajaa, kuinka monta tapahtumaa kustakin toistuvasta sarjasta näytetään syötteessä kerralla."
+
+msgid "Enter custom placeholder text for the keyword search input field."
+msgstr "Kirjoita hakukentän paikkamerkkiteksti."
+
+msgid "Enter custom text for the More Info button:"
+msgstr "Kirjoita mukautettu teksti: lisätietoja-painike:."
+
+msgid "Enter custom text for the RSVP label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä ilmoittautumisen nimiö."
+
+msgid "Enter custom text for the button."
+msgstr "Kirjoita painikkeen teksti."
+
+msgid "Enter custom text for the canceled event notice message."
+msgstr "Kirjoita perutun tapahtuman ilmoituksen teksti."
+
+msgid "Enter custom text for the category label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä kategorian nimiö."
+
+msgid "Enter custom text for the date Format that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä teksti: päivämäärä muoto."
+
+msgid "Enter custom text for the date label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä päivämäärän nimiö."
+
+msgid "Enter custom text for the filter name that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä suodattimen nimi."
+
+msgid "Enter custom text for the hybrid event notice message."
+msgstr "Kirjoita hybriditapahtuman ilmoituksen teksti."
+
+msgid "Enter custom text for the instructor label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä teksti: kouluttaja nimiö."
+
+msgid "Enter custom text for the location label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä sijainnin nimiö."
+
+msgid "Enter custom text for the next events pagination link."
+msgstr "Kirjoita seuraavien tapahtumien sivutuslinkin teksti."
+
+msgid "Enter custom text for the organizer email label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä järjestäjän sähköpostin nimiö."
+
+msgid "Enter custom text for the organizer label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä järjestäjän nimiö."
+
+msgid "Enter custom text for the organizer phone label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä järjestäjän puhelimen nimiö."
+
+msgid "Enter custom text for the organizer website label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä järjestäjän verkkosivuston nimiö."
+
+msgid "Enter custom text for the past event notice message."
+msgstr "Kirjoita menneen tapahtuman ilmoituksen teksti."
+
+msgid "Enter custom text for the postponed event notice message."
+msgstr "Kirjoita siirretyn tapahtuman ilmoituksen teksti."
+
+msgid "Enter custom text for the previous events pagination link."
+msgstr "Kirjoita aiempien tapahtumien sivutuslinkin teksti."
+
+msgid "Enter custom text for the price label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä hinnan nimiö."
+
+msgid "Enter custom text for the rsvp label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä ilmoittautumisen nimiö."
+
+msgid "Enter custom text for the search button. Leave empty to use the default “Search”."
+msgstr "Kirjoita hakupainikkeen teksti. Jätä tyhjäksi, jos haluat käyttää oletusta ”Haku”."
+
+msgid "Enter custom text for the series name label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä sarjan nimen nimiö."
+
+msgid "Enter custom text for the tags label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä avainsanojen nimiö."
+
+msgid "Enter custom text for the ticket label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä lipun nimiö."
+
+msgid "Enter custom text for the time label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä ajan nimiö."
+
+msgid "Enter custom text for the venue google map link label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä tapahtumapaikan Google-karttalinkin nimiö."
+
+msgid "Enter custom text for the venue label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä tapahtumapaikan nimiö."
+
+msgid "Enter custom text for the venue phone label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä tapahtumapaikan puhelimen nimiö."
+
+msgid "Enter custom text for the venue website label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä tapahtumapaikan verkkosivuston nimiö."
+
+msgid "Enter custom text for the virtual event notice message."
+msgstr "Kirjoita virtuaalitapahtuman ilmoituksen teksti."
+
+msgid "Enter custom text for the website button."
+msgstr "Kirjoita mukautettu teksti: verkkosivusto painike."
+
+msgid "Enter custom text for the website label that displays on the frontend."
+msgstr "Kirjoita sivustolla näkyvä verkkosivuston nimiö."
+
+msgid "Enter custom text for the website link."
+msgstr "Kirjoita verkkosivustolinkin teksti."
+
+msgid "Enter custom text for website link."
+msgstr "Kirjoita verkkosivustolinkin teksti."
+
+msgid "Enter custom text to show for the no results message."
+msgstr "Kirjoita teksti, joka näytetään, kun tapahtumia ei ole."
+
+msgid "Enter event post IDs separated by commas (e.g. 123, 456, 789). Only published events are shown, in the order listed."
+msgstr "Kirjoita tapahtumien tunnukset pilkuilla erotettuna (esim. 123, 456, 789). Vain julkaistut tapahtumat näytetään, luetellussa järjestyksessä."
+
+msgid "Enter the end time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not."
+msgstr "Kirjoita päättymisaika, johon asti tunnit piilotetaan viikko- ja päivänäkymässä. Ajassa on oltava AM tai PM. HUOM. Tämä piilottaa kaikki kyseiset tunnit viikko- ja päivänäkymissä riippumatta siitä, onko niissä tapahtumia."
+
+msgid "Enter the start time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not."
+msgstr "Kirjoita alkamisaika, josta alkaen tunnit piilotetaan viikko- ja päivänäkymässä. Ajassa on oltava AM tai PM. HUOM. Tämä piilottaa kaikki kyseiset tunnit viikko- ja päivänäkymissä riippumatta siitä, onko niissä tapahtumia."
+
+msgid "Enter your Google Maps API key. Please note that this is not necessary if you are using the default API key provided in The Events Calendar settings."
+msgstr "Kirjoita Google Maps API -avaimesi. Tätä ei tarvita, jos käytät The Events Calendarin asetuksissa olevaa oletusavainta."
+
+msgid "Entire Event Duration"
+msgstr "Koko tapahtuman kesto"
+
+msgid "Equal Height"
+msgstr "Yhtä korkeat"
+
+msgid "Evening"
+msgstr "Ilta"
+
+msgid "Event"
+msgstr "Tapahtuma"
+
+msgid "Event Background Color"
+msgstr "Tapahtuman taustaväri"
+
+msgid "Event Border"
+msgstr "Tapahtuman reuna"
+
+msgid "Event Box Shadow Settings"
+msgstr "Tapahtuman varjoasetukset"
+
+msgid "Event Buttons"
+msgstr "Tapahtuma painikkeet"
+
+msgid "Event Card"
+msgstr "Tapahtumakortti"
+
+msgid "Event Description"
+msgstr "Tapahtuman kuvaus"
+
+msgid "Event Details"
+msgstr "Tapahtuman tiedot"
+
+msgid "Event IDs"
+msgstr "Tapahtuma IDs"
+
+msgid "Event Margin"
+msgstr "Tapahtuman ulkomarginaali"
+
+msgid "Event Padding"
+msgstr "Tapahtuman sisävara"
+
+msgid "Event Selection"
+msgstr "Tapahtumien valinta"
+
+msgid "Event Series"
+msgstr "Tapahtumasarja"
+
+msgid "Event Status Notice"
+msgstr "Tapahtuman tilailmoitus"
+
+msgid "Event Status Notice Background Color"
+msgstr "Tapahtuman tilailmoituksen taustaväri"
+
+msgid "Event Status Notice Margin"
+msgstr "Tapahtuman tilailmoituksen ulkomarginaali"
+
+msgid "Event Status Notice Padding"
+msgstr "Tapahtuman tilailmoituksen sisävara"
+
+msgid "Event Subscribe Button"
+msgstr "Tapahtuman tilauspainike"
+
+msgid "Event Title Length"
+msgstr "Tapahtuman otsikon pituus"
+
+msgid "Events"
+msgstr "Tapahtumat"
+
+msgid "Events Background Color"
+msgstr "Tapahtumien taustaväri"
+
+msgid "Events By Category,Tags, Organizer, Venue, Series, Time"
+msgstr "Tapahtumat kategorian, avainsanojen, järjestäjän, tapahtumapaikan, sarjan ja ajan mukaan"
+
+msgid "Events By Category,Tags,Venunes,Organizer"
+msgstr "Tapahtumat kategorian, avainsanojen, tapahtumapaikan ja järjestäjän mukaan"
+
+msgid "Events Calendar"
+msgstr "Tapahtumakalenteri"
+
+msgid "Events Carousel"
+msgstr "Tapahtumakarusselli"
+
+msgid "Events Count"
+msgstr "Tapahtumien määrä"
+
+msgid "Events Feed"
+msgstr "Tapahtumasyöte"
+
+msgid "Events Filter"
+msgstr "Tapahtumasuodatin"
+
+msgid "Events Happening By Relative Date"
+msgstr "Tapahtumat suhteellisen päivämäärän mukaan"
+
+msgid "Events Margin"
+msgstr "Tapahtumien ulkomarginaali"
+
+msgid "Events Offset Number"
+msgstr "Ohitettavien tapahtumien määrä"
+
+msgid "Events Order"
+msgstr "Tapahtumien järjestys"
+
+msgid "Events Padding"
+msgstr "Tapahtumien sisävara"
+
+msgid "Events Page"
+msgstr "Tapahtumasivu"
+
+msgid "Events Past/Future Status"
+msgstr "Tapahtumien mennyt/tuleva tila"
+
+msgid "Events Subscribe"
+msgstr "Tapahtuman tilaus"
+
+msgid "Events Ticket"
+msgstr "Tapahtuman liput"
+
+msgid "Events Type"
+msgstr "Tapahtumatyyppi"
+
+msgid "Events carousel %d"
+msgstr "Tapahtumat karuselli %d"
+
+msgid "Excerpt"
+msgstr "Ote"
+
+msgid "Excerpt Content"
+msgstr "Otteen sisältö"
+
+msgid "Excerpt Length"
+msgstr "Otteen pituus"
+
+msgid "Excerpt Text"
+msgstr "Ote teksti"
+
+msgid "Export .ics file"
+msgstr "Vie .ics-tiedosto"
+
+msgid "Export .ics file Text"
+msgstr "Vie .ics-tiedosto -teksti"
+
+msgid "Export Outlook .ics file"
+msgstr "Vie Outlookin .ics-tiedosto"
+
+msgid "Feature Image Overlay"
+msgstr "Artikkelikuvan peite"
+
+msgid "Featured Events"
+msgstr "Nostetut tapahtumat"
+
+msgid "Featured Image Overlay"
+msgstr "Artikkelikuvan peite"
+
+msgid "February"
+msgstr "helmikuu"
+
+msgid "Filter"
+msgstr "Suodatin"
+
+msgid "Filter Border"
+msgstr "Suodattimen reuna"
+
+msgid "Filter Box Shadow Settings"
+msgstr "Suodattimen varjoasetukset"
+
+msgid "Filter Dropdown Box Shadow Settings"
+msgstr "Suodattimen pudotusvalikon varjoasetukset"
+
+msgid "Filter Dropdown Text"
+msgstr "Suodatin pudotusvalikko teksti"
+
+msgid "Filter Layout"
+msgstr "Suodattimen asettelu"
+
+msgid "Filter Logic"
+msgstr "Suodatinlogiikka"
+
+msgid "Filter Search Button"
+msgstr "Suodattimen hakupainike"
+
+msgid "Filter Settings"
+msgstr "Suodatinasetukset"
+
+msgid "Filter Text"
+msgstr "Suodattimen teksti"
+
+msgid "Filter events by Series."
+msgstr "Suodatin tapahtumat by sarja."
+
+msgid "Filter events by categories."
+msgstr "Suodatin tapahtumat by kategoriat."
+
+msgid "Filter events by instructors."
+msgstr "Suodatin tapahtumat by kouluttajat."
+
+msgid "Filter events by organizers."
+msgstr "Suodatin tapahtumat by järjestäjät."
+
+msgid "Filter events by series."
+msgstr "Suodatin tapahtumat by sarja."
+
+msgid "Filter events by tags."
+msgstr "Suodata tapahtumat avainsanojen mukaan."
+
+msgid "Filter events by venues."
+msgstr "Suodatin tapahtumat by tapahtumapaikat."
+
+msgid "Filters"
+msgstr "Suodattimet"
+
+msgid "Filters  Dropdown  Text Background Color"
+msgstr "Suodattimien pudotusvalikon tekstin taustaväri"
+
+msgid "Filters Alignment"
+msgstr "Suodattimien tasaus"
+
+msgid "Filters Background Color"
+msgstr "Suodattimien taustaväri"
+
+msgid "Filters Box Shadow"
+msgstr "Suodattimien varjo"
+
+msgid "Filters Dropdown"
+msgstr "Suodattimien pudotusvalikko"
+
+msgid "Filters Dropdown Background Color"
+msgstr "Suodattimien pudotusvalikon taustaväri"
+
+msgid "Filters Dropdown Box Shadow"
+msgstr "Suodattimien pudotusvalikon varjo"
+
+msgid "Filters Dropdown Margin"
+msgstr "Suodattimet pudotusvalikko ulkomarginaali"
+
+msgid "Filters Dropdown Padding"
+msgstr "Suodattimien pudotusvalikon sisävara"
+
+msgid "Filters Dropdown Scrollbar Color"
+msgstr "Suodattimien pudotusvalikon vierityspalkin väri"
+
+msgid "Filters Dropdown Text"
+msgstr "Suodattimien pudotusvalikon teksti"
+
+msgid "Filters Dropdown Text Box Shadow"
+msgstr "Suodattimien pudotusvalikon tekstin varjo"
+
+msgid "Filters Margin"
+msgstr "Suodattimien ulkomarginaali"
+
+msgid "Filters Padding"
+msgstr "Suodattimien sisävara"
+
+msgid "Filters Text"
+msgstr "Suodattimien teksti"
+
+msgid "Filters Text Dropdown Padding"
+msgstr "Suodattimien pudotusvalikon tekstin sisävara"
+
+msgid "First"
+msgstr "Ensimmäinen"
+
+msgid "First & Last Button Background Color"
+msgstr "Ensimmäisen ja viimeisen painikkeen taustaväri"
+
+msgid "First & Last Button Text Color"
+msgstr "Ensimmäisen ja viimeisen painikkeen tekstin väri"
+
+msgid "First Button Background Color"
+msgstr "Ensimmäinen-painikkeen taustaväri"
+
+msgid "First Button Icon"
+msgstr "Ensimmäinen-painikkeen kuvake"
+
+msgid "First Button Text"
+msgstr "Ensimmäinen-painikkeen teksti"
+
+msgid "First Button Text Color"
+msgstr "Ensimmäinen-painikkeen tekstin väri"
+
+msgid "First Day Of Event Only"
+msgstr "Vain tapahtuman ensimmäinen päivä"
+
+msgid "Format"
+msgstr "Muoto"
+
+msgid "Format "
+msgstr "Muoto "
+
+msgid "Fr"
+msgstr "pe"
+
+msgid "Free"
+msgstr "Maksuton"
+
+msgid "Friday"
+msgstr "perjantai"
+
+msgid "Full Name"
+msgstr "Koko nimi"
+
+msgid "Full Size"
+msgstr "Täysi koko"
+
+msgid "Future"
+msgstr "Tulevat"
+
+msgid "Future/Past"
+msgstr "Tulevat/menneet"
+
+msgid "Get Tickets Button"
+msgstr "Hanki liput -painike"
+
+msgid "Google Calendar"
+msgstr "Google-kalenteri"
+
+msgid "Google Calendar Button"
+msgstr "Google-kalenteri-painike"
+
+msgid "Google Calendar Link Text"
+msgstr "Google-kalenterilinkin teksti"
+
+msgid "Google Maps"
+msgstr "Google-kartat"
+
+msgid "Google Maps API Key"
+msgstr "Google Maps API -avain"
+
+msgid "Grayscale Filter Amount (%)"
+msgstr "Harmaasävysuodatuksen määrä (%)"
+
+msgid "Grid"
+msgstr "Ruudukko"
+
+msgid "Heading"
+msgstr "Otsikko"
+
+msgid "Heading 2"
+msgstr "Otsikko 2"
+
+msgid "Heading 3"
+msgstr "Otsikko 3"
+
+msgid "Heading 4"
+msgstr "Otsikko 4"
+
+msgid "Heading 5"
+msgstr "Otsikko 5"
+
+msgid "Heading 6"
+msgstr "Otsikko 6"
+
+msgid "Heading Text"
+msgstr "Otsikon teksti"
+
+msgid "Here you can choose the image alignment."
+msgstr "Tässä voit valita kuvan tasauksen."
+
+msgid "Here you can choose to add any of the available filters and rearrange them as needed."
+msgstr "Tässä voit lisätä haluamasi suodattimet ja järjestää ne uudelleen."
+
+msgid "Here you can choose whether or not your link opens in a new window"
+msgstr "Tässä voit valita, avautuuko linkki uuteen ikkunaan"
+
+msgid "Here you can define a custom color for the overlay"
+msgstr "Tässä voit määrittää peitteelle oman värin"
+
+msgid "Here you can define a custom color for the overlay icon"
+msgstr "Tässä voit määrittää peitteen kuvakkeelle oman värin"
+
+msgid "Here you can define a custom icon for the overlay"
+msgstr "Tässä voit määrittää peitteelle oman kuvakkeen"
+
+msgid "Here you can define the alignment of Button"
+msgstr "Tässä voit määrittää painikkeen tasauksen"
+
+msgid "Hide Comma After Categories"
+msgstr "Piilota pilkku kategorioiden jälkeen"
+
+msgid "Hide Comma After Tags"
+msgstr "Piilota pilkku avainsanojen jälkeen"
+
+msgid "Hide Events From Previous And Next Months In Current Month View"
+msgstr "Piilota edellisen ja seuraavan kuukauden tapahtumat nykyisestä kuukausinäkymästä"
+
+msgid "Hide Events If Start Date/Time Is Already Reached"
+msgstr "Piilota tapahtumat, jos alkamispäivä ja -aika on jo saavutettu"
+
+msgid "Hide Filters"
+msgstr "Piilota suodattimet"
+
+msgid "Hide Months Beyond Range"
+msgstr "Piilota alueen ulkopuoliset kuukaudet"
+
+msgid "Hide Past Events"
+msgstr "Piilota menneet tapahtumat"
+
+msgid "Hide Time For All Day Events"
+msgstr "Piilota aika koko päivän tapahtumilta"
+
+msgid "Hide Time For Multi-Day Events"
+msgstr "Piilota aika monipäiväisiltä tapahtumilta"
+
+msgid "Hide Time Range In Week and Day Views"
+msgstr "Piilota aikaväli viikko- ja päivänäkymissä"
+
+msgid "Horizontal"
+msgstr "Vaakasuunta"
+
+msgid "Hybrid"
+msgstr "Hybridi"
+
+msgid "Hybrid Event"
+msgstr "Hybriditapahtuma"
+
+msgid "Hybrid Event Notice Text"
+msgstr "Hybriditapahtuman ilmoitusteksti"
+
+msgid "ICAL Export Button"
+msgstr "iCal-vientipainike"
+
+msgid "ICAL Text"
+msgstr "iCal-teksti"
+
+msgid "Ical Export"
+msgstr "iCal-vienti"
+
+msgid "Icon"
+msgstr "Kuvake"
+
+msgid "Icon Color Picker"
+msgstr "Kuvakkeen värivalitsin"
+
+msgid "Icons"
+msgstr "Kuvakkeet"
+
+msgid "If enabled, an overlay color and icon will be displayed when a visitors hovers over the featured image of a post."
+msgstr "Jos käytössä, peiteväri ja kuvake näytetään, kun kävijä osoittaa artikkelin artikkelikuvaa."
+
+msgid "If you are showing the event description, this setting allows you to set a specific character limit for the text. The WordPress default is 270 characters."
+msgstr "Jos näytät tapahtuman kuvauksen, tällä asetuksella voit rajoittaa tekstin merkkimäärän. WordPressin oletus on 270 merkkiä."
+
+msgid "If you are showing the event excerpt, this setting allows you to set a specific character limit for the text. The WordPress default is 270 characters."
+msgstr "Jos näytät tapahtuman otteen, tällä asetuksella voit rajoittaa tekstin merkkimäärän. WordPressin oletus on 270 merkkiä."
+
+msgid "Image"
+msgstr "Kuva"
+
+msgid "Image Alignment"
+msgstr "Kuvan tasaus"
+
+msgid "Image Aspect Ratio"
+msgstr "Kuvan kuvasuhde"
+
+msgid "Image Border"
+msgstr "Kuvan reuna"
+
+msgid "Image Box Shadow Settings"
+msgstr "Kuvan varjoasetukset"
+
+msgid "Image Column Width"
+msgstr "Kuva sarake leveys"
+
+msgid "Image Height"
+msgstr "Kuvan korkeus"
+
+msgid "Image Left, Details Right"
+msgstr "Kuva vasemmalla, tiedot oikealla"
+
+msgid "Image Margin"
+msgstr "Kuvan ulkomarginaali"
+
+msgid "Image Overlay Color"
+msgstr "Kuvan peitteen väri"
+
+msgid "Image Padding"
+msgstr "Kuvan sisävara"
+
+msgid "Image Right, Details Left"
+msgstr "Kuva oikealla, tiedot vasemmalla"
+
+msgid "Image Size"
+msgstr "Kuvan koko"
+
+msgid "Image Top Center, Details Bottom"
+msgstr "Kuva ylä keskellä, tiedot ala"
+
+msgid "Image Top,  Details  Bottom"
+msgstr "Kuva ylhäällä, tiedot alhaalla"
+
+msgid "Image Width"
+msgstr "Kuvan leveys"
+
+msgid "Image, Details"
+msgstr "Kuva, tiedot"
+
+msgid "In A New Tab"
+msgstr "Uudessa välilehdessä"
+
+msgid "In The New Tab"
+msgstr "Uudessa välilehdessä"
+
+msgid "In The Same Window"
+msgstr "Samassa ikkunassa"
+
+msgid "Included Categories"
+msgstr "Mukaan otettavat kategoriat"
+
+msgid "Input the destination URL for your button."
+msgstr "Kirjoita painikkeen kohdeosoite."
+
+msgid "Input your desired button text."
+msgstr "Kirjoita haluamasi painikkeen teksti."
+
+msgid "Input your desired heading here."
+msgstr "Kirjoita haluamasi otsikko tähän."
+
+msgid "Instructor"
+msgstr "Kouluttaja"
+
+msgid "Instructor Label"
+msgstr "Kouluttaja nimiö"
+
+msgid "Instructors"
+msgstr "Kouluttajat"
+
+msgid "Invalid request."
+msgstr "Virheellinen pyyntö."
+
+msgid "January"
+msgstr "tammikuu"
+
+msgid "July"
+msgstr "heinäkuu"
+
+msgid "June"
+msgstr "kesäkuu"
+
+msgid "Keyword"
+msgstr "Hakusana"
+
+msgid "Label"
+msgstr "Nimiö"
+
+msgid "Label Color Picker"
+msgstr "Nimiön värivalitsin"
+
+msgid "Labels"
+msgstr "Nimiöt"
+
+msgid "Labels And Icons"
+msgstr "Nimiöt ja kuvakkeet"
+
+msgid "Landscape 16:9"
+msgstr "Vaaka 16:9"
+
+msgid "Landscape 3:2"
+msgstr "Vaaka 3:2"
+
+msgid "Landscape 4:3"
+msgstr "Vaaka 4:3"
+
+msgid "Last"
+msgstr "Viimeinen"
+
+msgid "Last Button Background Color"
+msgstr "Viimeinen-painikkeen taustaväri"
+
+msgid "Last Button Icon"
+msgstr "Viimeinen-painikkeen kuvake"
+
+msgid "Last Button Text"
+msgstr "Viimeinen-painikkeen teksti"
+
+msgid "Last Button Text Color"
+msgstr "Viimeinen-painikkeen tekstin väri"
+
+msgid "Layout"
+msgstr "Asettelu"
+
+msgid "Layout Type"
+msgstr "Asettelun tyyppi"
+
+msgid "Left Navigation Color"
+msgstr "Vasen navigointi väri"
+
+msgid "Like blog posts"
+msgstr "Kuten blogiartikkelit"
+
+msgid "Limit Event Title Length"
+msgstr "Rajoita tapahtuman otsikon pituutta"
+
+msgid "Limit Loading Of Past/Future Events"
+msgstr "Rajoita menneiden ja tulevien tapahtumien latausta"
+
+msgid "Limit Navigation Range"
+msgstr "Rajoita navigointialuetta"
+
+msgid "Limit Number Of Recurring Events To Show In Series"
+msgstr "Sarjassa näytettävien toistuvien tapahtumien enimmäismäärä"
+
+msgid "Links"
+msgstr "Linkit"
+
+msgid "List"
+msgstr "Lista"
+
+msgid "List Type"
+msgstr "Listan tyyppi"
+
+msgid "List View"
+msgstr "Listanäkymä"
+
+msgid "List View Range"
+msgstr "Listanäkymän aikaväli"
+
+msgid "Load More"
+msgstr "Lataa lisää"
+
+msgid "Load More Button"
+msgstr "Lataa lisää -painike"
+
+msgid "Load More Button Pagination"
+msgstr "Lataa lisää -painikkeen sivutus"
+
+msgid "Load More Text"
+msgstr "Lataa lisää -teksti"
+
+msgid "Loading additional fields…"
+msgstr "Lisäkenttiä ladataan…"
+
+msgid "Loading events"
+msgstr "Tapahtumia ladataan"
+
+msgid "Location"
+msgstr "Sijainti"
+
+msgid "Location Address Links Target"
+msgstr "Sijainnin osoitelinkkien kohde"
+
+msgid "Location Label"
+msgstr "Sijainnin nimiö"
+
+msgid "Make Callout Fullwidth"
+msgstr "Tee korostuksesta täysleveä"
+
+msgid "Make Entire Event Clickable"
+msgstr "Tee koko tapahtumasta napsautettava"
+
+msgid "Make Fullwidth"
+msgstr "Tee täyslevyiseksi"
+
+msgid "Manually set a fixed height for the event featured image."
+msgstr "Aseta tapahtuman artikkelikuvalle kiinteä korkeus."
+
+msgid "Manually set a fixed width for the event featured image."
+msgstr "Aseta tapahtuman artikkelikuvalle kiinteä leveys."
+
+msgid "Manually set the font size for navigation link."
+msgstr "Aseta navigointilinkin fonttikoko."
+
+msgid "Map"
+msgstr "Kartta"
+
+msgid "Map Border"
+msgstr "Kartan reuna"
+
+msgid "Map Box Shadow Settings"
+msgstr "Kartan varjoasetukset"
+
+msgid "Map Height"
+msgstr "Kartan korkeus"
+
+msgid "Map Width"
+msgstr "Kartan leveys"
+
+msgid "March"
+msgstr "maaliskuu"
+
+msgid "Match All Filters (AND)"
+msgstr "Kaikki suodattimet (JA)"
+
+msgid "Match Any Field (OR)"
+msgstr "Mikä tahansa kenttä (TAI)"
+
+msgid "Match Any Filter (OR)"
+msgstr "Mikä tahansa suodatin (TAI)"
+
+msgid "May"
+msgstr "toukokuu"
+
+msgid "Mo"
+msgstr "ma"
+
+msgid "Monday"
+msgstr "maanantai"
+
+msgid "Month"
+msgstr "Kuukausi"
+
+msgid "Month Separator"
+msgstr "Kuukausierotin"
+
+msgid "Month Separator Background Color"
+msgstr "Kuukausierottimen taustaväri"
+
+msgid "Month Separator Line Color"
+msgstr "Kuukausierottimen viivan väri"
+
+msgid "Month Separator Margin"
+msgstr "Kuukausierottimen ulkomarginaali"
+
+msgid "Month Separator Padding"
+msgstr "Kuukausierottimen sisävara"
+
+msgid "Month Separator Text"
+msgstr "Kuukausierotin teksti"
+
+msgid "Month View"
+msgstr "Kuukausinäkymä"
+
+msgid "More Info"
+msgstr "Lisätietoja"
+
+msgid "More Info Button"
+msgstr "Lisätietoja-painike"
+
+msgid "More Info Button Text"
+msgstr "Lisätietoja-painikkeen teksti"
+
+msgid "Morning"
+msgstr "Aamu"
+
+msgid "Mouse Drag"
+msgstr "Vetäminen hiirellä"
+
+msgid "Multi"
+msgstr "Useita"
+
+msgid "Multiple"
+msgstr "Useita"
+
+msgid "Multiple Filter Logic"
+msgstr "Usean suodattimen logiikka"
+
+msgid "Navigation"
+msgstr "Navigointi"
+
+msgid "Navigation Arrow Color"
+msgstr "Navigointinuolen väri"
+
+msgid "Navigation Arrows"
+msgstr "Navigointinuolet"
+
+msgid "Navigation Background Color"
+msgstr "Navigoinnin taustaväri"
+
+msgid "Navigation Border"
+msgstr "Navigoinnin reuna"
+
+msgid "Navigation Button"
+msgstr "Navigointipainike"
+
+msgid "Navigation Button Background Color"
+msgstr "Navigointipainikkeen taustaväri"
+
+msgid "Navigation Button Box Shadow Settings"
+msgstr "Navigointipainikkeen varjoasetukset"
+
+msgid "Navigation Button Text Color"
+msgstr "Navigointipainikkeen tekstin väri"
+
+msgid "Navigation Buttons"
+msgstr "Navigointipainikkeet"
+
+msgid "Navigation Buttons Margin"
+msgstr "Navigointipainikkeiden ulkomarginaali"
+
+msgid "Navigation Buttons Padding"
+msgstr "Navigointipainikkeiden sisävara"
+
+msgid "Navigation Font Size"
+msgstr "Navigoinnin fonttikoko"
+
+msgid "Navigation Font size"
+msgstr "Navigoinnin fonttikoko"
+
+msgid "Next"
+msgstr "Seuraava"
+
+msgid "Next Button Alignment"
+msgstr "Seuraava-painikkeen tasaus"
+
+msgid "Next Button Icon"
+msgstr "Seuraava-painikkeen kuvake"
+
+msgid "Next Entries &raquo;"
+msgstr "Seuraavat tapahtumat &raquo;"
+
+msgid "Next Events Link Custom Text"
+msgstr "Seuraavien tapahtumien linkin teksti"
+
+msgid "Night"
+msgstr "Yö"
+
+msgid "No"
+msgstr "Ei"
+
+msgid "No Result Message Text"
+msgstr "Ei tuloksia -viestin teksti"
+
+msgid "No Results Message"
+msgstr "Ei tuloksia -viesti"
+
+msgid "No Results Message Text"
+msgstr "Ei tuloksia -viestin teksti"
+
+msgid "No additional fields were found. Create them in Events → Settings → Additional Fields (requires Events Calendar Pro)."
+msgstr "Lisäkenttiä ei löytynyt. Luo ne kohdassa Tapahtumat → Asetukset → Lisäkentät (vaatii Events Calendar Pron)."
+
+msgid "None"
+msgstr "Ei mitään"
+
+msgid "Notices"
+msgstr "Ilmoitukset"
+
+msgid "November"
+msgstr "marraskuu"
+
+msgid "Now"
+msgstr "Nyt"
+
+msgid "Number Of Events Per Day"
+msgstr "Tapahtumia päivässä"
+
+msgid "Number Of Events To Load"
+msgstr "Ladattavien tapahtumien määrä"
+
+msgid "Number Of Future Months To Load"
+msgstr "Ladattavien tulevien kuukausien määrä"
+
+msgid "Number Of Past Months To Load"
+msgstr "Ladattavien menneiden kuukausien määrä"
+
+msgid "Number of Columns"
+msgstr "Sarakkeiden määrä"
+
+msgid "Numeric"
+msgstr "Numeerinen"
+
+msgid "Numeric Padding"
+msgstr "Numeerisen sivutuksen sisävara"
+
+msgid "Numeric Pagination"
+msgstr "Numeerinen sivutus"
+
+msgid "Numeric Pagination Text"
+msgstr "Numeerisen sivutuksen teksti"
+
+msgid "October"
+msgstr "lokakuu"
+
+msgid "Only Show Featured Events"
+msgstr "Näytä vain nostetut tapahtumat"
+
+msgid "Only Show Icon On Hover For Pagination"
+msgstr "Näytä sivutuksen kuvake vain osoitettaessa"
+
+msgid "Only Show Past Events"
+msgstr "Näytä vain menneet tapahtumat"
+
+msgid "Optional height for the calendar-day featured image. Leave unset to keep the image proportional to its width."
+msgstr "Valinnainen korkeus kalenteripäivän artikkelikuvalle. Jätä tyhjäksi, jos haluat kuvan pysyvän leveyteensä suhteutettuna."
+
+msgid "Order By"
+msgstr "Järjestä"
+
+msgid "Ordered List"
+msgstr "Numeroitu luettelo"
+
+msgid "Organizer"
+msgstr "Järjestäjä"
+
+msgid "Organizer Email"
+msgstr "Järjestäjän sähköposti"
+
+msgid "Organizer Email Label"
+msgstr "Järjestäjän sähköpostin nimiö"
+
+msgid "Organizer Featured Image"
+msgstr "Järjestäjän artikkelikuva"
+
+msgid "Organizer Label"
+msgstr "Järjestäjän nimiö"
+
+msgid "Organizer Links Target"
+msgstr "Järjestäjälinkkien kohde"
+
+msgid "Organizer Phone"
+msgstr "Järjestäjän puhelin"
+
+msgid "Organizer Phone Label"
+msgstr "Järjestäjän puhelimen nimiö"
+
+msgid "Organizer Website"
+msgstr "Järjestäjän verkkosivusto"
+
+msgid "Organizer Website Label"
+msgstr "Järjestäjän verkkosivuston nimiö"
+
+msgid "Organizer Website Link Target"
+msgstr "Järjestäjän verkkosivustolinkin kohde"
+
+msgid "Organizers"
+msgstr "Järjestäjät"
+
+msgid "Original As Uploaded"
+msgstr "Alkuperäinen latauksen mukaan"
+
+msgid "Other Month Days Text Opacity"
+msgstr "Muiden kuukausien päivien tekstin peittävyys"
+
+msgid "Outlook 360"
+msgstr "Outlook 365"
+
+msgid "Outlook 360 Calendar Link Text"
+msgstr "Outlook 365 -kalenterilinkin teksti"
+
+msgid "Outlook 365"
+msgstr "Outlook 365"
+
+msgid "Outlook 365 Calendar Link Text"
+msgstr "Outlook 365 kalenteri linkki teksti"
+
+msgid "Outlook Live"
+msgstr "Outlook Live"
+
+msgid "Outlook Live Calendar Link Text"
+msgstr "Outlook Live -kalenterilinkin teksti"
+
+msgid "Overlay Background Color"
+msgstr "Peitteen taustaväri"
+
+msgid "Overlay Icon"
+msgstr "Peitteen kuvake"
+
+msgid "Overlay Icon Color"
+msgstr "Peitteen kuvakkeen väri"
+
+msgid "Override the default date format for the callout box date."
+msgstr "Ohita korostuslaatikon päivämäärän oletusmuoto."
+
+msgid "Override the default date format for the callout box day of the week."
+msgstr "Ohita korostuslaatikon viikonpäivän oletusmuoto."
+
+msgid "Override the default date format for the callout box month."
+msgstr "Ohita korostuslaatikon kuukauden oletusmuoto."
+
+msgid "Override the default date format for the callout box year."
+msgstr "Ohita korostuslaatikon vuoden oletusmuoto."
+
+msgid "Override the default time format for the callout box time."
+msgstr "Ohita korostuslaatikon ajan oletusmuoto."
+
+msgid "Override the label shown for this additional field on the frontend."
+msgstr "Ohita tämän lisäkentän sivustolla näkyvä nimiö."
+
+msgid "Page"
+msgstr "Sivu"
+
+msgid "Page Number Background Color"
+msgstr "Sivunumeron taustaväri"
+
+msgid "Page Number Text Color"
+msgstr "Sivunumeron tekstin väri"
+
+msgid "Paged"
+msgstr "Sivutettu"
+
+msgid "Paged Margin"
+msgstr "Sivutetun sivutuksen ulkomarginaali"
+
+msgid "Paged Padding"
+msgstr "Sivutetun sivutuksen sisävara"
+
+msgid "Paged Pagination"
+msgstr "Sivutettu sivutus"
+
+msgid "Paged Pagination Text"
+msgstr "Sivutetun sivutuksen teksti"
+
+msgid "Paged pagination Background Color"
+msgstr "Sivutetun sivutuksen taustaväri"
+
+msgid "Pagination"
+msgstr "Sivutus"
+
+msgid "Pagination Alignment"
+msgstr "Sivutuksen tasaus"
+
+msgid "Pagination Background Color"
+msgstr "Sivutus taustaväri"
+
+msgid "Pagination Type"
+msgstr "Sivutuksen tyyppi"
+
+msgid "Past"
+msgstr "Menneet"
+
+msgid "Past & Future Dates Background Color"
+msgstr "Menneiden ja tulevien päivien taustaväri"
+
+msgid "Past & Future Dates Text Color"
+msgstr "Menneiden ja tulevien päivien tekstin väri"
+
+msgid "Past Calendar Days"
+msgstr "Menneet kalenteripäivät"
+
+msgid "Past Calendar Days Background Color"
+msgstr "Menneiden kalenteripäivien taustaväri"
+
+msgid "Past Calendar Days Text Color"
+msgstr "Menneiden kalenteripäivien tekstin väri"
+
+msgid "Past Event Notice"
+msgstr "Mennyt tapahtuma -ilmoitus"
+
+msgid "Past Event Notice Text"
+msgstr "Menneen tapahtuman ilmoitusteksti"
+
+msgid "Past Events Message Margin"
+msgstr "Menneiden tapahtumien viestin ulkomarginaali"
+
+msgid "Past Events Message Padding"
+msgstr "Menneiden tapahtumien viestin sisävara"
+
+msgid "Past Events Notice"
+msgstr "Menneiden tapahtumien ilmoitus"
+
+msgid "Past Events Notice Background Color"
+msgstr "Menneiden tapahtumien ilmoituksen taustaväri"
+
+msgid "Past Events Notice Box Shadow Settings"
+msgstr "Menneiden tapahtumien ilmoituksen varjoasetukset"
+
+msgid "Past/Future Cutoff"
+msgstr "Menneiden ja tulevien raja"
+
+msgid "Pasts Events Notice"
+msgstr "Menneiden tapahtumien ilmoitus"
+
+msgid "Pee-Aye Creative"
+msgstr "Pee-Aye Creative"
+
+msgid "Physical"
+msgstr "Läsnä"
+
+msgid "Place Left"
+msgstr "Paikka jäljellä"
+
+msgid "Places Left"
+msgstr "Paikkoja jäljellä"
+
+msgid "Portrait 2:3"
+msgstr "Pysty 2:3"
+
+msgid "Portrait 3:4"
+msgstr "Pysty 3:4"
+
+msgid "Portrait 9:16"
+msgstr "Pysty 9:16"
+
+msgid "Post button."
+msgstr "Painike."
+
+msgid "Postponed"
+msgstr "Siirretty"
+
+msgid "Postponed Event Notice Text"
+msgstr "Siirretyn tapahtuman ilmoitusteksti"
+
+msgid "Previous"
+msgstr "Edellinen"
+
+msgid "Previous Button Alignment"
+msgstr "Edellinen-painikkeen tasaus"
+
+msgid "Previous Button Icon"
+msgstr "Edellinen-painikkeen kuvake"
+
+msgid "Previous Events Link Custom Text"
+msgstr "Aiempien tapahtumien linkin teksti"
+
+msgid "Price"
+msgstr "Hinta"
+
+msgid "Price Label"
+msgstr "Hinnan nimiö"
+
+msgid "Purchase Now"
+msgstr "Osta nyt"
+
+msgid "Quantity Controls"
+msgstr "Määräsäätimet"
+
+msgid "Quantity Text"
+msgstr "Määrän teksti"
+
+msgid "RSVP"
+msgstr "Ilmoittautuminen"
+
+msgid "RSVP Button"
+msgstr "RSVP painike"
+
+msgid "RSVP Container"
+msgstr "Ilmoittautumisalue"
+
+msgid "RSVP Label"
+msgstr "Ilmoittautumisen nimiö"
+
+msgid "RSVP Text"
+msgstr "RSVP teksti"
+
+msgid "RSVP Title"
+msgstr "RSVP otsikko"
+
+msgid "Recurring"
+msgstr "Toistuva"
+
+msgid "Redirect To Website Link"
+msgstr "Ohjaa verkkosivuston linkkiin"
+
+msgid "Related Event Criteria"
+msgstr "Liittyvän tapahtuman ehdot"
+
+msgid "Related Events"
+msgstr "Liittyvät tapahtumat"
+
+msgid "Related Events By Series"
+msgstr "Liittyvät tapahtumat sarjan mukaan"
+
+msgid "Relative Date"
+msgstr "Suhteellinen päivä"
+
+msgid "Relevent Future Data"
+msgstr "Asiaankuuluvat tulevat tiedot"
+
+msgid "Relevent Past Data"
+msgstr "Asiaankuuluvat menneet tiedot"
+
+msgid "Relevent Past/Future Data"
+msgstr "Asiaankuuluvat menneet ja tulevat tiedot"
+
+msgid "Replace With Custom Link"
+msgstr "Korvaa mukautetulla linkillä"
+
+msgid "Require Description Meta (AND)"
+msgstr "Vaadi kuvauksen metakenttä (JA)"
+
+msgid "Reset"
+msgstr "Nollaa"
+
+msgid "Reset Button"
+msgstr "Nollauspainike"
+
+msgid "Respond Now"
+msgstr "Vastaa nyt"
+
+msgid "Right"
+msgstr "Oikea"
+
+msgid "Right Navigation Color"
+msgstr "Oikea navigointi väri"
+
+msgid "Rows can be aligned to the left, right or center. By default, rows are centered within their parent section."
+msgstr "Rivit voi tasata vasemmalle, oikealle tai keskelle. Oletuksena rivit on keskitetty osioon."
+
+msgid "Sa"
+msgstr "la"
+
+msgid "Same Category"
+msgstr "Sama kategoria"
+
+msgid "Same Day Event Order"
+msgstr "Saman päivän tapahtumien järjestys"
+
+msgid "Same Instructor"
+msgstr "Sama kouluttaja"
+
+msgid "Same Organizer"
+msgstr "Sama järjestäjä"
+
+msgid "Same Series"
+msgstr "Sama sarja"
+
+msgid "Same Tag"
+msgstr "Sama avainsana"
+
+msgid "Same Venue"
+msgstr "Sama tapahtumapaikka"
+
+msgid "Saturday"
+msgstr "lauantai"
+
+msgid "Scheduled"
+msgstr "Aikataulutettu"
+
+msgid "Search"
+msgstr "Haku"
+
+msgid "Search Button Text"
+msgstr "Hakupainikkeen teksti"
+
+msgid "Search Criteria"
+msgstr "Hakuehdot"
+
+msgid "Search Field Placeholder"
+msgstr "Hakutkentän paikkamerkki"
+
+msgid "Search to only title"
+msgstr "Hae vain otsikosta"
+
+msgid "Search to title and content"
+msgstr "Hae otsikosta ja sisällöstä"
+
+msgid "Selected Date Color"
+msgstr "Valitun päivän väri"
+
+msgid "Selected Date Range Color"
+msgstr "Valitun aikavälin väri"
+
+msgid "Selected event price range"
+msgstr "Valittu tapahtuman hintaväli"
+
+msgid "Selection"
+msgstr "Valinta"
+
+msgid "Selection Method"
+msgstr "Valintatapa"
+
+msgid "September"
+msgstr "syyskuu"
+
+msgid "Series"
+msgstr "Sarja"
+
+msgid "Series Label"
+msgstr "Sarjan nimiö"
+
+msgid "Series Links Target"
+msgstr "Sarjalinkkien kohde"
+
+msgid "Set As Image"
+msgstr "Aseta kuvaksi"
+
+msgid "Set a background color for the previous and next pagination links."
+msgstr "Aseta edellisen ja seuraavan sivutuslinkin taustaväri."
+
+msgid "Set a color for the background of the event callout box."
+msgstr "Aseta tapahtuman korostuslaatikon taustaväri."
+
+msgid "Set a color for the background of the event details."
+msgstr "Aseta tapahtuman tietojen taustaväri."
+
+msgid "Set a color for the background of the event filters dropdown scrollbar."
+msgstr "Aseta tapahtumasuodattimien pudotusvalikon vierityspalkin väri."
+
+msgid "Set a color for the background of the event filters dropdown text."
+msgstr "Aseta tapahtumasuodattimien pudotusvalikon tekstin taustaväri."
+
+msgid "Set a color for the background of the event filters dropdown."
+msgstr "Aseta tapahtumasuodattimien pudotusvalikon taustaväri."
+
+msgid "Set a color for the background of the first and last pagination buttons."
+msgstr "Aseta ensimmäisen ja viimeisen sivutuspainikkeen taustaväri."
+
+msgid "Set a color for the background of the first pagination button."
+msgstr "Aseta ensimmäisen sivutuspainikkeen taustaväri."
+
+msgid "Set a color for the background of the individual active event filters."
+msgstr "Aseta yksittäisten aktiivisten tapahtumasuodattimien taustaväri."
+
+msgid "Set a color for the background of the individual event filters."
+msgstr "Aseta yksittäisten tapahtumasuodattimien taustaväri."
+
+msgid "Set a color for the background of the individual events."
+msgstr "Aseta yksittäisten tapahtumien taustaväri."
+
+msgid "Set a color for the background of the last pagination button."
+msgstr "Aseta viimeisen sivutuspainikkeen taustaväri."
+
+msgid "Set a color for the background of the month separator."
+msgstr "Aseta kuukausierottimen taustaväri."
+
+msgid "Set a color for the background of the paged pagination."
+msgstr "Aseta sivutetun sivutuksen taustaväri."
+
+msgid "Set a color for the background of the pagination current page number."
+msgstr "Aseta nykyisen sivunumeron taustaväri."
+
+msgid "Set a color for the background of the pagination page numbers."
+msgstr "Aseta sivutusnumeroiden taustaväri."
+
+msgid "Set a color for the background of the past events Notice."
+msgstr "Aseta menneiden tapahtumien ilmoituksen taustaväri."
+
+msgid "Set a color for the carousel navigation active dot."
+msgstr "Aseta karusellin aktiivisen navigointipisteen väri."
+
+msgid "Set a color for the carousel navigation dots."
+msgstr "Aseta karusellin navigointipisteiden väri."
+
+msgid "Set a color for the carousel next and previous navigation arrows."
+msgstr "Aseta karusellin seuraava- ja edellinen-nuolten väri."
+
+msgid "Set a color for the image overlay."
+msgstr "Aseta kuvan peitteen väri."
+
+msgid "Set a color for the text of the first and last pagination buttons."
+msgstr "Aseta ensimmäisen ja viimeisen sivutuspainikkeen tekstin väri."
+
+msgid "Set a color for the text of the first pagination button."
+msgstr "Aseta ensimmäisen sivutuspainikkeen tekstin väri."
+
+msgid "Set a color for the text of the last pagination button."
+msgstr "Aseta viimeisen sivutuspainikkeen tekstin väri."
+
+msgid "Set a color for the text of the pagination current page number."
+msgstr "Aseta nykyisen sivunumeron tekstin väri."
+
+msgid "Set a color for the text of the pagination page numbers."
+msgstr "Aseta sivutusnumeroiden tekstin väri."
+
+msgid "Set font size for navigation arrows."
+msgstr "Aseta navigointinuolten fonttikoko."
+
+msgid "Set the aspect ratio of the event featured image."
+msgstr "Aseta tapahtuman artikkelikuvan kuvasuhde."
+
+msgid "Set the background color for dates from the previous and next months shown in the calendar."
+msgstr "Aseta taustaväri edellisen ja seuraavan kuukauden päiville, jotka näkyvät kalenterissa."
+
+msgid "Set the background color for days between the selected start and end dates."
+msgstr "Aseta taustaväri päiville, jotka ovat valitun alku- ja päättymispäivän välissä."
+
+msgid "Set the background color for the calendar Details."
+msgstr "Aseta kalenterin tietojen taustaväri."
+
+msgid "Set the background color for the calendar navigation."
+msgstr "Aseta kalenterin navigoinnin taustaväri."
+
+msgid "Set the background color for the current day on the calendar."
+msgstr "Aseta nykyisen kalenteripäivän taustaväri."
+
+msgid "Set the background color for the current view button."
+msgstr "Aseta nykyisen näkymäpainikkeen taustaväri."
+
+msgid "Set the background color for the date range calendar panes."
+msgstr "Aseta aikavälikalenterin ruutujen taustaväri."
+
+msgid "Set the background color for the overlay."
+msgstr "Aseta taustaväri: peite."
+
+msgid "Set the background color for the past days on the calendar."
+msgstr "Aseta menneiden kalenteripäivien taustaväri."
+
+msgid "Set the background color for the selected start and end dates."
+msgstr "Aseta valitun alku- ja päättymispäivän taustaväri."
+
+msgid "Set the background color for the upcoming events."
+msgstr "Aseta tulevien tapahtumien taustaväri."
+
+msgid "Set the background color for the view buttons."
+msgstr "Aseta näkymäpainikkeiden taustaväri."
+
+msgid "Set the border width for the days of the week."
+msgstr "Aseta viikonpäivien reunaviivan leveys."
+
+msgid "Set the border width for the days on the calendar."
+msgstr "Aseta kalenteripäivien reunaviivan leveys."
+
+msgid "Set the color for the filter icon."
+msgstr "Aseta suodatinkuvakkeen väri."
+
+msgid "Set the color for the next-month navigation arrow."
+msgstr "Aseta seuraavan kuukauden navigointinuolen väri."
+
+msgid "Set the color for the previous-month navigation arrow."
+msgstr "Aseta edellisen kuukauden navigointinuolen väri."
+
+msgid "Set the color of the overlay icon."
+msgstr "Aseta peitteen kuvakkeen väri."
+
+msgid "Set the default open or closed state for the collapse filter option."
+msgstr "Aseta, ovatko suodattimet oletuksena auki vai kiinni."
+
+msgid "Set the maximum number of events that show each day in the month calendar view."
+msgstr "Aseta, kuinka monta tapahtumaa näytetään enintään kunakin päivänä kuukausinäkymässä."
+
+msgid "Set the number of characters for the event title length."
+msgstr "Aseta tapahtuman otsikon merkkimäärä."
+
+msgid "Set the speed for the carousel automatic rotation in milliseconds. The higher the number the longer the pause between rotations."
+msgstr "Aseta karusellin automaattisen vaihdon nopeus millisekunteina. Suurempi luku pidentää taukoa vaihtojen välillä."
+
+msgid "Set the text color for dates from the previous and next months shown in the calendar."
+msgstr "Aseta tekstin väri edellisen ja seuraavan kuukauden päiville, jotka näkyvät kalenterissa."
+
+msgid "Set the text color for the calendar navigation."
+msgstr "Aseta kalenterin navigoinnin tekstin väri."
+
+msgid "Set the text color for the current day on the calendar."
+msgstr "Aseta nykyisen kalenteripäivän tekstin väri."
+
+msgid "Set the text color for the current view button."
+msgstr "Aseta nykyisen näkymäpainikkeen tekstin väri."
+
+msgid "Set the text color for the past days on the calendar."
+msgstr "Aseta menneiden kalenteripäivien tekstin väri."
+
+msgid "Set the text color for the view buttons."
+msgstr "Aseta näkymäpainikkeiden tekstin väri."
+
+msgid "Set the text opacity for the other month days on the calendar."
+msgstr "Aseta muiden kuukausien päivien tekstin peittävyys kalenterissa."
+
+msgid "Set the width of the tooltip."
+msgstr "Aseta työkaluvihjeen leveys."
+
+msgid "Shorten Multi-Day Dates"
+msgstr "Lyhennä monipäiväiset päivämäärät"
+
+msgid "Show Add To Calendar Button"
+msgstr "Näytä Lisää kalenteriin -painike"
+
+msgid "Show Additional Fields"
+msgstr "Näytä lisäkentät"
+
+msgid "Show Apple Calendar Link"
+msgstr "Näytä Apple-kalenterilinkki"
+
+msgid "Show Attendee Registration"
+msgstr "Näytä osallistujarekisteröinti"
+
+msgid "Show Attendees"
+msgstr "Näytä osallistujat"
+
+msgid "Show Callout Box"
+msgstr "Näytä korostuslaatikko"
+
+msgid "Show Callout Box Date"
+msgstr "Näytä korostuslaatikon päivämäärä"
+
+msgid "Show Callout Box Date As Range"
+msgstr "Näytä korostuslaatikon päivämäärä aikavälinä"
+
+msgid "Show Callout Box Day Of The Week As Range"
+msgstr "Näytä korostuslaatikon viikonpäivä aikavälinä"
+
+msgid "Show Callout Box Day of the Week"
+msgstr "Näytä korostuslaatikon viikonpäivä"
+
+msgid "Show Callout Box Month"
+msgstr "Näytä korostuslaatikon kuukausi"
+
+msgid "Show Callout Box Month As Range"
+msgstr "Näytä korostuslaatikon kuukausi aikavälinä"
+
+msgid "Show Callout Box Time"
+msgstr "Näytä korostuslaatikon aika"
+
+msgid "Show Callout Box Time As Range"
+msgstr "Näytä korostuslaatikon aika aikavälinä"
+
+msgid "Show Callout Box Year"
+msgstr "Näytä korostuslaatikon vuosi"
+
+msgid "Show Callout Box Year As Range"
+msgstr "Näytä korostuslaatikon vuosi aikavälinä"
+
+msgid "Show Canceled And Postponed Events"
+msgstr "Näytä perutut ja siirretyt tapahtumat"
+
+msgid "Show Category"
+msgstr "Näytä kategoria"
+
+msgid "Show Category Filter Inline"
+msgstr "Näytä kategoriasuodatin rivissä"
+
+msgid "Show Colon After Labels"
+msgstr "Näytä kaksoispiste nimiöiden jälkeen"
+
+msgid "Show Comma After Location Country"
+msgstr "Näytä pilkku maan jälkeen"
+
+msgid "Show Comma After Location Locality"
+msgstr "Näytä pilkku paikkakunnan jälkeen"
+
+msgid "Show Comma After Location Postal Code"
+msgstr "Näytä pilkku postinumeron jälkeen"
+
+msgid "Show Comma After Location State/Province"
+msgstr "Näytä pilkku osavaltion tai maakunnan jälkeen"
+
+msgid "Show Comma After Location Street Address"
+msgstr "Näytä pilkku katuosoitteen jälkeen"
+
+msgid "Show Custom Text"
+msgstr "Näytä mukautettu teksti"
+
+msgid "Show Date"
+msgstr "Näytä päivämäärä"
+
+msgid "Show Day View Button"
+msgstr "Näytä päivänäkymän painike"
+
+msgid "Show Default Text"
+msgstr "Näytä oletusteksti"
+
+msgid "Show Description"
+msgstr "Näytä kuvaus"
+
+msgid "Show Details Below Calendar On Phone"
+msgstr "Näytä tiedot kalenterin alla puhelimessa"
+
+msgid "Show Dropdown Icon"
+msgstr "Näytä pudotusvalikon kuvake"
+
+msgid "Show Dropdown Options In Alphabetical Order"
+msgstr "Näytä pudotusvalikon vaihtoehdot aakkosjärjestyksessä"
+
+msgid "Show End Date"
+msgstr "Näytä päättymispäivä"
+
+msgid "Show End Time"
+msgstr "Näytä päättymisaika"
+
+msgid "Show Event Description"
+msgstr "Näytä tapahtuman kuvaus"
+
+msgid "Show Event Instructors"
+msgstr "Näytä tapahtuma kouluttajat"
+
+msgid "Show Event RSVP"
+msgstr "Näytä tapahtuman ilmoittautuminen"
+
+msgid "Show Event Status Notice"
+msgstr "Näytä tapahtuman tilailmoitus"
+
+msgid "Show Event Status Reason"
+msgstr "Näytä tapahtuman tilan syy"
+
+msgid "Show Event Tickets"
+msgstr "Näytä tapahtuman liput"
+
+msgid "Show Event Time"
+msgstr "Näytä tapahtuman aika"
+
+msgid "Show Event Venue"
+msgstr "Näytä tapahtumapaikka"
+
+msgid "Show Events By Month With Headings"
+msgstr "Näytä tapahtumat kuukausittain otsikoilla"
+
+msgid "Show Excerpt"
+msgstr "Näytä ote"
+
+msgid "Show Export .ics Link"
+msgstr "Näytä .ics-vientilinkki"
+
+msgid "Show Facebook Live Video"
+msgstr "Näytä Facebook Live -video"
+
+msgid "Show Feature Image"
+msgstr "Näytä artikkelikuva"
+
+msgid "Show Featured Image"
+msgstr "Näytä artikkelikuva"
+
+msgid "Show Filters"
+msgstr "Näytä suodattimet"
+
+msgid "Show Google Calendar"
+msgstr "Näytä Google-kalenteri"
+
+msgid "Show Google Calendar Link"
+msgstr "Näytä Google-kalenterilinkki"
+
+msgid "Show Google Map"
+msgstr "Näytä Google-kartta"
+
+msgid "Show Google Map Link"
+msgstr "Näytä Google-karttalinkki"
+
+msgid "Show Google Meet"
+msgstr "Näytä Google Meet"
+
+msgid "Show Hybrid Events"
+msgstr "Näytä hybriditapahtumat"
+
+msgid "Show Ical Export"
+msgstr "Näytä iCal-vienti"
+
+msgid "Show Icon"
+msgstr "Näytä kuvake"
+
+msgid "Show Image"
+msgstr "Näytä kuva"
+
+msgid "Show Image Overlay"
+msgstr "Näytä kuvan peite"
+
+msgid "Show Label"
+msgstr "Näytä nimiö"
+
+msgid "Show Labels Or Icons"
+msgstr "Näytä nimiöt tai kuvakkeet"
+
+msgid "Show Labels/Icons"
+msgstr "Näytä nimiöt/kuvakkeet"
+
+msgid "Show List View Button"
+msgstr "Näytä listanäkymän painike"
+
+msgid "Show Location"
+msgstr "Näytä sijainti"
+
+msgid "Show Location Country"
+msgstr "Näytä maa"
+
+msgid "Show Location Locality"
+msgstr "Näytä paikkakunta"
+
+msgid "Show Location Postal Code"
+msgstr "Näytä postinumero"
+
+msgid "Show Location State"
+msgstr "Näytä osavaltio"
+
+msgid "Show Location State/Province"
+msgstr "Näytä osavaltio/maakunta"
+
+msgid "Show Location Street Address"
+msgstr "Näytä katuosoite"
+
+msgid "Show Microsoft Teams"
+msgstr "Näytä Microsoft Teams"
+
+msgid "Show Month Separator"
+msgstr "Näytä kuukausierotin"
+
+msgid "Show Month View Button"
+msgstr "Näytä kuukausinäkymän painike"
+
+msgid "Show More Info Button"
+msgstr "Näytä lisätietoja-painike"
+
+msgid "Show Navigation Arrows"
+msgstr "Näytä navigointinuolet"
+
+msgid "Show Navigation Dots"
+msgstr "Näytä navigointipisteet"
+
+msgid "Show Ongoing Events Until End Date/Time Is Reached"
+msgstr "Näytä käynnissä olevat tapahtumat, kunnes päättymispäivä ja -aika on saavutettu"
+
+msgid "Show Ongoing Events Until End Date/Time Is Reached "
+msgstr "Näytä käynnissä olevat tapahtumat, kunnes päättymispäivä ja -aika on saavutettu "
+
+msgid "Show Option To Collapse Filters"
+msgstr "Näytä mahdollisuus tiivistää suodattimet"
+
+msgid "Show Organizer"
+msgstr "Näytä järjestäjä"
+
+msgid "Show Organizer Email"
+msgstr "Näytä järjestäjän sähköposti"
+
+msgid "Show Organizer Featured image"
+msgstr "Näytä järjestäjän artikkelikuva"
+
+msgid "Show Organizer Phone"
+msgstr "Näytä järjestäjän puhelin"
+
+msgid "Show Organizer Website"
+msgstr "Näytä järjestäjän verkkosivusto"
+
+msgid "Show Outlook 360 Link"
+msgstr "Näytä Outlook 365 -linkki"
+
+msgid "Show Outlook 365 Link"
+msgstr "Näytä Outlook 365 linkki"
+
+msgid "Show Outlook Live Link"
+msgstr "Näytä Outlook Live -linkki"
+
+msgid "Show Pagination"
+msgstr "Näytä sivutus"
+
+msgid "Show Past Event Notice"
+msgstr "Näytä menneen tapahtuman ilmoitus"
+
+msgid "Show Places Left"
+msgstr "Näytä jäljellä olevat paikat"
+
+msgid "Show Postal Code Before Locality"
+msgstr "Näytä postinumero ennen paikkakuntaa"
+
+msgid "Show Prepositions & Dividers"
+msgstr "Näytä prepositiot ja erottimet"
+
+msgid "Show Price"
+msgstr "Näytä hinta"
+
+msgid "Show Protected Content"
+msgstr "Näytä suojattu sisältö"
+
+msgid "Show Purchase Now Link"
+msgstr "Näytä Osta nyt -linkki"
+
+msgid "Show RSVP"
+msgstr "Näytä ilmoittautuminen"
+
+msgid "Show Recurring Events"
+msgstr "Näytä toistuvat tapahtumat"
+
+msgid "Show Respond Now Link"
+msgstr "Näytä Vastaa nyt -linkki"
+
+msgid "Show Series Name"
+msgstr "Näytä sarjan nimi"
+
+msgid "Show Specific Month By Default"
+msgstr "Näytä tietty kuukausi oletuksena"
+
+msgid "Show Success Message"
+msgstr "Näytä onnistumisviesti"
+
+msgid "Show Tags"
+msgstr "Näytä avainsanat"
+
+msgid "Show The Checkout"
+msgstr "Näytä kassa"
+
+msgid "Show Thumbnails In Calendar"
+msgstr "Näytä pikkukuvat kalenterissa"
+
+msgid "Show Ticket"
+msgstr "Näytä lippu"
+
+msgid "Show Time"
+msgstr "Näytä aika"
+
+msgid "Show Time Zone"
+msgstr "Näytä aikavyöhyke"
+
+msgid "Show Time Zone Abbreviation"
+msgstr "Näytä aikavyöhykkeen lyhenne"
+
+msgid "Show Time Zone Abbrivation"
+msgstr "Näytä aikavyöhykkeen lyhenne"
+
+msgid "Show Time Zone On Calendar"
+msgstr "Näytä aikavyöhyke kalenterissa"
+
+msgid "Show Title"
+msgstr "Näytä otsikko"
+
+msgid "Show Tooltip"
+msgstr "Näytä työkaluvihje"
+
+msgid "Show URL"
+msgstr "Näytä URL-osoite"
+
+msgid "Show User Confirmations"
+msgstr "Näytä käyttäjän vahvistukset"
+
+msgid "Show Venue"
+msgstr "Näytä tapahtumapaikka"
+
+msgid "Show Venue Featured image"
+msgstr "Näytä tapahtumapaikan artikkelikuva"
+
+msgid "Show Venue Phone"
+msgstr "Näytä tapahtumapaikan puhelin"
+
+msgid "Show Venue Website"
+msgstr "Näytä tapahtumapaikan verkkosivusto"
+
+msgid "Show Virtual And Hybrid Events"
+msgstr "Näytä virtuaali- ja hybriditapahtumat"
+
+msgid "Show Virtual Events"
+msgstr "Näytä virtuaalitapahtumat"
+
+msgid "Show Virtual/Hybrid Event Notice"
+msgstr "Näytä virtuaali-/hybriditapahtuman ilmoitus"
+
+msgid "Show Webex Meeting"
+msgstr "Näytä Webex-kokous"
+
+msgid "Show Website"
+msgstr "Näytä verkkosivusto"
+
+msgid "Show Website Button"
+msgstr "Näytä verkkosivusto painike"
+
+msgid "Show Week View Button"
+msgstr "Näytä viikkonäkymän painike"
+
+msgid "Show YouTube Live Video"
+msgstr "Näytä YouTube Live -video"
+
+msgid "Show Zoom Meeting"
+msgstr "Näytä Zoom-kokous"
+
+msgid "Single"
+msgstr "Yksittäinen"
+
+msgid "Single & Multiple Select"
+msgstr "Yksi- ja monivalinta"
+
+msgid "Single Event Page Links"
+msgstr "Yksittäisen tapahtuman sivun linkit"
+
+msgid "Sizing"
+msgstr "Koko"
+
+msgid "Sold Out"
+msgstr "Loppuunmyyty"
+
+msgid "Sorry, you are not allowed to access this resource."
+msgstr "Sinulla ei ole oikeutta tähän sisältöön."
+
+msgid "Spacing"
+msgstr "Välistys"
+
+msgid "Specific Events"
+msgstr "Tietyt tapahtumat"
+
+msgid "Square 1:1"
+msgstr "Neliö 1:1"
+
+msgid "Stack Columns On Tablet"
+msgstr "Pinoa sarakkeet tabletissa"
+
+msgid "Stack Event Details"
+msgstr "Pinoa tapahtuman tiedot"
+
+msgid "Stack Labels/Icons"
+msgstr "Pinoa nimiöt/kuvakkeet"
+
+msgid "Start Date"
+msgstr "Alkamispäivä"
+
+msgid "Start Time"
+msgstr "Alkamisaika"
+
+msgid "Start Time For Hidden Time Range"
+msgstr "Piilotetun aikavälin alkamisaika"
+
+msgid "State"
+msgstr "Osavaltio"
+
+msgid "State/Province"
+msgstr "Osavaltio/maakunta"
+
+msgid "Status"
+msgstr "Tila"
+
+msgid "Status "
+msgstr "Tila "
+
+msgid "Stretch the callout box to the full width of its container in grid, list, and cover layouts."
+msgstr "Venytä korostuslaatikko säiliönsä koko leveydelle ruudukko-, lista- ja kansiasetteluissa."
+
+msgid "Su"
+msgstr "su"
+
+msgid "Subscribe To Calendar"
+msgstr "Tilaa kalenteri"
+
+msgid "Success Message Container"
+msgstr "Onnistumisviestin alue"
+
+msgid "Success Message Links"
+msgstr "Onnistumisviestin linkit"
+
+msgid "Success Message Text"
+msgstr "Onnistumisviestin teksti"
+
+msgid "Success Message Title"
+msgstr "Onnistumisviestin otsikko"
+
+msgid "Sunday"
+msgstr "sunnuntai"
+
+msgid "Tag"
+msgstr "Avainsana"
+
+msgid "Tag "
+msgstr "Avainsana "
+
+msgid "Tag Links Target"
+msgstr "Avainsanalinkkien kohde"
+
+msgid "Tags"
+msgstr "Avainsanat"
+
+msgid "Tags Label"
+msgstr "Avainsanojen nimiö"
+
+msgid "Text"
+msgstr "Teksti"
+
+msgid "Th"
+msgstr "to"
+
+msgid "The Events Calendar"
+msgstr "The Events Calendar"
+
+msgid "There are no upcoming events at this time."
+msgstr "Ei tulevia tapahtumia tällä hetkellä."
+
+msgid "This Month"
+msgstr "Tämä kuukausi"
+
+msgid "This Week"
+msgstr "Tämä viikko"
+
+msgid "This event has passed."
+msgstr "Tämä tapahtuma on päättynyt."
+
+msgid "This is the date the countdown timer is counting down to. Your countdown timer is based on your timezone settings in your <a href=\"%1$s\" target=\"_blank\" title=\"WordPress General Settings\">WordPress General Settings</a>"
+msgstr "Tämä on päivä, johon lähtölaskenta laskee. Lähtölaskenta käyttää aikavyöhykettä, joka on asetettu <a href=\"%1$s\" target=\"_blank\" title=\"WordPressin yleiset asetukset\">WordPressin yleisissä asetuksissa</a>"
+
+msgid "This text will be used for the More Info button in the Event Feed module. If left empty, the module setting will be used."
+msgstr "Tätä tekstiä käytetään tapahtumasyötemoduulin Lisätietoja-painikkeessa. Jos kenttä jätetään tyhjäksi, käytetään moduulin asetusta."
+
+msgid "Thumbnails In Calendar Days"
+msgstr "Pikkukuvat kalenteripäivissä"
+
+msgid "Thursday"
+msgstr "torstai"
+
+msgid "Ticket"
+msgstr "Lippu"
+
+msgid "Ticket Availability"
+msgstr "Lippujen saatavuus"
+
+msgid "Ticket Container"
+msgstr "Lippualue"
+
+msgid "Ticket Description"
+msgstr "Lippu kuvaus"
+
+msgid "Ticket Label"
+msgstr "Lipun nimiö"
+
+msgid "Ticket Notices"
+msgstr "Lippuilmoitukset"
+
+msgid "Ticket Price"
+msgstr "Lippu hinta"
+
+msgid "Ticket Title"
+msgstr "Lippu otsikko"
+
+msgid "Time"
+msgstr "Aika"
+
+msgid "Time "
+msgstr "Aika "
+
+msgid "Time Format"
+msgstr "Ajan muoto"
+
+msgid "Time Label"
+msgstr "Ajan nimiö"
+
+msgid "Time Range Seprator"
+msgstr "Aikavälin erotin"
+
+msgid "Title"
+msgstr "Otsikko"
+
+msgid "Title Only"
+msgstr "Vain otsikko"
+
+msgid "Title Text"
+msgstr "Otsikko teksti"
+
+msgid "Today"
+msgstr "Tänään"
+
+msgid "Tooltip"
+msgstr "Työkaluvihje"
+
+msgid "Tooltip Image Alignment"
+msgstr "Työkaluvihjeen kuvan tasaus"
+
+msgid "Tooltip Width"
+msgstr "Työkaluvihjeen leveys"
+
+msgid "Total Text"
+msgstr "Summan teksti"
+
+msgid "Total number of events to show."
+msgstr "Näytettävien tapahtumien kokonaismäärä."
+
+msgid "Touch Drag"
+msgstr "Vetäminen kosketuksella"
+
+msgid "Tu"
+msgstr "ti"
+
+msgid "Tuesday"
+msgstr "tiistai"
+
+msgid "Unlimited"
+msgstr "Rajaton"
+
+msgid "Unordered List"
+msgstr "Luettelo"
+
+msgid "Upcoming"
+msgstr "Tulevat"
+
+msgid "Upload your desired image, or type in the URL to the image you would like to display."
+msgstr "Lataa haluamasi kuva tai kirjoita näytettävän kuvan URL-osoite."
+
+msgid "Use Grayscale Filter"
+msgstr "Käytä harmaasävysuodatinta"
+
+msgid "Use Locally Hosted Files (GDPR)"
+msgstr "Käytä paikallisia tiedostoja (GDPR)"
+
+msgid "Venue"
+msgstr "Tapahtumapaikka"
+
+msgid "Venue "
+msgstr "Tapahtumapaikka "
+
+msgid "Venue Featured Image"
+msgstr "Tapahtumapaikan artikkelikuva"
+
+msgid "Venue Google Map Link"
+msgstr "Tapahtumapaikan Google-karttalinkki"
+
+msgid "Venue Google Map Link Label"
+msgstr "Tapahtumapaikan Google-karttalinkin nimiö"
+
+msgid "Venue Label"
+msgstr "Tapahtumapaikan nimiö"
+
+msgid "Venue Links Target"
+msgstr "Tapahtumapaikkalinkkien kohde"
+
+msgid "Venue Phone"
+msgstr "Tapahtumapaikan puhelin"
+
+msgid "Venue Phone Label"
+msgstr "Tapahtumapaikan puhelimen nimiö"
+
+msgid "Venue Website"
+msgstr "Tapahtumapaikan verkkosivusto"
+
+msgid "Venue Website Label"
+msgstr "Tapahtumapaikan verkkosivuston nimiö"
+
+msgid "Venue Website Link Target"
+msgstr "Tapahtumapaikan verkkosivustolinkin kohde"
+
+msgid "Venues"
+msgstr "Tapahtumapaikat"
+
+msgid "Vertical"
+msgstr "Pystysuuntainen"
+
+msgid "View All %s"
+msgstr "Näytä kaikki %s"
+
+msgid "View Button"
+msgstr "Näkymäpainike"
+
+msgid "View Buttons"
+msgstr "Näkymäpainikkeet"
+
+msgid "View Buttons Background Color"
+msgstr "Näkymäpainikkeiden taustaväri"
+
+msgid "View Buttons Box Shadow Settings"
+msgstr "Näkymäpainikkeiden varjoasetukset"
+
+msgid "View Buttons Margin"
+msgstr "Näkymäpainikkeiden ulkomarginaali"
+
+msgid "View Buttons Padding"
+msgstr "Näkymäpainikkeiden sisävara"
+
+msgid "View Buttons Text Color"
+msgstr "Näkymäpainikkeiden tekstin väri"
+
+msgid "View Event Website"
+msgstr "Näytä tapahtuman verkkosivusto"
+
+msgid "View Events Website"
+msgstr "Näytä tapahtuman verkkosivusto"
+
+msgid "View More"
+msgstr "Näytä lisää"
+
+msgid "View Organizer Website"
+msgstr "Näytä järjestäjän verkkosivusto"
+
+msgid "View Venue Website"
+msgstr "Näytä tapahtumapaikan verkkosivusto"
+
+msgid "View event"
+msgstr "Näytä tapahtuma"
+
+msgid "View event: %s"
+msgstr "Näytä tapahtuma: %s"
+
+msgid "Views"
+msgstr "Näkymät"
+
+msgid "Virtual"
+msgstr "Virtuaalinen"
+
+msgid "Virtual Event"
+msgstr "Virtuaalitapahtuma"
+
+msgid "Virtual Event Button"
+msgstr "Virtuaalitapahtuman painike"
+
+msgid "Virtual Event Button Text"
+msgstr "Virtuaalitapahtuman painikkeen teksti"
+
+msgid "Virtual Event Notice Text"
+msgstr "Virtuaalitapahtuman ilmoitusteksti"
+
+msgid "Virtual Events"
+msgstr "Virtuaalitapahtumat"
+
+msgid "Virtual/Hybrid Event Notice"
+msgstr "Virtuaali-/hybriditapahtuman ilmoitus"
+
+msgid "Visit Website"
+msgstr "Käy verkkosivustolla"
+
+msgid "Watch Now"
+msgstr "Katso nyt"
+
+msgid "We"
+msgstr "ke"
+
+msgid "Website"
+msgstr "Verkkosivusto"
+
+msgid "Website Button"
+msgstr "Verkkosivusto painike"
+
+msgid "Website Button Align To Bottom"
+msgstr "Tasaa verkkosivustopainike alas"
+
+msgid "Website Button Make Fullwidth"
+msgstr "Tee verkkosivustopainikkeesta täysleveä"
+
+msgid "Website Button Text"
+msgstr "Verkkosivusto painike teksti"
+
+msgid "Website Label"
+msgstr "Verkkosivuston nimiö"
+
+msgid "Website Link"
+msgstr "Verkkosivuston linkki"
+
+msgid "Website Link Target"
+msgstr "Verkkosivustolinkin kohde"
+
+msgid "Wednesday"
+msgstr "keskiviikko"
+
+msgid "Week"
+msgstr "Viikko"
+
+msgid "Week Starts On"
+msgstr "Viikko alkaa"
+
+msgid "Week View"
+msgstr "Viikkonäkymä"
+
+msgid "When enabled, carousel will start rotating automatically without the visitor needing to click the next and previous arrows."
+msgstr "Kun käytössä, karuselli vaihtaa dioja automaattisesti ilman, että kävijän tarvitsee napsauttaa nuolia."
+
+msgid "When enabled, pagination icons are hidden until the link is hovered."
+msgstr "Kun käytössä, sivutuksen kuvakkeet piilotetaan, kunnes linkkiä osoitetaan."
+
+msgid "When searching title and content, choose whether a keyword match in the event description is optional (OR) or required (AND). AND mode only returns events where the term appears in both the post fields and the event description meta field."
+msgstr "Kun haetaan otsikosta ja sisällöstä, valitse onko osuma tapahtuman kuvauksessa valinnainen (TAI) vai pakollinen (JA). JA-tila palauttaa vain tapahtumat, joissa sana esiintyy sekä artikkelin kentissä että tapahtuman kuvauksen metakentässä."
+
+msgid "Which Options To Show"
+msgstr "Mitkä valinnat näytetään"
+
+msgid "Width of the featured image on calendar-day events. Default is 100% so the image fills the event bar. Switch the unit to px for a fixed pixel width."
+msgstr "Artikkelikuvan leveys kalenteripäivän tapahtumissa. Oletus on 100 %, jolloin kuva täyttää tapahtumapalkin. Vaihda yksiköksi px, jos haluat kiinteän pikselileveyden."
+
+msgid "Year"
+msgstr "Vuosi"
+
+msgid "Year "
+msgstr "Vuosi "
+
+msgid "Yes"
+msgstr "Kyllä"
+
+msgid "You can pick unique background colors for Event Carousel Arrows."
+msgstr "Voit valita karusellin nuolille omat taustavärit."
+
+msgid "You can pick unique background colors for Events."
+msgstr "Voit valita tapahtumille omat taustavärit."
+
+msgid "You must be logged in to access this endpoint."
+msgstr "Sinun täytyy olla kirjautuneena käyttääksesi tätä."
+
+msgid "Zoom Button"
+msgstr "Zoom-painike"
+
+msgid "alignment of era"
+msgstr "aikakauden tasaus"
+
+msgid "all-day"
+msgstr "koko päivä"
+
+msgid "at"
+msgstr "klo"
+
+msgid "at "
+msgstr "klo "
+
+msgid "auto"
+msgstr "auto"
+
+msgid "calloutstyle"
+msgstr "Korostuksen tyyli"
+
+msgid "canceled"
+msgstr "peruttu"
+
+msgid "eventStyle"
+msgstr "Tapahtuman tyyli"
+
+msgid "google caledar Text"
+msgstr "Google-kalenterin teksti"
+
+msgid "https://peeayecreative.com"
+msgstr "https://peeayecreative.com"
+
+msgid "iCalendar"
+msgstr "iCalendar"
+
+msgid "in"
+msgstr "paikassa"
+
+msgid "in "
+msgstr "paikassa "
+
+msgid "of"
+msgstr "/"
+
+msgid "off"
+msgstr "Pois"
+
+msgid "on"
+msgstr "Päällä"
+
+msgid "postponed"
+msgstr "siirretty"
+
+msgid "shortcode_param"
+msgstr "shortcode_param"
+
+msgid "true"
+msgstr "tosi"

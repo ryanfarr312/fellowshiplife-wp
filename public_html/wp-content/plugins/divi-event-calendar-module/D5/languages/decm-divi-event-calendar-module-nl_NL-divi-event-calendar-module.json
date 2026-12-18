@@ -1,0 +1,3060 @@
+{
+   "domain": "decm-divi-event-calendar-module",
+   "locale_data": {
+      "decm-divi-event-calendar-module": {
+         "1": [
+            "1"
+         ],
+         "2": [
+            "2"
+         ],
+         "3": [
+            "3"
+         ],
+         "4": [
+            "4"
+         ],
+         "5": [
+            "5"
+         ],
+         "6": [
+            "6"
+         ],
+         "7": [
+            "7"
+         ],
+         "8": [
+            "8"
+         ],
+         "9": [
+            "9"
+         ],
+         "10": [
+            "10"
+         ],
+         "2023": [
+            ""
+         ],
+         "2024": [
+            ""
+         ],
+         "2025": [
+            ""
+         ],
+         "2026": [
+            ""
+         ],
+         "2027": [
+            ""
+         ],
+         "2028": [
+            ""
+         ],
+         "2029": [
+            ""
+         ],
+         "2030": [
+            ""
+         ],
+         "2031": [
+            ""
+         ],
+         "2032": [
+            ""
+         ],
+         "2033": [
+            ""
+         ],
+         "": {
+            "domain": "decm-divi-event-calendar-module",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "nl"
+         },
+         "Divi Events Calendar requires The Events Calendar to be installed and active. You can download ": [
+            "Divi-evenementenkalender vereist dat de evenementenkalender wordt geïnstalleerd en actief is. U downloaden "
+         ],
+         "The Events Calendar": [
+            "De evenementenkalender"
+         ],
+         " here": [
+            " hier"
+         ],
+         "Time": [
+            "Tijd"
+         ],
+         "Date": [
+            "Datum"
+         ],
+         "Venue": [
+            "Zaal"
+         ],
+         "Tags": [
+            "Labels"
+         ],
+         "Category": [
+            "Categorie"
+         ],
+         "Website": [
+            "Website"
+         ],
+         "Price": [
+            "Prijs"
+         ],
+         "Ticket": [
+            "Ticket"
+         ],
+         "RSVP": [
+            ""
+         ],
+         "Organizer": [
+            "Organisator"
+         ],
+         "Location": [
+            "Locatie"
+         ],
+         "Virtual Event": [
+            "Virtueel evenement"
+         ],
+         "Hybrid Event": [
+            "Hybride evenement"
+         ],
+         "View Events Website": [
+            "Evenementenwebsite bekijken"
+         ],
+         "All Day Event": [
+            "Gehele Dag Activiteit"
+         ],
+         "all-day": [
+            "duurt de hele dag"
+         ],
+         "postponed": [
+            "uitgesteld"
+         ],
+         "canceled": [
+            "geannuleerd"
+         ],
+         "- Sold Out": [
+            "- Uitverkocht"
+         ],
+         "Unlimited": [
+            "Onbeperkt"
+         ],
+         "Places Left": [
+            "Plaatsen over"
+         ],
+         "Place Left": [
+            "Plaats links"
+         ],
+         "Purchase Now": [
+            "Koop nu"
+         ],
+         "Currently Full": [
+            "Momenteel vol"
+         ],
+         "Respond Now": [
+            "Reageer nu"
+         ],
+         "Events Calendar": [
+            "Activiteitenkalender"
+         ],
+         "Events": [
+            "Evenementen"
+         ],
+         "Add and customize the border for the upcoming events with all the standard border settings.": [
+            "Voeg de rand toe en pas deze aan voor de komende evenementen met alle standaardrandinstellingen."
+         ],
+         "Navigation Buttons": [
+            "Navigatieknoppen"
+         ],
+         "Add and customize the border for the calendar month navigation with all the standard border settings.": [
+            "Voeg de rand voor de navigatie van de kalendermaand toe en pas deze aan met alle standaardrandinstellingen."
+         ],
+         "View Buttons": [
+            "Knoppen weergeven"
+         ],
+         "Tooltip": [
+            "Tooltip"
+         ],
+         "Details Image": [
+            "Details Afbeelding"
+         ],
+         "Add and customize the border for the Details image with all the standard border settings.": [
+            "Voeg de rand voor de afbeelding Details toe en pas deze aan met alle standaard randinstellingen."
+         ],
+         "Calendar Thumbnail": [
+            "Kalenderminiatuur"
+         ],
+         "Heading": [
+            "Kop"
+         ],
+         "Customize and style the calendar Heading text with all the standard font and text settings.": [
+            "Pas de agendakoptekst aan en stijl deze met alle standaardlettertype- en tekstinstellingen."
+         ],
+         "View Button": [
+            "Bekijk knop"
+         ],
+         "Choose to show or hide the event time zone.": [
+            "Kies ervoor om de tijdzone van de gebeurtenis weer te geven of te verbergen."
+         ],
+         "Navigation Button": [
+            "Navigatieknop"
+         ],
+         "Days of the Week": [
+            "Dagen van de Week"
+         ],
+         "Customize and style the days of the week text with all the standard font and text settings.": [
+            "Pas de dagen van de weektekst aan en style deze met alle standaard lettertype- en tekstinstellingen."
+         ],
+         "Calendar Days": [
+            "Kalenderdagen"
+         ],
+         "Customize and style the days on the calendar number text with all the standard font and text settings.": [
+            "Pas de dagen op het agendanummer tekst aan en style ze met alle standaardlettertypen en tekstinstellingen."
+         ],
+         "Customize and style the upcoming events text with all the standard font and text settings.": [
+            "Pas de komende gebeurtenissentekst aan en style deze met alle standaardlettertypen en tekstinstellingen."
+         ],
+         "Details Title": [
+            "Details Titel"
+         ],
+         "Customize and style the Details title text with all the standard font and text settings.": [
+            "Pas de titeltekst Details aan en style deze met alle standaard lettertype- en tekstinstellingen."
+         ],
+         "Details": [
+            "Details"
+         ],
+         "Details Excerpt": [
+            "Details Uittreksel"
+         ],
+         "Details Labels": [
+            "Details Labels"
+         ],
+         "Navigation Button Box Shadow Settings": [
+            "Schaduwinstellingen van navigatieknopvak"
+         ],
+         "Add and customize the box shadow for the event featured image with all the standard box shadow settings.": [
+            "Voeg de vakschaduw toe en pas deze aan voor de afbeelding met de aanbevolen afbeelding van het evenement met alle standaardschaduwinstellingen voor het vak."
+         ],
+         "View Buttons Box Shadow Settings": [
+            "Schaduwinstellingen van het vak Knoppen weergeven"
+         ],
+         "Content": [
+            "Inhoud"
+         ],
+         "Views": [
+            "Bekeken"
+         ],
+         "Links": [
+            "Linken"
+         ],
+         "Heading Text": [
+            "Koptekst"
+         ],
+         "Thumbnails In Calendar Days": [
+            "Miniaturen in kalenderdagen"
+         ],
+         "Details Labels Text": [
+            "Details Labels Tekst"
+         ],
+         "Details Title Text": [
+            "Details Titel Tekst"
+         ],
+         "Details Text": [
+            "Details Tekst"
+         ],
+         "Details Excerpt Text": [
+            "Details Fragment Tekst"
+         ],
+         "Admin Label": [
+            "Beheerderslabel"
+         ],
+         "Dynamic Events": [
+            "Dynamische gebeurtenissen"
+         ],
+         "No": [
+            "Nee"
+         ],
+         "Yes": [
+            "Ja"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display events for the current category or page.": [
+            "Kies ervoor om dynamische inhoud voor de module in of uit te schakelen, waarmee u de module in een Divi Theme Builder-lay-out kunt plaatsen om gebeurtenissen voor de huidige categorie of pagina dynamisch weer te geven."
+         ],
+         "Default View": [
+            "Standaardweergave"
+         ],
+         "Choose which view is set by default.": [
+            "Kies welke weergave standaard is ingesteld."
+         ],
+         "Month View": [
+            "Maandoverzicht"
+         ],
+         "Week View": [
+            "Weekweergave"
+         ],
+         "Days View": [
+            "Dagen bekijken"
+         ],
+         "List View": [
+            "Lijst weergave"
+         ],
+         "List View Range": [
+            "Bereik lijstweergave"
+         ],
+         "Choose the default time range per page for showing events in the list view.": [
+            "Kies het standaard tijdsbereik per pagina voor het weergeven van gebeurtenissen in de lijstweergave."
+         ],
+         "Week": [
+            "Week"
+         ],
+         "Month": [
+            "Maand"
+         ],
+         "Year": [
+            "Jaar"
+         ],
+         "Show Thumbnails In Calendar": [
+            "Toon miniaturen in agenda"
+         ],
+         "Choose to show or hide the event image thumbnails in the month view of the calendar.": [
+            "Kies ervoor om de miniaturen van de evenementafbeelding in de maandweergave van de kalender weer te geven of te verbergen."
+         ],
+         "Show Month View Button": [
+            "Knop Maandweergave weergeven"
+         ],
+         "Choose to show or hide the button that toggles the month view.": [
+            "Kies ervoor om de knop weer te geven of te verbergen die de maandweergave schakelt."
+         ],
+         "Show Week View Button": [
+            "Knop Weekweergave weergeven"
+         ],
+         "Choose to show or hide the button that toggles the week view.": [
+            "Kies ervoor om de knop weer te geven of te verbergen die de weekweergave schakelt."
+         ],
+         "Show Day View Button": [
+            "Knop Dagweergave weergeven"
+         ],
+         "Choose to show or hide the button that toggles the day view.": [
+            "Kies ervoor om de knop weer te geven of te verbergen die de dagweergave schakelt."
+         ],
+         "Show List View Button": [
+            "Knop Lijstweergave weergeven"
+         ],
+         "Choose to show or hide the button that toggles the list view.": [
+            "Kies ervoor om de knop weer te geven of te verbergen waarmee de lijstweergave wordt geschakeld."
+         ],
+         "Same Day Event Order": [
+            "Bestelling van gebeurtenis op dezelfde dag"
+         ],
+         "Choose the criteria for showing the order of events in a single day grid from top to bottom. ": [
+            "Kies de criteria voor het weergeven van de volgorde van gebeurtenissen in een raster van één dag van boven naar beneden. "
+         ],
+         "Start Time": [
+            "Starttijd"
+         ],
+         "Duration": [
+            "Duur"
+         ],
+         "All Day": [
+            "De hele dag"
+         ],
+         "Title": [
+            "Titel"
+         ],
+         "Time Format": [
+            "Tijdsformaat"
+         ],
+         "By default, the module will use the the same time format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP time format here.": [
+            "Standaard gebruikt de module dezelfde tijdindeling die u hebt ingesteld in WordPress-instellingen>Algemen. Als u deze echter wilt overschrijven, u hier de juiste PHP-tijdindeling invoeren."
+         ],
+         "Show Event Time": [
+            "Evenementtijd weergeven"
+         ],
+         "Choose to show or hide the upcoming event time above the title.": [
+            "Kies ervoor om de aankomende gebeurtenistijd boven de titel weer te geven of te verbergen."
+         ],
+         "Show End Time": [
+            "Eindtijd weergeven"
+         ],
+         "Choose to show or hide the event end time.": [
+            "Kies ervoor om de eindtijd van de gebeurtenis weer te geven of te verbergen."
+         ],
+         "Hide Time For All Day Events": [
+            "Tijd verbergen voor alle daggebeurtenissen"
+         ],
+         "Choose to hide the time for all day events.": [
+            "Kies ervoor om de tijd voor gebeurtenissen die de hele dag duren te verbergen."
+         ],
+         "Hide Time For Multi-Day Events": [
+            "Tijd verbergen voor meerdaagse evenementen"
+         ],
+         "Choose to hide the time for events that span more than one day.": [
+            "Kies ervoor om de tijd te verbergen voor gebeurtenissen die meer dan één dag beslaan."
+         ],
+         "Hide Events From Previous And Next Months In Current Month View": [
+            ""
+         ],
+         "Choose to hide any events from the previous month and next month from appearing in the current month view.": [
+            ""
+         ],
+         "Use Locally Hosted Files (GDPR)": [
+            "Gebruik lokaal gehoste bestanden (AVG)"
+         ],
+         "A content delivery network (CDN) is hosting some files required for this module to function in an effort to provide the best performance as possible. However, due to GDPR laws you may be required to use locally hosted files instead. In this case, you can enable this setting to disable the CDN and activate the locally hosted code in the plugin instead.": [
+            "Een content delivery network (CDN) host een aantal bestanden die nodig zijn om deze module te laten functioneren in een poging om de best mogelijke prestaties te leveren. Vanwege de AVG-wetten kan het echter nodig zijn om in plaats daarvan lokaal gehoste bestanden te gebruiken. In dit geval kunt u deze instelling inschakelen om het CDN uit te schakelen en in plaats daarvan de lokaal gehoste code in de plug-in te activeren."
+         ],
+         "Show Tooltip": [
+            "Toon Tooltip"
+         ],
+         "Choose to show or hide the entire tooltip.": [
+            "Kies ervoor om de volledige knopinfo weer te geven of te verbergen."
+         ],
+         "Show Image": [
+            "Toon afbeelding"
+         ],
+         "Choose to show or hide the event featured image.": [
+            "Kies ervoor om de uitgelichte afbeelding van het evenement weer te geven of te verbergen."
+         ],
+         "Show Title": [
+            "Toon titel"
+         ],
+         "Choose to show or hide the event title.": [
+            "Kies ervoor om de titel van het evenement weer te geven of te verbergen."
+         ],
+         "Show Date": [
+            "Datum tonen"
+         ],
+         "Choose to show or hide the event date.": [
+            "Kies ervoor om de gebeurtenisdatum weer te geven of te verbergen."
+         ],
+         "Date Format": [
+            "Datumformaat"
+         ],
+         "By default, the module will use the the same date format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP date format here.": [
+            "Standaard gebruikt de module dezelfde datumnotatie die u hebt ingesteld in WordPress-instellingen>Algemen. Als u deze echter wilt overschrijven, u hier de juiste PHP-datumnotatie invoeren."
+         ],
+         "Show Time": [
+            "Toon de tijd"
+         ],
+         "Choose to show or hide the event time.": [
+            "Kies ervoor om de gebeurtenistijd weer te geven of te verbergen."
+         ],
+         "Show Time Zone": [
+            "Tijdzone weergeven"
+         ],
+         "Show Time Zone Abbrivation": [
+            "Afkorting tijdzone weergeven"
+         ],
+         "Show Venue": [
+            "Toon Zaal"
+         ],
+         "Choose to show or hide the event venue.": [
+            "Kies ervoor om de evenementen Zaal te laten zien of verbergen."
+         ],
+         "Venue Label": [
+            "Locatielabel"
+         ],
+         "Show Location": [
+            "Toon Lokatie"
+         ],
+         "Choose to show or hide the event location.": [
+            "Kies ervoor om de locatie van het evenement weer te geven of te verbergen."
+         ],
+         "Show Location Street Address": [
+            "Toon locatie Adres"
+         ],
+         "Choose to show or hide the event location street address.": [
+            "Kies ervoor om het adres van de evenementlocatie weer te geven of te verbergen."
+         ],
+         "Show Comma After Location Street Address": [
+            "Toon komma na locatie Straatadres"
+         ],
+         "Choose to show or hide the comma after the location street address.": [
+            "Toon komma na locatie Straatadres"
+         ],
+         "Show Location Locality": [
+            "Toon locatie Locatie"
+         ],
+         "Choose to show or hide the event location locality.": [
+            "Kies ervoor om de locatie van de evenementlocatie weer te geven of te verbergen."
+         ],
+         "Show Comma After Location Locality": [
+            "Toon komma na locatie Plaats"
+         ],
+         "Choose to show or hide the comma after the location locality.": [
+            "Kies ervoor om de komma na de locatielocatie weer te geven of te verbergen."
+         ],
+         "Show Location State": [
+            "Locatiestatus weergeven"
+         ],
+         "Choose to show or hide the event location State.": [
+            "Kies ervoor om de status van de locatie van het evenement te tonen of te verbergen."
+         ],
+         "Show Comma After Location State/Province": [
+            "Toon komma na locatiestaat/provincie"
+         ],
+         "Choose to show or hide the comma after the location state/province.": [
+            "Kies ervoor om de komma achter de locatiestaat/provincie weer te geven of te verbergen."
+         ],
+         "Show Location Postal Code": [
+            "Toon locatie Postcode"
+         ],
+         "Choose to show or hide the event location postal code.": [
+            "Kies ervoor om de postcode van de evenementlocatie weer te geven of te verbergen."
+         ],
+         "Show Comma After Location Postal Code": [
+            "Toon komma na postcode locatie"
+         ],
+         "Choose to show or hide the comma after the location postal code.": [
+            "Kies ervoor om de komma achter de postcode van de locatie weer te geven of te verbergen."
+         ],
+         "Show Location Country": [
+            "Toon locatie land"
+         ],
+         "Choose to show or hide the event location country.": [
+            "Kies ervoor om het land van de evenementlocatie weer te geven of te verbergen."
+         ],
+         "Show Comma After Location Country": [
+            "Toon komma achter locatieland"
+         ],
+         "Choose to show or hide the comma after the location country.": [
+            "Kies ervoor om de komma achter het land van de locatie weer te geven of te verbergen."
+         ],
+         "Show Postal Code Before Locality": [
+            "Toon postcode vóór plaats"
+         ],
+         "Choose to change the order of the location items to move the postal code in front of the locality.": [
+            "Kies ervoor om de volgorde van de locatie-items te wijzigen om de postcode voor de plaats te plaatsen."
+         ],
+         "Show Organizer": [
+            "Organisator weergeven"
+         ],
+         "Choose to show or hide the event Organizer.": [
+            "Kies ervoor om de evenementorganisator te tonen of te verbergen."
+         ],
+         "Show Price": [
+            "Laat prijs zien"
+         ],
+         "Choose to show or hide the event price.": [
+            "Kies ervoor om de prijs van het evenement weer te geven of te verbergen."
+         ],
+         "Price Label": [
+            "Prijs etiket"
+         ],
+         "Enter custom text for the price label that displays on the frontend.": [
+            "Voer aangepaste tekst in voor het prijslabel dat op de frontend wordt weergegeven."
+         ],
+         "Show Ticket": [
+            "Toon kaartje"
+         ],
+         "Ticket Label": [
+            "Ticketlabel"
+         ],
+         "Show Purchase Now Link": [
+            "Link nu kopen weergeven"
+         ],
+         "Choose to show or hide the text and link to purchase tickets.": [
+            "Kies ervoor om de tekst en de link om kaartjes te kopen weer te geven of te verbergen."
+         ],
+         "Show Places Left": [
+            "Toon resterende plaatsen"
+         ],
+         "Choose to show or hide the number of tickets left.": [
+            "Kies ervoor om het aantal resterende tickets weer te geven of te verbergen."
+         ],
+         "Show RSVP": [
+            "Toon RSVP"
+         ],
+         "Choose to show the event RSVP link to the single event page if the event has a RSVP associated with it.": [
+            "Kies ervoor om de RSVP-link van het evenement naar de enkele evenementpagina weer te geven als aan het evenement een RSVP is gekoppeld."
+         ],
+         "RSVP Label": [
+            "RSVP-label"
+         ],
+         "Enter custom text for the rsvp label that displays on the frontend.": [
+            "Voer aangepaste tekst in voor het RSVP-label dat op de frontend wordt weergegeven."
+         ],
+         "Show Respond Now Link": [
+            "Toon nu reageerlink"
+         ],
+         "Choose to show or hide the text and link to respond to the RSVP.": [
+            "Kies ervoor om de tekst en link om op de RSVP te reageren weer te geven of te verbergen."
+         ],
+         "Choose to show or hide the number of RSVP places left.": [
+            "Kies ervoor om het aantal resterende RSVP-plaatsen weer te geven of te verbergen."
+         ],
+         "Show Category": [
+            "Toon categorie"
+         ],
+         "Choose to show or hide the event excerpt.": [
+            "Kies ervoor om het gebeurtenisfragment weer te geven of te verbergen."
+         ],
+         "Category Label": [
+            "Categorielabel"
+         ],
+         "Enter custom text for the category label that displays on the frontend.": [
+            "Voer aangepaste tekst in voor het categorielabel dat op de frontend wordt weergegeven."
+         ],
+         "Hide Comma After Categories": [
+            ""
+         ],
+         "Show Tags": [
+            "Toon labels"
+         ],
+         "Choose to show or hide the event tags.": [
+            "Kies ervoor om de gebeurtenistags weer te geven of te verbergen."
+         ],
+         "Hide Comma After Tags": [
+            ""
+         ],
+         "Show Website": [
+            "Toon Website"
+         ],
+         "Choose to show or hide the event website URL.": [
+            "Kies ervoor om de URL van de gebeurteniswebsite weer te geven of te verbergen."
+         ],
+         "Show Excerpt": [
+            "Toon samenvatting"
+         ],
+         "Show Labels/Icons": [
+            "Labels/pictogrammen weergeven"
+         ],
+         "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details.": [
+            "Kies ervoor om labels of pictogrammen toe te voegen voor elk gebeurtenis-item. Deze instelling wordt het beste gebruikt met de optie om gebeurtenisdetails te stapelen."
+         ],
+         "None": [
+            "Geen"
+         ],
+         "Labels": [
+            "Labels"
+         ],
+         "Icons": [
+            "Pictogrammen"
+         ],
+         "Labels And Icons": [
+            "Labels en pictogrammen"
+         ],
+         "Stack Labels/Icons": [
+            "Labels/pictogrammen stapelen"
+         ],
+         "Choose to stack each of the labels/icons on their own lines above the event detail instead of on the left.": [
+            "Kies ervoor om elk van de labels/pictogrammen op hun eigen regels boven het gebeurtenisdetail te stapelen in plaats van aan de linkerkant."
+         ],
+         "Show Colon After Labels": [
+            "Dubbele punt na labels weergeven"
+         ],
+         "Choose to show a colon after the labels text.": [
+            "Kies ervoor om een dubbele punt weer te geven na de tekst van het label."
+         ],
+         "Event Selection": [
+            "Evenement selectie"
+         ],
+         "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the feed. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range.": [
+            "Alle gebeurtenissen is de standaardinstelling om alle gebeurtenissen weer te geven. Met Dynamische gebeurtenissen kunt u de module in een Divi Theme Builder-lay-out plaatsen om gebeurtenissen dynamisch weer te geven op basis van de sjabloontoewijzing. Gerelateerde gebeurtenissen worden op de afzonderlijke gebeurtenispagina's gebruikt om de huidige gebeurtenis te verbergen en andere gebeurtenissen met betrekking tot de huidige gebeurtenis weer te geven. Aanbevolen gebeurtenissen toont alleen aanbevolen gebeurtenissen in de feed. Aangepaste gebeurtenisselectie geeft u volledige controle over het gebruik van vinkjes om gebeurtenissen te selecteren op basis van specifieke criteria zoals categorie, organisator, locatie en datumbereik."
+         ],
+         "All Events": [
+            "Alle evenementen"
+         ],
+         "Featured Events": [
+            "Aanbevolen Evenementen"
+         ],
+         "Custom Events Selection": [
+            "Aangepaste gebeurtenissen selectie"
+         ],
+         "Categories": [
+            "Categorieën"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more categories are selected.": [
+            "Pas per categorie aan welke gebeurtenissen in de feed worden weergegeven. Alle gebeurtenissen worden standaard weergegeven, tenzij een of meer categorieën zijn geselecteerd."
+         ],
+         "Organizers": [
+            "Organisatoren"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more organizer are selected.": [
+            "Pas per categorie aan welke gebeurtenissen in de feed worden weergegeven. Alle gebeurtenissen worden standaard weergegeven, tenzij een of meer organisatoren zijn geselecteerd."
+         ],
+         "Venues": [
+            "Zaals"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more veneues are selected.": [
+            "Pas per categorie aan welke gebeurtenissen in de feed worden weergegeven. Alle gebeurtenissen worden standaard weergegeven, tenzij een of meer veneues zijn geselecteerd."
+         ],
+         "Series": [
+            "Serie"
+         ],
+         "Customize which events show in the feed by venue. All events will show by default unless one or more venues are selected.": [
+            "Pas aan welke evenementen in de feed worden weergegeven per Zaal. Alle evenementen worden standaard weergegeven, tenzij een of meer locaties zijn geselecteerd."
+         ],
+         "Number Of Events Per Day": [
+            "Aantal evenementen per dag"
+         ],
+         "Default": [
+            "Standaard"
+         ],
+         "Set the maximum number of events that show each day in the month calendar view.": [
+            "Stel het maximale aantal gebeurtenissen in dat elke dag wordt weergegeven in de maandkalenderweergave."
+         ],
+         "Limit Loading Of Past/Future Events": [
+            "Beperk het laden van eerdere/toekomstige gebeurtenissen"
+         ],
+         "Choose to limit how far in the past and future events should load in the calendar.": [
+            "Kies ervoor om te beperken hoe ver gebeurtenissen in het verleden en de toekomst in de agenda moeten worden geladen."
+         ],
+         "Hide Past Events": [
+            "Verberg eerdere evenementen"
+         ],
+         "Choose to hide past events from showing in the calendar.": [
+            "Kies ervoor om eerdere evenementen te verbergen voor weergave in de kalender."
+         ],
+         "Number Of Past Months To Load": [
+            "Aantal afgelopen maanden om te laden"
+         ],
+         "Enter a number of months to set the limit on how far in the past events should load and show in the calendar.": [
+            "Voer een aantal maanden in om de limiet in te stellen voor hoe ver gebeurtenissen in het verleden moeten worden geladen en weergegeven in de agenda."
+         ],
+         "Number Of Future Months To Load": [
+            "Aantal te laden toekomstige maanden"
+         ],
+         "Enter a number of months to set the limit on how far in the future events should load and show in the calendar.": [
+            "Voer een aantal maanden in om de limiet in te stellen voor hoe ver in de toekomst gebeurtenissen moeten worden geladen en weergegeven in de agenda."
+         ],
+         "Limit Navigation Range": [
+            "Beperk navigatiebereik"
+         ],
+         "Choose to prevent the user from navigating or viewing months beyond the selected number of past or future months limit.": [
+            "Kies ervoor om te voorkomen dat de gebruiker na het geselecteerde aantal afgelopen of toekomstige maanden navigeert of maanden bekijkt."
+         ],
+         "Disable Navigation": [
+            "Navigatie uitschakelen"
+         ],
+         "Hide Months Beyond Range": [
+            "Maanden buiten bereik verbergen"
+         ],
+         "Only Show Featured Events": [
+            "Alleen aanbevolen gebeurtenissen weergeven"
+         ],
+         "Choose to only show featured events in the calendar.": [
+            "Kies ervoor om alleen aanbevolen gebeurtenissen in de agenda weer te geven."
+         ],
+         "Day of the Week Name": [
+            "Dag van de Week Naam"
+         ],
+         "Choose whether the days of the week should be abbreviated to show the full name.": [
+            "Kies of de dagen van de week moeten worden afgekort om de volledige naam weer te geven."
+         ],
+         "Abbreviated": [
+            "Afgekort"
+         ],
+         "Full Name": [
+            "Voor-en achternaam"
+         ],
+         "Days of Week Background Color": [
+            "Achtergrondkleur dagen van de week"
+         ],
+         "Add a background color to the days of the week.": [
+            "Voeg een achtergrondkleur toe aan de dagen van de week."
+         ],
+         "Calendars Days Background Color": [
+            "Achtergrondkleur Agendadagen"
+         ],
+         "Add a background color to the days on the calendar.": [
+            "Voeg een achtergrondkleur toe aan de dagen in de agenda."
+         ],
+         "Current Calendar Day Background Color": [
+            "Achtergrondkleur huidige kalenderdag"
+         ],
+         "Set the background color for the current day on the calendar.": [
+            "Stel de achtergrondkleur voor de huidige dag in de agenda in."
+         ],
+         "Current Calendar Day Text Color": [
+            "Tekstkleur huidige kalenderdag"
+         ],
+         "Set the text color for the current day on the calendar.": [
+            "Stel de tekstkleur in voor de huidige dag in de agenda."
+         ],
+         "Past Calendar Days Background Color": [
+            "Achtergrondkleur afgelopen kalenderdagen"
+         ],
+         "Set the background color for the past days on the calendar.": [
+            "Stel de achtergrondkleur in voor de afgelopen dagen in de agenda."
+         ],
+         "Past Calendar Days Text Color": [
+            "Tekstkleur afgelopen kalenderdagen"
+         ],
+         "Set the text color for the past days on the calendar.": [
+            "Stel de tekstkleur in voor de afgelopen dagen in de agenda."
+         ],
+         "Other Month Days Text Opacity": [
+            ""
+         ],
+         "Events Background Color": [
+            "Achtergrondkleur gebeurtenissen"
+         ],
+         "Set the background color for the upcoming events.": [
+            "Stel de achtergrondkleur in voor de komende evenementen."
+         ],
+         "Navigation Button Background Color": [
+            "Achtergrondkleur navigatieknop"
+         ],
+         "Set the background color for the calendar navigation.": [
+            "Stel de achtergrondkleur in voor de agendanavigatie."
+         ],
+         "Navigation Button Text Color": [
+            "Tekstkleur navigatieknop"
+         ],
+         "Set the text color for the calendar navigation.": [
+            "Stel de tekstkleur in voor de agendanavigatie."
+         ],
+         "View Buttons Background Color": [
+            "Achtergrondkleur knoppen weergeven"
+         ],
+         "Set the background color for the view buttons.": [
+            "Stel de achtergrondkleur in voor de weergaveknoppen."
+         ],
+         "View Buttons Text Color": [
+            "Tekstkleur knoppen weergeven"
+         ],
+         "Set the text color for the view buttons.": [
+            "Stel de tekstkleur in voor de weergaveknoppen."
+         ],
+         "Current View Button Background Color": [
+            "Achtergrondkleur huidige weergaveknop"
+         ],
+         "Set the background color for the current view button.": [
+            "Stel de achtergrondkleur in voor de huidige weergaveknop."
+         ],
+         "Current View Button Text Color": [
+            "Tekstkleur huidige weergaveknop"
+         ],
+         "Set the text color for the current view button.": [
+            "Stel de tekstkleur in voor de huidige weergaveknop."
+         ],
+         "Background Color": [
+            "Achtergrond kleur"
+         ],
+         "Set the background color for the calendar Details.": [
+            "Stel de achtergrondkleur in voor de kalenderdetails."
+         ],
+         "Details Link Color": [
+            "Details Koppelingskleur"
+         ],
+         "Choose a color for the link text in the event details.": [
+            "Kies een kleur voor de koppelingstekst in de details van de gebeurtenis."
+         ],
+         "Details Icon Color": [
+            "Details pictogramkleur"
+         ],
+         "Choose a color for the icons in the event details.": [
+            "Kies een kleur voor de pictogrammen in de gebeurtenisdetails."
+         ],
+         "Events Margin": [
+            "Marge voor gebeurtenissen"
+         ],
+         "Adjust the spacing around the outside of the upcoming events.": [
+            "Pas de afstand rond de buitenkant van de komende evenementen aan."
+         ],
+         "Events Padding": [
+            "Evenementen opvulling"
+         ],
+         "Adjust the spacing around the inside of the upcoming events.": [
+            "Pas de afstand rond de binnenkant van de komende evenementen aan."
+         ],
+         "Days of the Week Padding": [
+            "Dagen van de week Vulling"
+         ],
+         "Adjust the spacing around the inside of the days of the week": [
+            "Pas de afstand rond de binnenkant van de dagen van de week aan"
+         ],
+         "Calendar Days Padding": [
+            "Opvulling kalenderdagen"
+         ],
+         "Adjust the spacing around the inside of the days of the week.": [
+            "Pas de afstand rond de binnenkant van de dagen van de week aan."
+         ],
+         "Navigation Buttons Margin": [
+            "Navigatieknoppen Marge"
+         ],
+         "Adjust the spacing around the outside of the navigation buttons.": [
+            "Pas de afstand rond de buitenkant van de navigatieknoppen aan."
+         ],
+         "Navigation Buttons Padding": [
+            "Navigatieknoppen opvulling"
+         ],
+         "Adjust the spacing around the inside of the navigation buttons.": [
+            "Pas de afstand rond de binnenkant van de navigatieknoppen aan."
+         ],
+         "View Buttons Margin": [
+            "Knoppenmarge bekijken"
+         ],
+         "Adjust the spacing around the outside of the View buttons.": [
+            "Pas de afstand rond de buitenkant van de weergaveknoppen aan."
+         ],
+         "View Buttons Padding": [
+            "Knoppenvulling bekijken"
+         ],
+         "Adjust the spacing around the inside of the View buttons.": [
+            "Pas de afstand rond de binnenkant van de weergaveknoppen aan."
+         ],
+         "Calendar Days Border Width": [
+            "Randbreedte van kalenderdagen"
+         ],
+         "Set the border width for the days on the calendar.": [
+            "Stel de randbreedte in voor de dagen in de agenda."
+         ],
+         "Calendar Days Border Color": [
+            "Randkleur kalenderdagen"
+         ],
+         "Choose a border color for the days on the calendar.": [
+            "Kies een randkleur voor de dagen in de agenda."
+         ],
+         "Days of Week Border Width": [
+            "Randbreedte dagen van de week"
+         ],
+         "Set the border width for the days of the week.": [
+            "Stel de randbreedte in voor de dagen van de week."
+         ],
+         "Days of Week Border Color": [
+            "Randkleur dagen van de week"
+         ],
+         "Choose a border color for the days of the week.": [
+            "Kies een randkleur voor de dagen van de week."
+         ],
+         "Disable Days Of The Week": [
+            "Dagen van de week uitschakelen"
+         ],
+         "Sunday": [
+            "Zondag"
+         ],
+         "Monday": [
+            "Maandag"
+         ],
+         "Tuesday": [
+            "Dinsdag"
+         ],
+         "Wednesday": [
+            "Woensdag"
+         ],
+         "Thursday": [
+            "Donderdag"
+         ],
+         "Friday": [
+            "Vrijdag"
+         ],
+         "Saturday": [
+            "Zaterdag"
+         ],
+         "Choose which days of the week to show or hide in the calendar. All days show by default. Selecting a day will disable it from showing in the calendar.": [
+            "Kies welke dagen van de week u wilt weergeven of verbergen in de kalender. Standaard worden alle dagen weergegeven. Als u een dag selecteert, wordt deze niet weergegeven in de kalender."
+         ],
+         "Week Starts On": [
+            "Week begint op"
+         ],
+         "Choose which day of the week should be the first day in the calendar view.": [
+            "Kies welke dag van de week de eerste dag moet zijn in de kalenderweergave."
+         ],
+         "Hide Time Range In Week and Day Views": [
+            ""
+         ],
+         "Choose to hide the hour intervals in the Week and Day views by time range.": [
+            ""
+         ],
+         "Start Time For Hidden Time Range": [
+            ""
+         ],
+         "Enter the start time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            ""
+         ],
+         "End Time For Hidden Time Range": [
+            ""
+         ],
+         "Enter the end time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            ""
+         ],
+         "Show Specific Month By Default": [
+            ""
+         ],
+         "Choose a specific month as the first month a visitor will see in the calendar when they view the page. If you only want to show this specific month without viewing others, you can disable the navigation buttons.": [
+            ""
+         ],
+         "January": [
+            "Januari"
+         ],
+         "February": [
+            "Februari"
+         ],
+         "March": [
+            "Maart"
+         ],
+         "April": [
+            "April"
+         ],
+         "May": [
+            "Mei"
+         ],
+         "June": [
+            "Juni"
+         ],
+         "July": [
+            "Juli"
+         ],
+         "August": [
+            "Augustus"
+         ],
+         "September": [
+            "September"
+         ],
+         "October": [
+            "Oktober"
+         ],
+         "November": [
+            "November"
+         ],
+         "December": [
+            "December"
+         ],
+         "Choose which specific year you want to show.": [
+            ""
+         ],
+         "Show Canceled And Postponed Events": [
+            "Geannuleerde en uitgestelde evenementen weergeven"
+         ],
+         "Choose to show canceled and postponed events in the calendar. A badge will be displayed on the event.": [
+            "Kies ervoor om geannuleerde en uitgestelde evenementen in de agenda weer te geven. Er wordt een badge weergegeven op het evenement."
+         ],
+         "Show Virtual Events": [
+            "Virtuele evenementen weergeven"
+         ],
+         "Choose to show virtual events in the calendar. A badge will be displayed on the event.": [
+            "Kies ervoor om virtuele evenementen in de kalender weer te geven. Op het evenement wordt een badge getoond."
+         ],
+         "Show Hybrid Events": [
+            "Hybride evenementen tonen"
+         ],
+         "Choose to show hybrid events in the calendar. A badge will be displayed on the event.": [
+            "Kies ervoor om hybride evenementen in de kalender weer te geven. Op het evenement wordt een badge getoond."
+         ],
+         "Show Recurring Events": [
+            "Terugkerende gebeurtenissen weergeven"
+         ],
+         "Choose to show all recurring events in the calendar. ": [
+            "Kies ervoor om alle terugkerende gebeurtenissen in de agenda weer te geven. "
+         ],
+         "Single Event Page Links": [
+            "Koppelingen naar één gebeurtenispagina"
+         ],
+         "Choose to disable or replace the links to the single event page.": [
+            "Kies ervoor om de koppelingen naar de afzonderlijke gebeurtenispagina uit te schakelen of te vervangen."
+         ],
+         "Disable Links": [
+            "Koppelingen uitschakelen"
+         ],
+         "Replace With Custom Link": [
+            "Vervangen door aangepaste koppeling"
+         ],
+         "Redirect To Website Link": [
+            "Redirect naar website link"
+         ],
+         "Disable Event Calendar Title Link": [
+            "Koppeling naar titel van gebeurteniskalender uitschakelen"
+         ],
+         "Choose to disable the event calendar title from linking to the single event page.": [
+            "Kies ervoor om uit te schakelen dat de titel van de evenementenkalender wordt gekoppeld aan de enkele gebeurtenispagina."
+         ],
+         "Disable Event Title Link": [
+            "Koppeling naar gebeurtenistitel uitschakelen"
+         ],
+         "Choose to disable the event title from linking to the single event page.": [
+            "Kies ervoor om uit te schakelen dat de titel van de gebeurtenis niet meer wordt gekoppeld aan de pagina met één gebeurtenis."
+         ],
+         "Disable Event Image Link": [
+            "Link naar gebeurtenisafbeelding uitschakelen"
+         ],
+         "Choose to disable the event featured image from linking to the single event page.": [
+            "Kies ervoor dat de afbeelding met de gebeurtenis wordt uitgeschakeld voor een koppeling naar de afzonderlijke gebeurtenispagina."
+         ],
+         "Disable Event Button Link": [
+            "Koppeling naar gebeurtenisknop uitschakelen"
+         ],
+         "Choose to disable the event more info button from linking to the single event pages.": [
+            "Kies ervoor om de knop Meer informatie van de gebeurtenis uit te schakelen voor een koppeling naar de afzonderlijke gebeurtenispagina's."
+         ],
+         "Custom Single Event Page Link URL": [
+            "Aangepaste URL voor één gebeurtenispaginakoppeling"
+         ],
+         "Enter a custom URL to use instead of the default single event page link.": [
+            "Voer een aangepaste URL in die u wilt gebruiken in plaats van de standaardkoppeling naar één gebeurtenispagina."
+         ],
+         "Custom Single Event Page Link Target": [
+            "Aangepast doel voor koppeling naar één gebeurtenispagina"
+         ],
+         "Choose whether the custom single event page link opens in the same window or new tab.": [
+            "Kies of de aangepaste koppeling naar één gebeurtenispagina in hetzelfde venster of op een nieuw tabblad wordt geopend."
+         ],
+         "In The Same Window": [
+            "In hetzelfde venster"
+         ],
+         "In A New Tab": [
+            "In een nieuw tabblad"
+         ],
+         "Enable Category Links": [
+            "Categoriekoppelingen inschakelen"
+         ],
+         "Choose to add links to the categories to link to their own archive pages.": [
+            "Kies ervoor om links naar de categorieën toe te voegen om naar hun eigen archiefpagina's te linken."
+         ],
+         "Category Links Target": [
+            "Categorie Links Target"
+         ],
+         "Choose whether the category page links open in the same window or new tab.": [
+            "Kies of de koppelingen naar de categoriepagina in hetzelfde venster of een nieuw tabblad worden geopend."
+         ],
+         "Choose to add links to the series names to link to their own archive pages": [
+            "Kies ervoor om links naar de serienamen toe te voegen om naar hun eigen archiefpagina's te linken"
+         ],
+         "Series Links Target": [
+            "Serie Links Doel"
+         ],
+         "Choose whether the organizer links open in the same window or new tab.": [
+            "Kies of de organizerkoppelingen in hetzelfde venster of op een nieuw tabblad worden geopend."
+         ],
+         "Enable Organizer Links": [
+            "Organizer-koppelingen inschakelen"
+         ],
+         "Choose to add links to the organizers to link to their own archive pages.": [
+            "Kies ervoor om koppelingen naar de organisatoren toe te voegen om een koppeling naar hun eigen archiefpagina's te maken."
+         ],
+         "Organizer Links Target": [
+            "Organizer Links Target"
+         ],
+         "Enable Venue Links": [
+            "Zaal koppelingen inschakelen"
+         ],
+         "Choose to add links to the venues to link to their own archive pages.": [
+            "Kies ervoor om links naar de Zaal toe te voegen om naar hun eigen archiefpagina's te linken."
+         ],
+         "Venue Links Target": [
+            "Zaal links Doel"
+         ],
+         "Choose whether the venue links open in the same window or new tab.": [
+            "Kies of de Zaal koppelingen in hetzelfde venster of op een nieuw tabblad worden geopend."
+         ],
+         "Website Link": [
+            "Website Link"
+         ],
+         "Choose an option for displaying the website link.": [
+            "Kies een optie voor het weergeven van de websitelink."
+         ],
+         "Show Default Text": [
+            "Standaardtekst weergeven"
+         ],
+         "Show URL": [
+            "URL weergeven"
+         ],
+         "Show Custom Text": [
+            "Aangepaste tekst weergeven"
+         ],
+         "Custom Website Link Text": [
+            "Aangepaste websitelinktekst"
+         ],
+         "Enter custom text for the website link.": [
+            "Voer aangepaste tekst in voor de websitekoppeling."
+         ],
+         "Website Link Target": [
+            "Doel van websitelinks"
+         ],
+         "Image Aspect Ratio": [
+            "Image Aspect Ratio"
+         ],
+         "Set the aspect ratio of the event featured image.": [
+            "Set the aspect ratio of the event featured image."
+         ],
+         "Square 1:1": [
+            "Vierkant 1:1"
+         ],
+         "Landscape 16:9": [
+            "Landschap 16:9"
+         ],
+         "Landscape 4:3": [
+            "Landschap 4:3"
+         ],
+         "Landscape 3:2": [
+            "Landschap 3:2"
+         ],
+         "Portrait 9:16": [
+            "Portret 9:16"
+         ],
+         "Portrait 3:4": [
+            "Portret 3:4"
+         ],
+         "Portrait 2:3": [
+            "Portret 2:3"
+         ],
+         "Original As Uploaded": [
+            "Origineel zoals geüpload"
+         ],
+         "Tooltip Image Alignment": [
+            "Tooltip Afbeeldingsuitlijning"
+         ],
+         "Choose to align the event featured image to the left, center, or right.": [
+            "Kies ervoor om de afbeelding van de gebeurtenis naar links, in het midden of rechts uit te lijnen."
+         ],
+         "Calendar Thumbnail Alignment": [
+            "Uitlijning kalenderminiatuur"
+         ],
+         "Image Width": [
+            "Afbeeldingsbreedte"
+         ],
+         "Manually set a fixed width for the event featured image.": [
+            "Stel handmatig een vaste breedte in voor de afbeelding van het evenement."
+         ],
+         "Image Height": [
+            "Hoogte afbeelding"
+         ],
+         "Calendar Thumbnail Width": [
+            "Breedte kalenderminiatuur"
+         ],
+         "Calendar Thumbnail Height": [
+            "Hoogte kalenderminiatuur"
+         ],
+         "Tag": [
+            "Label"
+         ],
+         "Sold Out": [
+            "Uitverkocht"
+         ],
+         "Events Carousel": [
+            "Carrousel gebeurtenissen"
+         ],
+         "Elements": [
+            "Elementen"
+         ],
+         "Carousel Options": [
+            "Carousel Opties"
+         ],
+         "More Info Button": [
+            "Knop Meer info"
+         ],
+         "No Results Message": [
+            "Bericht geen resultaten"
+         ],
+         "Layout": [
+            "Layout"
+         ],
+         "Image": [
+            "Afbeelding"
+         ],
+         "Carousel": [
+            "Carousel"
+         ],
+         "Image Border": [
+            "Afbeeldingsrand"
+         ],
+         "Navigation Border": [
+            "Navigatie Rand"
+         ],
+         "Event Border": [
+            "Gebeurtenisrand"
+         ],
+         "Image Box Shadow Settings": [
+            "Schaduwinstellingen voor afbeeldingsvak"
+         ],
+         "Event Box Shadow Settings": [
+            "Schaduwinstellingen voor gebeurtenisvakken"
+         ],
+         "Add and customize the box shadow for the individual events with all the standard box shadow settings.": [
+            "Voeg de vakschaduw toe en pas deze aan voor de afzonderlijke gebeurtenissen met alle standaardschaduwinstellingen van het vak."
+         ],
+         "Customize and style the event title text with all the standard font and text settings.": [
+            "Pas de titeltekst van de gebeurtenis aan en style deze met alle standaardlettertypen en tekstinstellingen."
+         ],
+         "Excerpt": [
+            "Samenvatting"
+         ],
+         "Customize and style the event excerpt text with all the standard font and text settings.": [
+            "Pas de tekst van het gebeurtenisfragment aan en style deze met alle standaardlettertypen en tekstinstellingen."
+         ],
+         "Sizing": [
+            "Maten"
+         ],
+         "Enable this feature to customize the appearance of the button": [
+            "Schakel deze functie in om het uiterlijk van de knop aan te passen"
+         ],
+         "Rows can be aligned to the left, right or center. By default, rows are centered within their parent section.": [
+            "Rijen kunnen naar links, rechts of in het midden worden uitgelijnd. Rijen zijn standaard gecentreerd in hun bovenliggende sectie."
+         ],
+         "Divi Events Calendar": [
+            "Divi-evenementenkalender"
+         ],
+         "Divi Events Calendar ": [
+            "Korte code van de gebeurtenisagenda gebruiken "
+         ],
+         "shortcode_param": [
+            "shortcode_param"
+         ],
+         "Total number of events to show.": [
+            "Totaal aantal gebeurtenissen dat moet worden weergegeven."
+         ],
+         "Dynamic Event Content": [
+            "Dynamische gebeurtenis-inhoud"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display event categories for the current category or page. This will also work on the single event pages and for the Theme Builder search results page!": [
+            "Kies ervoor om dynamische inhoud voor de module in- of uit te schakelen, waarmee u de module in een Divi-themabouwer-indeling plaatsen om gebeurteniscategorieën voor de huidige categorie of pagina dynamisch weer te geven. Dit werkt ook op de enkele evenementpagina's en voor de pagina met zoekresultaten van Themabouwer!"
+         ],
+         "Show Featured Image": [
+            "Toon uitgelichte afbeelding"
+         ],
+         "Choose to show or hide the event organizer.": [
+            "Kies ervoor om de organisator van het evenement weer te geven of te verbergen."
+         ],
+         "Choose to show or hide the event category.": [
+            "Kies ervoor om de gebeurteniscategorie weer te geven of te verbergen."
+         ],
+         "Show More Info Button": [
+            "Knop Meer informatie weergeven"
+         ],
+         "Choose to show or hide the event more info button.": [
+            "Kies ervoor om de knop Meer info van de gebeurtenis weer te geven of te verbergen."
+         ],
+         "Show Prepositions & Dividers": [
+            "Prepositions & Verdelers tonen"
+         ],
+         "Choose to show or hide the prepositions and dividers in the event details. This setting is best used with the option to stack event details.": [
+            "Kies ervoor om de voorzetsels en verdelers in de details van het evenement weer te geven of te verbergen. Deze instelling wordt het beste gebruikt met de optie om gebeurtenisdetails te stapelen."
+         ],
+         "Stack Event Details": [
+            "Gebeurtenisgegevens stapelen"
+         ],
+         "Choose to stack each of the event details on their own lines instead of showing them in the default sentence format.": [
+            "Kies ervoor om elk van de gebeurtenisdetails op hun eigen regels te stapelen in plaats van ze weer te geven in de standaardzinindeling."
+         ],
+         "Show Labels Or Icons": [
+            "Labels of pictogrammen weergeven"
+         ],
+         "Events Count": [
+            "Telling aantal Evenementen"
+         ],
+         "Choose the total number of events to show in the feed. Remember, you can use pagination options as well for the website visitor to load more events.": [
+            "Kies het totale aantal gebeurtenissen dat in de feed moet worden weergegeven. Vergeet niet dat u ook pagination-opties gebruiken voor de websitebezoeker om meer evenementen te laden."
+         ],
+         "Included Categories": [
+            "Opgenomen rubrieken"
+         ],
+         "Choose which event categories you would like to show in the feed.": [
+            "Kies welke gebeurteniscategorieën je in de feed wilt weergeven."
+         ],
+         "Excerpt Length": [
+            "Lengte van de tekst"
+         ],
+         "If you are showing the event excerpt, this setting allows you to set a specific character limit for the text. The WordPress default is 270 characters.": [
+            "Als u het gebeurtenisfragment weergeeft, u met deze instelling een specifieke tekenlimiet instellen voor de tekst. De WordPress standaard is 270 tekens."
+         ],
+         "Events Offset Number": [
+            "Verschuivingsnummer gebeurtenissen"
+         ],
+         "Choose how many events you want to skip in the feed. This is helpful if you want to feature one event at the top in a different module or style, then add a second module and start with the second event by inputting the number 1.": [
+            "Kies hoeveel gebeurtenissen je in de feed wilt overslaan. Dit is handig als u één gebeurtenis bovenaan in een andere module of stijl wilt plaatsen, vervolgens een tweede module wilt toevoegen en met de tweede gebeurtenis wilt beginnen door het getal 1 in te voeren."
+         ],
+         "Only Show Past Events": [
+            "Alleen gebeurtenissen uit het verleden weergeven"
+         ],
+         "Choose to use the module to show an archive of past events instead of upcoming events.": [
+            "Kies ervoor om de module te gebruiken om een archief van gebeurtenissen uit het verleden weer te geven in plaats van aankomende evenementen."
+         ],
+         "Columns": [
+            "Kolommen"
+         ],
+         "Choose the number of columns you want to use to display your events. Note that the number of columns is sometimes dependent on the alignment options chosen.": [
+            "Kies het aantal kolommen dat u wilt gebruiken om uw gebeurtenissen weer te geven. Houd er rekening mee dat het aantal kolommen soms afhankelijk is van de gekozen uitlijningsopties."
+         ],
+         "1 Column": [
+            "1 kolom"
+         ],
+         "2 Columns": [
+            "2 Kolommen"
+         ],
+         "3 Columns": [
+            "3 Kolommen"
+         ],
+         "4 Columns": [
+            "4 Kolommen"
+         ],
+         "Alignment": [
+            "Uitlijning"
+         ],
+         "Choose the alignment of the event featured image and details. Note that the alignment is sometimes dependent on the number of columns chosen.": [
+            "Kies de uitlijning van de afbeelding en details van de gebeurtenis. Houd er rekening mee dat de uitlijning soms afhankelijk is van het aantal gekozen kolommen."
+         ],
+         "Image Left, Details Right": [
+            "Afbeelding links, Details Rechts"
+         ],
+         "Image Top,  Details  Bottom": [
+            "Afbeelding boven, details onder"
+         ],
+         "Image Right, Details Left": [
+            "Afbeelding rechts, Details links"
+         ],
+         "Event Background Color": [
+            "Evenement achtergrondkleur"
+         ],
+         "Set a color for the background of the individual events.": [
+            "Stel een kleur in voor de achtergrond van de afzonderlijke gebeurtenissen."
+         ],
+         "You can pick unique background colors for Events.": [
+            "U unieke achtergrondkleuren kiezen voor gebeurtenissen."
+         ],
+         "Icon Color Picker": [
+            "Pictogramkleurkiezer"
+         ],
+         "Label Color Picker": [
+            "Labelkleurkiezer"
+         ],
+         "Navigation Background Color": [
+            "Menu-achtergrond-kleur"
+         ],
+         "You can pick unique background colors for Event Carousel Arrows.": [
+            "U unieke achtergrondkleuren kiezen voor pijlen voor gebeurteniscarrousels."
+         ],
+         "Event Margin": [
+            "Gebeurtenismarge"
+         ],
+         "Adjust the spacing around the outside of the individual events.": [
+            "Pas de afstand rond de buitenkant van de afzonderlijke gebeurtenissen aan."
+         ],
+         "Event Padding": [
+            "Event Padding"
+         ],
+         "Adjust the spacing around the inside of the individual events.": [
+            "Pas de afstand rond de binnenkant van de afzonderlijke gebeurtenissen aan."
+         ],
+         "More Info Button Text": [
+            "Meer info knoptekst"
+         ],
+         "Enter custom text for the button.": [
+            "Voer aangepaste tekst in voor de knop."
+         ],
+         "Button Text": [
+            "Knop tekst"
+         ],
+         "Post button.": [
+            "Post knop."
+         ],
+         "Image Alignment": [
+            "Afbeelding uitlijning"
+         ],
+         "Image Margin": [
+            "Afbeeldingsmarge"
+         ],
+         "Adjust the spacing around the outside of the event featured image.": [
+            "Pas de afstand rond de afbeelding van de gebeurtenis aan."
+         ],
+         "Image Padding": [
+            "Afbeelding opvulling"
+         ],
+         "Adjust the spacing around the inside of the event featured image.": [
+            "Pas de afstand rond de binnenkant van de afbeelding van de gebeurtenis aan."
+         ],
+         "Align To Bottom": [
+            "Uitlijnen op onder"
+         ],
+         "Choose to align the button to the bottom.": [
+            "Kies ervoor om de knop naar beneden uit te lijnen."
+         ],
+         "Show Navigation Arrows": [
+            "Toon Navigatie Pijlen"
+         ],
+         "Choose to show or hide the carousel next and previous navigation arrows.": [
+            "Kies ervoor om de volgende en vorige navigatiepijlen weer te geven of te verbergen."
+         ],
+         "Show Navigation Dots": [
+            "Toon Navigatiepunten"
+         ],
+         "Choose to show or hide the carousel navigation dots.": [
+            "Kies ervoor om de navigatiepunten van de carrousel weer te geven of te verbergen."
+         ],
+         "Mouse Drag": [
+            "Muis slepen"
+         ],
+         "Enable the ability to drag the carousel slides using a mouse.": [
+            "Schakel de mogelijkheid in om de carrouseldia's met een muis te slepen."
+         ],
+         "Touch Drag": [
+            "Touch slepen"
+         ],
+         "Enable the ability to drag the carousel slides on touch screens.": [
+            "Schakel de mogelijkheid in om de carrouseldia's op aanraakschermen te slepen."
+         ],
+         "Navigation Font size": [
+            "Grootte van navigatieteken"
+         ],
+         "Manually set the font size for navigation link.": [
+            "Stel handmatig de tekengrootte in voor de navigatiekoppeling."
+         ],
+         "Navigation Arrow Color": [
+            "Kleur navigatiepijl"
+         ],
+         "Set a color for the carousel next and previous navigation arrows.": [
+            "Stel een kleur in voor de volgende carrousel en eerdere navigatiepijlen."
+         ],
+         "Dot Navigation Color": [
+            "Punt Navigatie kleur"
+         ],
+         "Set a color for the carousel navigation dots.": [
+            "Stel een kleur in voor de navigatiepunten van de carrousel."
+         ],
+         "Active Dot Navigation Color": [
+            "Active Dot-navigatiekleur"
+         ],
+         "Set a color for the carousel navigation active dot.": [
+            "Stel een kleur in voor de actieve stip van de carrouselnavigatie."
+         ],
+         "Autoplay": [
+            "Automatisch afspelen"
+         ],
+         "When enabled, carousel will start rotating automatically without the visitor needing to click the next and previous arrows.": [
+            "Als deze optie is ingeschakeld, wordt de carrousel automatisch gedraaid zonder dat de bezoeker op de volgende en vorige pijlen hoeft te klikken."
+         ],
+         "Autoplay Speed": [
+            "Snelheid automatisch afspelen"
+         ],
+         "Set the speed for the carousel automatic rotation in milliseconds. The higher the number the longer the pause between rotations.": [
+            "Stel de snelheid in voor de automatische rotatie van de carrousel in milliseconden. Hoe hoger het getal, hoe langer de pauze tussen rotaties."
+         ],
+         "Continue Autoplay On Hover": [
+            "Automatisch afspelen op zweven voortzetten"
+         ],
+         "Choose to contine the carousel rotation even on mouse hover.": [
+            "Kies ervoor om de carrouselrotatie te contine, zelfs op muis zweven."
+         ],
+         "Enter custom text to show for the no results message.": [
+            "Voer aangepaste tekst in die moet worden weergegeven voor het bericht geen resultaten."
+         ],
+         "There are no upcoming events at this time.": [
+            "Er zijn op dit moment geen aankomende evenementen."
+         ],
+         " by ": [
+            " door "
+         ],
+         "true": [
+            "true"
+         ],
+         "at": [
+            "op"
+         ],
+         "in": [
+            "in"
+         ],
+         "View All %s": [
+            "Bekijk alle %s"
+         ],
+         "&laquo; Older Entries": [
+            "&laquo; Oudere berichten"
+         ],
+         "Next Entries &raquo;": [
+            "Volgende berichten &raquo;"
+         ],
+         "Free": [
+            "Vrij"
+         ],
+         " All Day Event ": [
+            "De hele dag evenement"
+         ],
+         "at ": [
+            "bij "
+         ],
+         "Events Feed": [
+            "Gebeurtenissenfeed"
+         ],
+         "Callout Box": [
+            "Toelichtingsvak"
+         ],
+         "Pagination": [
+            "Paginering"
+         ],
+         "Google Calendar Button": [
+            "Google Agenda-knop"
+         ],
+         "ICAL Export Button": [
+            "ICAL-exportknop"
+         ],
+         "Connection": [
+            "Verbinding"
+         ],
+         "Callout": [
+            "Tekstballon"
+         ],
+         "Paged Pagination": [
+            "Gepagineerde paginering"
+         ],
+         "Numeric Pagination": [
+            "Numerieke paginering"
+         ],
+         "Details ": [
+            "Details "
+         ],
+         "Add and customize the border for the event details with all the standard border settings.": [
+            "Voeg de rand voor de gebeurtenisdetails toe en pas deze aan met alle standaardrandinstellingen."
+         ],
+         "Add and customize the border for the event callout box with all the standard border settings.": [
+            "Voeg de rand voor het bijschriftvak van de gebeurtenis toe en pas deze aan met alle standaardrandinstellingen."
+         ],
+         "Filter Border": [
+            "Filterrand"
+         ],
+         "Active Filter Border": [
+            "Actieve filterrand"
+         ],
+         "Details Box Shadow Settings": [
+            "Schaduwinstellingen voor detailvak"
+         ],
+         "Add and customize the box shadow for the event details with all the standard box shadow settings.": [
+            "Voeg de vakschaduw voor de gebeurtenisdetails toe en pas deze aan met alle standaardschaduwinstellingen."
+         ],
+         "Callout Box Shadow Settings": [
+            "Schaduwinstellingen bijschriftvak"
+         ],
+         "Add and customize the box shadow for the event callout box with all the standard box shadow settings.": [
+            "Voeg de vakschaduw toe en pas deze aan voor het bijschriftvak van de gebeurtenis met alle standaardschaduwinstellingen."
+         ],
+         "Filter Box Shadow Settings": [
+            "Filter Box Shadow-instellingen"
+         ],
+         "Filter Dropdown Box Shadow Settings": [
+            "Filter Dropdown Box Shadow-instellingen"
+         ],
+         "Active Filter Box Shadow Settings": [
+            "Active Filter Box Shadow-instellingen"
+         ],
+         "Callout Date": [
+            "Bijschriftdatum"
+         ],
+         "Callout Month": [
+            "Bijschrift maand"
+         ],
+         "Callout Day Of The Week": [
+            "Callout Dag van de Week"
+         ],
+         "Callout Year": [
+            "Bijschrift jaar"
+         ],
+         "Callout Time": [
+            "Bijschrifttijd"
+         ],
+         "Customize and style the event results message text with all the standard font and text settings.": [
+            "Pas de berichttekst van de gebeurtenisresultaten aan en style deze met alle standaardlettertype- en tekstinstellingen."
+         ],
+         "Customize and style the event pagination text with all the standard font and text settings.": [
+            "Pas de gebeurtenispationtekst aan en style deze met alle standaardlettertype- en tekstinstellingen."
+         ],
+         "Label": [
+            "Label"
+         ],
+         "Customize and style the lable text with all the standard font and text settings.": [
+            "Pas de lable tekst aan en style deze met alle standaard lettertype- en tekstinstellingen."
+         ],
+         "alignment of era": [
+            "uitlijning van het tijdperk"
+         ],
+         "Load More Button Pagination": [
+            "Laad meer knoppaginering"
+         ],
+         "Connection ID": [
+            "Verbindings-ID"
+         ],
+         "Enter a module connection identification keyword to link the functionality of multiple modules together.": [
+            "Voer een trefwoord voor moduleverbindingsidentificatie in om de functionaliteit van meerdere modules aan elkaar te koppelen."
+         ],
+         "Related Events": [
+            "Gerelateerde evenementen"
+         ],
+         "Events By Category,Tags, Organizer, Venue, Series, Time": [
+            ""
+         ],
+         "Same Tag": [
+            ""
+         ],
+         "Customize which events show in the feed by organizer. All events will show by default unless one or more organizers are selected.": [
+            "Aanpassen welke gebeurtenissen in de feed worden weergegeven per organisator. Alle gebeurtenissen worden standaard weergegeven, tenzij een of meer organisatoren zijn geselecteerd."
+         ],
+         "Date Selection Type": [
+            "Datumselectietype"
+         ],
+         "Choose to show either future or past events in the feed.": [
+            "Kies ervoor om toekomstige of eerdere gebeurtenissen weer te geven in de feed."
+         ],
+         "Date Range": [
+            "Datumbereik"
+         ],
+         "Relative Date": [
+            "Relatieve datum"
+         ],
+         "Date Range Start": [
+            "Start Datumbereik"
+         ],
+         "Choose a start date to customize which events show in the feed.": [
+            "Kies een startdatum om aan te passen welke gebeurtenissen in de feed worden weergegeven."
+         ],
+         "Date Range End": [
+            "Datumbereik einde"
+         ],
+         "Choose a End date to customize which events show in the feed.": [
+            "Kies een einddatum om aan te passen welke gebeurtenissen in de feed worden weergegeven."
+         ],
+         "Events Happening By Relative Date": [
+            "Gebeurtenissen die plaatsvinden op relatieve datum"
+         ],
+         "Choose to display events based on when the event is happening relative to the current date.": [
+            "Kies ervoor om gebeurtenissen weer te geven op basis van wanneer de gebeurtenis plaatsvindt ten opzichte van de huidige datum."
+         ],
+         "Today": [
+            "Vandaag"
+         ],
+         "This Week": [
+            "Deze week"
+         ],
+         "This Month": [
+            "Deze maand"
+         ],
+         "Choose to turn on or off dynamic content which allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment.": [
+            "Kies ervoor om dynamische inhoud in of uit te schakelen waarmee u de module in een Divi Theme Builder-lay-out kunt plaatsen om gebeurtenissen dynamisch weer te geven op basis van de sjabloontoewijzing."
+         ],
+         "Choose to show canceled and postponed events in the feed. A badge will be displayed on the event.": [
+            "Kies ervoor om geannuleerde en uitgestelde evenementen weer te geven in de feed. Er wordt een badge weergegeven op het evenement."
+         ],
+         "Choose to show virtual events in the feed. A badge will be displayed on the event.": [
+            "Kies ervoor om virtuele evenementen in de feed weer te geven. Op het evenement wordt een badge getoond."
+         ],
+         "Choose to show hybrid events in the feed. A badge will be displayed on the event.": [
+            "Kies ervoor om hybride evenementen in de feed weer te geven. Op het evenement wordt een badge getoond."
+         ],
+         "Show Virtual And Hybrid Events": [
+            "Virtuele en hybride evenementen weergeven"
+         ],
+         "Choose to show all recurring events in the feed.": [
+            "Kies ervoor om alle terugkerende gebeurtenissen in de feed weer te geven."
+         ],
+         "Limit Number Of Recurring Events To Show In Series": [
+            "Beperk het aantal terugkerende gebeurtenissen om in serie weer te geven"
+         ],
+         "Enter a number to set the maximum limit of events from each recurring events series to show in the feed at one time.": [
+            "Voer een getal in om de maximale limiet in te stellen voor gebeurtenissen uit elke reeks terugkerende gebeurtenissen die in één keer in de feed moeten worden weergegeven."
+         ],
+         "Future": [
+            "Toekomst"
+         ],
+         "Past": [
+            "Verleden"
+         ],
+         "Both Past & Future": [
+            "Zowel verleden als toekomst"
+         ],
+         "Cutoff Point For Ongoing Events": [
+            "Afkappunt voor lopende evenementen"
+         ],
+         "Choose the point for ongoing events in the feed.": [
+            "Kies het punt voor lopende evenementen in de feed."
+         ],
+         "Show Ongoing Events Until End Date/Time Is Reached ": [
+            "Doorlopende evenementen weergeven tot einddatum/-tijd is bereikt "
+         ],
+         "Hide Events If Start Date/Time Is Already Reached": [
+            "Gebeurtenissen verbergen als de startdatum/-tijd al is bereikt"
+         ],
+         "First Day Of Event Only": [
+            ""
+         ],
+         "Details Date Format": [
+            "Details Datumnotatie"
+         ],
+         "Shorten Multi-Day Dates": [
+            "Verkort meerdaagse data"
+         ],
+         "Choose to only show the month and year of multi-day events once.": [
+            "Kies ervoor om de maand en het jaar van meerdaagse evenementen slechts één keer weer te geven."
+         ],
+         "Details Start Date Format": [
+            "Details Begindatumnotatie"
+         ],
+         "Show End Date": [
+            "Einddatum weergeven"
+         ],
+         "Details Time Format": [
+            "Details Tijdnotatie"
+         ],
+         "Choose to abbreviate the event time zone.": [
+            "Kies ervoor om de tijdzone van het evenement af te korten."
+         ],
+         "Show Location State/Province": [
+            "Toon locatie staat/provincie"
+         ],
+         "Choose to show or hide the event location state/province.": [
+            "Kies ervoor om de status/provincie van de gebeurtenislocatie weer te geven of te verbergen."
+         ],
+         "Choose to show or hide the event location country in the tooltip.": [
+            "Kies ervoor om het land van de gebeurtenislocatie weer te geven of te verbergen in de knopinfo."
+         ],
+         "Excerpt Content": [
+            "Inhoud uittreksel"
+         ],
+         "Show Description": [
+            "Laat beschrijving zien"
+         ],
+         "Choose which content to show in the except.": [
+            "Kies welke inhoud u wilt weergeven in de behalve."
+         ],
+         "Show Callout Box": [
+            "Bijschriftvak weergeven"
+         ],
+         "Choose to show or hide the callout box.": [
+            "Kies ervoor om het bijschriftvak weer te geven of te verbergen."
+         ],
+         "Show Callout Box Date": [
+            "Bijschriftvakdatum weergeven"
+         ],
+         "Choose to show or hide the  callout box date.": [
+            "Kies ervoor om de datum van het bijschriftvak weer te geven of te verbergen."
+         ],
+         "Callout Box Date Format": [
+            "Datumnotatie bijschriftvak"
+         ],
+         "Show Callout Box Month": [
+            "Bijschriftvakmaand weergeven"
+         ],
+         "Choose to show or hide the  callout month.": [
+            "Kies ervoor om de bijschriftmaand weer te geven of te verbergen."
+         ],
+         "Callout Box Month Format": [
+            "Bijschriftvak maandindeling"
+         ],
+         "Show Callout Box Day of the Week": [
+            "Callout Box Dag van de Week weergeven"
+         ],
+         "Choose to show or hide the  callout box day of the week.": [
+            "Kies ervoor om de dag van de week weer te geven of te verbergen."
+         ],
+         "Callout Box Day of the Week Format": [
+            "Bijschrift Box Day of the Week Format"
+         ],
+         "Show Callout Box Year": [
+            "Bijschriftvakjaar weergeven"
+         ],
+         "Choose to show or hide the  callout box year.": [
+            "Kies ervoor om het bijschriftvakjaar weer te geven of te verbergen."
+         ],
+         "Callout Box year Format": [
+            "Bijschrift Box jaar Formaat"
+         ],
+         "Show Callout Box Time": [
+            "Tijd bijschrift weergeven"
+         ],
+         "Choose to show or hide the  callout box time.": [
+            "Kies ervoor om de tijd van het bijschriftvak weer te geven of te verbergen."
+         ],
+         "Choose to show the time in the callout box as a range for any events that have a start and end time.": [
+            ""
+         ],
+         "Callout Box Time Format": [
+            "Tijdnotatie van bijschrift"
+         ],
+         "Show Google Calendar": [
+            "Google Agenda weergeven"
+         ],
+         "Choose to show or hide the button to add the event to your Google Calendar.": [
+            "Kies ervoor om de knop weer te geven of te verbergen om de gebeurtenis toe te voegen aan je Google Agenda."
+         ],
+         "Show Ical Export": [
+            "Toon ical export"
+         ],
+         "Choose to show or hide the button to export the event Apple iCal.": [
+            "Kies ervoor om de knop weer te geven of te verbergen om het evenement Apple iCal te exporteren."
+         ],
+         "Events Order": [
+            "Evenementen Bestellen"
+         ],
+         "Choose the order of events in the feed.": [
+            "Kies de volgorde van gebeurtenissen in de feed."
+         ],
+         "Descending": [
+            "Aflopend"
+         ],
+         "Ascending": [
+            "Oplopend"
+         ],
+         "Choose to show or hide the featured events in the feed.": [
+            "Kies ervoor om de aanbevolen gebeurtenissen in de feed weer te geven of te verbergen."
+         ],
+         "Past/Future Cutoff": [
+            "Verleden/toekomstige afsluiting"
+         ],
+         "Choose the start and end date  of events in the feed.": [
+            "Kies de start- en einddatum van evenementen in de feed."
+         ],
+         "Start Date": [
+            "Startdatum"
+         ],
+         "End Date": [
+            "Einddatum"
+         ],
+         "This is the date the countdown timer is counting down to. Your countdown timer is based on your timezone settings in your <a href=\"%1$s\" target=\"_blank\" title=\"WordPress General Settings\">WordPress General Settings</a>": [
+            "Dit is de datum waarop de afteltimer aftelt. Uw afteltimer is gebaseerd op uw tijdzone-instellingen in uw <a href=\"%1$s\" target=\"_blank\" title=\"WordPress General Settings\">WordPress General Settings</a>"
+         ],
+         "Choose the type of layout you want to use to display your events.": [
+            "Kies het type lay-out dat u wilt gebruiken om uw gebeurtenissen weer te geven."
+         ],
+         "Grid": [
+            "Raster"
+         ],
+         "List": [
+            "Lijst"
+         ],
+         "Cover": [
+            "Cover"
+         ],
+         "List Type": [
+            "Vastgoed type"
+         ],
+         "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right.": [
+            "Kies welke items u wilt opnemen in uw lijstindeling. Elk item maakt een afzonderlijke kolom binnen elke gebeurtenis. De items worden van links naar rechts in volgorde weergegeven."
+         ],
+         "Image, Details": [
+            "Afbeelding, Details"
+         ],
+         "Callout, Image, Details": [
+            "Toelichting, Afbeelding, Details"
+         ],
+         "Callout, Image, Details, Button": [
+            "Toelichting, Afbeelding, Details, Knop"
+         ],
+         "Details, Image": [
+            "Afbeelding links, Details Rechts"
+         ],
+         "Callout, Details, Image": [
+            "Toelichting, Details, Afbeelding"
+         ],
+         "Callout, Details, Image, Button": [
+            "Toelichting, Details, Afbeelding, Knop"
+         ],
+         "Number of Columns": [
+            "Aantal kolommen"
+         ],
+         "Choose the number of columns for the events layout on each device.": [
+            "Kies het aantal kolommen voor de indeling van de gebeurtenissen op elk apparaat."
+         ],
+         "Stack Columns On Tablet": [
+            ""
+         ],
+         "Choose to stack the list layout columns on Tablet.": [
+            ""
+         ],
+         "Show Events By Month With Headings": [
+            "Toon evenementen per maand met koppen"
+         ],
+         "Choose to group the events by month with headings showing the month and year.": [
+            "Kies ervoor om de gebeurtenissen per maand te groeperen met kopjes die de maand en het jaar weergeven."
+         ],
+         "Details Background Color": [
+            "Details achtergrondkleur"
+         ],
+         "Set a color for the background of the event details.": [
+            "Stel een kleur in voor de achtergrond van de gebeurtenisdetails."
+         ],
+         "Show Image Overlay": [
+            "Afbeeldingsoverlay weergeven"
+         ],
+         "Choose to show an overlay color over the event featured image.": [
+            "Kies ervoor om een overlaykleur weer te geven over de afbeelding met gebeurtenis."
+         ],
+         "Image Overlay Color": [
+            "Kleur van afbeeldingsoverlay"
+         ],
+         "Set a color for the image overlay.": [
+            "Stel een kleur in voor de afbeeldingsoverlay."
+         ],
+         "Callout Background Color": [
+            "Callout achtergrondkleur"
+         ],
+         "Set a color for the background of the event callout box.": [
+            "Stel een kleur in voor de achtergrond van het bijschriftvak van de gebeurtenis."
+         ],
+         "Details Label Color": [
+            "Details labelkleur"
+         ],
+         "Choose a color for the label text in the event details.": [
+            "Kies een kleur voor de labeltekst in de gebeurtenisdetails."
+         ],
+         "More Info": [
+            "Meer informatie"
+         ],
+         "If enabled, an overlay color and icon will be displayed when a visitors hovers over the featured image of a post.": [
+            ""
+         ],
+         "Here you can define a custom color for the overlay icon": [
+            ""
+         ],
+         "Overlay Icon": [
+            ""
+         ],
+         "Details Margin": [
+            "Gebeurtenismarge"
+         ],
+         "Adjust the spacing around the outside of the event details.": [
+            "Pas de afstand aan de buitenkant van de gebeurtenisdetails aan."
+         ],
+         "Numeric Padding": [
+            "Numerieke opvulling"
+         ],
+         "Adjust the spacing around the inside of the numeric pagination.": [
+            "Pas de afstand rond de binnenkant van de numerieke paginering aan."
+         ],
+         "Details Padding": [
+            "Details Opvulling"
+         ],
+         "Adjust the spacing around the inside of the event details.": [
+            "Pas de afstand aan de binnenkant van de gebeurtenisdetails aan."
+         ],
+         "Callout Margin": [
+            "Toelichtingsmarge"
+         ],
+         "Adjust the spacing around the outside of the event callout box.": [
+            "Pas de afstand aan de buitenkant van het bijschriftvak van de gebeurtenis aan."
+         ],
+         "Callout Padding": [
+            "Bijschrift opvulling"
+         ],
+         "Adjust the spacing around the inside of the event callout box.": [
+            "Pas de afstand aan de binnenkant van het bijschriftvak van de gebeurtenis aan."
+         ],
+         "Make Fullwidth": [
+            "Volledige breedte maken"
+         ],
+         "Choose to make the more info button fullwidth.": [
+            "Kies ervoor om de knop Meer info fullwidth te maken."
+         ],
+         "Equal Height": [
+            "Gelijke hoogte"
+         ],
+         "Choose to a equal heights of events.": [
+            "Kies voor gelijke hoogten van gebeurtenissen."
+         ],
+         "Show Pagination": [
+            "Toon paginanummering"
+         ],
+         "Choose to use pagination for showing additional events.": [
+            "Kies ervoor om pagination te gebruiken voor het weergeven van extra gebeurtenissen."
+         ],
+         "Pagination Type": [
+            "Paginering stijl"
+         ],
+         "Paged": [
+            "In pagina’s ingedeeld"
+         ],
+         "Numeric": [
+            "Numeriek"
+         ],
+         "Load More Button": [
+            "Laad meer knop"
+         ],
+         "Choose a method of pagination you would like to use to load additional events. You can choose to use a standard Paged pagination or a Load More Button.": [
+            "Kies een paginadesmethode die u wilt gebruiken om extra gebeurtenissen te laden. U ervoor kiezen om een standaard paginapagination of een knop Meer laden te gebruiken."
+         ],
+         "Number Of Events To Load": [
+            "Aantal te laden gebeurtenissen"
+         ],
+         "Choose the number of events that load each time the load more button is clicked.": [
+            "Kies het aantal gebeurtenissen dat wordt geladen telkens wanneer op de knop Meer laden wordt geklikt."
+         ],
+         "Load More": [
+            "Meer laden"
+         ],
+         "Upload your desired image, or type in the URL to the image you would like to display.": [
+            ""
+         ],
+         "Load More Text": [
+            "Laat meer tekst zien"
+         ],
+         "Google Calendar": [
+            "Google kalender"
+         ],
+         "google caledar Text": [
+            "google caledar Tekst"
+         ],
+         "Ical Export": [
+            "Exporteer naar iCal"
+         ],
+         "ICAL Text": [
+            "ICAL-tekst"
+         ],
+         "Date Time Seprator": [
+            "Datum Tijd Seprator"
+         ],
+         "Time Range Seprator": [
+            "Tijdsbereik Seprator"
+         ],
+         "Make Entire Event Clickable": [
+            "Maak het hele evenement klikbaar"
+         ],
+         "Choose to make the entire event clickable instead of just the title, image, and button": [
+            "Kies ervoor om het hele evenement klikbaar te maken in plaats van alleen de titel, afbeelding en knop"
+         ],
+         "Choose whether the category links open in the same window or new tab.": [
+            "Kies of de categoriekoppelingen in hetzelfde venster of op een nieuw tabblad worden geopend."
+         ],
+         "Choose whether the website link opens in the same window or new tab.": [
+            "Kies of de websitekoppeling in hetzelfde venster of in hetzelfde tabblad wordt geopend."
+         ],
+         "Pagination Alignment": [
+            "Paginering uitlijning"
+         ],
+         "Choose to align the pagination to the left, center, or right.": [
+            "Kies ervoor om de paginering links, in het midden of rechts uit te lijnen."
+         ],
+         "Paged pagination Background Color": [
+            "Wisselende paginering Achtergrondkleur"
+         ],
+         "Set a color for the background of the paged pagination.": [
+            "Stel een kleur in voor de achtergrond van de wisselbare paginering."
+         ],
+         "Paged Padding": [
+            "Gepagineerde opvulling"
+         ],
+         "Paged Margin": [
+            "Gepagineerde marge"
+         ],
+         "First & Last Button Background Color": [
+            "Achtergrondkleur eerste en laatste knop"
+         ],
+         "Set a color for the background of the first and last pagination buttons.": [
+            "Stel een kleur in voor de achtergrond van de eerste en laatste pagineringsknoppen."
+         ],
+         "First & Last Button Text Color": [
+            "Tekstkleur eerste en laatste knop"
+         ],
+         "Set a color for the text of the first and last pagination buttons.": [
+            "Stel een kleur in voor de tekst van de eerste en laatste pagineringsknoppen."
+         ],
+         "Page Number Background Color": [
+            "Achtergrondkleur paginanummer"
+         ],
+         "Set a color for the background of the pagination page numbers.": [
+            "Stel een kleur in voor de achtergrond van de pagineringspaginanummers."
+         ],
+         "Page Number Text Color": [
+            "Tekstkleur paginanummer"
+         ],
+         "Set a color for the text of the pagination page numbers.": [
+            "Stel een kleur in voor de tekst van de pagineringspaginanummers."
+         ],
+         "Current Page Number Background Color": [
+            "Huidig ​​paginanummer Achtergrondkleur"
+         ],
+         "Set a color for the background of the pagination current page number.": [
+            "Stel een kleur in voor de achtergrond van het huidige paginanummer van de paginering."
+         ],
+         "Current Page Number Text Color": [
+            "Huidige paginanummer tekstkleur"
+         ],
+         "Set a color for the text of the pagination current page number.": [
+            "Stel een kleur in voor de tekst van het huidige paginanummer van de paginering."
+         ],
+         "Previous Events Link Custom Text": [
+            "Vorige evenementen koppelen aangepaste tekst"
+         ],
+         "Enter custom text for the previous events pagination link.": [
+            "Voer aangepaste tekst in voor de pagineringslink van de vorige gebeurtenissen."
+         ],
+         "Next Events Link Custom Text": [
+            "Link naar volgende evenementen Aangepaste tekst"
+         ],
+         "Enter custom text for the next events pagination link.": [
+            "Voer aangepaste tekst in voor de pagineringslink voor volgende evenementen."
+         ],
+         "in ": [
+            "in "
+         ],
+         "&laquo; ": [
+            "&laquo;"
+         ],
+         "Page": [
+            "Bladzijde"
+         ],
+         "First": [
+            "Eerst"
+         ],
+         "Last": [
+            "Laatst"
+         ],
+         "Filter": [
+            "Filter"
+         ],
+         "Add Filter": [
+            "Filter toevoegen"
+         ],
+         "Filter Settings": [
+            "Filter instellingen"
+         ],
+         "Filter Text": [
+            "Tekst filteren"
+         ],
+         "Here you can choose to add any of the available filters and rearrange them as needed.": [
+            "Hier kunt u ervoor kiezen om een van de beschikbare filters toe te voegen en ze indien nodig opnieuw te rangschikken."
+         ],
+         "Search": [
+            "Zoeken"
+         ],
+         "Recurring": [
+            "Terugkerend"
+         ],
+         "Tag ": [
+            "Label "
+         ],
+         "Venue ": [
+            "Zaal "
+         ],
+         "City ": [
+            "Deelgemeente "
+         ],
+         "Country ": [
+            "Land "
+         ],
+         "State/Province": [
+            "Provincie"
+         ],
+         "Cost ": [
+            "Kosten "
+         ],
+         "Year ": [
+            "Jaar "
+         ],
+         "Day ": [
+            "Dag "
+         ],
+         "Status ": [
+            "Status "
+         ],
+         "Time ": [
+            "Tijd "
+         ],
+         "Date Range ": [
+            "Datumbereik "
+         ],
+         "Order By": [
+            "Sorteer op"
+         ],
+         "Future/Past": [
+            "Toekomst verleden"
+         ],
+         "Enter custom text for the filter name that displays on the frontend.": [
+            "Voer aangepaste tekst in voor de filternaam die op de frontend wordt weergegeven."
+         ],
+         "Show Dropdown Options In Alphabetical Order": [
+            "Toon dropdown-opties in alfabetische volgorde"
+         ],
+         "Choose to show the filter dropdown options in alphabetical order.": [
+            "Kies ervoor om de filterkeuzemenu's in alfabetische volgorde weer te geven."
+         ],
+         "Selection Method": [
+            "Selectiemethode"
+         ],
+         "Choose to allow filtering by selecting only single items or by selecting multiple items with checkboxes.": [
+            "Kies ervoor om filteren toe te staan door slechts één items te selecteren of door meerdere items met selectievakjes in te schakelen."
+         ],
+         "Single": [
+            "Enkel"
+         ],
+         "Multi": [
+            "Multi"
+         ],
+         "Choose to show the filter item as 100% width of the content area. Otherwise, it will show inline.": [
+            "Kies ervoor om het filteritem weer te geven als 100% breedte van het inhoudsgebied. Anders wordt het inline weergegeven."
+         ],
+         "Which Options To Show": [
+            "Welke opties u moet weergeven"
+         ],
+         "Relevent Future Data": [
+            "Relevent Future Data"
+         ],
+         "Relevent Past Data": [
+            "Relevent Eerdere gegevens"
+         ],
+         "Relevent Past/Future Data": [
+            "Relevante gegevens uit het verleden/toekomst"
+         ],
+         "Show Category Filter Inline": [
+            "Categoriefilter inline weergeven"
+         ],
+         "Choose to show the event category filter options inline horizontally as buttons instead of a dropdown.": [
+            "Kies ervoor om de filteropties voor de gebeurteniscategorie horizontaal inline als knoppen weer te geven in plaats van een vervolgkeuzelijst."
+         ],
+         "Show Dropdown Icon": [
+            "Dropdown-pictogram weergeven"
+         ],
+         "Choose to show a dropdown icon on the filter item.": [
+            "Kies ervoor om een ​​dropdown-pictogram op het filteritem weer te geven."
+         ],
+         "Icon": [
+            "Icoon"
+         ],
+         "Choose an icon to display in event filters.": [
+            "Kies een pictogram om weer te geven in gebeurtenisfilters."
+         ],
+         "Search Criteria": [
+            "Zoekcriteria"
+         ],
+         "Choose to search keywords by the event title only, or by any keywords in both the event title and event content.": [
+            "Kies ervoor om trefwoorden alleen op de titel van het evenement te zoeken of op trefwoorden in zowel de titel van het evenement als de inhoud van het evenement."
+         ],
+         "Title Only": [
+            "Alleen titel"
+         ],
+         "Both Title & Content": [
+            "Zowel titel als inhoud"
+         ],
+         "Keyword": [
+            "Trefwoord"
+         ],
+         "Cost": [
+            "Kosten"
+         ],
+         "Physical": [
+            "Fysiek"
+         ],
+         "Virtual": [
+            "Virtueel"
+         ],
+         "Hybrid": [
+            "Hybride"
+         ],
+         "Upcoming": [
+            "Aanstaande"
+         ],
+         "City": [
+            "Stad"
+         ],
+         "Country": [
+            "Land"
+         ],
+         "Day": [
+            "Dag"
+         ],
+         "Morning": [
+            "Ochtend"
+         ],
+         "Afternoon": [
+            "Middag"
+         ],
+         "Evening": [
+            "Avond"
+         ],
+         "Night": [
+            "Nacht"
+         ],
+         "Scheduled": [
+            "Gepland"
+         ],
+         "Canceled": [
+            "Geannuleerd"
+         ],
+         "Postponed": [
+            "Uitgesteld"
+         ],
+         "Status": [
+            "Toestand"
+         ],
+         "Events Filter": [
+            "Gebeurtenissen Filter"
+         ],
+         "Selection": [
+            "Selection"
+         ],
+         "Filters": [
+            "Filters"
+         ],
+         "Active Filters": [
+            "Actieve Filters"
+         ],
+         "Filters Dropdown": [
+            "Vervolgkeuzelijst filters"
+         ],
+         "Filters Dropdown Text": [
+            "Filters Dropdown Tekst"
+         ],
+         "Collapse Filters": [
+            "Filters samenvouwen"
+         ],
+         "Reset Button": [
+            "Reset knop"
+         ],
+         "Filters Alignment": [
+            "Filteruitlijning"
+         ],
+         "Filters Background Color": [
+            "Filters Achtergrondkleur"
+         ],
+         "Set a color for the background of the individual event filters.": [
+            "Stel een kleur in voor de achtergrond van de afzonderlijke gebeurtenisfilters."
+         ],
+         "Filters Margin": [
+            "Filter marge"
+         ],
+         "Adjust the spacing around the outside of the event filter.": [
+            "Pas de afstand rond de buitenkant van het gebeurtenisfilter aan."
+         ],
+         "Filters Padding": [
+            "Filters Opvulling"
+         ],
+         "Adjust the spacing around the inside of the event filter.": [
+            "Pas de afstand rond de binnenkant van het gebeurtenisfilter aan."
+         ],
+         "Active Filters Background Color": [
+            "Actieve filters Achtergrondkleur"
+         ],
+         "Set a color for the background of the individual active event filters.": [
+            "Stel een kleur in voor de achtergrond van de afzonderlijke actieve gebeurtenisfilters."
+         ],
+         "Filters Dropdown Background Color": [
+            "Filters Dropdown Achtergrondkleur"
+         ],
+         "Set a color for the background of the event filters dropdown.": [
+            "Stel een kleur in voor de achtergrond van de vervolgkeuzelijst met gebeurtenisfilters."
+         ],
+         "Active Filters Margin": [
+            "Marge actieve filters"
+         ],
+         "Adjust the spacing around the outside of the active event filters.": [
+            "Pas de afstand rond de buitenkant van de actieve gebeurtenisfilters aan."
+         ],
+         "Active Filters Padding": [
+            "Actieve filters Opvulling"
+         ],
+         "Adjust the spacing around the inside of the active event filters.": [
+            "Pas de afstand rond de binnenkant van de actieve gebeurtenisfilters aan."
+         ],
+         "Filters Dropdown Padding": [
+            "Filters Dropdown Padding"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown.": [
+            "Pas de afstand rond de binnenkant van de vervolgkeuzelijst met gebeurtenisfilters aan."
+         ],
+         "Filter Layout": [
+            "Filter lay-out"
+         ],
+         "Choose the layout orientation of the filters.": [
+            "Kies de lay-outrichting van de filters."
+         ],
+         "Horizontal": [
+            "Horizontaal"
+         ],
+         "Filters Dropdown Scrollbar Color": [
+            "Filters Dropdown Scrollbar Kleur"
+         ],
+         "Set a color for the background of the event filters dropdown scrollbar.": [
+            "Stel een kleur in voor de achtergrond van de vervolgkeuzelijst met gebeurtenisfilters."
+         ],
+         "Filters  Dropdown  Text Background Color": [
+            "Filters Dropdown Tekst Achtergrondkleur"
+         ],
+         "Set a color for the background of the event filters dropdown text.": [
+            "Stel een kleur in voor de achtergrond van de vervolgkeuzetekst van de gebeurtenisfilters."
+         ],
+         "Filters Text Dropdown Padding": [
+            "Filters Tekst Dropdown Padding"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown text.": [
+            "Pas de afstand rond de binnenkant van de vervolgkeuzetekst van de gebeurtenisfilters aan."
+         ],
+         "Show Option To Collapse Filters": [
+            "Optie weergeven om filters samen te vouwen"
+         ],
+         "Choose to show or hide the Collapse Filters.": [
+            "Kies ervoor om de samenvouwen filters weer te geven of te verbergen."
+         ],
+         "Collapse Filters By Default": [
+            "Filters standaard samenvouwen"
+         ],
+         "Set the default open or closed state for the collapse filter option.": [
+            "Stel de standaardstatus openen of gesloten in voor de optie samenvouwen filter."
+         ],
+         "Collapse Filters Icon Color": [
+            "Pictogram Kleur van samenvouwen filters"
+         ],
+         "Set the color for the filter icon.": [
+            "Stel de kleur in voor het filterpictogram."
+         ],
+         "Collapse Filters Icon Font Size": [
+            "Filterspictogram samenvouwen Lettergrootte"
+         ],
+         "Control the size of the icon by increasing or decreasing the font size.": [
+            "Bepaal de grootte van het pictogram door de lettergrootte te vergroten of te verkleinen."
+         ],
+         "Customize and style the event filters with all the standard border settings.": [
+            "Pas de gebeurtenisfilters aan en stijl ze met alle standaard randinstellingen."
+         ],
+         "Customize and style the active event filters with all the standard border settings.": [
+            "Pas de actieve gebeurtenisfilters aan en pas ze op met alle standaard randinstellingen."
+         ],
+         "Filters Text": [
+            "Filtert tekst"
+         ],
+         "Filters Box Shadow": [
+            "Filters Box Schaduw"
+         ],
+         "Customize and style the event filters with all the standard box shadow settings.": [
+            "Pas de gebeurtenisfilters aan en pas ze op met alle standaardinstellingen voor boxschaduw."
+         ],
+         "Active Filters Box Shadow": [
+            "Actieve filters Box Shadow"
+         ],
+         "Customize and style the active event filters with all the standard box shadow settings.": [
+            "Pas de actieve gebeurtenisfilters aan en pas ze op met alle standaard schaduwinstellingen van het vak."
+         ],
+         "Filters Dropdown Box Shadow": [
+            "Filters Dropdown Box Shadow"
+         ],
+         "Customize and style the event filters dropdown with all the standard box shadow settings.": [
+            "Pas de vervolgkeuzelijst met gebeurtenisfilters aan en stijl deze op met alle standaard schaduwinstellingen van het vak."
+         ],
+         "Filters Dropdown Text Box Shadow": [
+            "Filters Dropdown Tekstvak Schaduw"
+         ],
+         "Customize and style the event filters dropdown text with all the standard box shadow settings.": [
+            "Pas de vervolgkeuzelijst van de gebeurtenisfilters aan en pas deze op met alle standaard schaduwinstellingen van het vak."
+         ],
+         "Customize and style the event filters dropdown text with all the standard font and text settings.": [
+            "Pas de vervolgkeuzetekst van de gebeurtenisfilters aan en pas deze op met alle standaard lettertype- en tekstinstellingen."
+         ],
+         "Customize and style the event filters label text with all the standard font and text settings.": [
+            "Pas de labeltekst van de gebeurtenisfilters aan en pas deze op met alle standaardlettertype- en tekstinstellingen."
+         ],
+         "Customize and style the active event filters label text with all the standard font and text settings.": [
+            "Pas de tekst van de actieve gebeurtenisfilters aan en pas deze op met alle standaardlettertype- en tekstinstellingen."
+         ],
+         "Customize and style the Placeholder  text with all the standard font and text settings.": [
+            "Pas de tijdelijke tekst aan en stijl deze op met alle standaardlettertype- en tekstinstellingen."
+         ],
+         "Filter Search Button": [
+            "Knop Zoeken filteren"
+         ],
+         "Enable this feature to customize the appearance of the button.": [
+            "Schakel deze functie in om het uiterlijk van de knop aan te passen."
+         ],
+         "Show Filters": [
+            "Filters weergeven"
+         ],
+         "Hide Filters": [
+            "Verberg filters"
+         ],
+         " Reset ": [
+            " Resetten "
+         ],
+         " Today ": [
+            "Vandaag"
+         ],
+         " Tomorrow ": [
+            "Morgen"
+         ],
+         " Next 7 Days ": [
+            "Volgende 7 dagen"
+         ],
+         " Next 30 Days ": [
+            "Volgende 30 dagen"
+         ],
+         " This Month ": [
+            "Deze maand"
+         ],
+         " Next Month ": [
+            "Volgende maand"
+         ],
+         " Custom Range ": [
+            "Aangepast bereik"
+         ],
+         "Su": [
+            "Zo"
+         ],
+         "Mo": [
+            "Ma"
+         ],
+         "Tu": [
+            "Di"
+         ],
+         "We": [
+            "Wo"
+         ],
+         "Th": [
+            "Do"
+         ],
+         "Fr": [
+            "Vr"
+         ],
+         "Sa": [
+            "Za"
+         ],
+         "Cancel": [
+            "Annuleren"
+         ],
+         "Apply": [
+            "Toepassen"
+         ],
+         "Events Page": [
+            "Pagina gebeurtenissen"
+         ],
+         "Notices": [
+            "Meldingen"
+         ],
+         "Virtual Events": [
+            "Virtuele evenementen"
+         ],
+         "Google Maps": [
+            "Google Maps"
+         ],
+         "Add To Calendar Buttons": [
+            "Toevoegen aan agendaknoppen"
+         ],
+         "Past Event Notice": [
+            "Kennisgeving van afgelopen evenement"
+         ],
+         "Event Status Notice": [
+            "Kennisgeving over de status van het evenement"
+         ],
+         "Description Text": [
+            "Beschrijving Tekst"
+         ],
+         "Map": [
+            "Kaart"
+         ],
+         "Add To Calendar Button": [
+            "Knop Toevoegen aan agenda"
+         ],
+         "Add To Calendar Links": [
+            "Toevoegen aan agendakoppelingen"
+         ],
+         "Virtual Event Button": [
+            "Virtuele gebeurtenisknop"
+         ],
+         "Map Border": [
+            "Kaartrand"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box border settings.": [
+            "Voeg de vakschaduw toe en pas deze aan voor de gebeurtenislocatiekaart met alle standaardrandinstellingen van het vak."
+         ],
+         "Pasts Events Notice": [
+            "Kennisgeving van pasts-evenementen"
+         ],
+         "Add and customize the border for the past events notice with all the standard border settings.": [
+            "Voeg de rand toe en pas deze aan voor de melding van eerdere gebeurtenissen met alle standaardrandinstellingen."
+         ],
+         "Add and customize the border for the past events message with all the standard border settings.": [
+            "Voeg de rand toe en pas deze aan voor het bericht over gebeurtenissen in het verleden met alle standaardrandinstellingen."
+         ],
+         "Map Box Shadow Settings": [
+            "Schaduwinstellingen voor mapvak"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box shadow settings.": [
+            "Voeg de vakschaduw voor de gebeurtenislocatiekaart toe en pas deze aan met alle standaardschaduwinstellingen van het vak."
+         ],
+         "Past Events Notice Box Shadow Settings": [
+            "Instellingen voor eerdere gebeurtenissen in box shadow"
+         ],
+         "Add and customize the box shadow for the past events notice with all the standard box shadow settings.": [
+            "Voeg de vakschaduw toe en pas deze aan voor de eerdere gebeurtenissen met alle standaardinstellingen voor vakschaduw."
+         ],
+         "Unordered List": [
+            ""
+         ],
+         "Blockquote": [
+            ""
+         ],
+         "Past Events Notice": [
+            "Kennisgeving van eerdere evenementen"
+         ],
+         "Details Label": [
+            "Details Label"
+         ],
+         "Add To Calendar Link": [
+            "Toevoegen aan agendakoppeling"
+         ],
+         "Zoom Button": [
+            "Zoomknop"
+         ],
+         "Show Past Event Notice": [
+            "Kennisgeving van afgelopen evenement weergeven"
+         ],
+         "Choose to show or hide the past event notice. If enabled, the notice will show in this module when the event has passed.": [
+            "Kies ervoor om de melding van de vorige gebeurtenis weer te geven of te verbergen. Indien ingeschakeld, wordt de melding in deze module weergegeven wanneer de gebeurtenis is verstreken."
+         ],
+         "Show Event Status Notice": [
+            "Bericht over de status van gebeurtenis weergeven"
+         ],
+         "Choose to show the event status as a notice if it is canceled or postponed.": [
+            "Kies ervoor om de status van de gebeurtenis weer te geven als een melding als deze wordt geannuleerd of uitgesteld."
+         ],
+         "Show Event Status Reason": [
+            "Reden gebeurtenisstatus weergeven"
+         ],
+         "Choose to show the reason for the canceled or postponed event.": [
+            "Kies ervoor om de reden voor het geannuleerde of uitgestelde evenement weer te geven."
+         ],
+         "Show Virtual/Hybrid Event Notice": [
+            "Melding virtuele/hybride gebeurtenis weergeven"
+         ],
+         "Choose to show a notice if the event is marked as a virtual and/or hybrid event.": [
+            "Kies ervoor om een ​​melding weer te geven als het evenement is gemarkeerd als een virtueel en/of hybride evenement."
+         ],
+         "Show Event Description": [
+            "Beschrijving van de gebeurtenis weergeven"
+         ],
+         "Choose to show or hide the event description. The event description is the text written within the backend text editor of the single event pages using the classic WordPress editor. This Show Event Description setting is intended for simple text descriptions and is not recommended in most cases. Instead, you should use the Divi Post Content module, which is much more suited for showing content from pages build with Gutenberg or the Divi Builder.": [
+            "Kies ervoor om de beschrijving van de gebeurtenis weer te geven of te verbergen. De gebeurtenisbeschrijving is de tekst die is geschreven in de back-end teksteditor van de afzonderlijke gebeurtenispagina's met behulp van de klassieke WordPress-editor. Deze instelling Beschrijving van gebeurtenis weergeven is bedoeld voor eenvoudige tekstbeschrijvingen en wordt in de meeste gevallen niet aanbevolen. In plaats daarvan moet u de Divi Post Content-module gebruiken, die veel geschikter is voor het weergeven van inhoud van pagina's die zijn gebouwd met Gutenberg of de Divi Builder."
+         ],
+         "Choose to show or hide the description of the event.": [
+            "Kies ervoor om de beschrijving van de gebeurtenis weer te geven of te verbergen."
+         ],
+         "Choose to show or hide the event location street address in the tooltip.": [
+            "Kies ervoor om het adres van de gebeurtenislocatie weer te geven of te verbergen in de knopinfo."
+         ],
+         "Choose to show or hide the event location locality in the tooltip.": [
+            "Kies ervoor om de locatie van de gebeurtenislocatie weer te geven of te verbergen in de knopinfo."
+         ],
+         "Choose to show or hide the event location postal code in the tooltip.": [
+            "Kies ervoor om de postcode van de gebeurtenislocatie weer te geven of te verbergen in de knopinfo."
+         ],
+         "Show Google Map Link": [
+            "Google Map-koppeling weergeven"
+         ],
+         "Choose to show or hide the event location Google Map link.": [
+            "Kies ervoor om de Google Map-koppeling voor de gebeurtenislocatie weer te geven of te verbergen."
+         ],
+         "Show Venue Phone": [
+            "Zaal telefoon weergeven"
+         ],
+         "Choose to show or hide the event venue phone number.": [
+            "Kies ervoor om het telefoonnummer van de locatie van het evenement weer te geven of te verbergen."
+         ],
+         "Show Venue Website": [
+            "Website toon Zaal"
+         ],
+         "Choose to show or hide the event venue Website.": [
+            "Kies ervoor om de website van de locatie van het evenement te tonen of te verbergen."
+         ],
+         "Show Organizer Phone": [
+            "Organizer-telefoon weergeven"
+         ],
+         "Choose to show or hide the event organizer phone number.": [
+            "Kies ervoor om het telefoonnummer van de organisator van het evenement weer te geven of te verbergen."
+         ],
+         "Show Organizer Email": [
+            "E-mail van organisator weergeven"
+         ],
+         "Choose to show or hide the event organizer email address.": [
+            "Kies ervoor om het e-mailadres van de organisator van het evenement weer te geven of te verbergen."
+         ],
+         "Show Organizer Website": [
+            "Organisator-website tonen"
+         ],
+         "Choose to show or hide the event organizer website.": [
+            "Kies ervoor om de website van de organisator van het evenement weer te geven of te verbergen."
+         ],
+         "Show Add To Calendar Button": [
+            "Knop Toevoegen aan agenda weergeven"
+         ],
+         "Choose to show or hide the add to calendar button and links.": [
+            "Kies ervoor om de knop toevoegen aan agenda en koppelingen weer te geven of te verbergen."
+         ],
+         "Show Google Calendar Link": [
+            "Google Agenda-koppeling weergeven"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Google Calendar.": [
+            "Kies ervoor om de link weer te geven of te verbergen voor het toevoegen van de gebeurtenis aan de Google Agenda van de bezoeker."
+         ],
+         "Show Apple Calendar Link": [
+            "Apple Agenda-koppeling weergeven"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Apple Calendar.": [
+            "Kies ervoor om de link voor het toevoegen van het evenement aan de Apple Agenda van de bezoeker weer te geven of te verbergen."
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Outlook calendar.": [
+            "Kies ervoor om de koppeling weer te geven of te verbergen voor het toevoegen van de gebeurtenis aan de Outlook-agenda van de bezoeker."
+         ],
+         "Show Google Map": [
+            "Google Map tonen"
+         ],
+         "Choose to show or hide the event location map. Remember to have an active Google Maps API key entered in the Divi Theme Options.": [
+            "Kies ervoor om de locatiekaart van de gebeurtenis weer te geven of te verbergen. Vergeet niet om een actieve Google Maps API-sleutel in te voer in de Divi Theme Options."
+         ],
+         "Show Zoom Meeting": [
+            "Zoomvergadering weergeven"
+         ],
+         "Choose to show or hide the Zoom meeting video.": [
+            "Kies ervoor om de Zoom-vergaderingsvideo te tonen of te verbergen."
+         ],
+         "Show Webex Meeting": [
+            "Webex-vergadering weergeven"
+         ],
+         "Choose to show or hide the Webex meeting video.": [
+            "Kies ervoor om de Webex-vergaderingsvideo weer te geven of te verbergen."
+         ],
+         "Show Facebook Live Video": [
+            "Toon Facebook Live Video"
+         ],
+         "Choose to show or hide the Facebook Live video.": [
+            "Kies ervoor om de Facebook Live-video te tonen of te verbergen."
+         ],
+         "Show YouTube Live Video": [
+            "YouTube Live-video weergeven"
+         ],
+         "Choose to show or hide the YouTube live video.": [
+            "Kies ervoor om de YouTube-livevideo te tonen of te verbergen."
+         ],
+         "All Categories": [
+            "Alle categorieën"
+         ],
+         "Current Category": [
+            "Huidige Categorie"
+         ],
+         "Google Maps API Key": [
+            "Google Maps API Key"
+         ],
+         "Enter your Google Maps API key. Please note that this is not necessary if you are using the default API key provided in The Events Calendar settings.": [
+            "Voer uw Google Maps API-sleutel in. Houd er rekening mee dat dit niet nodig is als u de standaard-API-sleutel gebruikt die wordt verstrekt in de instellingen van de agenda voor gebeurtenissen."
+         ],
+         "Add Custom Api key": [
+            "Aangepaste api-sleutel toevoegen"
+         ],
+         "Past Events Notice Background Color": [
+            "Eerdere gebeurtenissen Kennisgeving Achtergrondkleur"
+         ],
+         "Set a color for the background of the past events Notice.": [
+            "Stel een kleur in voor de achtergrond van de gebeurtenissen in het verleden Let op."
+         ],
+         "Event Status Notice Background Color": [
+            "Achtergrondkleur van gebeurtenisstatusmelding"
+         ],
+         "Past Events Message Margin": [
+            "Berichtmarge voor eerdere gebeurtenissen"
+         ],
+         "Adjust the spacing around the outside of the past events message.": [
+            "Pas de afstand aan de buitenkant van het bericht over gebeurtenissen uit het verleden aan."
+         ],
+         "Past Events Message Padding": [
+            "Alleen gebeurtenissen uit het verleden weergeven"
+         ],
+         "Adjust the spacing around the inside of the past events message.": [
+            "Pas de afstand aan de binnenkant van het bericht over gebeurtenissen uit het verleden aan."
+         ],
+         "Event Status Notice Margin": [
+            "Marge voor berichtgeving over gebeurtenisstatus"
+         ],
+         "Event Status Notice Padding": [
+            "Berichtopvulling van gebeurtenisstatus"
+         ],
+         "Add To Calendar Button Text": [
+            "Tekst van agendaknop toevoegen"
+         ],
+         "Add To Calendar": [
+            "Toevoegen aan agenda"
+         ],
+         "Virtual Event Button Text": [
+            "Tekst virtuele gebeurtenisknop"
+         ],
+         "Watch Now": [
+            "Kijk nu"
+         ],
+         "Add To Calendar Text": [
+            "Toevoegen aan agendatekst"
+         ],
+         "Google Calendar Link Text": [
+            "Google Agenda-koppelingstekst"
+         ],
+         "Apple Calendar Link Text": [
+            "Apple Agenda-koppelingstekst"
+         ],
+         "Apple Calendar": [
+            "Apple Agenda"
+         ],
+         "Outlook Live": [
+            "OutlookLive"
+         ],
+         "Export .ics file": [
+            ".ics-bestand exporteren"
+         ],
+         "Use Grayscale Filter": [
+            "Grijswaardenfilter gebruiken"
+         ],
+         "Apply a grayscale filter to change the event location map to black and white.": [
+            "Pas een grijswaardenfilter toe om de gebeurtenislocatiekaart in zwart-wit te wijzigen."
+         ],
+         "Grayscale Filter Amount (%)": [
+            "Grijsschaal Filter Waarde (%)"
+         ],
+         "Adjust the grayscale filter to change the color saturation of the event location map.": [
+            "Pas het grijswaardenfilter aan om de kleurverzadiging van de gebeurtenislocatiekaart te wijzigen."
+         ],
+         "Enable Organizer Email Address Link": [
+            "Schakel de e-mailadreslink van de organisator in"
+         ],
+         "Choose to add links to the organizer email addresses to link to their mailto URL.": [
+            "Kies ervoor om links naar de e-mailadressen van de organisator toe te voegen om naar hun mailto-URL te linken."
+         ],
+         "Organizer Website Link Target": [
+            "Organisator Website Link Doel"
+         ],
+         "Choose whether the organizer website link opens in the same window or a new tab.": [
+            "Kies of de link naar de website van de organisator in hetzelfde venster of op een nieuw tabblad wordt geopend."
+         ],
+         "Venue Website Link Target": [
+            "Locatie Website Link Target"
+         ],
+         "Choose whether the venue website link opens in the same window or a new tab.": [
+            "Kies of de link naar de website van de locatie in hetzelfde venster of op een nieuw tabblad wordt geopend."
+         ],
+         "Choose to add links to the location venue address link.": [
+            "Kies ervoor om links toe te voegen aan de adreslink van de locatie."
+         ],
+         "Location Address Links Target": [
+            "Locatie Adres Koppelingen Doel"
+         ],
+         "Choose whether the location venue address link open in the same window or new tab.": [
+            "Kies of de adreslink van de locatielocatie in hetzelfde venster of in een nieuw tabblad wordt geopend."
+         ],
+         "Choose whether the category links open in the same window or a new tab.": [
+            "Kies of de categorielinks in hetzelfde venster of op een nieuw tabblad worden geopend."
+         ],
+         "This event has passed.": [
+            "Dit evenement is voorbij."
+         ],
+         " Hybrid Event": [
+            " Hybride evenement"
+         ],
+         "Organizer Phone": [
+            "Telefoonnummer organisatie"
+         ],
+         "Organizer Email": [
+            "Emailadres organisatie"
+         ],
+         "Organizer Website": [
+            "Website van de groepsorganisator"
+         ],
+         "View Organizer Website": [
+            "Bekijk de Organizer-website"
+         ],
+         "Venue Google Map Link": [
+            "Zaal Google Map Link"
+         ],
+         "Venue Phone": [
+            "Zaal telefoon"
+         ],
+         "Venue Website": [
+            "Zaal website"
+         ],
+         "View Venue Website": [
+            "Bekijk locatiewebsite"
+         ],
+         "Events Subscribe": [
+            "Evenementen Inschrijven"
+         ],
+         "Event Subscribe Button": [
+            "Knop Evenement abonneren"
+         ],
+         "Button Link URL": [
+            "Knop Link URL"
+         ],
+         "Input the destination URL for your button.": [
+            "Voer de bestemmings-URL voor uw knop in."
+         ],
+         "Button Link Target": [
+            "Knop Link Doel"
+         ],
+         "In The New Tab": [
+            "In een nieuw tabblad"
+         ],
+         "Here you can choose whether or not your link opens in a new window": [
+            "Hier kun je instellen of de link in een nieuw venster geopend wordt"
+         ],
+         "Button": [
+            "Knop"
+         ],
+         "Input your desired button text.": [
+            "Voer de gewenste knoptekst in."
+         ],
+         "Button Alignment": [
+            "Knop uitlijning"
+         ],
+         "Align your button to the left, right or center of the module.": [
+            "Lijn uw knop uit op links, rechts of in het midden van de module."
+         ],
+         "Here you can define the alignment of Button": [
+            "Hier kunt u de uitlijning van Button definiëren"
+         ],
+         "iCalendar": [
+            "iCalendar"
+         ],
+         " Outlook 365": [
+            "Outlook 365"
+         ],
+         " Outlook Live": [
+            "OutlookLive"
+         ],
+         "Export Outlook .ics file": [
+            "Exporteer Outlook .ics-bestand"
+         ],
+         "Events Ticket": [
+            "Evenementen Ticket"
+         ],
+         "Show Event Tickets": [
+            "Toon tickets voor evenementen"
+         ],
+         "Display the event tickets information.": [
+            "Geef de informatie over de evenementtickets weer."
+         ],
+         "Show Event RSVP": [
+            "Toon Evenement RSVP"
+         ],
+         "Display the event RSVP information.": [
+            "Geef de RSVP-informatie van de gebeurtenis weer."
+         ],
+         "Show User Confirmations": [
+            "Gebruikersbevestigingen weergeven"
+         ],
+         "Choose to display a list of events to which a specific user has confirmed attendance.": [
+            "Kies ervoor om een lijst met gebeurtenissen weer te geven waarvoor een specifieke gebruiker de aanwezigheid heeft bevestigd."
+         ],
+         "Show The Checkout": [
+            "De kassa weergeven"
+         ],
+         "Choose to display the checkout experience.": [
+            "Kies ervoor om de betaalervaring weer te geven."
+         ],
+         "Show Success Message": [
+            "Bericht over succes weergeven"
+         ],
+         "Choose to show the success message after successful checkout.": [
+            "Kies ervoor om het succesbericht weer te geven na succesvol afrekenen."
+         ],
+         "Show Attendees": [
+            "Deelnemers weergeven"
+         ],
+         "Choose to show a list of all confirmed event attendees.": [
+            "Kies ervoor om een lijst met alle bevestigde deelnemers aan het evenement weer te geven."
+         ],
+         "Show Protected Content": [
+            "Beveiligde inhoud weergeven"
+         ],
+         "Choose to show protected content only to registered event attendees.": [
+            "Kies ervoor om beveiligde inhoud alleen weer te geven aan geregistreerde deelnemers aan evenementen."
+         ],
+         "Show Attendee Registration": [
+            "Deelnemersregistratie weergeven"
+         ],
+         "Choose to show the attendee registration.": [
+            "Kies ervoor om de deelnemersregistratie weer te geven."
+         ],
+         "Easily integrate The Events Calendar plugin into Divi using our custom event modules to display beautiful highly-customizable grids, calendars, lists, and single event pages with incredible options and features for selecting, displaying, and styling events in the Visual Builder.": [
+            ""
+         ],
+         "Pee-Aye Creative": [
+            "Pee-Aye Creatief"
+         ],
+         "https://peeayecreative.com": [
+            "https://peeayecreative.com"
+         ]
+      }
+   }
+}

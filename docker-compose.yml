@@ -1,0 +1,74 @@
+# FellowshipLIFE — local WordPress multisite
+# Site:  http://fellowshiplife.localhost   (subdirectory multisite, 7 subsites)
+# Mail:  http://localhost:8025             (Mailpit catches all outgoing mail)
+# DB:    localhost:3307                    (credentials in .env)
+#
+# Matches production: PHP 8.3, MariaDB 10.11, Apache.
+
+services:
+  db:
+    image: mariadb:10.11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    command: ["--max_allowed_packet=256M", "--innodb_buffer_pool_size=1G"]
+    volumes:
+      - db_data:/var/lib/mysql
+    ports:
+      - "127.0.0.1:3307:3306"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  wordpress:
+    build: ./config
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      WP_LOCAL_DB_NAME: ${DB_NAME}
+      WP_LOCAL_DB_USER: ${DB_USER}
+      WP_LOCAL_DB_PASSWORD: ${DB_PASSWORD}
+      WP_LOCAL_DB_HOST: db
+    volumes:
+      - ./public_html:/var/www/html
+      - ./config/php-local.ini:/usr/local/etc/php/conf.d/zz-local.ini:ro
+    ports:
+      - "127.0.0.1:80:80"
+    extra_hosts:
+      # WordPress loopback requests (cron, site health) go to this container
+      - "fellowshiplife.localhost:127.0.0.1"
+
+  wpcli:
+    image: wordpress:cli-php8.3
+    profiles: ["tools"]
+    user: "33:33"
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      WP_LOCAL_DB_NAME: ${DB_NAME}
+      WP_LOCAL_DB_USER: ${DB_USER}
+      WP_LOCAL_DB_PASSWORD: ${DB_PASSWORD}
+      WP_LOCAL_DB_HOST: db
+      HTTP_HOST: fellowshiplife.localhost
+    volumes:
+      - ./public_html:/var/www/html
+      - ./config/php-local.ini:/usr/local/etc/php/conf.d/zz-local.ini:ro
+      - ./db-init:/db-init
+      - ./tools:/tools:ro
+
+  mailpit:
+    image: axllent/mailpit:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8025:8025"
+
+volumes:
+  db_data:

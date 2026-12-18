@@ -1,0 +1,1012 @@
+{
+  "name": "decm/child-module",
+  "d4Shortcode": "decm_event_filter_child",
+  "title": "Filter",
+  "titles": "Filter",
+  "category": "child-module",
+  "moduleIcon": "decm/event-filter-parent",
+  "attributes": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}} .dec-filter-label, {{selector}} .dec-filter-header .dec-filter-search__input, {{selector}} .dec-filter-event-category-inline",
+      "default": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Filter"
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": false
+        },
+        "border": {
+          "important": true
+        },
+        "overflow": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}}"
+            },
+            "tablet": {
+              "value": "{{selector}}"
+            },
+            "phone": {
+              "value": "{{selector}}"
+            }
+          }
+        }
+      }
+    },
+    "title": {
+      "type": "object",
+      "selector": "{{selector}} .event_filter_child__title",
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Search"
+          }
+        }
+      },
+      "tagName": "div",
+      "attributes": {
+        "class": "event_filter_child__title"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "date_range_format": {
+      "type": "object",
+      "selector": "{{selector}} .dec-date-range-format",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "MMMM D, YYYY"
+          }
+        }
+      },
+      "tagName": "div",
+      "attributes": {
+        "class": "dec-date-range-format"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "search_search_criteria": {
+      "type": "object",
+      "selector": "{{selector}} .dec-search-criteria",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "search_content_title"
+          }
+        }
+      },
+      "tagName": "div",
+      "attributes": {
+        "class": "dec-search-criteria"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "search_description_logic": {
+      "type": "object",
+      "selector": "{{selector}} .dec-search-description-logic",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "or"
+          }
+        }
+      },
+      "tagName": "div",
+      "attributes": {
+        "class": "dec-search-description-logic"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_display_inline": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "FilterText": {
+      "type": "object",
+      "selector": "{{selector}} .dec-filter-label, {{selector}} .dec-filter-header .dec-filter-search__input, {{selector}} .dec-filter-event-category-inline",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "filter_multiple_select": {
+      "type": "object",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2"
+                }
+              }
+            }
+          }
+        },
+        "innerContent": {
+          "desktop": {
+            "value": "single"
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "event_calendar_module__title"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "filter_option_show": {
+      "type": "object",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2"
+                }
+              }
+            }
+          }
+        },
+        "innerContent": {
+          "desktop": {
+            "value": "Relevent Future Data"
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "event_calendar_module__title"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_alphabetical_order": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "filter_label_text": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "search_button_text": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "show_dropdown_icon": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "event_calendar_module__title"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "content": {
+      "type": "object",
+      "selector": "{{selector}} .event_filter_child__content",
+      "tagName": "div",
+      "attributes": {
+        "class": "event_filter_child__content"
+      },
+      "inlineEditor": "richText",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "icon": {
+      "type": "object",
+      "selector": "{{selector}} .event_filter_child__icon"
+    },
+    "dateRangeCalendarBackground": {
+      "type": "object",
+      "selector": ".daterangepicker.decm-event-filter-daterangepicker .drp-calendar .calendar-table",
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#ffffff"
+              }
+            }
+          },
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "sync": "on",
+                  "topLeft": "4px",
+                  "topRight": "4px",
+                  "bottomLeft": "4px",
+                  "bottomRight": "4px"
+                },
+                "styles": {
+                  "all": {
+                    "width": "0px",
+                    "color": "transparent",
+                    "style": "none"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .drp-calendar .calendar-table"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .drp-calendar .calendar-table"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .drp-calendar .calendar-table"
+            }
+          }
+        },
+        "border": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .drp-calendar .calendar-table"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .drp-calendar .calendar-table"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .drp-calendar .calendar-table"
+            }
+          }
+        },
+        "boxShadow": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .drp-calendar .calendar-table"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .drp-calendar .calendar-table"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .drp-calendar .calendar-table"
+            }
+          }
+        }
+      }
+    },
+    "dateRangeNavLeft": {
+      "type": "object",
+      "selector": ".daterangepicker.decm-event-filter-daterangepicker .calendar-table .prev span",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": "#000000"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "dateRangeNavRight": {
+      "type": "object",
+      "selector": ".daterangepicker.decm-event-filter-daterangepicker .calendar-table .next span",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": "#000000"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "dateRangeCalendarText": {
+      "type": "object",
+      "selector": ".daterangepicker.decm-event-filter-daterangepicker .calendar-table th, .daterangepicker.decm-event-filter-daterangepicker .calendar-table td.available:not(.off):not(.active), .daterangepicker.decm-event-filter-daterangepicker .drp-selected",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "weight": "400",
+                  "size": "12px",
+                  "color": "#333333"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .calendar-table th, .daterangepicker.decm-event-filter-daterangepicker .calendar-table td.available:not(.off):not(.active), .daterangepicker.decm-event-filter-daterangepicker .drp-selected"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .calendar-table th, .daterangepicker.decm-event-filter-daterangepicker .calendar-table td.available:not(.off):not(.active), .daterangepicker.decm-event-filter-daterangepicker .drp-selected"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .calendar-table th, .daterangepicker.decm-event-filter-daterangepicker .calendar-table td.available:not(.off):not(.active), .daterangepicker.decm-event-filter-daterangepicker .drp-selected"
+            }
+          }
+        }
+      }
+    },
+    "dateRangeSelectedRange": {
+      "type": "object",
+      "selector": ".daterangepicker.decm-event-filter-daterangepicker td.active, .daterangepicker.decm-event-filter-daterangepicker td.active:hover",
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#357ebd"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker td.active, .daterangepicker.decm-event-filter-daterangepicker td.active:hover"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker td.active, .daterangepicker.decm-event-filter-daterangepicker td.active:hover"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker td.active, .daterangepicker.decm-event-filter-daterangepicker td.active:hover"
+            }
+          }
+        }
+      }
+    },
+    "dateRangeSelectedRangeHighlight": {
+      "type": "object",
+      "selector": ".daterangepicker.decm-event-filter-daterangepicker td.in-range:not(.active):not(.off)",
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#ebf4f8"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker td.in-range:not(.active):not(.off)"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker td.in-range:not(.active):not(.off)"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker td.in-range:not(.active):not(.off)"
+            }
+          }
+        }
+      }
+    },
+    "dateRangePastFutureDatesBackground": {
+      "type": "object",
+      "selector": ".daterangepicker.decm-event-filter-daterangepicker td.off",
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#ffffff"
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker td.off"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker td.off"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker td.off"
+            }
+          }
+        }
+      }
+    },
+    "dateRangePastFutureDatesText": {
+      "type": "object",
+      "selector": ".daterangepicker.decm-event-filter-daterangepicker td.off",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": "#999999"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker td.off"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker td.off"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker td.off"
+            }
+          }
+        }
+      }
+    },
+    "dateRangeCancelButton": {
+      "type": "object",
+      "selector": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn",
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#eeeeee"
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "12px",
+                  "weight": "700",
+                  "color": "#333333"
+                }
+              }
+            }
+          },
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "sync": "on",
+                  "topLeft": "4px",
+                  "topRight": "4px",
+                  "bottomLeft": "4px",
+                  "bottomRight": "4px"
+                },
+                "styles": {
+                  "all": {
+                    "width": "1px",
+                    "color": "#cccccc",
+                    "style": "solid"
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "padding": {
+                  "sync": "off",
+                  "top": "6px",
+                  "right": "12px",
+                  "bottom": "6px",
+                  "left": "12px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn"
+            }
+          }
+        },
+        "border": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn"
+            }
+          }
+        },
+        "button": {
+          "important": true
+        },
+        "font": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn"
+            }
+          }
+        },
+        "spacing": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .cancelBtn"
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "button": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "dateRangeCancelButton",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/button",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Cancel Button",
+                  "attrName": "dateRangeCancelButton",
+                  "fields": {
+                    "fontGroup": {
+                      "component": {
+                        "props": {
+                          "fields": {
+                            "lineHeight": {
+                              "render": false
+                            },
+                            "textAlign": {
+                              "render": false
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "borderGroup": {
+                      "component": {
+                        "props": {
+                          "fields": {
+                            "styles": {
+                              "render": false
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "buttonIconGroup": {
+                      "component": {
+                        "props": {
+                          "fields": {
+                            "settings": {
+                              "features": {
+                                "hover": false
+                              }
+                            },
+                            "placement": {
+                              "features": {
+                                "hover": false
+                              }
+                            },
+                            "onHover": {
+                              "features": {
+                                "hover": false
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "dateRangeApplyButton": {
+      "type": "object",
+      "selector": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn",
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#2ea3f2"
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "size": "12px",
+                  "weight": "700",
+                  "color": "#ffffff"
+                }
+              }
+            }
+          },
+          "border": {
+            "desktop": {
+              "value": {
+                "radius": {
+                  "sync": "on",
+                  "topLeft": "4px",
+                  "topRight": "4px",
+                  "bottomLeft": "4px",
+                  "bottomRight": "4px"
+                },
+                "styles": {
+                  "all": {
+                    "width": "1px",
+                    "color": "#2ea3f2",
+                    "style": "solid"
+                  }
+                }
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "padding": {
+                  "sync": "off",
+                  "top": "6px",
+                  "right": "12px",
+                  "bottom": "6px",
+                  "left": "12px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn"
+            }
+          }
+        },
+        "border": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn"
+            }
+          }
+        },
+        "button": {
+          "important": true
+        },
+        "font": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn"
+            }
+          }
+        },
+        "spacing": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn"
+            },
+            "tablet": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn"
+            },
+            "phone": {
+              "value": ".daterangepicker.decm-event-filter-daterangepicker .applyBtn"
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "button": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "dateRangeApplyButton",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/button",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Apply Button",
+                  "attrName": "dateRangeApplyButton",
+                  "fields": {
+                    "fontGroup": {
+                      "component": {
+                        "props": {
+                          "fields": {
+                            "lineHeight": {
+                              "render": false
+                            },
+                            "textAlign": {
+                              "render": false
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "borderGroup": {
+                      "component": {
+                        "props": {
+                          "fields": {
+                            "styles": {
+                              "render": false
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "buttonIconGroup": {
+                      "component": {
+                        "props": {
+                          "fields": {
+                            "settings": {
+                              "features": {
+                                "hover": false
+                              }
+                            },
+                            "placement": {
+                              "features": {
+                                "hover": false
+                              }
+                            },
+                            "onHover": {
+                              "features": {
+                                "hover": false
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "customCssFields": {
+    "contentContainer": {
+      "subName": "contentContainer",
+      "selectorSuffix": " .event_filter_child__content-container"
+    },
+    "title": {
+      "subName": "title",
+      "selectorSuffix": " .event_filter_child__title"
+    },
+    "content": {
+      "subName": "content",
+      "selectorSuffix": " .event_filter_child__content"
+    },
+    "icon": {
+      "subName": "icon",
+      "selectorSuffix": " .event_filter_child__icon"
+    }
+  }
+}

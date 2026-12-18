@@ -1,0 +1,730 @@
+/**
+ * PAC Global Settings page. Matches the Pee-Aye Creative plugin dashboards
+ * (same colours, font, frame and settings-card style as their shared plugin UI).
+ */
+.pac-gs {
+    --pac-gs-green-600: #0d2904;
+    --pac-gs-green-500: #1a5108;
+    --pac-gs-green-400: #287a0c;
+    --pac-gs-green-300: #42cb14;
+    --pac-gs-green-100: #d7facb;
+    --pac-gs-background: #f1f5f9;
+    --pac-gs-heading: #1d2327;
+    --pac-gs-description: #4c5866;
+    --pac-gs-checkbox: #a3b0c2;
+    --pac-gs-border: #cbd5e1;
+    --pac-gs-blue-400: #00567d;
+    --pac-gs-blue-500: #003a53;
+    --pac-gs-label: #3c434a;
+    padding-block: 30px;
+    padding-inline: 10px 30px;
+    color: var(--pac-gs-description);
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    line-height: 19px;
+}
+
+.pac-gs *,
+.pac-gs *::before,
+.pac-gs *::after {
+    box-sizing: border-box;
+}
+
+/* Other plugins' notices are hidden here, as on the PAC plugin dashboards. */
+.pac-gs-page #wpbody-content > .notice,
+.pac-gs-page #wpbody-content > .updated,
+.pac-gs-page #wpbody-content > .error,
+.pac-gs-page #wpbody-content > .update-nag,
+.pac-gs-page .wp-header-end {
+    display: none !important;
+}
+
+/* One frame holds the header and the body */
+.pac-gs-frame {
+    border-radius: 8px;
+    background: var(--pac-gs-background);
+    box-shadow: 0 8px 24px rgb(34 44 57 / 8%);
+}
+
+/* Header bar */
+.pac-gs-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    min-height: 58px;
+    padding: 8px 16px;
+    border-radius: 8px 8px 0 0;
+    background: var(--pac-gs-green-600);
+}
+
+.pac-gs-header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pac-gs-header-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+}
+
+.pac-gs-header-logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.pac-gs .pac-gs-title {
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    font-family: Poppins, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+}
+
+/* Badge with its tooltip */
+.pac-gs-badge-wrap {
+    position: relative;
+    display: flex;
+}
+
+.pac-gs-badge {
+    display: flex;
+    align-items: center;
+    min-height: 24px;
+    padding: 0 10px;
+    border-radius: 100px;
+    background: var(--pac-gs-green-500);
+    color: var(--pac-gs-green-100);
+    font-size: 12px;
+    cursor: help;
+}
+
+.pac-gs-badge:focus-visible {
+    outline: 2px solid var(--pac-gs-green-300);
+    outline-offset: 2px;
+}
+
+.pac-gs-tooltip {
+    position: absolute;
+    top: calc(100% + 10px);
+    inset-inline-end: 0;
+    z-index: 10;
+    width: max-content;
+    max-width: 320px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    background: var(--pac-gs-heading);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    color: #fff;
+    font-size: 12px;
+    line-height: 18px;
+    white-space: normal;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out, visibility 0.2s ease-in-out;
+    pointer-events: none;
+}
+
+.pac-gs-tooltip::before {
+    content: "";
+    position: absolute;
+    bottom: 100%;
+    inset-inline-end: 20px;
+    border: 6px solid transparent;
+    border-bottom-color: var(--pac-gs-heading);
+}
+
+.pac-gs-badge-wrap:hover .pac-gs-tooltip,
+.pac-gs-badge:focus + .pac-gs-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Escape closes it until the pointer or focus leaves (set by global-settings.js). */
+.pac-gs-badge-wrap.is-dismissed .pac-gs-tooltip {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* Body */
+.pac-gs-body {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 0;
+    padding: 30px;
+}
+
+.pac-gs-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Same as the green Save Changes button in the PAC plugin dashboards. */
+.pac-gs .pac-gs-save {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-height: 32px;
+    padding: 1px 12px 1px 6px;
+    border: 0;
+    border-radius: 100px;
+    background: var(--pac-gs-green-300);
+    box-shadow: none;
+    color: #fff;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.pac-gs .pac-gs-save:hover {
+    background: var(--pac-gs-green-400);
+    color: #fff;
+}
+
+.pac-gs .pac-gs-save:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.pac-gs-save-icon {
+    display: inline-flex;
+    align-items: center;
+}
+
+/* While saving: faded, not clickable, icon and text hidden behind a spinner (set by global-settings.js). */
+.pac-gs .pac-gs-save.is-saving {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.pac-gs-save.is-saving .pac-gs-save-icon,
+.pac-gs-save.is-saving .pac-gs-save-text {
+    visibility: hidden;
+}
+
+.pac-gs-save.is-saving::after {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border: 2px solid transparent;
+    border-top: 2px solid #fff;
+    border-radius: 9999px;
+    animation: pac-gs-spin 0.6s linear infinite;
+}
+
+@keyframes pac-gs-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Settings cards (same as the Divi Assistant plugin settings) */
+.pac-gs-card {
+    padding: 20px;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.pac-gs .pac-gs-card-title {
+    margin: 0 0 7px;
+    padding: 0;
+    color: var(--pac-gs-heading);
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+}
+
+.pac-gs .pac-gs-card-description {
+    margin: 2px 0 15px;
+    color: var(--pac-gs-description);
+    font-size: 13px;
+    line-height: 19px;
+}
+
+/* Same divider as the Divi Assistant settings: 2px in the page background colour, 15px either side. */
+.pac-gs-setting + .pac-gs-setting {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 2px solid var(--pac-gs-background);
+}
+
+.pac-gs-setting-title {
+    display: block;
+    color: var(--pac-gs-heading);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+.pac-gs .pac-gs-setting-description {
+    margin: 2px 0 10px;
+    color: var(--pac-gs-description);
+    font-size: 13px;
+    line-height: 19px;
+}
+
+/* Fields */
+.pac-gs-field {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+/* Same text box as Divi Assistant's Export File Name: full width, 40px, light 2px border, bright green when focused. */
+.pac-gs input[type="text"] {
+    width: 100%;
+    min-height: 40px;
+    margin: 0;
+    padding: 5.5px 6px 5.5px 10px;
+    border: 2px solid var(--pac-gs-background);
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: none;
+    color: var(--pac-gs-description);
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 19px;
+}
+
+.pac-gs input[type="text"]:focus {
+    border-color: var(--pac-gs-green-300);
+    box-shadow: none;
+    outline: none;
+}
+
+.pac-gs-icon-preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    background: var(--pac-gs-heading);
+}
+
+.pac-gs-icon-preview img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.pac-gs-roles {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.pac-gs-role {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--pac-gs-label);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 19px;
+}
+
+/* Same tick box as Divi Assistant's Export Options: 24px, grey 2px border, dark green with a white tick when ticked. */
+.pac-gs input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    margin: 0;
+    border: 2px solid var(--pac-gs-checkbox);
+    border-radius: 4px;
+    background: #fff;
+    box-shadow: none;
+    appearance: none;
+}
+
+.pac-gs input[type="checkbox"]:checked::before {
+    content: none;
+}
+
+.pac-gs input[type="checkbox"]:checked {
+    border-color: var(--pac-gs-green-400);
+    background: var(--pac-gs-green-400) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M8.51543 14.6411C8.33063 14.6411 8.15506 14.5672 8.0257 14.4379L4.84702 11.2592C4.57443 10.9866 4.57443 10.5477 4.84702 10.2797C5.11961 10.0071 5.55853 10.0071 5.8265 10.2797L8.51543 12.9686L14.4939 6.99015C14.7665 6.71756 15.2054 6.71756 15.4734 6.99015C15.746 7.26274 15.746 7.70165 15.4734 7.96962L9.00517 14.4379C8.87581 14.5672 8.70024 14.6411 8.51543 14.6411Z' fill='white'/%3E%3C/svg%3E") center / 20px no-repeat;
+}
+
+.pac-gs input[type="checkbox"]:focus {
+    border-color: var(--pac-gs-green-400);
+    box-shadow: 0 0 0 1px var(--pac-gs-green-400);
+    outline: none;
+}
+
+.pac-gs input[type="checkbox"]:disabled {
+    opacity: 0.6;
+}
+
+/* Buttons: same as Divi Assistant's blue "Export Settings" pill (shared plugin UI primary button). */
+.pac-gs .pac-gs-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    height: 32px;
+    min-height: 32px;
+    padding: 1px 12px;
+    border: 0;
+    border-radius: 100px;
+    background: var(--pac-gs-blue-400);
+    box-shadow: none;
+    color: #fff;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.pac-gs .pac-gs-button:has(.pac-gs-button-icon) {
+    padding-left: 6px;
+}
+
+.pac-gs .pac-gs-button:hover,
+.pac-gs .pac-gs-button:focus {
+    background: var(--pac-gs-blue-500);
+    box-shadow: none;
+    color: #fff;
+}
+
+.pac-gs-button-icon {
+    display: inline-flex;
+    align-items: center;
+}
+
+/* The browser's own "Choose file" button, styled like the buttons above. */
+.pac-gs input[type="file"] {
+    color: var(--pac-gs-description);
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+}
+
+.pac-gs input[type="file"]::file-selector-button {
+    height: 32px;
+    margin-right: 10px;
+    padding: 1px 12px;
+    border: 0;
+    border-radius: 100px;
+    background: var(--pac-gs-blue-400);
+    color: #fff;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.pac-gs input[type="file"]::file-selector-button:hover {
+    background: var(--pac-gs-blue-500);
+}
+
+.pac-gs .pac-gs-link {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--pac-gs-green-400);
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.pac-gs .pac-gs-link:hover,
+.pac-gs .pac-gs-link:focus {
+    color: var(--pac-gs-green-600);
+}
+
+.pac-gs .pac-gs-save:focus-visible,
+.pac-gs .pac-gs-button:focus-visible,
+.pac-gs .pac-gs-link:focus-visible {
+    outline: 2px solid var(--pac-gs-green-400);
+    outline-offset: 2px;
+}
+
+/* Export / Import cards: second body under the settings form, sharing its gap. */
+.pac-gs [hidden] {
+    display: none !important;
+}
+
+/* Side menu + content, same as the Divi Assistant dashboard: white 350px menu on the left. */
+.pac-gs-inner {
+    display: flex;
+    align-items: stretch;
+}
+
+.pac-gs-sidebar {
+    flex: 0 0 350px;
+    padding: 20px 24px;
+    border-radius: 0 0 0 8px;
+    background: #fff;
+}
+
+.pac-gs-main {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.pac-gs-tabs {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Same as Divi Assistant's .pac_da_tab: grey row, dark green with light green text when active or hovered. */
+.pac-gs .pac-gs-tab {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 6px;
+    border-radius: 8px;
+    background: var(--pac-gs-background);
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+}
+
+.pac-gs-tab svg {
+    flex: 0 0 28px;
+    fill: var(--pac-gs-description);
+}
+
+.pac-gs-tab-title {
+    margin-inline: 10px auto;
+    padding: 4px 0;
+    color: var(--pac-gs-description);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+.pac-gs .pac-gs-tab:hover,
+.pac-gs .pac-gs-tab.is-active {
+    background: var(--pac-gs-green-600);
+}
+
+.pac-gs-tab:hover svg,
+.pac-gs-tab.is-active svg {
+    fill: #fff;
+}
+
+.pac-gs-tab:hover .pac-gs-tab-title,
+.pac-gs-tab.is-active .pac-gs-tab-title {
+    color: var(--pac-gs-green-100);
+}
+
+.pac-gs .pac-gs-tab:focus {
+    box-shadow: none;
+}
+
+.pac-gs .pac-gs-tab:focus-visible {
+    outline: 2px solid var(--pac-gs-green-400);
+    outline-offset: 2px;
+}
+
+.pac-gs input[type="password"],
+.pac-gs .pac-gs-textarea {
+    width: 100%;
+    min-height: 40px;
+    padding: 0 12px;
+    border: 2px solid var(--pac-gs-background);
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: none;
+    color: var(--pac-gs-description);
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+}
+
+/* Export / Import spacing, measured from Divi Assistant's Export/Import page: 7px under a title or label,
+   15px between groups, 10px between tick boxes, no divider lines inside a card. */
+.pac-gs-transfer .pac-gs-card-title {
+    margin-bottom: 7px;
+}
+
+.pac-gs-transfer .pac-gs-card-description {
+    margin: 0 0 15px;
+}
+
+.pac-gs-transfer .pac-gs-setting + .pac-gs-setting {
+    margin-top: 15px;
+    padding-top: 0;
+    border-top: 0;
+}
+
+.pac-gs-transfer .pac-gs-setting-title {
+    margin-bottom: 7px;
+}
+
+.pac-gs-transfer .pac-gs-roles {
+    gap: 10px;
+}
+
+.pac-gs-import-steps {
+    margin-top: 15px;
+}
+
+.pac-gs-import-locked {
+    margin-bottom: 15px;
+}
+
+/* Password boxes: same as the text boxes above (Divi Assistant's Export File Name box). */
+.pac-gs input[type="password"] {
+    padding: 5.5px 6px 5.5px 10px;
+    line-height: 19px;
+}
+
+.pac-gs-transfer .pac-gs-setting-title + .pac-gs-roles {
+    margin-top: 10px;
+}
+
+.pac-gs .pac-gs-textarea {
+    display: block;
+    padding: 8px 10px;
+    line-height: 19px;
+    resize: vertical;
+}
+
+.pac-gs .pac-gs-export-text {
+    margin-top: 15px;
+    min-height: 120px;
+}
+
+.pac-gs input[type="password"]:focus,
+.pac-gs .pac-gs-textarea:focus {
+    border-color: var(--pac-gs-green-300);
+    box-shadow: none;
+    outline: none;
+}
+
+.pac-gs .pac-gs-button:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.pac-gs-status {
+    color: var(--pac-gs-heading);
+    font-weight: 500;
+}
+
+.pac-gs .pac-gs-nothing {
+    margin: 12px 0 0;
+    font-style: italic;
+}
+
+.pac-gs-import-rows,
+.pac-gs-import-results {
+    margin: 0 0 15px;
+    padding: 0;
+    list-style: none;
+}
+
+.pac-gs-import-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 16px;
+    max-width: 640px;
+    margin: 0;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--pac-gs-background);
+}
+
+.pac-gs-import-state {
+    font-size: 12px;
+}
+
+.pac-gs-import-row.is-ready .pac-gs-import-state {
+    color: var(--pac-gs-green-400);
+    font-weight: 600;
+}
+
+.pac-gs-import-row:not(.is-ready) .pac-gs-import-name {
+    opacity: 0.7;
+}
+
+.pac-gs-import-result {
+    margin: 0 0 10px;
+    color: var(--pac-gs-heading);
+}
+
+.pac-gs-import-mark {
+    display: inline-block;
+    width: 18px;
+    font-weight: 700;
+}
+
+.pac-gs-import-result.is-ok .pac-gs-import-mark {
+    color: var(--pac-gs-green-400);
+}
+
+.pac-gs-import-result.is-failed .pac-gs-import-mark {
+    color: #d63638;
+}
+
+.pac-gs-import-notes {
+    margin: 4px 0 0 18px;
+    padding: 0;
+    list-style: disc inside;
+    color: var(--pac-gs-description);
+}
+
+@media (max-width: 782px) {
+    .pac-gs {
+        padding-block: 16px;
+        padding-inline: 0 10px;
+    }
+
+    .pac-gs-body {
+        padding: 16px;
+    }
+
+    /* Menu above the content on small screens. */
+    .pac-gs-inner {
+        flex-direction: column;
+    }
+
+    .pac-gs-sidebar {
+        flex-basis: auto;
+        padding: 16px 16px 6px;
+        border-radius: 0;
+    }
+
+    /* The badge wraps under the title here, so the tooltip opens from its start edge. */
+    .pac-gs-tooltip {
+        inset-inline-start: 0;
+        inset-inline-end: auto;
+        max-width: min(320px, calc(100vw - 60px));
+    }
+
+    .pac-gs-tooltip::before {
+        inset-inline-start: 20px;
+        inset-inline-end: auto;
+    }
+}

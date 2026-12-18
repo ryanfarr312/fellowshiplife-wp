@@ -1,0 +1,2045 @@
+{
+   "domain": "decm-divi-event-calendar-module",
+   "locale_data": {
+      "decm-divi-event-calendar-module": {
+         "": {
+            "domain": "decm-divi-event-calendar-module",
+            "lang": "ar"
+         },
+         "Divi Events Calendar requires The Events Calendar to be installed and active. You can download ": [
+            "يتطلب تقويم أحداث Divi تثبيت تقويم الأحداث وتنشيطه. يمكنك تنزيل ملفات"
+         ],
+         "Organizer": [
+            "المنظم"
+         ],
+         "Venue": [
+            "المكان"
+         ],
+         "Location": [
+            "الموقع"
+         ],
+         "Category": [
+            "التصنيف"
+         ],
+         "Price": [
+            "السعر"
+         ],
+         "All Day Event": [
+            "فعالية طيلة اليوم"
+         ],
+         "all-day": [
+            "طوال اليوم"
+         ],
+         "postponed": [
+            ""
+         ],
+         "canceled": [
+            ""
+         ],
+         "Website": [
+            "الموقع الالكتروني"
+         ],
+         "Date": [
+            "التاريخ"
+         ],
+         "Time": [
+            "الوقت"
+         ],
+         "Events Calendar": [
+            "تقويم الفعاليات"
+         ],
+         "Events": [
+            "الأحداث"
+         ],
+         "Add and customize the border for the upcoming events with all the standard border settings.": [
+            "إضافة وتخصيص الحدود للأحداث القادمة مع كافة إعدادات الحدود القياسية."
+         ],
+         "Navigation Buttons": [
+            "أزرار التنقل"
+         ],
+         "Add and customize the border for the calendar month navigation with all the standard border settings.": [
+            "إضافة الحدود وتخصيصها للتنقل في الشهر التقويمي مع كافة إعدادات الحدود القياسية."
+         ],
+         "View Buttons": [
+            "عرض الأزرار"
+         ],
+         "Tooltip": [
+            "تلميح"
+         ],
+         "Heading": [
+            "العنوان"
+         ],
+         "Customize and style the calendar Heading text with all the standard font and text settings.": [
+            "تخصيص نمط التقويم عنوان النص مع كافة إعدادات الخط والنص القياسية."
+         ],
+         "Choose to show or hide the event time zone.": [
+            "اختر إظهار أو إخفاء المنطقة الزمنية للحدث."
+         ],
+         "Days of the Week": [
+            "أيام الأسبوع"
+         ],
+         "Customize and style the days of the week text with all the standard font and text settings.": [
+            "تخصيص نمط أيام الأسبوع النص مع كل الخط القياسية وإعدادات النص."
+         ],
+         "Calendar Days": [
+            "أيام التقويم"
+         ],
+         "Customize and style the days on the calendar number text with all the standard font and text settings.": [
+            "تخصيص الأيام على نص رقم التقويم مع كافة إعدادات الخط والنصوص القياسية و نمطها."
+         ],
+         "Customize and style the upcoming events text with all the standard font and text settings.": [
+            "تخصيص ونمط نص الأحداث القادمة مع كل الخط القياسي وإعدادات النص."
+         ],
+         "Details": [
+            "تفاصيل"
+         ],
+         "Details Labels": [
+            "تسميات التفاصيل"
+         ],
+         "Navigation Button Box Shadow Settings": [
+            "إعدادات ظل مربع زر التنقل"
+         ],
+         "Add and customize the box shadow for the event featured image with all the standard box shadow settings.": [
+            "أضف وخصص ظل الصندوق للصورة المميزة للحدث باستخدام جميع إعدادات ظل الصندوق القياسية."
+         ],
+         "View Buttons Box Shadow Settings": [
+            "عرض إعدادات ظل مربع الأزرار"
+         ],
+         "Content": [
+            "المحتويات"
+         ],
+         "Views": [
+            "مشاهدات"
+         ],
+         "Links": [
+            "الروابط"
+         ],
+         "Heading Text": [
+            "نص العنوان"
+         ],
+         "Details Labels Text": [
+            "نص تسميات التفاصيل"
+         ],
+         "Details Text": [
+            "نص التفاصيل"
+         ],
+         "Dynamic Events": [
+            "الأحداث الديناميكية"
+         ],
+         "No": [
+            "لا"
+         ],
+         "Yes": [
+            "نعم"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display events for the current category or page.": [
+            "اختر تشغيل أو إيقاف تشغيل المحتوى الديناميكي للوحدة النمطية، والذي يسمح لك بوضع الوحدة النمطية في تخطيط Divi Theme Builder لعرض الأحداث بشكل ديناميكي للفئة أو الصفحة الحالية."
+         ],
+         "Default View": [
+            "العرض الافتراضي"
+         ],
+         "Choose which view is set by default.": [
+            "اختر طريقة العرض التي يتم تعيينها افتراضيا."
+         ],
+         "Month View": [
+            "مشاهدة الشهر"
+         ],
+         "Week View": [
+            "عرض الأسبوع"
+         ],
+         "Days View": [
+            "عرض الأيام"
+         ],
+         "List View": [
+            "عرض القائمة"
+         ],
+         "Show Month View Button": [
+            "إظهار زر عرض الشهر"
+         ],
+         "Choose to show or hide the button that toggles the month view.": [
+            "اختر إظهار الزر الذي يبدل طريقة عرض الشهر أو إخفاؤه."
+         ],
+         "Show Week View Button": [
+            "إظهار زر عرض الأسبوع"
+         ],
+         "Choose to show or hide the button that toggles the week view.": [
+            "اختر إظهار أو إخفاء الزر الذي يبدل عرض الأسبوع."
+         ],
+         "Show Day View Button": [
+            "إظهار زر عرض اليوم"
+         ],
+         "Choose to show or hide the button that toggles the day view.": [
+            "اختر إظهار الزر الذي يبدل عرض اليوم أو إخفاؤه."
+         ],
+         "Show List View Button": [
+            "إظهار زر عرض القائمة"
+         ],
+         "Choose to show or hide the button that toggles the list view.": [
+            "اختر إظهار الزر الذي يبدل طريقة عرض القائمة أو إخفاؤه."
+         ],
+         "Same Day Event Order": [
+            "ترتيب الحدث في نفس اليوم"
+         ],
+         "Choose the criteria for showing the order of events in a single day grid from top to bottom. ": [
+            "اختر معايير إظهار ترتيب الأحداث في شبكة يوم واحد من أعلى إلى أسفل. "
+         ],
+         "Start Time": [
+            "وقت البدء"
+         ],
+         "Duration": [
+            "المدة"
+         ],
+         "All Day": [
+            "طوال اليوم"
+         ],
+         "Title": [
+            "العنوان"
+         ],
+         "Choose to show or hide the upcoming event time above the title.": [
+            "اختر إظهار أو إخفاء وقت الحدث القادم فوق العنوان."
+         ],
+         "Show Tooltip": [
+            "عرض التلميح"
+         ],
+         "Choose to show or hide the event featured image.": [
+            "اختر إظهار أو إخفاء الصورة المميزة للحدث."
+         ],
+         "Show Title": [
+            "عرض العنوان"
+         ],
+         "Choose to show or hide the event title.": [
+            "اختر إظهار أو إخفاء عنوان الحدث."
+         ],
+         "Show Date": [
+            "عرض التاريخ"
+         ],
+         "Choose to show or hide the event date.": [
+            "اختر إظهار أو إخفاء تاريخ الحدث."
+         ],
+         "Date Format": [
+            "صيغة التاريخ"
+         ],
+         "By default, the module will use the the same date format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP date format here.": [
+            "بشكل افتراضي، سوف تستخدم الوحدة النمطية تنسيق التاريخ نفسه الذي قمت بتعيينه في إعدادات WordPress>عام. ومع ذلك ، إذا كنت ترغب في تجاوز تلك ، يمكنك إدخال تنسيق التاريخ PHP المناسب هنا."
+         ],
+         "Show Time": [
+            "موعد العرض"
+         ],
+         "Choose to show or hide the event time.": [
+            "اختر لإظهار أو إخفاء وقت الحدث."
+         ],
+         "Time Format": [
+            "صيغة الوقت"
+         ],
+         "By default, the module will use the the same time format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP time format here.": [
+            "بشكل افتراضي، سوف تستخدم الوحدة النمطية نفس تنسيق الوقت الذي قمت بتعيينه في إعدادات WordPress>عام. ومع ذلك ، إذا كنت ترغب في تجاوز تلك ، يمكنك إدخال تنسيق وقت PHP المناسب هنا."
+         ],
+         "Show End Time": [
+            "إظهار وقت الانتهاء"
+         ],
+         "Choose to show or hide the event end time.": [
+            "اختر إظهار وقت انتهاء الحدث أو إخفاؤه."
+         ],
+         "Show Time Zone": [
+            "إظهار المنطقة الزمنية"
+         ],
+         "Show Venue": [
+            "إظهار المكان"
+         ],
+         "Choose to show or hide the event venue.": [
+            "اختر إظهار أو إخفاء مكان الحدث."
+         ],
+         "Show Location": [
+            "إظهار الموقع"
+         ],
+         "Choose to show or hide the event location.": [
+            "اختر إظهار أو إخفاء موقع الحدث."
+         ],
+         "Show Location Street Address": [
+            "إظهار عنوان شارع الموقع"
+         ],
+         "Choose to show or hide the event location street address.": [
+            "اختر إظهار عنوان شارع موقع الحدث أو إخفاؤه."
+         ],
+         "Show Location Locality": [
+            "إظهار موقع محلي"
+         ],
+         "Choose to show or hide the event location locality.": [
+            "اختر إظهار أو إخفاء موقع الحدث المحلي."
+         ],
+         "Show Location Postal Code": [
+            "إظهار الرمز البريدي للموقع"
+         ],
+         "Choose to show or hide the event location postal code.": [
+            "اختر إظهار الرمز البريدي لموقع الحدث أو إخفاؤه."
+         ],
+         "Show Location Country": [
+            "إظهار بلد الموقع"
+         ],
+         "Choose to show or hide the event location country.": [
+            "اختر إظهار بلد موقع الحدث أو إخفاؤه."
+         ],
+         "Show Organizer": [
+            "إظهار المنظم"
+         ],
+         "Show Price": [
+            "إظهار السعر"
+         ],
+         "Choose to show or hide the event price.": [
+            "اختر إظهار أو إخفاء سعر الحدث."
+         ],
+         "Show Category": [
+            "إظهار الفئة"
+         ],
+         "Choose to show or hide the event excerpt.": [
+            "اختر إظهار أو إخفاء مقتطف الحدث."
+         ],
+         "Show Website": [
+            "إظهار موقع الويب"
+         ],
+         "Choose to show or hide the event website URL.": [
+            "اختر إظهار أو إخفاء عنوان URL لموقع ويب الحدث."
+         ],
+         "Show Excerpt": [
+            "أظهر مقتطفات"
+         ],
+         "Show Labels/Icons": [
+            "إظهار التسميات/الرموز"
+         ],
+         "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details.": [
+            "اختر إضافة تسميات أو رموز قبل كل عنصر حدث. أفضل استخدام لهذا الإعداد مع خيار تكديس تفاصيل الحدث."
+         ],
+         "None": [
+            "اي"
+         ],
+         "Labels": [
+            "العلامات"
+         ],
+         "Icons": [
+            "إضافة الرموز الاجتماعية لهذا الملف"
+         ],
+         "Labels And Icons": [
+            "التسميات والرموز"
+         ],
+         "Stack Labels/Icons": [
+            "تسميات المكدس/ الرموز"
+         ],
+         "Choose to stack each of the labels/icons on their own lines above the event detail instead of on the left.": [
+            "اختر تكديس كل من التسميات/الرموز على خطوطها الخاصة فوق تفاصيل الحدث بدلا من اليسار."
+         ],
+         "Show Colon After Labels": [
+            ""
+         ],
+         "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the feed. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range.": [
+            ""
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more categories are selected.": [
+            ""
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more organizer are selected.": [
+            ""
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more veneues are selected.": [
+            ""
+         ],
+         "Limit Past/Future Events": [
+            ""
+         ],
+         "Number Of Past Months To Load": [
+            "عدد الأشهر الماضية لتحميل"
+         ],
+         "Enter a number of months to set the limit on how far in the past events should load and show in the calendar.": [
+            "أدخل عددا من الشهور لتعيين الحد الأقصى لمدى تحميل الأحداث الماضية وإظهارها في التقويم."
+         ],
+         "Number Of Future Months To Load": [
+            "عدد الأشهر المقبلة لتحميل"
+         ],
+         "Enter a number of months to set the limit on how far in the future events should load and show in the calendar.": [
+            "أدخل عددا من الشهور لتعيين الحد الأقصى لمدى تحميل الأحداث المستقبلية وإظهارها في التقويم."
+         ],
+         "Choose to prevent the user from navigating or viewing months beyond the selected number of past or future months limit.": [
+            ""
+         ],
+         "Hide Months Beyond Range": [
+            ""
+         ],
+         "Only Show Featured Events": [
+            "إظهار الأحداث المميزة فقط"
+         ],
+         "Choose to only show featured events in the calendar.": [
+            "اختر عرض الأحداث المميزة فقط في التقويم."
+         ],
+         "Day of the Week Name": [
+            "اسم يوم الأسبوع"
+         ],
+         "Choose whether the days of the week should be abbreviated to show the full name.": [
+            "اختر ما إذا كان يجب اختصار أيام الأسبوع لإظهار الاسم الكامل."
+         ],
+         "Abbreviated": [
+            "مختصر"
+         ],
+         "Full Name": [
+            "الاسم بالكامل"
+         ],
+         "Days of Week Background Color": [
+            "أيام من لون خلفية الأسبوع"
+         ],
+         "Add a background color to the days of the week.": [
+            "أضف لونًا للخلفية إلى أيام الأسبوع."
+         ],
+         "Calendars Days Background Color": [
+            "التقويمات أيام لون الخلفية"
+         ],
+         "Add a background color to the days on the calendar.": [
+            "أضف لون الخلفية إلى الأيام الموجودة في التقويم."
+         ],
+         "Current Calendar Day Background Color": [
+            "لون خلفية يوم التقويم الحالي"
+         ],
+         "Set the background color for the current day on the calendar.": [
+            "اضبط لون الخلفية لليوم الحالي في التقويم."
+         ],
+         "Current Calendar Day Text Color": [
+            "لون نص يوم التقويم الحالي"
+         ],
+         "Set the text color for the current day on the calendar.": [
+            "تعيين لون النص لليوم الحالي على التقويم."
+         ],
+         "Past Calendar Days Background Color": [
+            "لون خلفية أيام التقويم الماضية"
+         ],
+         "Set the background color for the past days on the calendar.": [
+            "تعيين لون الخلفية للأيام الماضية على التقويم."
+         ],
+         "Past Calendar Days Text Color": [
+            "لون النص أيام التقويم الماضية"
+         ],
+         "Set the text color for the past days on the calendar.": [
+            "اضبط لون النص للتنقل خلال شهر التقويم."
+         ],
+         "Events Background Color": [
+            "لون خلفية الأحداث"
+         ],
+         "Set the background color for the upcoming events.": [
+            "تعيين لون الخلفية للأحداث القادمة."
+         ],
+         "Navigation Button Background Color": [
+            "لون خلفية زر التنقل"
+         ],
+         "Set the background color for the calendar navigation.": [
+            "تعيين لون الخلفية للتنقل التقويم."
+         ],
+         "Navigation Button Text Color": [
+            "لون نص زر التنقل"
+         ],
+         "Set the text color for the calendar navigation.": [
+            "تعيين لون النص للتنقل التقويم."
+         ],
+         "View Buttons Background Color": [
+            "عرض ألوان خلفية الأزرار"
+         ],
+         "Set the background color for the view buttons.": [
+            "تعيين لون الخلفية لأزرار العرض."
+         ],
+         "View Buttons Text Color": [
+            "عرض أزرار لون النص"
+         ],
+         "Set the text color for the view buttons.": [
+            "تعيين لون النص لأزرار العرض."
+         ],
+         "Current View Button Background Color": [
+            "لون خلفية زر العرض الحالي"
+         ],
+         "Set the background color for the current view button.": [
+            "تعيين لون الخلفية لزر العرض الحالي."
+         ],
+         "Current View Button Text Color": [
+            "لون نص زر العرض الحالي"
+         ],
+         "Set the text color for the current view button.": [
+            "تعيين لون النص لزر العرض الحالي."
+         ],
+         "Details Link Color": [
+            "تفاصيل الارتباط اللون"
+         ],
+         "Choose a color for the link text in the event details.": [
+            "اختر لونًا لنص الرابط في تفاصيل الحدث."
+         ],
+         "Details Icon Color": [
+            "لون أيقونة التفاصيل"
+         ],
+         "Choose a color for the icons in the event details.": [
+            "اختر لونا للأيقونات في تفاصيل الحدث."
+         ],
+         "Events Margin": [
+            "هامش الأحداث"
+         ],
+         "Adjust the spacing around the outside of the upcoming events.": [
+            "اضبط التباعد حول الأحداث القادمة من الخارج."
+         ],
+         "Events Padding": [
+            "الحشو الأحداث"
+         ],
+         "Adjust the spacing around the inside of the upcoming events.": [
+            "اضبط التباعد حول الأحداث القادمة من الداخل."
+         ],
+         "Calendar Days Border Width": [
+            "عرض حدود أيام التقويم"
+         ],
+         "Set the border width for the days on the calendar.": [
+            "قم بتعيين عرض الحدود للأيام الموجودة في التقويم."
+         ],
+         "Calendar Days Border Color": [
+            "لون حدود أيام التقويم"
+         ],
+         "Choose a border color for the days on the calendar.": [
+            "اختر لون حد الأيام في التقويم."
+         ],
+         "Days of Week Border Width": [
+            "عرض حدود أيام الأسبوع"
+         ],
+         "Set the border width for the days of the week.": [
+            "عيّن عرض الحد لأيام الأسبوع."
+         ],
+         "Days of Week Border Color": [
+            "أيام الأسبوع لون الحدود"
+         ],
+         "Choose a border color for the days of the week.": [
+            "اختر لون الحد لأيام الأسبوع."
+         ],
+         "Sunday": [
+            "الأحد"
+         ],
+         "Monday": [
+            "الإثنين"
+         ],
+         "Tuesday": [
+            "الثلاثاء"
+         ],
+         "Wednesday": [
+            "الأربعاء"
+         ],
+         "Thursday": [
+            "الخميس"
+         ],
+         "Friday": [
+            "الجمعة"
+         ],
+         "Saturday": [
+            "السبت"
+         ],
+         "Show Canceled And Postponed Events": [
+            ""
+         ],
+         "Choose to show canceled and postponed events in the calendar. A badge will be displayed on the event.": [
+            ""
+         ],
+         "Show Recurring Events": [
+            "إظهار الأحداث المتكررة"
+         ],
+         "Choose to show all recurring events in the calendar. ": [
+            "اختر إظهار كافة الأحداث المتكررة في التقويم. "
+         ],
+         "Single Event Page Links": [
+            "ارتباطات صفحة حدث واحد"
+         ],
+         "Choose to disable or replace the links to the single event page.": [
+            "اختر تعطيل الارتباطات إلى صفحة الحدث المفرد أو استبدالها."
+         ],
+         "Default": [
+            "افتراضي"
+         ],
+         "Disable Links": [
+            "تعطيل الارتباطات"
+         ],
+         "Replace With Custom Link": [
+            "استبدال مع ارتباط مخصص"
+         ],
+         "Redirect To Website Link": [
+            "إعادة توجيه إلى رابط موقع ويب"
+         ],
+         "Disable Event Calendar Title Link": [
+            "تعطيل ارتباط عنوان تقويم الأحداث"
+         ],
+         "Choose to disable the event calendar title from linking to the single event page.": [
+            "اختر تعطيل عنوان تقويم الحدث من الارتباط بصفحة الحدث المفردة."
+         ],
+         "Disable Event Title Link": [
+            "تعطيل ارتباط عنوان الحدث"
+         ],
+         "Choose to disable the event title from linking to the single event page.": [
+            "اختر تعطيل عنوان الحدث من الارتباط بصفحة الحدث المفردة."
+         ],
+         "Disable Event Image Link": [
+            "تعطيل ارتباط صورة الحدث"
+         ],
+         "Choose to disable the event featured image from linking to the single event page.": [
+            "اختر تعطيل صورة الحدث المميزة من الارتباط بصفحة الحدث المفردة."
+         ],
+         "Disable Event Button Link": [
+            "تعطيل ارتباط زر الحدث"
+         ],
+         "Choose to disable the event more info button from linking to the single event pages.": [
+            "اختر تعطيل الزر معلومات إضافية للحدث من الارتباط بصفحات الحدث المفردة."
+         ],
+         "Custom Single Event Page Link URL": [
+            "محدد موقع معلومات ارتباط صفحة حدث فردي مخصص"
+         ],
+         "Enter a custom URL to use instead of the default single event page link.": [
+            "أدخل عنوان URL مخصص لاستخدامه بدلا من الارتباط الافتراضي لصفحة حدث واحدة."
+         ],
+         "Custom Single Event Page Link Target": [
+            "هدف ارتباط صفحة حدث فردي مخصص"
+         ],
+         "Choose whether the custom single event page link opens in the same window or new tab.": [
+            "اختر ما إذا كان ارتباط صفحة الحدث المفرد المخصصة يفتح في نفس النافذة أو علامة تبويب جديدة."
+         ],
+         "In The Same Window": [
+            "في نفس النافذة"
+         ],
+         "In A New Tab": [
+            "في علامة تبويب جديدة"
+         ],
+         "Enable Category Links": [
+            "تمكين ارتباطات الفئة"
+         ],
+         "Choose to add links to the categories to link to their own archive pages.": [
+            "اختر إضافة روابط إلى الفئات لربطها بصفحات الأرشيف الخاصة بها."
+         ],
+         "Category Links Target": [
+            "هدف روابط الفئة"
+         ],
+         "Choose whether the category page links open in the same window or new tab.": [
+            "اختر ما إذا كانت ارتباطات صفحة الفئة مفتوحة في نفس النافذة أو علامة تبويب جديدة."
+         ],
+         "Enable Organizer Links": [
+            "تمكين ارتباطات المنظم"
+         ],
+         "Choose to add links to the organizers to link to their own archive pages.": [
+            "اختر إضافة روابط إلى المنظمين لربطها بصفحات الأرشيف الخاصة بهم."
+         ],
+         "Enable Venue Links": [
+            "تمكين روابط المكان"
+         ],
+         "Choose to add links to the venues to link to their own archive pages.": [
+            "اختر إضافة روابط إلى الأماكن لربطها بصفحات الأرشيف الخاصة بها."
+         ],
+         "Website Link": [
+            "رابط الموقع"
+         ],
+         "Choose an option for displaying the website link.": [
+            "اختر خيارا لعرض رابط موقع الويب."
+         ],
+         "Show Default Text": [
+            "إظهار النص الافتراضي"
+         ],
+         "Show URL": [
+            "إظهار عنوان URL"
+         ],
+         "Show Custom Text": [
+            "إظهار نص مخصص"
+         ],
+         "Custom Website Link Text": [
+            "نص ارتباط موقع ويب مخصص"
+         ],
+         "Enter custom text for the website link.": [
+            "أدخل نصا مخصصا لرابط موقع الويب."
+         ],
+         "Website Link Target": [
+            "هدف رابط الموقع"
+         ],
+         "Image Width": [
+            "عرض الصورة المصغرة"
+         ],
+         "Manually set a fixed width for the event featured image.": [
+            "قم يدويًا بتعيين عرض ثابت للصورة المميزة للحدث."
+         ],
+         "Events Carousel": [
+            "أحداث كاروسيل"
+         ],
+         "Elements": [
+            "عناصر"
+         ],
+         "Carousel Options": [
+            "خيارات الرف الدائري"
+         ],
+         "More Info Button": [
+            "زر معلومات إضافية"
+         ],
+         "Layout": [
+            "نسق"
+         ],
+         "Image": [
+            "صورة"
+         ],
+         "Carousel": [
+            "دائري"
+         ],
+         "Image Border": [
+            "حدود الصورة"
+         ],
+         "Navigation Border": [
+            "حدود التنقل"
+         ],
+         "Event Border": [
+            "حد الحدث"
+         ],
+         "Image Box Shadow Settings": [
+            "إعدادات ظل مربع الصورة"
+         ],
+         "Event Box Shadow Settings": [
+            "إعدادات ظل مربع الحدث"
+         ],
+         "Add and customize the box shadow for the individual events with all the standard box shadow settings.": [
+            "أضف وخصص ظل الصندوق للأحداث الفردية باستخدام جميع إعدادات ظل الصندوق القياسية."
+         ],
+         "Customize and style the event title text with all the standard font and text settings.": [
+            "تخصيص نص عنوان الحدث وتصميمه باستخدام جميع إعدادات الخط والنص القياسية."
+         ],
+         "Excerpt": [
+            "مقتطفات"
+         ],
+         "Customize and style the event excerpt text with all the standard font and text settings.": [
+            "تخصيص نص مقتطف من الحدث وتصميمه باستخدام جميع إعدادات الخط والنص القياسية."
+         ],
+         "Sizing": [
+            "تحجيم"
+         ],
+         "Enable this feature to customize the appearance of the button": [
+            "قم بتمكين هذه الميزة لتخصيص مظهر الزر"
+         ],
+         "Rows can be aligned to the left, right or center. By default, rows are centered within their parent section.": [
+            "يمكن محاذاة الصفوف إلى اليسار أو اليمين أو الوسط. بشكل افتراضي ، يتم توسيط الصفوف داخل القسم الأصلي."
+         ],
+         "Divi Events Calendar": [
+            "تقويم أحداث ديفي"
+         ],
+         "Divi Events Calendar ": [
+            "استخدم الرمز المختصر لتقويم الأحداث"
+         ],
+         "shortcode_param": [
+            "اختصار"
+         ],
+         "Total number of events to show.": [
+            "مجموع عدد الأحداث التي يجب عرضها."
+         ],
+         "Dynamic Event Content": [
+            "محتوى الحدث الديناميكي"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display event categories for the current category or page. This will also work on the single event pages and for the Theme Builder search results page!": [
+            "اختر تشغيل أو إيقاف تشغيل المحتوى الديناميكي للوحدة ، مما يسمح لك بوضع الوحدة في تخطيط Divi Theme Builder لعرض فئات الأحداث بشكل ديناميكي للفئة أو الصفحة الحالية. سيعمل هذا أيضًا على صفحات الأحداث الفردية ولصفحة نتائج البحث في Theme Builder!"
+         ],
+         "Show Featured Image": [
+            "إظهار الصورة المميزة"
+         ],
+         "Choose to show or hide the event organizer.": [
+            "اختر إظهار أو إخفاء منظم الحدث."
+         ],
+         "Choose to show or hide the event category.": [
+            "اختر إظهار أو إخفاء فئة الحدث."
+         ],
+         "Show More Info Button": [
+            "إظهار زر مزيد من المعلومات"
+         ],
+         "Choose to show or hide the event more info button.": [
+            "اختر إظهار أو إخفاء زر معلومات الحدث."
+         ],
+         "Show Prepositions & Dividers": [
+            "إظهار حروف الجر والفواصل"
+         ],
+         "Choose to show or hide the prepositions and dividers in the event details. This setting is best used with the option to stack event details.": [
+            "اختر إظهار أو إخفاء حروف الجر والفواصل في تفاصيل الحدث. أفضل استخدام لهذا الإعداد مع خيار تكديس تفاصيل الحدث."
+         ],
+         "Stack Event Details": [
+            "تفاصيل حدث المكدس"
+         ],
+         "Choose to stack each of the event details on their own lines instead of showing them in the default sentence format.": [
+            "اختر تكديس كل تفاصيل الحدث على أسطر خاصة بها بدلاً من عرضها بتنسيق الجملة الافتراضي."
+         ],
+         "Show Labels Or Icons": [
+            "إظهار التصنيفات أو الرموز"
+         ],
+         "Events Count": [
+            "عدد الأحداث"
+         ],
+         "Choose the total number of events to show in the feed. Remember, you can use pagination options as well for the website visitor to load more events.": [
+            "اختر العدد الإجمالي للأحداث المراد عرضها في الخلاصة. تذكر أنه يمكنك استخدام خيارات ترقيم الصفحات أيضًا لزائر الموقع لتحميل المزيد من الأحداث."
+         ],
+         "Included Categories": [
+            "الفئات المضمنة"
+         ],
+         "Choose which event categories you would like to show in the feed.": [
+            "اختر فئات الأحداث التي ترغب في عرضها في الموجز."
+         ],
+         "Excerpt Length": [
+            "طول المقتطفات"
+         ],
+         "If you are showing the event excerpt, this setting allows you to set a specific character limit for the text. The WordPress default is 270 characters.": [
+            "إذا كنت تعرض مقتطفًا من الحدث ، فإن هذا الإعداد يسمح لك بتعيين حد معين من الأحرف للنص. الافتراضي WordPress هو 270 حرفًا."
+         ],
+         "Events Offset Number": [
+            "عدد إزاحة الأحداث"
+         ],
+         "Choose how many events you want to skip in the feed. This is helpful if you want to feature one event at the top in a different module or style, then add a second module and start with the second event by inputting the number 1.": [
+            "اختر عدد الأحداث التي تريد تخطيها في الخلاصة. يعد هذا مفيدًا إذا كنت تريد تمييز حدث واحد في الجزء العلوي في وحدة نمطية أو نمط مختلف ، ثم أضف وحدة نمطية ثانية وابدأ بالحدث الثاني عن طريق إدخال الرقم 1."
+         ],
+         "Only Show Past Events": [
+            "إظهار الأحداث الماضية فقط"
+         ],
+         "Choose to use the module to show an archive of past events instead of upcoming events.": [
+            "اختر استخدام الوحدة لعرض أرشيف للأحداث الماضية بدلاً من الأحداث القادمة."
+         ],
+         "Columns": [
+            "الأعمدة"
+         ],
+         "Choose the number of columns you want to use to display your events. Note that the number of columns is sometimes dependent on the alignment options chosen.": [
+            "اختر عدد الأعمدة التي تريد استخدامها لعرض الأحداث الخاصة بك. لاحظ أن عدد الأعمدة يعتمد أحيانًا على خيارات المحاذاة المختارة."
+         ],
+         "1 Column": [
+            "عمود واحد"
+         ],
+         "2 Columns": [
+            "2 أعمدة"
+         ],
+         "3 Columns": [
+            "3 أعمدة"
+         ],
+         "4 Columns": [
+            "4 أعمدة"
+         ],
+         "Alignment": [
+            "انتقام"
+         ],
+         "Choose the alignment of the event featured image and details. Note that the alignment is sometimes dependent on the number of columns chosen.": [
+            "اختر محاذاة الصورة المميزة للحدث والتفاصيل. لاحظ أن المحاذاة تعتمد أحيانًا على عدد الأعمدة المختارة."
+         ],
+         "Image Left, Details Right": [
+            "الصورة إلى اليسار ، التفاصيل إلى اليمين"
+         ],
+         "Image Top,  Details  Bottom": [
+            "أعلى الصورة ، أسفل التفاصيل"
+         ],
+         "Image Right, Details Left": [
+            "صورة يمين ، تفاصيل اليسار"
+         ],
+         "Event Background Color": [
+            "لون خلفية الحدث"
+         ],
+         "Set a color for the background of the individual events.": [
+            "قم بتعيين لون لخلفية الأحداث الفردية."
+         ],
+         "You can pick unique background colors for Events.": [
+            "يمكنك اختيار ألوان خلفية فريدة للأحداث."
+         ],
+         "Icon Color Picker": [
+            "منتقي ألوان الأيقونة"
+         ],
+         "Label Color Picker": [
+            "منتقي ألوان التسمية"
+         ],
+         "Navigation Background Color": [
+            "لون خلفية التصفح"
+         ],
+         "You can pick unique background colors for Event Carousel Arrows.": [
+            "يمكنك اختيار ألوان خلفية فريدة لـ \"أسهم الحدث الكاراة\"."
+         ],
+         "Event Margin": [
+            "هامش الحدث"
+         ],
+         "Adjust the spacing around the outside of the individual events.": [
+            "اضبط التباعد حول الأحداث الفردية من الخارج."
+         ],
+         "Event Padding": [
+            "حشو الحدث"
+         ],
+         "Adjust the spacing around the inside of the individual events.": [
+            "اضبط التباعد حول الأحداث الفردية من الداخل."
+         ],
+         "More Info Button Text": [
+            "مزيد من نص زر المعلومات"
+         ],
+         "Enter custom text for the button.": [
+            "أدخل نصًا مخصصًا لارتباط Navigaion السابق."
+         ],
+         "Button Text": [
+            "زر كتابة"
+         ],
+         "Post button.": [
+            "زر المشاركة."
+         ],
+         "Image Alignment": [
+            "محاذاة الصورة"
+         ],
+         "Choose to align the event featured image to the left, center, or right.": [
+            "اختر لمحاذاة الصورة المميزة للحدث إلى اليسار أو الوسط أو اليمين."
+         ],
+         "Image Margin": [
+            "هامش الحدث"
+         ],
+         "Adjust the spacing around the outside of the event featured image.": [
+            "اضبط التباعد حول الصورة المميزة للحدث من الخارج."
+         ],
+         "Image Padding": [
+            "حشو الصورة"
+         ],
+         "Adjust the spacing around the inside of the event featured image.": [
+            "اضبط التباعد حول الصورة المميزة للحدث من الداخل."
+         ],
+         "Align To Bottom": [
+            "محاذاة إلى أسفل"
+         ],
+         "Choose to align the button to the bottom.": [
+            "محاذاة الزر إلى الأسفل"
+         ],
+         "Show Navigation Arrows": [
+            "إظهار أسهم التنقل"
+         ],
+         "Choose to show or hide the carousel next and previous navigation arrows.": [
+            "اختر إظهار أو إخفاء عرض أسهم التنقل التالية والسابقة في الرف الدائري."
+         ],
+         "Show Navigation Dots": [
+            "إظهار نقاط التنقل"
+         ],
+         "Choose to show or hide the carousel navigation dots.": [
+            "اختر إظهار أو إخفاء نقاط التنقل في الرف الدائري."
+         ],
+         "Mouse Drag": [
+            "سحب الماوس"
+         ],
+         "Enable the ability to drag the carousel slides using a mouse.": [
+            "قم بتمكين القدرة على سحب شرائح الرف الدائري باستخدام الماوس."
+         ],
+         "Touch Drag": [
+            "المس السحب"
+         ],
+         "Enable the ability to drag the carousel slides on touch screens.": [
+            "قم بتمكين القدرة على سحب شرائح الرف الدائري على شاشات اللمس."
+         ],
+         "Navigation Font size": [
+            "حجم خط التنقل"
+         ],
+         "Manually set the font size for navigation link.": [
+            "قم بتعيين حجم الخط لارتباط التنقل يدويًا."
+         ],
+         "Navigation Arrow Color": [
+            "لون سهم التنقل"
+         ],
+         "Set a color for the carousel next and previous navigation arrows.": [
+            "عيّن لونًا لسهم التنقل التالي والسابق في الرف الدائري."
+         ],
+         "Dot Navigation Color": [
+            "لون التنقل النقطي"
+         ],
+         "Set a color for the carousel navigation dots.": [
+            "عيّن لونًا لنقاط التنقل في الرف الدائري."
+         ],
+         "Active Dot Navigation Color": [
+            "لون ملاحة النقطة النشط"
+         ],
+         "Set a color for the carousel navigation active dot.": [
+            "عيّن لونًا للنقطة النشطة للتنقل في الرف الدائري."
+         ],
+         "Autoplay": [
+            "تشغيل تلقائي"
+         ],
+         "When enabled, carousel will start rotating automatically without the visitor needing to click the next and previous arrows.": [
+            "عند التمكين ، سيبدأ الرف الدائري في الدوران تلقائيًا دون حاجة الزائر إلى النقر فوق الأسهم التالية والسابقة."
+         ],
+         "Autoplay Speed": [
+            "سرعة التشغيل التلقائي"
+         ],
+         "Set the speed for the carousel automatic rotation in milliseconds. The higher the number the longer the pause between rotations.": [
+            "اضبط سرعة الدوران التلقائي للعرض الدائري بالمللي ثانية. كلما زاد الرقم زادت فترة التوقف المؤقت بين الدورات."
+         ],
+         "Continue Autoplay On Hover": [
+            "متابعة التشغيل التلقائي عند التمرير"
+         ],
+         "Choose to contine the carousel rotation even on mouse hover.": [
+            "اختر للإحاطة بتدوير الرف الدائري حتى عند تمرير الماوس."
+         ],
+         " by ": [
+            " بواسطة "
+         ],
+         "true": [
+            "true"
+         ],
+         "at": [
+            "في"
+         ],
+         "in": [
+            "في"
+         ],
+         "View All %s": [
+            "عرض كل %s"
+         ],
+         "&laquo; Older Entries": [
+            "\" إدخالات أقدم"
+         ],
+         "Next Entries &raquo;": [
+            "الإدخالات التالية & raquo ؛"
+         ],
+         "Events Feed": [
+            "تغذية الأحداث"
+         ],
+         "Callout Box": [
+            "صندوق الشرح"
+         ],
+         "Pagination": [
+            "ترقيم الصفحات"
+         ],
+         "No Results Message": [
+            "لا توجد رسالة نتائج"
+         ],
+         "Google Calendar Button": [
+            "زر تقويم جوجل"
+         ],
+         "ICAL Export Button": [
+            "زر التصدير ICAL"
+         ],
+         "Connection": [
+            "اتصال"
+         ],
+         "Callout": [
+            "وسائل شرح"
+         ],
+         "Details ": [
+            "تفاصيل"
+         ],
+         "Add and customize the border for the event details with all the standard border settings.": [
+            "إضافة الحدود وتخصيصها لتفاصيل الحدث مع كافة إعدادات الحدود القياسية."
+         ],
+         "Add and customize the border for the event callout box with all the standard border settings.": [
+            "إضافة الحدود وتخصيصها لمربع الشرح الحدث مع كافة إعدادات الحدود القياسية."
+         ],
+         "Filter Border": [
+            "حد التصفية"
+         ],
+         "Active Filter Border": [
+            "حد عامل التصفية النشط"
+         ],
+         "Details Box Shadow Settings": [
+            "إعدادات الظل مربع التفاصيل"
+         ],
+         "Add and customize the box shadow for the event details with all the standard box shadow settings.": [
+            "إضافة الظل المربع وتفاصيل الحدث وتخصيصه مع كافة إعدادات ظل مربع القياسية."
+         ],
+         "Callout Box Shadow Settings": [
+            "إعدادات ظل مربع الشرح"
+         ],
+         "Add and customize the box shadow for the event callout box with all the standard box shadow settings.": [
+            "إضافة وتخصيص ظل مربع لمربع الشرح الحدث مع كافة إعدادات الظل مربع القياسية."
+         ],
+         "Filter Box Shadow Settings": [
+            "تصفية إعدادات ظل مربع"
+         ],
+         "Filter Dropdown Box Shadow Settings": [
+            "تصفية إعدادات ظل مربع المنسدلة"
+         ],
+         "Active Filter Box Shadow Settings": [
+            "إعدادات ظل مربع التصفية النشطة"
+         ],
+         "Callout Date": [
+            "تاريخ الشرح"
+         ],
+         "Callout Month": [
+            "شهر الشرح"
+         ],
+         "Callout Day Of The Week": [
+            "يوم الشرح من الأسبوع"
+         ],
+         "Callout Year": [
+            "سنة الشرح"
+         ],
+         "Customize and style the event results message text with all the standard font and text settings.": [
+            "تخصيص نمط نص رسالة نتائج الحدث مع كافة إعدادات الخط والنص القياسية."
+         ],
+         "Customize and style the event pagination text with all the standard font and text settings.": [
+            "تخصيص نمط نص ترقيم الصفحات الحدث مع كافة الإعدادات القياسية الخط والنص."
+         ],
+         "Label": [
+            "ملصق"
+         ],
+         "Customize and style the lable text with all the standard font and text settings.": [
+            "تخصيص ونمط النص lable مع كل الخط القياسي وإعدادات النص."
+         ],
+         "alignment of era": [
+            "مواءمة العصر"
+         ],
+         "Load More Button": [
+            "زر تحميل المزيد"
+         ],
+         "Connection ID": [
+            "معرف الاتصال"
+         ],
+         "Enter a module connection identification keyword to link the functionality of multiple modules together.": [
+            "أدخل كلمة أساسية لتعريف اتصال الوحدة النمطية لربط وظائف وحدات نمطية متعددة معا."
+         ],
+         "Customize which events show in the feed by organizer. All events will show by default unless one or more organizers are selected.": [
+            ""
+         ],
+         "Customize which events show in the feed by venue. All events will show by default unless one or more venues are selected.": [
+            ""
+         ],
+         "Choose to show either future or past events in the feed.": [
+            "اختر إظهار الأحداث المستقبلية أو الماضية في الخلاصة."
+         ],
+         "Date Range": [
+            "نطاق التاريخ"
+         ],
+         "Relative Date": [
+            ""
+         ],
+         "Events Happening By Relative Date": [
+            ""
+         ],
+         "Choose to display events based on when the event is happening relative to the current date.": [
+            ""
+         ],
+         "Today": [
+            ""
+         ],
+         "This Week": [
+            ""
+         ],
+         "Choose to turn on or off dynamic content which allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment.": [
+            "اختر تشغيل أو إيقاف تشغيل المحتوى الديناميكي الذي يسمح لك بوضع الوحدة النمطية في تخطيط Divi Theme Builder لعرض الأحداث ديناميكيا استنادا إلى تعيين القالب."
+         ],
+         "Events Status": [
+            "حالة الأحداث"
+         ],
+         "Future": [
+            "المستقبلي"
+         ],
+         "Past": [
+            "الماضي"
+         ],
+         "Cutoff Point For Ongoing Events": [
+            ""
+         ],
+         "Show Ongoing Events Until End Date/Time Is Reached ": [
+            ""
+         ],
+         "Hide Events If Start Date/Time Is Already Reached": [
+            ""
+         ],
+         "Details Date Format": [
+            "تنسيق تاريخ التفاصيل"
+         ],
+         "Details Time Format": [
+            "تنسيق وقت التفاصيل"
+         ],
+         "Show Callout Box": [
+            "إظهار مربع الشرح"
+         ],
+         "Choose to show or hide the callout box.": [
+            "اختر إظهار مربع الشرح أو إخفاؤه."
+         ],
+         "Show Callout Box Date": [
+            "إظهار تاريخ مربع الشرح"
+         ],
+         "Choose to show or hide the  callout box date.": [
+            "اختر إظهار تاريخ مربع الشرح أو إخفاؤه."
+         ],
+         "Callout Box Date Format": [
+            "تنسيق تاريخ مربع الشرح"
+         ],
+         "Show Callout Box Month": [
+            "إظهار شهر مربع الشرح"
+         ],
+         "Choose to show or hide the  callout month.": [
+            "اختر إظهار شهر الشرح أو إخفاؤه."
+         ],
+         "Callout Box Month Format": [
+            "تنسيق شهر مربع الشرح"
+         ],
+         "Show Callout Box Day of the Week": [
+            "إظهار يوم مربع الشرح من الأسبوع"
+         ],
+         "Choose to show or hide the  callout box day of the week.": [
+            "اختر إظهار أو إخفاء يوم مربع الشرح في الأسبوع."
+         ],
+         "Callout Box Day of the Week Format": [
+            "يوم مربع الشرح لتنسيق الأسبوع"
+         ],
+         "Show Callout Box Year": [
+            "إظهار السنة مربع الشرح"
+         ],
+         "Choose to show or hide the  callout box year.": [
+            "اختر إظهار سنة مربع الشرح أو إخفائها."
+         ],
+         "Callout Box year Format": [
+            "تنسيق سنة مربع الشرح"
+         ],
+         "Show Google Calendar": [
+            "إظهار تقويم Google"
+         ],
+         "Choose to show or hide the button to add the event to your Google Calendar.": [
+            "اختر إظهار الزر أو إخفائه لإضافة الحدث إلى تقويم Google."
+         ],
+         "Show Ical Export": [
+            "إظهار التصدير ical"
+         ],
+         "Choose to show or hide the button to export the event Apple iCal.": [
+            "اختر إظهار أو إخفاء الزر لتصدير الحدث أبل iCal."
+         ],
+         "Events Order": [
+            "ترتيب الأحداث"
+         ],
+         "Choose the order of events in the feed.": [
+            "اختر ترتيب الأحداث في الموجز."
+         ],
+         "Descending": [
+            "تنازلي"
+         ],
+         "Ascending": [
+            "تصاعدي"
+         ],
+         "Choose to show or hide the featured events in the feed.": [
+            "اختر إظهار الأحداث المميزة في الخلاصة أو إخفائها."
+         ],
+         "Choose to show canceled and postponed events in the feed. A badge will be displayed on the event.": [
+            ""
+         ],
+         "Show Virtual And Hybrid Events": [
+            ""
+         ],
+         "Choose to show all recurring events in the feed.": [
+            "اختر عرض كافة الأحداث المتكررة في الموجز."
+         ],
+         "Limit Number Of Recurring Events To Show In Series": [
+            ""
+         ],
+         "Enter custom text to show for the no results message.": [
+            "أدخل نصا مخصصا لإظهار رسالة عدم ظهور نتائج."
+         ],
+         "Past/Future Cutoff": [
+            ""
+         ],
+         "This is the date the countdown timer is counting down to. Your countdown timer is based on your timezone settings in your <a href=\"%1$s\" target=\"_blank\" title=\"WordPress General Settings\">WordPress General Settings</a>": [
+            ""
+         ],
+         "Choose the type of layout you want to use to display your events.": [
+            "اختر نوع التخطيط الذي تريد استخدامه لعرض الأحداث."
+         ],
+         "Grid": [
+            "شبكة"
+         ],
+         "List": [
+            "قائمة"
+         ],
+         "Cover": [
+            "الغلاف"
+         ],
+         "List Type": [
+            "نوع القائمة"
+         ],
+         "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right.": [
+            "اختر العناصر التي تريد تضمينها في تخطيط القائمة. يقوم كل عنصر بإنشاء عمود منفصل داخل كل حدث. تظهر العناصر بالترتيب من اليسار إلى اليمين."
+         ],
+         "Image, Details": [
+            "صورة, تفاصيل"
+         ],
+         "Callout, Image, Details": [
+            "شرح، صورة، تفاصيل"
+         ],
+         "Callout, Image, Details, Button": [
+            "شرح، صورة، تفاصيل، زر"
+         ],
+         "Details, Image": [
+            "التفاصيل، صورة"
+         ],
+         "Callout, Details, Image": [
+            "شرح, تفاصيل, صورة"
+         ],
+         "Callout, Details, Image, Button": [
+            "شرح, تفاصيل, صورة, زر"
+         ],
+         "Number of Columns": [
+            "عدد الأعمدة"
+         ],
+         "Choose the number of columns for the events layout on each device.": [
+            "اختر عدد الأعمدة لتخطيط الأحداث على كل جهاز."
+         ],
+         "Details Background Color": [
+            "لون خلفية تفاصيل الفعالية"
+         ],
+         "Set a color for the background of the event details.": [
+            "تعيين لون لخلفية تفاصيل الحدث."
+         ],
+         "Show Image Overlay": [
+            "إظهار تراكب الصورة"
+         ],
+         "Choose to show an overlay color over the event featured image.": [
+            "اختر إظهار لون تراكب على صورة الحدث المميزة."
+         ],
+         "Image Overlay Color": [
+            "لون تراكب الصورة"
+         ],
+         "Set a color for the image overlay.": [
+            "تعيين لون لتراكب الصورة."
+         ],
+         "Callout Background Color": [
+            "لون خلفية الشرح"
+         ],
+         "Set a color for the background of the event callout box.": [
+            "تعيين لون لخلفية مربع وسيلة الشرح الحدث."
+         ],
+         "Details Label Color": [
+            "لون تسمية التفاصيل"
+         ],
+         "Choose a color for the label text in the event details.": [
+            "اختر لونا لنص التسمية في تفاصيل الحدث."
+         ],
+         "More Info": [
+            "مزيد من المعلومات"
+         ],
+         "Details Margin": [
+            "هامش التفاصيل"
+         ],
+         "Adjust the spacing around the outside of the event details.": [
+            "ضبط التباعد حول خارج تفاصيل الحدث."
+         ],
+         "Details Padding": [
+            "تفاصيل الحشو"
+         ],
+         "Adjust the spacing around the inside of the event details.": [
+            "ضبط التباعد حول داخل تفاصيل الحدث."
+         ],
+         "Callout Margin": [
+            "هامش الشرح"
+         ],
+         "Adjust the spacing around the outside of the event callout box.": [
+            "ضبط التباعد حول خارج مربع الشرح الحدث."
+         ],
+         "Callout Padding": [
+            "الحشو الشرح"
+         ],
+         "Adjust the spacing around the inside of the event callout box.": [
+            "ضبط التباعد حول داخل مربع الشرح الحدث."
+         ],
+         "Make Fullwidth": [
+            "جعل فولويدث"
+         ],
+         "Choose to make the more info button fullwidth.": [
+            "اختر لجعل زر معلومات أكثر fullwidth."
+         ],
+         "Equal Height": [
+            "ارتفاع متساو"
+         ],
+         "Choose to a equal heights of events.": [
+            "اختر إلى ارتفاعات متساوية من الأحداث."
+         ],
+         "Show Pagination": [
+            "عرض ترقيم الصفحات"
+         ],
+         "Choose to use pagination for showing additional events.": [
+            "اختر استخدام ترقيم الصفحات لعرض أحداث إضافية."
+         ],
+         "Pagination Type": [
+            "نوع ترقيم الصفحات"
+         ],
+         "Paged": [
+            "مقسم"
+         ],
+         "Numeric": [
+            "رقمي"
+         ],
+         "Choose a method of pagination you would like to use to load additional events. You can choose to use a standard Paged pagination or a Load More Button.": [
+            "اختر طريقة ترقيم الصفحات التي ترغب في استخدامها لتحميل أحداث إضافية. يمكنك اختيار استخدام ترقيم صفحات قياسي مقسم إلى صفحات أو زر تحميل المزيد."
+         ],
+         "Number Of Events To Load": [
+            "عدد الأحداث التي تريد تحميلها"
+         ],
+         "Choose the number of events that load each time the load more button is clicked.": [
+            "اختر عدد الأحداث التي يتم تحميلها في كل مرة يتم فيها النقر فوق الزر تحميل أكثر."
+         ],
+         "Load More": [
+            "تحميل المزيد"
+         ],
+         "Load More Text": [
+            "تحميل المزيد من النص"
+         ],
+         "Google Calendar": [
+            "تقويم جوجل"
+         ],
+         "google caledar Text": [
+            "جوجل كاليدار النص"
+         ],
+         "Ical Export": [
+            "تصدير iCal"
+         ],
+         "ICAL Text": [
+            "نص ICAL"
+         ],
+         "Date Time Seprator": [
+            "التاريخ وقت Seprator"
+         ],
+         "Time Range Seprator": [
+            "النطاق الزمني Seprator"
+         ],
+         "Choose whether the website link opens in the same window or new tab.": [
+            "اختر ما إذا كان رابط موقع الويب يفتح في نفس النافذة أو علامة تبويب جديدة."
+         ],
+         "Page": [
+            "صفحة"
+         ],
+         "First": [
+            "الأول"
+         ],
+         "Last": [
+            "الأخير"
+         ],
+         "Filter": [
+            "تصفية"
+         ],
+         "Add Filter": [
+            "إضافة عامل تصفية"
+         ],
+         "Filter Settings": [
+            "إعدادات مرشح البحث"
+         ],
+         "Selection": [
+            "الاختيار"
+         ],
+         "Filter Text": [
+            "نص تصفية"
+         ],
+         "Filters": [
+            "الفلاتر"
+         ],
+         "Here you can choose to add any of the available filters and rearrange them as needed.": [
+            "هنا يمكنك اختيار إضافة أي من المرشحات المتاحة وإعادة ترتيبها حسب الحاجة."
+         ],
+         "Search": [
+            "بحث"
+         ],
+         "Tag ": [
+            "الكلمات الدلالية "
+         ],
+         "Venue ": [
+            "مكان "
+         ],
+         "City ": [
+            "مدينة "
+         ],
+         "Country ": [
+            "الدولة"
+         ],
+         "State/Province": [
+            "الولاية/المقاطعة"
+         ],
+         "Location ": [
+            "الموقع"
+         ],
+         "Cost ": [
+            "كلف "
+         ],
+         "Year ": [
+            "السنة"
+         ],
+         "Month": [
+            "شهر"
+         ],
+         "Day ": [
+            "يوم "
+         ],
+         "Time ": [
+            "الوقـت "
+         ],
+         "Date Range ": [
+            "نطاق التاريخ "
+         ],
+         "Order By": [
+            "ترتيب حسب"
+         ],
+         "Show Dropdown Options In Alphabetical Order": [
+            ""
+         ],
+         "Selection Method": [
+            "أسلوب التحديد"
+         ],
+         "Choose to allow filtering by selecting only single items or by selecting multiple items with checkboxes.": [
+            "اختر السماح بالتصفية عن طريق تحديد عناصر مفردة فقط أو عن طريق تحديد عناصر متعددة باستخدام مربعات الاختيار."
+         ],
+         "Single": [
+            "أعزب"
+         ],
+         "Multi": [
+            "متعدد"
+         ],
+         "Choose to show the filter item as 100% width of the content area. Otherwise, it will show inline.": [
+            "اختر إظهار عنصر التصفية على أنه عرض 100٪ لمنطقة المحتوى. وإلا، فإنه سيتم إظهار مضمنة."
+         ],
+         "Which Options To Show": [
+            ""
+         ],
+         "Relevent Future Data": [
+            ""
+         ],
+         "Relevent Past Data": [
+            ""
+         ],
+         "Show Dropdown Icon": [
+            ""
+         ],
+         "Keyword": [
+            "كلمة البحث"
+         ],
+         "Cost": [
+            "التكلفة"
+         ],
+         "City": [
+            "المدينة"
+         ],
+         "Country": [
+            "الدولة"
+         ],
+         "Year": [
+            "السنة"
+         ],
+         "January": [
+            "يناير"
+         ],
+         "February": [
+            "فبراير"
+         ],
+         "March": [
+            "مارس"
+         ],
+         "April": [
+            "ابريل"
+         ],
+         "June": [
+            "يونيو"
+         ],
+         "July": [
+            "يوليو"
+         ],
+         "August": [
+            "أغسطس"
+         ],
+         "September": [
+            "سبتمبر"
+         ],
+         "October": [
+            "أكتوبر"
+         ],
+         "November": [
+            "نوفمبر"
+         ],
+         "December": [
+            "ديسمبر"
+         ],
+         "Tag": [
+            "وسم"
+         ],
+         "Day": [
+            "يوم"
+         ],
+         "Morning": [
+            "الصباح"
+         ],
+         "Afternoon": [
+            "فترة ما بعد الظهر"
+         ],
+         "Evening": [
+            "مساء"
+         ],
+         "Night": [
+            "الليل"
+         ],
+         "Scheduled": [
+            ""
+         ],
+         "Canceled": [
+            ""
+         ],
+         "Postponed": [
+            ""
+         ],
+         "Events Filter": [
+            "تصفية الأحداث"
+         ],
+         "Active Filters": [
+            "التصفيات النشطة "
+         ],
+         "Filters Dropdown": [
+            "تصفية المنسدلة"
+         ],
+         "Filters Dropdown Text": [
+            "تصفية النص المنسدل"
+         ],
+         "Collapse Filters": [
+            "إخفاء الفلاتر"
+         ],
+         "Filters Background Color": [
+            "تصفية لون الخلفية"
+         ],
+         "Set a color for the background of the individual event filters.": [
+            "تعيين لون لخلفية عوامل تصفية الأحداث الفردية."
+         ],
+         "Filters Margin": [
+            "تصفية الهامش"
+         ],
+         "Adjust the spacing around the outside of the event filter.": [
+            "ضبط التباعد حول خارج عامل تصفية الحدث."
+         ],
+         "Filters Padding": [
+            "مرشحات الحشو"
+         ],
+         "Adjust the spacing around the inside of the event filter.": [
+            "ضبط التباعد حول داخل عامل تصفية الحدث."
+         ],
+         "Active Filters Background Color": [
+            "لون خلفية عوامل التصفية النشطة"
+         ],
+         "Set a color for the background of the individual active event filters.": [
+            "تعيين لون لخلفية عوامل تصفية الأحداث النشطة الفردية."
+         ],
+         "Filters Dropdown Background Color": [
+            "تصفية لون الخلفية المنسدلة"
+         ],
+         "Set a color for the background of the event filters dropdown.": [
+            "تعيين لون لخلفية القائمة المنسدلة لعوامل تصفية الأحداث."
+         ],
+         "Active Filters Margin": [
+            "هامش عوامل التصفية النشطة"
+         ],
+         "Adjust the spacing around the outside of the active event filters.": [
+            "ضبط التباعد حول خارج عوامل تصفية الأحداث النشطة."
+         ],
+         "Active Filters Padding": [
+            "الحشو عوامل التصفية النشطة"
+         ],
+         "Adjust the spacing around the inside of the active event filters.": [
+            "ضبط التباعد حول داخل عوامل تصفية الأحداث النشطة."
+         ],
+         "Filters Dropdown Padding": [
+            "تصفية الحشو المنسدل"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown.": [
+            "ضبط التباعد حول داخل القائمة المنسدلة عوامل تصفية الحدث."
+         ],
+         "Filter Layout": [
+            "تخطيط التصفية"
+         ],
+         "Choose the layout orientation of the filters.": [
+            "اختر اتجاه تخطيط عوامل التصفية."
+         ],
+         "Horizontal": [
+            "أفقي"
+         ],
+         "Filters Dropdown Scrollbar Color": [
+            "تصفية لون شريط التمرير المنسدل"
+         ],
+         "Set a color for the background of the event filters dropdown scrollbar.": [
+            "تعيين لون لخلفية شريط التمرير المنسدل لعوامل تصفية الأحداث."
+         ],
+         "Filters  Dropdown  Text Background Color": [
+            "تصفية لون خلفية النص المنسدل"
+         ],
+         "Set a color for the background of the event filters dropdown text.": [
+            "تعيين لون لخلفية الحدث عوامل تصفية النص المنسدل."
+         ],
+         "Filters Text Dropdown Padding": [
+            "تصفية الحشو المنسدل للنص"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown text.": [
+            "ضبط التباعد حول داخل الحدث عوامل تصفية النص المنسدل."
+         ],
+         "Show Option To Collapse Filters": [
+            "إظهار خيار طي عوامل التصفية"
+         ],
+         "Choose to show or hide the Collapse Filters.": [
+            "اختر إظهار عوامل تصفية طي أو إخفائها."
+         ],
+         "Collapse Filters By Default": [
+            "طي عوامل التصفية افتراضيا"
+         ],
+         "Set the default open or closed state for the collapse filter option.": [
+            "تعيين الحالة الافتراضية المفتوحة أو المغلقة لخيار عامل تصفية الانهيار."
+         ],
+         "Collapse Filters Icon Color": [
+            "طي لون أيقونة عوامل التصفية"
+         ],
+         "Set the color for the filter icon.": [
+            "تعيين لون رمز عامل التصفية."
+         ],
+         "Collapse Filters Icon Font Size": [
+            "طي عوامل تصفية أيقونة حجم الخط"
+         ],
+         "Control the size of the icon by increasing or decreasing the font size.": [
+            "التحكم في حجم الرمز بزيادة حجم الخط أو تقليله."
+         ],
+         "Choose which options to show in the filter. Please make sure to match the future or past setting in the Events Feed module. ": [
+            ""
+         ],
+         "Customize and style the event filters with all the standard border settings.": [
+            "تخصيص نمط عوامل تصفية الحدث مع كافة إعدادات الحدود القياسية."
+         ],
+         "Customize and style the active event filters with all the standard border settings.": [
+            "تخصيص نمط عوامل تصفية الحدث النشط مع كافة إعدادات الحدود القياسية."
+         ],
+         "Filters Text": [
+            "تصفية النص"
+         ],
+         "Filters Box Shadow": [
+            "عوامل تصفية مربع الظل"
+         ],
+         "Customize and style the event filters with all the standard box shadow settings.": [
+            "تخصيص نمط عوامل تصفية الحدث مع كافة إعدادات ظل مربع القياسية."
+         ],
+         "Active Filters Box Shadow": [
+            "ظل مربع عوامل التصفية النشطة"
+         ],
+         "Customize and style the active event filters with all the standard box shadow settings.": [
+            "تخصيص نمط عوامل تصفية الحدث النشط مع كافة إعدادات ظل مربع القياسية."
+         ],
+         "Filters Dropdown Box Shadow": [
+            "تصفية ظل مربع المنسدلة"
+         ],
+         "Customize and style the event filters dropdown with all the standard box shadow settings.": [
+            "تخصيص نمط تصفية الحدث المنسدلة مع كافة إعدادات الظل مربع القياسية."
+         ],
+         "Filters Dropdown Text Box Shadow": [
+            "تصفية ظل مربع النص المنسدل"
+         ],
+         "Customize and style the event filters dropdown text with all the standard box shadow settings.": [
+            "تخصيص نمط الحدث تصفية النص المنسدل مع كافة إعدادات ظل مربع القياسية."
+         ],
+         "Customize and style the event filters label text with all the standard font and text settings.": [
+            "تخصيص نمط الحدث تصفية نص التسمية مع كافة إعدادات الخط والنص القياسية."
+         ],
+         "Customize and style the event filters dropdown text with all the standard font and text settings.": [
+            "تخصيص نمط الحدث تصفية النص المنسدل مع كل الخط القياسي وإعدادات النص."
+         ],
+         "Customize and style the active event filters label text with all the standard font and text settings.": [
+            "تخصيص نمط الحدث النشط عوامل تصفية تسمية النص مع كافة إعدادات الخط والنص القياسية."
+         ],
+         "Customize and style the Placeholder  text with all the standard font and text settings.": [
+            "تخصيص نمط نص العنصر النائب مع كافة إعدادات الخط والنص القياسية."
+         ],
+         "Filter Search Button": [
+            "زر البحث في التصفية"
+         ],
+         "Enable this feature to customize the appearance of the button.": [
+            "قم بتمكين هذه الميزة لتخصيص مظهر الزر"
+         ],
+         "Show Filters": [
+            "اظهر الفلاتر"
+         ],
+         "Hide Filters": [
+            "إخفاء التصفيه"
+         ],
+         "Events Page": [
+            "صفحة الأحداث"
+         ],
+         "Notices": [
+            ""
+         ],
+         "Google Maps": [
+            "خرائط جوجل"
+         ],
+         "Add To Calendar Buttons": [
+            "إضافة إلى أزرار التقويم"
+         ],
+         "Description Text": [
+            "نص الوصف"
+         ],
+         "Map": [
+            "خريطة"
+         ],
+         "Add To Calendar Button": [
+            "إضافة إلى زر التقويم"
+         ],
+         "Add To Calendar Links": [
+            "إضافة إلى ارتباطات التقويم"
+         ],
+         "Map Border": [
+            "حدود الخريطة"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box border settings.": [
+            "إضافة و تخصيص ظل المربع لخريطة موقع الحدث مع كافة إعدادات حدود المربع القياسية."
+         ],
+         "Add and customize the border for the past events message with all the standard border settings.": [
+            "إضافة الحدود وتخصيصها لرسالة الأحداث الماضية مع كافة إعدادات الحدود القياسية."
+         ],
+         "Map Box Shadow Settings": [
+            "إعدادات ظل مربع الخريطة"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box shadow settings.": [
+            "إضافة و تخصيص ظل مربع لخريطة موقع الحدث مع كافة إعدادات ظل المربع القياسي."
+         ],
+         "Description": [
+            "الوصف"
+         ],
+         "Details Label": [
+            "تسمية التفاصيل"
+         ],
+         "Add To Calendar Link": [
+            "إضافة إلى ارتباط التقويم"
+         ],
+         "Choose to show or hide the past event notice. If enabled, the notice will show in this module when the event has passed.": [
+            "اختر إظهار إشعار الحدث السابق أو إخفاؤه. إذا تم تمكين الإشعار، سيظهر في هذه الوحدة النمطية عند مرور الحدث."
+         ],
+         "Show Event Description": [
+            "إظهار وصف الحدث"
+         ],
+         "Choose to show or hide the event description. The event description is the text written within the backend text editor of the single event pages using the classic WordPress editor. This Show Event Description setting is intended for simple text descriptions and is not recommended in most cases. Instead, you should use the Divi Post Content module, which is much more suited for showing content from pages build with Gutenberg or the Divi Builder.": [
+            "اختر إظهار وصف الحدث أو إخفاؤه. وصف الحدث هو النص المكتوب داخل محرر النص الخلفي لصفحات الحدث المفرد باستخدام محرر WordPress الكلاسيكي. إعداد وصف الحدث إظهار هذا مخصص لوصفات النص البسيطة ولا ينصح به في معظم الحالات. بدلا من ذلك، يجب عليك استخدام وحدة Divi Post Content، والتي تعد أكثر ملاءمة لعرض محتوى من صفحات بناء مع Gutenberg أو منشئ Divi."
+         ],
+         "Choose to show or hide the description of the event.": [
+            "اختر إظهار وصف الحدث أو إخفائه."
+         ],
+         "Choose to show or hide the event location street address in the tooltip.": [
+            "اختر إظهار عنوان شارع موقع الحدث أو إخفاؤه في تلميح الأدوات."
+         ],
+         "Choose to show or hide the event location locality in the tooltip.": [
+            "اختر إظهار أو إخفاء موقع الحدث في تلميح الأداة."
+         ],
+         "Choose to show or hide the event location postal code in the tooltip.": [
+            "اختر إظهار الرمز البريدي لموقع الحدث أو إخفاؤه في تلميح الأدوات."
+         ],
+         "Choose to show or hide the event location country in the tooltip.": [
+            "اختر إظهار بلد موقع الحدث أو إخفاؤه في تلميح الأدوات."
+         ],
+         "Show Google Map Link": [
+            "إظهار رابط خريطة Google"
+         ],
+         "Choose to show or hide the event location Google Map link.": [
+            "اختر عرض أو إخفاء موقع الحدث الذي يرتبط به خريطة Google."
+         ],
+         "Show Venue Phone": [
+            "إظهار هاتف المكان"
+         ],
+         "Show Venue Website": [
+            "عرض موقع المكان"
+         ],
+         "Show Organizer Phone": [
+            "إظهار هاتف المنظم"
+         ],
+         "Show Organizer Email": [
+            "إظهار البريد الإلكتروني للمنظم"
+         ],
+         "Show Organizer website": [
+            "إظهار موقع المنظم على الويب"
+         ],
+         "Show Event Tags": [
+            "إظهار علامات الحدث"
+         ],
+         "Choose to show or hide the event tags.": [
+            "اختر إظهار علامات الحدث أو إخفائها."
+         ],
+         "Show Add To Calendar Button": [
+            "إظهار الزر إضافة إلى التقويم"
+         ],
+         "Choose to show or hide the add to calendar button and links.": [
+            "اختر إظهار أو إخفاء الزر إضافة إلى التقويم والارتباطات."
+         ],
+         "Show Google Calendar Link": [
+            "إظهار رابط تقويم Google"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Google Calendar.": [
+            "اختر عرض الرابط أو إخفاؤه لإضافة الحدث إلى تقويم Google الخاص بالزائر."
+         ],
+         "Show Apple Calendar Link": [
+            "إظهار ارتباط تقويم Apple"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Apple Calendar.": [
+            "اختر إظهار الرابط أو إخفاؤه لإضافة الحدث إلى تقويم Apple الخاص بالزائر."
+         ],
+         "Show Outlook Link": [
+            "إظهار ارتباط Outlook"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Outlook calendar.": [
+            "اختر إظهار الارتباط أو إخفاؤه لإضافة الحدث إلى تقويم Outlook الخاص بالزائر."
+         ],
+         "Show Google Map": [
+            "عرض خرائط جوجل"
+         ],
+         "Choose to show or hide the event location map. Remember to have an active Google Maps API key entered in the Divi Theme Options.": [
+            "اختر إظهار خريطة موقع الحدث أو إخفاؤها. تذكر إدخال مفتاح API لخرائط Google النشطة في خيارات موضوع Divi."
+         ],
+         "Show Facebook Live Video": [
+            ""
+         ],
+         "Show YouTube Live Video": [
+            ""
+         ],
+         "All Categories": [
+            "جميع الفئات"
+         ],
+         "Current Category": [
+            "التصنيف الحالي"
+         ],
+         "Google Maps API Key": [
+            "مفتاح API لخرائط جوجل"
+         ],
+         "Enter your Google Maps API key. Please note that this is not necessary if you are using the default API key provided in The Events Calendar settings.": [
+            "أدخل مفتاح واجهة برمجة التطبيقات لخرائط Google. الرجاء ملاحظة أن هذا غير ضروري إذا كنت تستخدم مفتاح API الافتراضي المتوفرة في إعدادات تقويم الأحداث."
+         ],
+         "Add Custom Api key": [
+            "إضافة مفتاح Api مخصص"
+         ],
+         "Past Events Message Margin": [
+            "هامش رسالة الأحداث الماضية"
+         ],
+         "Adjust the spacing around the outside of the past events message.": [
+            "ضبط التباعد حول خارج رسالة الأحداث الماضية."
+         ],
+         "Past Events Message Padding": [
+            "الحشو رسالة الأحداث الماضية"
+         ],
+         "Adjust the spacing around the inside of the past events message.": [
+            "ضبط التباعد حول داخل رسالة الأحداث الماضية."
+         ],
+         "Add To Calendar Button Text": [
+            "إضافة إلى نص زر التقويم"
+         ],
+         "Add To Calendar": [
+            "إضافة إلى التقويم"
+         ],
+         "Watch Now": [
+            ""
+         ],
+         "Add To Calendar Text": [
+            "إضافة إلى نص التقويم"
+         ],
+         "Google Calendar Link Text": [
+            "نص ارتباط تقويم Google"
+         ],
+         "Apple Calendar Link Text": [
+            "نص ارتباط تقويم Apple"
+         ],
+         "Apple Calendar": [
+            "أبل التقويم"
+         ],
+         "Outlook Calendar Link Text": [
+            "نص ارتباط تقويم Outlook"
+         ],
+         "Outlook": [
+            "Outlook"
+         ],
+         "Use Grayscale Filter": [
+            "استخدام مرشح تدرج الرمادي"
+         ],
+         "Apply a grayscale filter to change the event location map to black and white.": [
+            "قم بتطبيق عامل تصفية تدرج الرمادي لتغيير مخطط موقع الحدث إلى الأبيض والأسود."
+         ],
+         "Grayscale Filter Amount (%)": [
+            "مقدار عامل تصفية تدرج الرمادي (%)"
+         ],
+         "Adjust the grayscale filter to change the color saturation of the event location map.": [
+            "ضبط مرشح تدرج الرمادي لتغيير تشبع اللون من مخطط موقع الحدث."
+         ],
+         "Enable Email Address Links": [
+            "تمكين ارتباطات عنوان البريد الإلكتروني"
+         ],
+         "Choose to add links to the email addresses to link to their mailto URL.": [
+            "اختر إضافة ارتباطات إلى عناوين البريد الإلكتروني للارتباط بعنوان URL الخاص بها."
+         ],
+         "This event has passed.": [
+            "لقد مر هذا الحدث."
+         ],
+         "Organizer Phone": [
+            "رقم هاتف المنظم"
+         ],
+         "Organizer Email": [
+            "إظهار البريد الإلكتروني للمنظم"
+         ],
+         "Organizer Website": [
+            "اسم الموقع للمنظم"
+         ],
+         "Event Tags": [
+            "علامات الحدث"
+         ],
+         "Venue Google Map Link": [
+            "مكان جوجل خريطة الارتباط"
+         ],
+         "Venue Phone": [
+            "رقم جوال المکان"
+         ],
+         "Venue Website": [
+            "عرض موقع المكان"
+         ],
+         "Event Subscribe Button": [
+            ""
+         ],
+         "Button Link URL": [
+            ""
+         ],
+         "Input the destination URL for your button.": [
+            ""
+         ],
+         "Here you can choose whether or not your link opens in a new window": [
+            ""
+         ],
+         "Input your desired button text.": [
+            ""
+         ],
+         "Align your button to the left, right or center of the module.": [
+            ""
+         ],
+         "Here you can define the alignment of Button": [
+            ""
+         ],
+         "Subscribe to calendar": [
+            ""
+         ],
+         "Export .ics file": [
+            ""
+         ],
+         "Events Ticket": [
+            "تذكرة الأحداث"
+         ],
+         "Display the event tickets information.": [
+            ""
+         ],
+         "Display the event RSVP information.": [
+            ""
+         ],
+         "Choose to display a list of events to which a specific user has confirmed attendance.": [
+            ""
+         ],
+         "Show The Checkout": [
+            ""
+         ],
+         "Choose to show the success message after successful checkout.": [
+            ""
+         ],
+         "View details": [
+            "عرض التفاصيل"
+         ],
+         "More information about %s": [
+            ""
+         ],
+         "Check for updates": [
+            "تحقق من وجود تحديثات"
+         ],
+         "Unknown update checker status \"%s\"": [
+            ""
+         ],
+         "There is no changelog available.": [
+            "لا يوجد سجل التغيير متاح."
+         ],
+         "Easily display and style The Events Calendar with custom Divi modules!": [
+            "عرض وأسلوب تقويم الأحداث بسهولة مع وحدات Divi المخصصة!"
+         ],
+         "Pee-Aye Creative": [
+            "بول آي الإبداعية"
+         ],
+         "https://peeayecreative.com": [
+            "https://peeayecreative.com"
+         ],
+         "the plugin title\u0004The %s plugin is up to date.": [
+            ""
+         ],
+         "the plugin title\u0004A new version of the %s plugin is available.": [
+            ""
+         ],
+         "the plugin title\u0004Could not determine if updates are available for %s.": [
+            ""
+         ]
+      }
+   }
+}

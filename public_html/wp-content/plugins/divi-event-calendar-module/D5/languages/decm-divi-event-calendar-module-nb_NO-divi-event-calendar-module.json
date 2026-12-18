@@ -1,0 +1,3354 @@
+{
+   "domain": "decm-divi-event-calendar-module",
+   "locale_data": {
+      "decm-divi-event-calendar-module": {
+         "1": [
+            "1"
+         ],
+         "2": [
+            "2"
+         ],
+         "3": [
+            "3"
+         ],
+         "4": [
+            "4"
+         ],
+         "5": [
+            "5"
+         ],
+         "6": [
+            "6"
+         ],
+         "7": [
+            "7"
+         ],
+         "8": [
+            "8"
+         ],
+         "9": [
+            "9"
+         ],
+         "10": [
+            "10"
+         ],
+         "2023": [
+            ""
+         ],
+         "2024": [
+            ""
+         ],
+         "2025": [
+            ""
+         ],
+         "2026": [
+            ""
+         ],
+         "2027": [
+            ""
+         ],
+         "2028": [
+            ""
+         ],
+         "2029": [
+            ""
+         ],
+         "2030": [
+            ""
+         ],
+         "2031": [
+            ""
+         ],
+         "2032": [
+            ""
+         ],
+         "2033": [
+            ""
+         ],
+         "": {
+            "domain": "decm-divi-event-calendar-module",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "nb_NO"
+         },
+         "Divi Events Calendar requires The Events Calendar to be installed and active. You can download ": [
+            "Divi Event Calendar krever at Event Calendar er installert og aktiv. Du kan laste ned "
+         ],
+         "The Events Calendar": [
+            "Arrangementskalenderen"
+         ],
+         " here": [
+            " her"
+         ],
+         "Time": [
+            "Tid"
+         ],
+         "Date": [
+            "Dato"
+         ],
+         "Venue": [
+            "Lokasjon"
+         ],
+         "Tags": [
+            "Tagger"
+         ],
+         "Category": [
+            "Kategori"
+         ],
+         "Website": [
+            "Nettsted"
+         ],
+         "Price": [
+            "Pris"
+         ],
+         "Ticket": [
+            "Billett"
+         ],
+         "RSVP": [
+            ""
+         ],
+         "Organizer": [
+            "Arrangør"
+         ],
+         "Location": [
+            "Lokasjon"
+         ],
+         "Event Series": [
+            "Eventserie"
+         ],
+         "Virtual Event": [
+            "Virtuelt arrangement"
+         ],
+         "Hybrid Event": [
+            "Hybrid hendelse"
+         ],
+         "View Events Website": [
+            "Se arrangementets nettside"
+         ],
+         "All Day Event": [
+            "Heldagsarrangement"
+         ],
+         "all-day": [
+            "hele dagen"
+         ],
+         "postponed": [
+            "rinviata"
+         ],
+         "canceled": [
+            "annullata"
+         ],
+         "- Sold Out": [
+            "- Utsolgt"
+         ],
+         "Unlimited": [
+            "Ubegrenset"
+         ],
+         "Places Left": [
+            "Plasser igjen"
+         ],
+         "Place Left": [
+            "Plass til venstre"
+         ],
+         "Purchase Now": [
+            "Kjøp nå"
+         ],
+         "Currently Full": [
+            "Fullt for øyeblikket"
+         ],
+         "Respond Now": [
+            "Svar nå"
+         ],
+         "Events Calendar": [
+            "Arrangementskalender"
+         ],
+         "Events": [
+            "Arrangementer"
+         ],
+         "Add and customize the border for the upcoming events with all the standard border settings.": [
+            "Legg til og tilpass rammen til de kommende arrangementer med alle standard innstillinger."
+         ],
+         "Navigation Buttons": [
+            "Navigasionsknapper"
+         ],
+         "Add and customize the border for the calendar month navigation with all the standard border settings.": [
+            "Legg til og tilpass rammen til kalenderens månedsvisning med alle standard innstillinger."
+         ],
+         "View Buttons": [
+            "Vis knapper"
+         ],
+         "Tooltip": [
+            "Verktøytips"
+         ],
+         "Details Image": [
+            "Detaljer Bilde"
+         ],
+         "Add and customize the border for the Details image with all the standard border settings.": [
+            "Legg til og tilpass rammen for detaljbildet med alle standard kantinnstillinger."
+         ],
+         "Calendar Thumbnail": [
+            "Kalenderminiatyrbilde"
+         ],
+         "Heading": [
+            "Overskrift"
+         ],
+         "Customize and style the calendar Heading text with all the standard font and text settings.": [
+            "Tilpass og stil kalenderens overskriftstekst med alle standard font- og tekstinnstillinger."
+         ],
+         "View Button": [
+            "Vis-knapp"
+         ],
+         "Choose to show or hide the event time zone.": [
+            "Velg å vise eller skjule arrangementets tidssone."
+         ],
+         "Navigation Button": [
+            "Navigasjonsknapp"
+         ],
+         "Days of the Week": [
+            "Dager i uken"
+         ],
+         "Customize and style the days of the week text with all the standard font and text settings.": [
+            "Tilpass og stil ukedagsteksten med alle standard skrifttyper og tekstinnstillinger."
+         ],
+         "Calendar Days": [
+            "Kalenderdager"
+         ],
+         "Customize and style the days on the calendar number text with all the standard font and text settings.": [
+            "Tilpass og stil ukenummerteksten med alle standard skrifttyper og tekstinnstillinger."
+         ],
+         "Customize and style the upcoming events text with all the standard font and text settings.": [
+            "Tilpass og stil teksten til det kommende arrangement med alle standard skrifttyper og tekstinnstillinger."
+         ],
+         "Details Title": [
+            "Detaljer Tittel"
+         ],
+         "Customize and style the Details title text with all the standard font and text settings.": [
+            "Tilpass og stil tittelteksten med detaljer med alle standard font- og tekstinnstillinger."
+         ],
+         "Details": [
+            "Detaljer"
+         ],
+         "Details Excerpt": [
+            "Detaljer Utdrag"
+         ],
+         "Details Labels": [
+            "Detalj-etiketter"
+         ],
+         "Navigation Button Box Shadow Settings": [
+            "Navigasjonsknappboks skyggeinnstillinger"
+         ],
+         "Add and customize the box shadow for the event featured image with all the standard box shadow settings.": [
+            "Legg til og tilpass boksskyggen for det aktuelle bildet med alle standard boksskyggeinnstillinger."
+         ],
+         "View Buttons Box Shadow Settings": [
+            "Vis knapper Box Shadow Settings"
+         ],
+         "Content": [
+            "Innhold"
+         ],
+         "Views": [
+            "Visninger"
+         ],
+         "Links": [
+            "Lenker"
+         ],
+         "Heading Text": [
+            "Overskriftstekst"
+         ],
+         "Thumbnails In Calendar Days": [
+            "Miniatyrbilder i kalenderdager"
+         ],
+         "Details Labels Text": [
+            "Detaljer etikett-tekst"
+         ],
+         "Details Title Text": [
+            "Dettagli Titolo Testo"
+         ],
+         "Details Text": [
+            "Detaljer tekst"
+         ],
+         "Details Excerpt Text": [
+            "Dettagli Estratto testo"
+         ],
+         "Admin Label": [
+            "Admin-etikett"
+         ],
+         "Dynamic Events": [
+            "Dynamiske arrangementer"
+         ],
+         "No": [
+            "Nei"
+         ],
+         "Yes": [
+            "Ja"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display events for the current category or page.": [
+            "Velg å slå av eller på dynamisk innhold for denne modulen, som lar deg plassere modulen i en Divi Temabyggerlayout for å dynamisk vise arrangementer for den gjeldende kategori eller side."
+         ],
+         "Default View": [
+            "Standardvisning"
+         ],
+         "Choose which view is set by default.": [
+            "Velg hvilken visning som er angitt som standard."
+         ],
+         "Month View": [
+            "Månedsvisning"
+         ],
+         "Week View": [
+            "Ukevisning"
+         ],
+         "Days View": [
+            "Dagsvisning"
+         ],
+         "List View": [
+            "Listevisning"
+         ],
+         "List View Range": [
+            "Listevisningsområde"
+         ],
+         "Choose the default time range per page for showing events in the list view.": [
+            "Velg standard tidsperiode per side for visning av hendelser i listevisningen."
+         ],
+         "Week": [
+            "Uke"
+         ],
+         "Month": [
+            "Måned"
+         ],
+         "Year": [
+            "År"
+         ],
+         "Show Thumbnails In Calendar": [
+            "Vis miniatyrbilder i kalenderen"
+         ],
+         "Choose to show or hide the event image thumbnails in the month view of the calendar.": [
+            "Velg å vise eller skjule miniatyrbilder av hendelsesbilde i månedsvisningen i kalenderen."
+         ],
+         "Show Month View Button": [
+            "Vis knapp for månedsvisning"
+         ],
+         "Choose to show or hide the button that toggles the month view.": [
+            "Velg å vise eller skjule knappen som bytter månedsvisning."
+         ],
+         "Show Week View Button": [
+            "Vis knapp for ukevisning"
+         ],
+         "Choose to show or hide the button that toggles the week view.": [
+            "Velg å vise eller skjule knappen som bytter ukevisning."
+         ],
+         "Show Day View Button": [
+            "Vis knapp for dagsvisning"
+         ],
+         "Choose to show or hide the button that toggles the day view.": [
+            "Velg å vise eller skjule knappen som veksler mellom dagsvisning."
+         ],
+         "Show List View Button": [
+            "Vis listevisning-knapp"
+         ],
+         "Choose to show or hide the button that toggles the list view.": [
+            "Velg å vise eller skjule knappen som veksler mellom listevisning."
+         ],
+         "Same Day Event Order": [
+            "Bestilling av arrangementer samme dag"
+         ],
+         "Choose the criteria for showing the order of events in a single day grid from top to bottom. ": [
+            "Velg kriteriene for å vise hendelsesrekkefølgen i et enkeltdags rutenett fra topp til bunn."
+         ],
+         "Start Time": [
+            "Starttidspunkt"
+         ],
+         "Duration": [
+            "Varighet"
+         ],
+         "All Day": [
+            "Hele dagen"
+         ],
+         "Title": [
+            "Tittel"
+         ],
+         "Time Format": [
+            "Tidsformat"
+         ],
+         "By default, the module will use the the same time format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP time format here.": [
+            "Som standard vil modulen bruke samme tidsformat som du har angitt i WordPress Innstillinger > Generelt. Men hvis du ønsker å overstyre disse, kan du legge inn riktig PHP-tidsformat her."
+         ],
+         "Show Event Time": [
+            "Vis tidspunkt for hendelse"
+         ],
+         "Choose to show or hide the upcoming event time above the title.": [
+            "Velg å vise eller skjule tidspunktet for det kommende arrangementet over tittelen."
+         ],
+         "Show End Time": [
+            "Vis sluttid"
+         ],
+         "Choose to show or hide the event end time.": [
+            "Velg å vise eller skjule arrangementets slutt-tid."
+         ],
+         "Hide Time For All Day Events": [
+            "Skjul tid for heldagsarrangementer"
+         ],
+         "Choose to hide the time for all day events.": [
+            "Velg å skjule tidspunktet for heldagsbegivenheter."
+         ],
+         "Hide Time For Multi-Day Events": [
+            "Skjul tid for flerdagers arrangementer"
+         ],
+         "Choose to hide the time for events that span more than one day.": [
+            "Velg å skjule tidspunktet for hendelser som strekker seg over mer enn én dag."
+         ],
+         "Hide Events From Previous And Next Months In Current Month View": [
+            ""
+         ],
+         "Choose to hide any events from the previous month and next month from appearing in the current month view.": [
+            ""
+         ],
+         "Use Locally Hosted Files (GDPR)": [
+            "Bruk lokalt vertsbaserte filer (GDPR)"
+         ],
+         "A content delivery network (CDN) is hosting some files required for this module to function in an effort to provide the best performance as possible. However, due to GDPR laws you may be required to use locally hosted files instead. In this case, you can enable this setting to disable the CDN and activate the locally hosted code in the plugin instead.": [
+            "Et innholdsleveringsnettverk (CDN) er vert for noen filer som kreves for at denne modulen skal fungere i et forsøk på å gi best mulig ytelse. På grunn av GDPR-lover kan du imidlertid bli pålagt å bruke lokalt vertsbaserte filer i stedet. I dette tilfellet kan du aktivere denne innstillingen for å deaktivere CDN og aktivere den lokalt hostede koden i plugin-modulen i stedet."
+         ],
+         "Show Tooltip": [
+            "Vis verktøystips"
+         ],
+         "Choose to show or hide the entire tooltip.": [
+            "Velg å vise eller skjule hele værktøystipset."
+         ],
+         "Show Image": [
+            "Vis bilde"
+         ],
+         "Choose to show or hide the event featured image.": [
+            "Velg å vise eller skjule bildet av arrangementet."
+         ],
+         "Show Title": [
+            "Vis  tittel"
+         ],
+         "Choose to show or hide the event title.": [
+            "Velg å vise eller skjule arrangementstittelen."
+         ],
+         "Show Series Name": [
+            "Vis serienavn"
+         ],
+         "Choose to show or hide the event series name.": [
+            "Velg å vise eller skjule navnet på hendelsesserien."
+         ],
+         "Series Label": [
+            "Serieetikett"
+         ],
+         "Enter custom text for the series name label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for serienavnetiketten som vises på frontend."
+         ],
+         "Show Date": [
+            "Vis dato"
+         ],
+         "Choose to show or hide the event date.": [
+            "Velg å vise eller skjule datoen for arrangementet."
+         ],
+         "Date Label": [
+            "Datoetikett"
+         ],
+         "Enter custom text for the date label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for datoetiketten som vises på frontend."
+         ],
+         "Date Format": [
+            "Datoformat"
+         ],
+         "By default, the module will use the the same date format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP date format here.": [
+            "Som standard vil modulen bruke samme datoformat som du har angitt i WordPress Innstillinger > Generelt. Men hvis du ønsker å overstyre disse, kan du skrive inn det riktige PHP-datoformatet her."
+         ],
+         "Show Time": [
+            "Vis tid"
+         ],
+         "Choose to show or hide the event time.": [
+            "Velg å vise eller skjule tidspunktet for arrangementet."
+         ],
+         "Time Label": [
+            "Tidsmerke"
+         ],
+         "Enter custom text for the time label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for tidsetiketten som vises på frontend."
+         ],
+         "Show Time Zone": [
+            "Vis tidssone"
+         ],
+         "Show Time Zone Abbrivation": [
+            "Vis tidssoneforkortelse"
+         ],
+         "Show Venue": [
+            "Utstillingssted"
+         ],
+         "Choose to show or hide the event venue.": [
+            "Velg å vise eller skjule arrangementsstedet."
+         ],
+         "Venue Label": [
+            "Etikett for spillested"
+         ],
+         "Enter custom text for the venue label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for spillestedsetiketten som vises på frontend."
+         ],
+         "Show Location": [
+            "Vis plassering"
+         ],
+         "Choose to show or hide the event location.": [
+            "Velg å vise eller skjule hendelsesstedet."
+         ],
+         "Location Label": [
+            "Plasseringsetikett"
+         ],
+         "Enter custom text for the location label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for plasseringsetiketten som vises på frontend."
+         ],
+         "Show Location Street Address": [
+            "Vis plassering gateadresse"
+         ],
+         "Choose to show or hide the event location street address.": [
+            "Velg å vise eller skjule gateadressen til arrangementslokasjonen i verktøytipset."
+         ],
+         "Show Comma After Location Street Address": [
+            "Vis komma etter sted gateadresse"
+         ],
+         "Choose to show or hide the comma after the location street address.": [
+            "Velg å vise eller skjule kommaet etter stedets gateadresse."
+         ],
+         "Show Location Locality": [
+            "Vis lokasjonens beliggenhet"
+         ],
+         "Choose to show or hide the event location locality.": [
+            "Velg å vise eller skjule lokasjonens beliggenhet."
+         ],
+         "Show Comma After Location Locality": [
+            "Vis komma etter stedssted"
+         ],
+         "Choose to show or hide the comma after the location locality.": [
+            "Velg å vise eller skjule kommaet etter posisjonen."
+         ],
+         "Show Location State": [
+            "Vis posisjonstilstand"
+         ],
+         "Choose to show or hide the event location State.": [
+            "Velg å vise eller skjule hendelsesplasseringstilstanden."
+         ],
+         "Show Comma After Location State/Province": [
+            "Vis komma etter sted stat/provins"
+         ],
+         "Choose to show or hide the comma after the location state/province.": [
+            "Velg å vise eller skjule kommaet etter posisjonsstaten/-provinsen."
+         ],
+         "Show Location Postal Code": [
+            "Vis lokasjonens postnummer"
+         ],
+         "Choose to show or hide the event location postal code.": [
+            "Velg å vise eller skjule postnummeret for arrangementslokasjonen."
+         ],
+         "Show Comma After Location Postal Code": [
+            "Vis komma etter stedspostnummer"
+         ],
+         "Choose to show or hide the comma after the location postal code.": [
+            "Velg å vise eller skjule kommaet etter plasseringens postnummer."
+         ],
+         "Show Location Country": [
+            "Vis lokasjonens land"
+         ],
+         "Choose to show or hide the event location country.": [
+            "Velg å vise eller skjule land for arrangementets lokasjon."
+         ],
+         "Show Comma After Location Country": [
+            "Vis komma etter stedsland"
+         ],
+         "Choose to show or hide the comma after the location country.": [
+            "Velg å vise eller skjule kommaet etter posisjonslandet."
+         ],
+         "Show Postal Code Before Locality": [
+            "Vis postnummer før lokalitet"
+         ],
+         "Choose to change the order of the location items to move the postal code in front of the locality.": [
+            "Velg å endre rekkefølgen på plasseringselementene for å flytte postnummeret foran lokaliteten."
+         ],
+         "Show Organizer": [
+            "Vis arrangør"
+         ],
+         "Choose to show or hide the event Organizer.": [
+            "Velg å vise eller skjule arrangementsarrangøren."
+         ],
+         "Organizer Label": [
+            "Arrangøretikett"
+         ],
+         "Enter custom text for the organizer label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for arrangøretiketten som vises på frontend."
+         ],
+         "Show Price": [
+            "Vis pris"
+         ],
+         "Choose to show or hide the event price.": [
+            "Velg å vise eller skjule arrangementsprisen."
+         ],
+         "Price Label": [
+            "Prisetikett"
+         ],
+         "Enter custom text for the price label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for prisetiketten som vises på frontend."
+         ],
+         "Show Ticket": [
+            "Vis billett"
+         ],
+         "Ticket Label": [
+            "Billettetikett"
+         ],
+         "Show Purchase Now Link": [
+            "Vis kjøp nå-lenke"
+         ],
+         "Choose to show or hide the text and link to purchase tickets.": [
+            "Velg å vise eller skjule teksten og lenke for å kjøpe billetter."
+         ],
+         "Show Places Left": [
+            "Vis steder igjen"
+         ],
+         "Choose to show or hide the number of tickets left.": [
+            "Velg å vise eller skjule antall billetter igjen."
+         ],
+         "Show RSVP": [
+            "Vis RSVP"
+         ],
+         "Choose to show the event RSVP link to the single event page if the event has a RSVP associated with it.": [
+            "Velg å vise RSVP-lenken for arrangementet til den enkelte hendelsessiden hvis begivenheten har en RSVP knyttet til seg."
+         ],
+         "RSVP Label": [
+            "RSVP-etikett"
+         ],
+         "Enter custom text for the rsvp label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for rsvp-etiketten som vises på frontend."
+         ],
+         "Show Respond Now Link": [
+            "Vis Svar nå-kobling"
+         ],
+         "Choose to show or hide the text and link to respond to the RSVP.": [
+            "Velg å vise eller skjule teksten og lenken for å svare på RSVP."
+         ],
+         "Choose to show or hide the number of RSVP places left.": [
+            "Velg å vise eller skjule antall RSVP-plasser igjen."
+         ],
+         "Show Category": [
+            "Vis kategori"
+         ],
+         "Choose to show or hide the event excerpt.": [
+            "Velg å vise eller skjule arrangementets korte beskrivelse."
+         ],
+         "Category Label": [
+            "Kategorietikett"
+         ],
+         "Enter custom text for the category label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for kategorietiketten som vises på frontend."
+         ],
+         "Hide Comma After Categories": [
+            "Skjul komma etter kategorier"
+         ],
+         "Choose to hide the comma that shows after each category when more than one category is added.": [
+            "Velg å skjule kommaet som vises etter hver kategori når mer enn én kategori er lagt til."
+         ],
+         "Show Tags": [
+            "Vis tagger"
+         ],
+         "Choose to show or hide the event tags.": [
+            "Velg å vise eller skjule hendelsestaggene."
+         ],
+         "Tags Label": [
+            "Tags Etikett"
+         ],
+         "Enter custom text for the tags label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for tag-etiketten som vises på frontend."
+         ],
+         "Hide Comma After Tags": [
+            "Skjul komma etter tagger"
+         ],
+         "Choose to hide the comma that shows after each tag when more than one tag is added.": [
+            "Velg å skjule kommaet som vises etter hver tag når mer enn én tag legges til."
+         ],
+         "Show Website": [
+            "Vis hjemmesiden"
+         ],
+         "Choose to show or hide the event website URL.": [
+            "Velg å vise eller skjule nettadressen til arrangementets nettsted."
+         ],
+         "Website Label": [
+            "Nettstedetikett"
+         ],
+         "Enter custom text for the website label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for nettstedetiketten som vises på frontend."
+         ],
+         "Show Excerpt": [
+            "Vis utdrag"
+         ],
+         "Show Labels/Icons": [
+            "Vis etiketter/ikoner"
+         ],
+         "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details.": [
+            "Velg å legge til etiketter eller ikoner før hvert arrangement. Denne innstillingen brukes best med muligheten til å stable arrangement."
+         ],
+         "None": [
+            "Ingen"
+         ],
+         "Labels": [
+            "Etiketter"
+         ],
+         "Icons": [
+            "Ikoner"
+         ],
+         "Labels And Icons": [
+            "Etiketter og ikoner"
+         ],
+         "Stack Labels/Icons": [
+            "Stable etiketter/ikoner"
+         ],
+         "Choose to stack each of the labels/icons on their own lines above the event detail instead of on the left.": [
+            "Velg å stable hver av etikettene/ikonene på sine egne linjer over arrangementsdetaljene i stedet for til venstre."
+         ],
+         "Show Colon After Labels": [
+            "Vis kolon etter etiketter"
+         ],
+         "Choose to show a colon after the labels text.": [
+            "Velg å vise et kolon etter etikettteksten."
+         ],
+         "Event Selection": [
+            "Eventvalg"
+         ],
+         "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the feed. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range.": [
+            "Alle hendelser er standardinnstillingen for å vise alle hendelser. Dynamiske hendelser lar deg plassere modulen i et Divi Theme Builder-oppsett for å dynamisk vise hendelser basert på maloppgaven. Relaterte hendelser brukes på enkelthendelsessidene for å skjule gjeldende hendelse og vise andre hendelser relatert til gjeldende hendelse. Fremhevede hendelser viser bare utvalgte hendelser i feeden. Tilpasset begivenhetsvalg gir deg full kontroll til å bruke hakemerker for å velge hendelser basert på spesifikke kriterier som kategori, arrangør, sted og datoperiode."
+         ],
+         "All Events": [
+            "Alle Arrangementer"
+         ],
+         "Featured Events": [
+            "Fremhevede hendelser"
+         ],
+         "Custom Events Selection": [
+            "Valg av egendefinerte hendelser"
+         ],
+         "Categories": [
+            "Kategorier"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more categories are selected.": [
+            "Tilpass hvilke hendelser som skal vises i feeden etter kategori. Alle hendelser vises som standard med mindre én eller flere kategorier er valgt."
+         ],
+         "Organizers": [
+            "Arrangører"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more organizer are selected.": [
+            "Tilpass hvilke hendelser som skal vises i feeden etter kategori. Alle hendelser vises som standard med mindre én eller flere arrangører er valgt."
+         ],
+         "Venues": [
+            "Spillesteder"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more veneues are selected.": [
+            "Tilpass hvilke hendelser som skal vises i feeden etter kategori. Alle hendelser vises som standard med mindre én eller flere finer er valgt."
+         ],
+         "Series": [
+            "Serie"
+         ],
+         "Customize which events show in the feed by venue. All events will show by default unless one or more venues are selected.": [
+            "Tilpass hvilke hendelser som vises i feeden etter sted. Alle arrangementer vises som standard med mindre én eller flere arenaer er valgt."
+         ],
+         "Number Of Events Per Day": [
+            "Antall hendelser per dag"
+         ],
+         "Default": [
+            "Standard"
+         ],
+         "Set the maximum number of events that show each day in the month calendar view.": [
+            "Angi maksimalt antall hendelser som vises hver dag i månedskalendervisningen."
+         ],
+         "Limit Loading Of Past/Future Events": [
+            "Begrens lasting av tidligere/fremtidige hendelser"
+         ],
+         "Choose to limit how far in the past and future events should load in the calendar.": [
+            "Velg å begrense hvor langt tidligere og fremtidige hendelser skal lastes inn i kalenderen."
+         ],
+         "Hide Past Events": [
+            "Skjul tidligere hendelser"
+         ],
+         "Choose to hide past events from showing in the calendar.": [
+            "Velg å skjule tidligere hendelser fra å vises i kalenderen."
+         ],
+         "Number Of Past Months To Load": [
+            "Antall siste måneder å laste"
+         ],
+         "Enter a number of months to set the limit on how far in the past events should load and show in the calendar.": [
+            "Angi et antall måneder for å sette grensen for hvor langt i tidligere hendelser skal lastes og vises i kalenderen."
+         ],
+         "Number Of Future Months To Load": [
+            "Antall fremtidige måneder å laste"
+         ],
+         "Enter a number of months to set the limit on how far in the future events should load and show in the calendar.": [
+            "Angi et antall måneder for å sette grensen for hvor langt i fremtiden hendelser skal lastes og vises i kalenderen."
+         ],
+         "Limit Navigation Range": [
+            "Begrens navigasjonsrekkevidde"
+         ],
+         "Choose to prevent the user from navigating or viewing months beyond the selected number of past or future months limit.": [
+            "Velg å hindre brukeren i å navigere eller se måneder utover den valgte grensen for antall tidligere eller fremtidige måneder."
+         ],
+         "Disable Navigation": [
+            "Deaktiver navigering"
+         ],
+         "Hide Months Beyond Range": [
+            "Skjul måneder utenfor rekkevidde"
+         ],
+         "Only Show Featured Events": [
+            "Vis kun fremhevede arrangementer"
+         ],
+         "Choose to only show featured events in the calendar.": [
+            "Velg å bare vise fremhevede hendelser i kalenderen."
+         ],
+         "Day of the Week Name": [
+            "Ukedag navn"
+         ],
+         "Choose whether the days of the week should be abbreviated to show the full name.": [
+            "Velg om ukedagene skal forkortes for å vise hele navnet."
+         ],
+         "Abbreviated": [
+            "Forkortet"
+         ],
+         "Full Name": [
+            "Fullt navn"
+         ],
+         "Days of Week Background Color": [
+            "Bakgrunnsfarge for ukedager"
+         ],
+         "Add a background color to the days of the week.": [
+            "Legg til en bakgrunnsfarge til ukedagene."
+         ],
+         "Calendars Days Background Color": [
+            "Kalender Dager Bakgrunnsfarge"
+         ],
+         "Add a background color to the days on the calendar.": [
+            "Legg til en bakgrunnsfarge til dagene i kalenderen."
+         ],
+         "Current Calendar Day Background Color": [
+            "Gjeldende kalenderdag bakgrunnsfarge"
+         ],
+         "Set the background color for the current day on the calendar.": [
+            "Angi bakgrunnsfargen for gjeldende dag på kalenderen."
+         ],
+         "Current Calendar Day Text Color": [
+            "Gjeldende kalenderdag tekstfarge"
+         ],
+         "Set the text color for the current day on the calendar.": [
+            "Angi tekstfargen for gjeldende dag på kalenderen."
+         ],
+         "Past Calendar Days Background Color": [
+            "Tidligere kalenderdagers bakgrunnsfarge"
+         ],
+         "Set the background color for the past days on the calendar.": [
+            "Angi bakgrunnsfargen for de siste dagene på kalenderen."
+         ],
+         "Past Calendar Days Text Color": [
+            "Tekstfarge for siste kalenderdager"
+         ],
+         "Set the text color for the past days on the calendar.": [
+            "Angi tekstfargen for de siste dagene på kalenderen."
+         ],
+         "Other Month Days Text Opacity": [
+            ""
+         ],
+         "Events Background Color": [
+            "Arrangementenes bakgrunnsfarge"
+         ],
+         "Set the background color for the upcoming events.": [
+            "Angi bakgrunnsfargen for de kommende arrangementene."
+         ],
+         "Navigation Button Background Color": [
+            "Navigasjonsknappens bakgrunnsfarge"
+         ],
+         "Set the background color for the calendar navigation.": [
+            "Angi bakgrunnsfargen for kalendernavigasjonen."
+         ],
+         "Navigation Button Text Color": [
+            "Navigasjonsknapp Tekstfarge"
+         ],
+         "Set the text color for the calendar navigation.": [
+            "Angi tekstfargen for kalendernavigasjonen."
+         ],
+         "View Buttons Background Color": [
+            "Vis knapper Bakgrunnsfarge"
+         ],
+         "Set the background color for the view buttons.": [
+            "Angi bakgrunnsfargen for visningsknappene."
+         ],
+         "View Buttons Text Color": [
+            "Vis knappenes tekstfarge"
+         ],
+         "Set the text color for the view buttons.": [
+            "Angi tekstfargen for visningsknappene."
+         ],
+         "Current View Button Background Color": [
+            "Gjeldende visningsknapps bakgrunnsfarge"
+         ],
+         "Set the background color for the current view button.": [
+            "Angi bakgrunnsfargen for den gjeldende visningsknappen."
+         ],
+         "Current View Button Text Color": [
+            "Gjeldende visningsknapps tekstfarge"
+         ],
+         "Set the text color for the current view button.": [
+            "Angi tekstfargen for gjeldende visningsknapp."
+         ],
+         "Background Color": [
+            "Bakgrunnsfarge"
+         ],
+         "Set the background color for the calendar Details.": [
+            "Angi bakgrunnsfargen for kalenderdetaljer."
+         ],
+         "Details Link Color": [
+            "Detaljer Link Farge"
+         ],
+         "Choose a color for the link text in the event details.": [
+            "Velg en farge for linkteksten i arrangementsdetaljene."
+         ],
+         "Details Icon Color": [
+            "Detaljer Ikon Farge"
+         ],
+         "Choose a color for the icons in the event details.": [
+            "Velg en farge for ikonene i arrangementsdetaljene."
+         ],
+         "Details Icon Size": [
+            "Detaljer Ikon Størrelse"
+         ],
+         "Adjust the size of the details icons.": [
+            "Juster størrelsen på detaljikonene."
+         ],
+         "Events Margin": [
+            "Arrangementers margin"
+         ],
+         "Adjust the spacing around the outside of the upcoming events.": [
+            "Juster avstanden rundt utsiden av de kommende arrangementene."
+         ],
+         "Events Padding": [
+            "Arrangementers padding"
+         ],
+         "Adjust the spacing around the inside of the upcoming events.": [
+            "Adjust the spacing around the inside of the upcoming events."
+         ],
+         "Days of the Week Padding": [
+            "Utfylling av ukens dager"
+         ],
+         "Adjust the spacing around the inside of the days of the week": [
+            "Juster avstanden rundt innsiden av ukedagene"
+         ],
+         "Calendar Days Padding": [
+            "Utfylling av kalenderdager"
+         ],
+         "Adjust the spacing around the inside of the days of the week.": [
+            "Juster avstanden rundt innsiden av ukedagene."
+         ],
+         "Navigation Buttons Margin": [
+            "Navigasjonsknapper Marg"
+         ],
+         "Adjust the spacing around the outside of the navigation buttons.": [
+            "Juster avstanden rundt utsiden av navigasjonsknappene."
+         ],
+         "Navigation Buttons Padding": [
+            "Navigasjonsknapper Polstring"
+         ],
+         "Adjust the spacing around the inside of the navigation buttons.": [
+            "Juster avstanden rundt innsiden av navigasjonsknappene."
+         ],
+         "View Buttons Margin": [
+            "Vis knapper Marg"
+         ],
+         "Adjust the spacing around the outside of the View buttons.": [
+            "Juster avstanden rundt utsiden av Vis-knappene."
+         ],
+         "View Buttons Padding": [
+            "Vis knapper Polstring"
+         ],
+         "Adjust the spacing around the inside of the View buttons.": [
+            "Juster avstanden rundt innsiden av Vis-knappene."
+         ],
+         "Calendar Days Border Width": [
+            "Kalenderdager kantlinjebredde"
+         ],
+         "Set the border width for the days on the calendar.": [
+            "Still inn kantbredden for dagene på kalenderen."
+         ],
+         "Calendar Days Border Color": [
+            "Kalenderdagers rammefarge"
+         ],
+         "Choose a border color for the days on the calendar.": [
+            "Velg en kantfarge for dagene på kalenderen."
+         ],
+         "Days of Week Border Width": [
+            "Rammebredde for ukedager"
+         ],
+         "Set the border width for the days of the week.": [
+            "Angi kantbredden for ukedagene."
+         ],
+         "Days of Week Border Color": [
+            "Ukedager kantfarge"
+         ],
+         "Choose a border color for the days of the week.": [
+            "Velg en kantfarge for ukedagene."
+         ],
+         "Disable Days Of The Week": [
+            "Deaktiver ukedager"
+         ],
+         "Sunday": [
+            "Søndag"
+         ],
+         "Monday": [
+            "Mandag"
+         ],
+         "Tuesday": [
+            "Tirsdag"
+         ],
+         "Wednesday": [
+            "Onsdag"
+         ],
+         "Thursday": [
+            "Torsdag"
+         ],
+         "Friday": [
+            "Fredag"
+         ],
+         "Saturday": [
+            "Lørdag"
+         ],
+         "Choose which days of the week to show or hide in the calendar. All days show by default. Selecting a day will disable it from showing in the calendar.": [
+            "Velg hvilke dager i uken som skal vises eller skjules i kalenderen. Alle dager vises som standard. Hvis du velger en dag, vil den ikke vises i kalenderen."
+         ],
+         "Week Starts On": [
+            "Uken starter på"
+         ],
+         "Choose which day of the week should be the first day in the calendar view.": [
+            "Velg hvilken ukedag som skal være den første dagen i kalendervisningen."
+         ],
+         "Hide Time Range In Week and Day Views": [
+            ""
+         ],
+         "Choose to hide the hour intervals in the Week and Day views by time range.": [
+            ""
+         ],
+         "Start Time For Hidden Time Range": [
+            ""
+         ],
+         "Enter the start time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            ""
+         ],
+         "End Time For Hidden Time Range": [
+            ""
+         ],
+         "Enter the end time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            ""
+         ],
+         "Show Specific Month By Default": [
+            ""
+         ],
+         "Choose a specific month as the first month a visitor will see in the calendar when they view the page. If you only want to show this specific month without viewing others, you can disable the navigation buttons.": [
+            ""
+         ],
+         "January": [
+            "Januar"
+         ],
+         "February": [
+            "Februar"
+         ],
+         "March": [
+            "Mars"
+         ],
+         "April": [
+            "April"
+         ],
+         "May": [
+            "Mai"
+         ],
+         "June": [
+            "Juni"
+         ],
+         "July": [
+            "Juli"
+         ],
+         "August": [
+            "August"
+         ],
+         "September": [
+            "September"
+         ],
+         "October": [
+            "Oktober"
+         ],
+         "November": [
+            "November"
+         ],
+         "December": [
+            "Desember"
+         ],
+         "Choose which specific year you want to show.": [
+            ""
+         ],
+         "Show Canceled And Postponed Events": [
+            "Vis avlyste og utsatte arrangementer"
+         ],
+         "Choose to show canceled and postponed events in the calendar. A badge will be displayed on the event.": [
+            "Velg å vise avlyste og utsatte aktiviteter i kalenderen. Et merke vil bli vist på arrangementet."
+         ],
+         "Show Virtual Events": [
+            "Vis virtuelle hendelser"
+         ],
+         "Choose to show virtual events in the calendar. A badge will be displayed on the event.": [
+            "Velg å vise virtuelle hendelser i kalenderen. Et merke vil bli vist på arrangementet."
+         ],
+         "Show Hybrid Events": [
+            "Vis hybridhendelser"
+         ],
+         "Choose to show hybrid events in the calendar. A badge will be displayed on the event.": [
+            "Velg å vise hybridhendelser i kalenderen. Et merke vil bli vist på arrangementet."
+         ],
+         "Show Recurring Events": [
+            "Vis gjentakende hendelser"
+         ],
+         "Choose to show all recurring events in the calendar. ": [
+            "Velg å vise alle gjentakende hendelser i kalenderen."
+         ],
+         "Show Details Below Calendar On Phone": [
+            "Vis detaljer under kalender på telefon"
+         ],
+         "Choose to show the event details below the calendar on Phone sizes instead of in the tooltip.": [
+            "Velg å vise hendelsesdetaljene under kalenderen på telefonstørrelser i stedet for i verktøytipset."
+         ],
+         "Single Event Page Links": [
+            "Lenker til enkelt hendelsesside"
+         ],
+         "Choose to disable or replace the links to the single event page.": [
+            "Velg å deaktivere eller erstatte koblingene til enkelthendelsessiden."
+         ],
+         "Disable Links": [
+            "Deaktiver koblinger"
+         ],
+         "Replace With Custom Link": [
+            "Erstatt med brukerdefinert link"
+         ],
+         "Redirect To Website Link": [
+            "Omdirigere til nettstedslink"
+         ],
+         "Disable Event Calendar Title Link": [
+            "Deaktiver Event Calendar tittellink"
+         ],
+         "Choose to disable the event calendar title from linking to the single event page.": [
+            "Velg å deaktivere fjerne at arrangementets tittel linker til arrangementssiden."
+         ],
+         "Disable Event Title Link": [
+            "Deaktiver arrangementets tittellink"
+         ],
+         "Choose to disable the event title from linking to the single event page.": [
+            "Velg å deaktivere arrangementstittelen fra å koble til den enkelte arrangementssiden."
+         ],
+         "Disable Event Image Link": [
+            "Deaktiver link til arrangementsbilde"
+         ],
+         "Choose to disable the event featured image from linking to the single event page.": [
+            "Velg å deaktivere det fremhevede bildet fra arrangementet fra å koble til den enkelte arrangementssiden."
+         ],
+         "Disable Event Button Link": [
+            "Deaktiver link i arrangementsknapp"
+         ],
+         "Choose to disable the event more info button from linking to the single event pages.": [
+            "Velg å deaktivere arrangementets mer info-knapp fra å koble til arrangementsidene."
+         ],
+         "Custom Single Event Page Link URL": [
+            "Nettadresse for egendefinert enkelt arrangementsside"
+         ],
+         "Enter a custom URL to use instead of the default single event page link.": [
+            "Skriv inn en egendefinert nettadresse som skal brukes i stedet for standard enkelthendelsessidelink."
+         ],
+         "Custom Single Event Page Link Target": [
+            "Tilpasset arrangementssidelink"
+         ],
+         "Choose whether the custom single event page link opens in the same window or new tab.": [
+            "Velg om den egendefinerte arrangementssidelinken åpnes i samme vindu eller ny fane."
+         ],
+         "In The Same Window": [
+            "I det samme vinduet"
+         ],
+         "In A New Tab": [
+            "I en ny fane"
+         ],
+         "Enable Category Links": [
+            "Aktiver kategorilinker"
+         ],
+         "Choose to add links to the categories to link to their own archive pages.": [
+            "Velg å legge til lenker til kategoriene for å lenke til deres egne arkivsider."
+         ],
+         "Category Links Target": [
+            "Kategorilenkers mål"
+         ],
+         "Choose whether the category page links open in the same window or new tab.": [
+            "Velg om linkene til kategorisiden åpnes i samme vindu eller ny fane."
+         ],
+         "Enable Tag Links": [
+            "Aktiver Tag Links"
+         ],
+         "Choose to add links to the tags to link to their own archive pages.": [
+            "Velg å legge til lenker til taggene for å lenke til deres egne arkivsider."
+         ],
+         "Tag Links Target": [
+            "Tag Linker Mål"
+         ],
+         "Choose whether the tag links open in the same window or new tab.": [
+            "Velg om tag-lenkene åpnes i samme vindu eller ny fane."
+         ],
+         "Enable Series Links": [
+            "Aktiver seriekoblinger"
+         ],
+         "Choose to add links to the series names to link to their own archive pages": [
+            "Velg å legge til lenker til serienavnene for å lenke til deres egne arkivsider"
+         ],
+         "Series Links Target": [
+            "Mål for seriekoblinger"
+         ],
+         "Choose whether the organizer links open in the same window or new tab.": [
+            "Velg om arrangørkoblingene åpnes i samme vindu eller ny fane."
+         ],
+         "Enable Organizer Links": [
+            "Aktiver arrangørkoblinger"
+         ],
+         "Choose to add links to the organizers to link to their own archive pages.": [
+            "Velg å legge til lenker til arrangørene for å lenke til deres egne arkivsider."
+         ],
+         "Organizer Links Target": [
+            "Mål for arrangørkoblinger"
+         ],
+         "Enable Venue Links": [
+            "Aktiver Venue Links"
+         ],
+         "Choose to add links to the venues to link to their own archive pages.": [
+            "Velg å legge til lenker til arenaene for å lenke til deres egne arkivsider."
+         ],
+         "Venue Links Target": [
+            "Mål for stedskoblinger"
+         ],
+         "Choose whether the venue links open in the same window or new tab.": [
+            "Velg om stedskoblingene skal åpnes i samme vindu eller ny fane."
+         ],
+         "Website Link": [
+            "Link til hjemmeside"
+         ],
+         "Choose an option for displaying the website link.": [
+            "Velg et alternativ for å vise nettstedslenken."
+         ],
+         "Show Default Text": [
+            "Vis standardtekst"
+         ],
+         "Show URL": [
+            "Vis URL"
+         ],
+         "Show Custom Text": [
+            "Vis tilpasset tekst"
+         ],
+         "Custom Website Link Text": [
+            "Tilpasset linktekst til hjemmeside"
+         ],
+         "Enter custom text for the website link.": [
+            "Skriv inn egendefinert tekst for nettstedkoblingen."
+         ],
+         "Website Link Target": [
+            "Nettstedkoblingsmål"
+         ],
+         "Image Aspect Ratio": [
+            "Bildeformatforhold"
+         ],
+         "Set the aspect ratio of the event featured image.": [
+            "Angi høyde/bredde-forholdet til det aktuelle bildet."
+         ],
+         "Square 1:1": [
+            "Kvadratur 1:1"
+         ],
+         "Landscape 16:9": [
+            "Landskap 16:9"
+         ],
+         "Landscape 4:3": [
+            "Landskap 4:3"
+         ],
+         "Landscape 3:2": [
+            "Landskap 3:2"
+         ],
+         "Portrait 9:16": [
+            "Portrett 9:16"
+         ],
+         "Portrait 3:4": [
+            "Portrett 3:4"
+         ],
+         "Portrait 2:3": [
+            "Portrett 2:3"
+         ],
+         "Original As Uploaded": [
+            "Original som lastet opp"
+         ],
+         "Tooltip Image Alignment": [
+            "Verktøytips bildejustering"
+         ],
+         "Choose to align the event featured image to the left, center, or right.": [
+            "Velg å justere det fremhevede bildet til venstre, senter eller høyre."
+         ],
+         "Calendar Thumbnail Alignment": [
+            "Kalenderminiatyrjustering"
+         ],
+         "Image Width": [
+            "Bildebredde"
+         ],
+         "Manually set a fixed width for the event featured image.": [
+            "Still inn en fast bredde for det aktuelle bildet."
+         ],
+         "Image Height": [
+            "Altezza immagine"
+         ],
+         "Calendar Thumbnail Width": [
+            "Kalenderminiatyrbildebredde"
+         ],
+         "Calendar Thumbnail Height": [
+            "Kalenderminiatyrhøyde"
+         ],
+         "Tooltip Width": [
+            "Verktøytipsbredde"
+         ],
+         "Set the width of the tooltip.": [
+            "Still inn bredden på verktøytipset."
+         ],
+         "Tag": [
+            "Tag"
+         ],
+         "Sold Out": [
+            "Utsolgt"
+         ],
+         "Events Carousel": [
+            "Arrangementskarrusel"
+         ],
+         "Elements": [
+            "Elementer"
+         ],
+         "Carousel Options": [
+            "Karusellalternativer"
+         ],
+         "More Info Button": [
+            "Mer info knapp"
+         ],
+         "No Results Message": [
+            "Melding om ingen resultat av søket"
+         ],
+         "Layout": [
+            "Layout"
+         ],
+         "Image": [
+            "Bilde"
+         ],
+         "Carousel": [
+            "Karusell"
+         ],
+         "Image Border": [
+            "Bilderamme"
+         ],
+         "Navigation Border": [
+            "Navigationsramme"
+         ],
+         "Event Border": [
+            "Arrangementsramme"
+         ],
+         "Image Box Shadow Settings": [
+            "Skyggeindstillinger for billedboks"
+         ],
+         "Event Box Shadow Settings": [
+            "Skyggeinstilllinger for arrangementsramme"
+         ],
+         "Add and customize the box shadow for the individual events with all the standard box shadow settings.": [
+            "Legg til og tilpass boksskyggen for de enkelte arrangementene med alle standard boksskyggeinnstillinger."
+         ],
+         "Customize and style the event title text with all the standard font and text settings.": [
+            "Tilpass og stil arrangementstittelteksten med alle standard font- og tekstinnstillinger."
+         ],
+         "Excerpt": [
+            "Utdrag"
+         ],
+         "Customize and style the event excerpt text with all the standard font and text settings.": [
+            "Tilpass og stil utdragsteksten til arrangementet med alle standard font- og tekstinnstillinger."
+         ],
+         "Sizing": [
+            "Størrelse"
+         ],
+         "Enable this feature to customize the appearance of the button": [
+            "Aktiver denne funksjonen for å tilpasse utseendet til knappen"
+         ],
+         "Rows can be aligned to the left, right or center. By default, rows are centered within their parent section.": [
+            "Rader kan justeres til venstre, høyre eller senter. Som standard er rader sentrert innenfor den overordnede delen."
+         ],
+         "Divi Events Calendar": [
+            "Divi Events Calendar"
+         ],
+         "Divi Events Calendar ": [
+            "Bruk kortkode for arrangementskalender "
+         ],
+         "shortcode_param": [
+            "shortcode_param"
+         ],
+         "Total number of events to show.": [
+            "Totalt antall arrangementer som skal vises."
+         ],
+         "Dynamic Event Content": [
+            "Dynamisk arrangementsinnhold"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display event categories for the current category or page. This will also work on the single event pages and for the Theme Builder search results page!": [
+            "Velg å slå på eller av dynamisk innhold for modulen, som lar deg plassere modulen i et Divi Temabygger-oppsett for å dynamisk vise arrangementskategorier for gjeldende kategori eller side. Dette vil også fungere på arrangementssidene og for Temabyggerens søkeresultater!"
+         ],
+         "Show Featured Image": [
+            "Vis fremhevet bilde"
+         ],
+         "Choose to show or hide the event organizer.": [
+            "Velg å vise eller skjule arrangementsarrangøren."
+         ],
+         "Choose to show or hide the event category.": [
+            "Velg å vise eller skjule arrangementskategorien."
+         ],
+         "Show More Info Button": [
+            "Vis mer info-knapp"
+         ],
+         "Choose to show or hide the event more info button.": [
+            "Velg å vise eller skjule knappen for mer info om arrangementet."
+         ],
+         "Show Prepositions & Dividers": [
+            "Vis preposisjoner og skillelinjer"
+         ],
+         "Choose to show or hide the prepositions and dividers in the event details. This setting is best used with the option to stack event details.": [
+            "Velg å vise eller skjule preposisjonene og skillelinjene i arrangementsdetaljene. Denne innstillingen brukes best med muligheten til å stable arrangementsdetaljer."
+         ],
+         "Stack Event Details": [
+            "Stable arrangementsdetaljer"
+         ],
+         "Choose to stack each of the event details on their own lines instead of showing them in the default sentence format.": [
+            "Velg å stable hver av arrangementsdetaljene på sine egne linjer i stedet for å vise dem i standard setningsformat."
+         ],
+         "Show Labels Or Icons": [
+            "Vis etiketter eller ikoner"
+         ],
+         "Events Count": [
+            "Arrangementsteller"
+         ],
+         "Choose the total number of events to show in the feed. Remember, you can use pagination options as well for the website visitor to load more events.": [
+            "Velg det totale antallet arrangementer som skal vises i feeden. Husk at du også kan bruke pagineringsalternativer for at den besøkende på nettstedet kan å laste inn flere arrangementer."
+         ],
+         "Included Categories": [
+            "Inkluderte kategorier"
+         ],
+         "Choose which event categories you would like to show in the feed.": [
+            "Velg hvilke arrangementskategorier du vil vise i feeden."
+         ],
+         "Excerpt Length": [
+            "Sammendragslengde"
+         ],
+         "If you are showing the event excerpt, this setting allows you to set a specific character limit for the text. The WordPress default is 270 characters.": [
+            "Hvis du viser arrangements-sammendraget, lar denne innstillingen deg angi en spesifikk tegn for teksten. WordPress standard er 270 tegn."
+         ],
+         "Events Offset Number": [
+            "Arrangementets offset nummer"
+         ],
+         "Choose how many events you want to skip in the feed. This is helpful if you want to feature one event at the top in a different module or style, then add a second module and start with the second event by inputting the number 1.": [
+            "Velg hvor mange arrangementer du vil hoppe over i feeden. Dette er nyttig hvis du vil vise et arrangement øverst i en annen modul eller stil, og deretter legge til en annen modul og starte med det andre arrangementet ved å skrive inn tallet 1."
+         ],
+         "Only Show Past Events": [
+            "Vis kun tidligere arrangement"
+         ],
+         "Choose to use the module to show an archive of past events instead of upcoming events.": [
+            "Velg å bruke modulen til å vise et arkiv med tidligere arrangement i stedet for kommende arrangement."
+         ],
+         "Columns": [
+            "Kolonner"
+         ],
+         "Choose the number of columns you want to use to display your events. Note that the number of columns is sometimes dependent on the alignment options chosen.": [
+            "Velg antall kolonner du vil bruke for å vise arrangementene dine. Merk at antall kolonner noen ganger er avhengig av justeringsalternativene som er valgt."
+         ],
+         "1 Column": [
+            "1 kolonne"
+         ],
+         "2 Columns": [
+            "2 kolonner"
+         ],
+         "3 Columns": [
+            "3 kolonner"
+         ],
+         "4 Columns": [
+            "4 kolonner"
+         ],
+         "Alignment": [
+            "Justering"
+         ],
+         "Choose the alignment of the event featured image and details. Note that the alignment is sometimes dependent on the number of columns chosen.": [
+            "Velg justeringen av bildet og detaljene for arrangementet. Merk at justeringen noen ganger er avhengig av antall kolonner som er valgt."
+         ],
+         "Image Left, Details Right": [
+            "Bilde venstre, detaljer høyre"
+         ],
+         "Image Top,  Details  Bottom": [
+            "Bilde øverst, detaljer nederst"
+         ],
+         "Image Right, Details Left": [
+            "Bilde til høyre, detaljer til venstre"
+         ],
+         "Event Background Color": [
+            "Bakgrunnsfarge for arrangementet"
+         ],
+         "Set a color for the background of the individual events.": [
+            "Angi en farge for bakgrunnen for de enkelte arrangementene."
+         ],
+         "You can pick unique background colors for Events.": [
+            "Du kan velge unike bakgrunnsfarger for arrangementer."
+         ],
+         "Icon Color Picker": [
+            "Ikon fargevelger"
+         ],
+         "Label Color Picker": [
+            "Etikettfargevelger"
+         ],
+         "Navigation Background Color": [
+            "Bakgrunnsfarge for navigering"
+         ],
+         "You can pick unique background colors for Event Carousel Arrows.": [
+            "Du kan velge unike bakgrunnsfarger for Event Carousel Arrows."
+         ],
+         "Event Margin": [
+            "Arrangementsmargin"
+         ],
+         "Adjust the spacing around the outside of the individual events.": [
+            "Juster avstanden rundt utsiden av de enkelte arrangementene."
+         ],
+         "Event Padding": [
+            "Arrangementets padding"
+         ],
+         "Adjust the spacing around the inside of the individual events.": [
+            "Juster avstanden rundt innsiden av de enkelte arrangementene."
+         ],
+         "More Info Button Text": [
+            "Mer info-knapptekst"
+         ],
+         "Enter custom text for the button.": [
+            "Skriv inn egendefinert tekst for knappen."
+         ],
+         "Button Text": [
+            "Knappetekst"
+         ],
+         "Post button.": [
+            "Send knapp."
+         ],
+         "Image Alignment": [
+            "Bildejustering"
+         ],
+         "Image Margin": [
+            "Bildemargin"
+         ],
+         "Adjust the spacing around the outside of the event featured image.": [
+            "Juster avstanden rundt utsiden av det fremhevede bildet."
+         ],
+         "Image Padding": [
+            "Bildepolstring"
+         ],
+         "Adjust the spacing around the inside of the event featured image.": [
+            "Juster avstanden rundt innsiden av det fremhevede bildet."
+         ],
+         "Align To Bottom": [
+            "Juster til bunn"
+         ],
+         "Choose to align the button to the bottom.": [
+            "Velg å justere knappen til bunnen."
+         ],
+         "Show Navigation Arrows": [
+            "Vis navigasjonspiler"
+         ],
+         "Choose to show or hide the carousel next and previous navigation arrows.": [
+            "Velg å vise eller skjule karusellen neste og forrige navigasjonspiler."
+         ],
+         "Show Navigation Dots": [
+            "Vis navigasjonspunkter"
+         ],
+         "Choose to show or hide the carousel navigation dots.": [
+            "Velg å vise eller skjule karusellnavigasjonsprikkene."
+         ],
+         "Mouse Drag": [
+            "Dra med mus"
+         ],
+         "Enable the ability to drag the carousel slides using a mouse.": [
+            "Aktiver muligheten til å dra karusellbildene med en mus."
+         ],
+         "Touch Drag": [
+            "Trykk på Dra"
+         ],
+         "Enable the ability to drag the carousel slides on touch screens.": [
+            "Aktiver muligheten til å dra karusellbildene på berøringsskjermer."
+         ],
+         "Navigation Font size": [
+            "Navigasjonsskriftstørrelse"
+         ],
+         "Manually set the font size for navigation link.": [
+            "Still inn skriftstørrelsen for navigasjonslenken manuelt."
+         ],
+         "Navigation Arrow Color": [
+            "Farge på navigasjonspil"
+         ],
+         "Set a color for the carousel next and previous navigation arrows.": [
+            "Angi en farge for navigasjonspilene for neste og forrige karusellbilde."
+         ],
+         "Dot Navigation Color": [
+            "Farge på punktnavigasjon"
+         ],
+         "Set a color for the carousel navigation dots.": [
+            "Angi en farge for navigasjonsprikkene i karusellen."
+         ],
+         "Active Dot Navigation Color": [
+            "Farge på den aktive prikken"
+         ],
+         "Set a color for the carousel navigation active dot.": [
+            "Angi en farge for den aktive prikken for karusellnavigasjon."
+         ],
+         "Autoplay": [
+            "Automatisk avspilling"
+         ],
+         "When enabled, carousel will start rotating automatically without the visitor needing to click the next and previous arrows.": [
+            "Når den er aktivert, vil karusellen begynne å rotere automatisk uten at den besøkende trenger å klikke på neste og forrige pil."
+         ],
+         "Autoplay Speed": [
+            "Avspillingshastighet"
+         ],
+         "Set the speed for the carousel automatic rotation in milliseconds. The higher the number the longer the pause between rotations.": [
+            "Still inn hastigheten for karusellens automatiske rotasjon i millisekunder. Jo høyere tall, desto lengre pause mellom rotasjonene."
+         ],
+         "Continue Autoplay On Hover": [
+            "Fortsett autoavspilling ved å holde musa over området"
+         ],
+         "Choose to contine the carousel rotation even on mouse hover.": [
+            "Velg å fortsette karusellrotasjonen selv ved å holde musen over karusellen."
+         ],
+         "Enter custom text to show for the no results message.": [
+            "Skriv inn egendefinert tekst som skal vises for meldingen når ingen resultater er funnet."
+         ],
+         "There are no upcoming events at this time.": [
+            "Det er ingen kommende arrangementer for øyeblikket."
+         ],
+         " by ": [
+            " av "
+         ],
+         "true": [
+            "sann"
+         ],
+         "at": [
+            "på"
+         ],
+         "in": [
+            "i"
+         ],
+         "View All %s": [
+            "Vis alle %s"
+         ],
+         "&laquo; Older Entries": [
+            "&laquo; Eldre innlegg"
+         ],
+         "Next Entries &raquo;": [
+            "Neste innlegg &raquo;"
+         ],
+         "Free": [
+            "Gratis"
+         ],
+         " All Day Event ": [
+            "Heldags hendelse"
+         ],
+         "at ": [
+            "på "
+         ],
+         "Events Feed": [
+            "Arrangementsfeed"
+         ],
+         "Callout Box": [
+            "Billedboks"
+         ],
+         "Pagination": [
+            "Sideinddeling"
+         ],
+         "Google Calendar Button": [
+            "Google Kalender-knap"
+         ],
+         "ICAL Export Button": [
+            "ICAL eksportknapp"
+         ],
+         "Connection": [
+            "Tilkobling"
+         ],
+         "Callout": [
+            "Utrop"
+         ],
+         "Paged Pagination": [
+            "Sideinndelt paginering"
+         ],
+         "Numeric Pagination": [
+            "Numerisk paginering"
+         ],
+         "Details ": [
+            "Detaljer "
+         ],
+         "Add and customize the border for the event details with all the standard border settings.": [
+            "Legg til og tilpass rammen for arrangementsdetaljene med alle standard rammeinnstillinger."
+         ],
+         "Add and customize the border for the event callout box with all the standard border settings.": [
+            "Legg til og tilpass rammen for arrangementsforklaringsboksen med alle standard rammeinnstillinger."
+         ],
+         "Filter Border": [
+            "Filterkant"
+         ],
+         "Active Filter Border": [
+            "Aktiv filterkant"
+         ],
+         "Details Box Shadow Settings": [
+            "Innstilllinger for boksskygge"
+         ],
+         "Add and customize the box shadow for the event details with all the standard box shadow settings.": [
+            "Legg til og tilpass boksskyggen for arrangementsdetaljene med alle standard boksskyggeinnstillinger."
+         ],
+         "Callout Box Shadow Settings": [
+            "Innstillinger for bildeboksskygge"
+         ],
+         "Add and customize the box shadow for the event callout box with all the standard box shadow settings.": [
+            "Legg til og tilpass boksskyggen for arrangementsforklaringsboksen med alle standard boksskyggeinnstillinger."
+         ],
+         "Filter Box Shadow Settings": [
+            "Innstillinger for filterboksskygge"
+         ],
+         "Filter Dropdown Box Shadow Settings": [
+            "Filter Dropdown skyggeinnstillinger"
+         ],
+         "Active Filter Box Shadow Settings": [
+            "Skyggeinnstillinger for aktiv filterboks"
+         ],
+         "Callout Date": [
+            "Meldingsdato"
+         ],
+         "Callout Month": [
+            "Infoboks måned"
+         ],
+         "Callout Day Of The Week": [
+            "Infoboks dag"
+         ],
+         "Callout Year": [
+            "Infoboks år"
+         ],
+         "Callout Time": [
+            "Tempo di richiamo"
+         ],
+         "Customize and style the event results message text with all the standard font and text settings.": [
+            "Tilpass og stil meldingsteksten for arrangementsresultatene med alle standard font- og tekstinnstillinger."
+         ],
+         "Customize and style the event pagination text with all the standard font and text settings.": [
+            "Tilpass og stil arrangementspagineringsteksten med alle standard font- og tekstinnstillinger."
+         ],
+         "Label": [
+            "Etikett"
+         ],
+         "Customize and style the lable text with all the standard font and text settings.": [
+            "Tilpas og stil etiketteksten med alle standard font- og tekstindstillinger."
+         ],
+         "alignment of era": [
+            "justering av æra"
+         ],
+         "Load More Button Pagination": [
+            "Last inn mer knapppaginering"
+         ],
+         "Connection ID": [
+            "Tilkoblings-ID"
+         ],
+         "Enter a module connection identification keyword to link the functionality of multiple modules together.": [
+            "Skriv inn et nøkkelord for modultilkoblingsidentifikasjon for å koble funksjonaliteten til flere moduler sammen."
+         ],
+         "Dynamic Events For Series": [
+            "Dynamiske hendelser for serier"
+         ],
+         "Related Events": [
+            "Relaterte hendelser"
+         ],
+         "Events By Category,Tags, Organizer, Venue, Series, Time": [
+            ""
+         ],
+         "Same Tag": [
+            "Samme tag"
+         ],
+         "Customize which events show in the feed by organizer. All events will show by default unless one or more organizers are selected.": [
+            "Tilpass hvilke hendelser som vises i feeden etter arrangør. Alle arrangementer vises som standard med mindre én eller flere arrangører er valgt."
+         ],
+         "Date Selection Type": [
+            "Tipo di selezione della data"
+         ],
+         "Choose to show either future or past events in the feed.": [
+            "Velg å vise enten fremtidige eller tidligere arrangementer i feeden."
+         ],
+         "Date Range": [
+            "Datointervall"
+         ],
+         "Relative Date": [
+            "Relativ dato"
+         ],
+         "Date Range Start": [
+            "Datoperiode Start"
+         ],
+         "Choose a start date to customize which events show in the feed.": [
+            "Velg en startdato for å tilpasse hvilke hendelser som skal vises i feeden."
+         ],
+         "Date Range End": [
+            "Slutt datoperiode"
+         ],
+         "Choose a End date to customize which events show in the feed.": [
+            "Velg en sluttdato for å tilpasse hvilke hendelser som skal vises i feeden."
+         ],
+         "Events Happening By Relative Date": [
+            "Hendelser som skjer etter relativ dato"
+         ],
+         "Choose to display events based on when the event is happening relative to the current date.": [
+            "Velg å vise hendelser basert på når hendelsen skjer i forhold til gjeldende dato."
+         ],
+         "Today": [
+            "I dag"
+         ],
+         "This Week": [
+            "Denne uka"
+         ],
+         "This Month": [
+            "Denne måneden"
+         ],
+         "Choose to turn on or off dynamic content which allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment.": [
+            "Velg å slå på eller av dynamisk innhold som lar deg plassere modulen i et Divi Temabygger-oppsett for å dynamisk vise hendelser basert på maloppgaven."
+         ],
+         "Choose to show canceled and postponed events in the feed. A badge will be displayed on the event.": [
+            "Velg å vise annullerte og utsatte hendelser i feeden. Et merke vises på arrangementet."
+         ],
+         "Choose to show virtual events in the feed. A badge will be displayed on the event.": [
+            "Velg å vise virtuelle hendelser i feeden. Et merke vil bli vist på arrangementet."
+         ],
+         "Choose to show hybrid events in the feed. A badge will be displayed on the event.": [
+            "Velg å vise hybridhendelser i feeden. Et merke vil bli vist på arrangementet."
+         ],
+         "Show Virtual And Hybrid Events": [
+            "Vis virtuelle og hybride hendelser"
+         ],
+         "Choose to show all recurring events in the feed.": [
+            "Velg å vise alle gjentakende arrangementer i feeden."
+         ],
+         "Limit Number Of Recurring Events To Show In Series": [
+            "Begrens antall gjentakende hendelser som skal vises i serier"
+         ],
+         "Enter a number to set the maximum limit of events from each recurring events series to show in the feed at one time.": [
+            "Inserisci un numero per impostare il limite massimo di eventi di ciascuna serie di eventi ricorrenti da mostrare nel feed contemporaneamente."
+         ],
+         "Future": [
+            "Framtid"
+         ],
+         "Past": [
+            "Forbi"
+         ],
+         "Both Past & Future": [
+            "Både fortid og fremtid"
+         ],
+         "Cutoff Point For Ongoing Events": [
+            "Avskjæringspunkt for pågående hendelser"
+         ],
+         "Choose the point for ongoing events in the feed.": [
+            "Velg punktet for pågående hendelser i feeden."
+         ],
+         "Show Ongoing Events Until End Date/Time Is Reached ": [
+            "Vis pågående hendelser til sluttdato/klokkeslett er nådd"
+         ],
+         "Hide Events If Start Date/Time Is Already Reached": [
+            "Skjul hendelser hvis startdato/klokkeslett allerede er nådd"
+         ],
+         "Cutoff Point For Multi-Day Events": [
+            "Avskjæringspunkt for flerdagers arrangementer"
+         ],
+         "Choose how long you want multi-day events to display in the feed.": [
+            "Velg hvor lenge du vil at flerdagers hendelser skal vises i feeden."
+         ],
+         "Entire Event Duration": [
+            "Hele arrangementets varighet"
+         ],
+         "First Day Of Event Only": [
+            "Kun første dag av arrangementet"
+         ],
+         "Details Date Format": [
+            "Detaljer Datoformat"
+         ],
+         "Shorten Multi-Day Dates": [
+            "Forkort flerdagers datoer"
+         ],
+         "Choose to only show the month and year of multi-day events once.": [
+            "Velg å bare vise måneden og året for flerdagers hendelser én gang."
+         ],
+         "Details Start Date Format": [
+            "Detaljer Startdatoformat"
+         ],
+         "Show End Date": [
+            "Vis sluttdato"
+         ],
+         "Choose to show or hide the event end date.": [
+            "Velg å vise eller skjule sluttdatoen for arrangementet."
+         ],
+         "Details Time Format": [
+            "Detaljer Tidsformat"
+         ],
+         "Choose to abbreviate the event time zone.": [
+            "Velg å forkorte tidssonen for hendelsen."
+         ],
+         "Show Location State/Province": [
+            "Vis plassering stat/provins"
+         ],
+         "Choose to show or hide the event location state/province.": [
+            "Velg å vise eller skjule status/område for hendelsesstedet."
+         ],
+         "Choose to show or hide the event location country in the tooltip.": [
+            "Velg å vise eller skjule arrangementslandet i verktøytipset."
+         ],
+         "Excerpt Content": [
+            "Utdrag innhold"
+         ],
+         "Show Description": [
+            "Vis beskrivelse"
+         ],
+         "Choose which content to show in the except.": [
+            "Velg hvilket innhold som skal vises i unntatt."
+         ],
+         "Show Callout Box": [
+            "Vis Infoboks"
+         ],
+         "Choose to show or hide the callout box.": [
+            "Velg å vise eller skjule infoboksen."
+         ],
+         "Show Callout Box Date": [
+            "Vis Infoboksdato"
+         ],
+         "Choose to show or hide the  callout box date.": [
+            "Velg å vise eller skjule datoen for meldingsboksen."
+         ],
+         "Show Callout Box Date As Range": [
+            "Vis bildeboksdato som område"
+         ],
+         "Choose to show the date in the callout box as a date range for any events that are more than one day.": [
+            "Velg å vise datoen i infoboksen som en datoperiode for alle hendelser som er mer enn én dag."
+         ],
+         "Callout Box Date Format": [
+            "Datoformat for bildeboks"
+         ],
+         "Show Callout Box Month": [
+            "Vis måned for bildeboks"
+         ],
+         "Choose to show or hide the  callout month.": [
+            "Velg å vise eller skjule meldingsmåneden."
+         ],
+         "Show Callout Box Month As Range": [
+            "Vis bildeboksmåned som område"
+         ],
+         "Choose to show the months in the callout box as a range for any events that are in more than one month.": [
+            "Velg å vise månedene i infoboksen som et område for alle hendelser som varer i mer enn én måned."
+         ],
+         "Callout Box Month Format": [
+            "Infoboks månedsformat"
+         ],
+         "Show Callout Box Day of the Week": [
+            "Vis bildeboksdag i uken"
+         ],
+         "Choose to show or hide the  callout box day of the week.": [
+            "Velg å vise eller skjule ukens dag for meldingsboksen."
+         ],
+         "Show Callout Box Day Of The Week As Range": [
+            "Vis bildeboks dag i uken som område"
+         ],
+         "Choose to show the day of the week in the callout box as a range for any events that are in more than one day of the week.": [
+            "Velg å skjule tidspunktet for hendelser som strekker seg over mer enn én dag."
+         ],
+         "Callout Box Day of the Week Format": [
+            "Infoboksens dag-format"
+         ],
+         "Show Callout Box Year": [
+            "Vis infoboks-år"
+         ],
+         "Choose to show or hide the  callout box year.": [
+            "Velg å vise eller skjule årstall for infoboksen."
+         ],
+         "Show Callout Box Year As Range": [
+            "Vis bildeboks år som område"
+         ],
+         "Choose to show the year in the callout box as a range for any events that are in more than one year.": [
+            "Velg å vise året i meldingsboksen som en rekkevidde for alle hendelser som varer i mer enn ett år."
+         ],
+         "Callout Box year Format": [
+            "Bildetekst Boksårsformat"
+         ],
+         "Show Callout Box Time": [
+            "Vis bildebokstid"
+         ],
+         "Choose to show or hide the  callout box time.": [
+            "Velg å vise eller skjule klokkeslettet for meldingsboksen."
+         ],
+         "Show Callout Box Time As Range": [
+            "Vis bildebokstid som rekkevidde"
+         ],
+         "Choose to show the time in the callout box as a range for any events that have a start and end time.": [
+            "Velg å vise klokkeslettet i infoboksen som et område for alle hendelser som har et start- og sluttid."
+         ],
+         "Callout Box Time Format": [
+            "Tidsformat for bildeboks"
+         ],
+         "Show Google Calendar": [
+            "Vis Google Kalender"
+         ],
+         "Choose to show or hide the button to add the event to your Google Calendar.": [
+            "Velg å vise eller skjule knappen for å legge til arrangementet i Google-kalenderen din."
+         ],
+         "Show Ical Export": [
+            "Vis Ical-eksport"
+         ],
+         "Choose to show or hide the button to export the event Apple iCal.": [
+            "Velg å vise eller skjule knappen for å eksportere arrangementet til Apple iCal."
+         ],
+         "Events Order": [
+            "Arrangementsrekkefølge"
+         ],
+         "Choose the order of events in the feed.": [
+            "Velg rekkefølgen på arrangementene i feeden."
+         ],
+         "Descending": [
+            "Avtagende"
+         ],
+         "Ascending": [
+            "Økende"
+         ],
+         "Choose to show or hide the featured events in the feed.": [
+            "Velg å vise eller skjule de fremhevede arrangementene i feeden."
+         ],
+         "Past/Future Cutoff": [
+            "Fortid/fremtidig avskjæring"
+         ],
+         "Choose the start and end date  of events in the feed.": [
+            "Velg start- og sluttdato for hendelser i feeden."
+         ],
+         "Start Date": [
+            "Startdato"
+         ],
+         "End Date": [
+            "Sluttdato"
+         ],
+         "This is the date the countdown timer is counting down to. Your countdown timer is based on your timezone settings in your <a href=\"%1$s\" target=\"_blank\" title=\"WordPress General Settings\">WordPress General Settings</a>": [
+            "Questa è la data alla quale il conto alla rovescia sta effettuando il conto alla rovescia. Il tuo conto alla rovescia si basa sulle impostazioni del tuo fuso orario nelle tue <a href=\"%1$s\" target=\"_blank\" title=\"Impostazioni generali di WordPress\">Impostazioni generali di WordPress</a>"
+         ],
+         "Choose the type of layout you want to use to display your events.": [
+            "Velg typen layout du vil bruke for å vise hendelsene dine."
+         ],
+         "Grid": [
+            "Nett"
+         ],
+         "List": [
+            "Liste"
+         ],
+         "Cover": [
+            "Dekke"
+         ],
+         "List Type": [
+            "Listetype"
+         ],
+         "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right.": [
+            "Velg hvilke elementer som skal inkluderes i listeoppsettet. Hvert element oppretter en egen kolonne innenfor hver hendelse. Elementene vises i rekkefølge fra venstre mot høyre."
+         ],
+         "Image, Details": [
+            "Bilde, detaljer"
+         ],
+         "Callout, Image, Details": [
+            "Bildetekst, bilde, detaljer"
+         ],
+         "Callout, Image, Details, Button": [
+            "Bildetekst, bilde, detaljer, knapp"
+         ],
+         "Details, Image": [
+            "Detaljer, bilde"
+         ],
+         "Callout, Details, Image": [
+            "Bildetekst, detaljer, bilde"
+         ],
+         "Callout, Details, Image, Button": [
+            "Bildeforklaring, Detaljer, Bilde, Knapp"
+         ],
+         "Number of Columns": [
+            "Antall kolonner"
+         ],
+         "Choose the number of columns for the events layout on each device.": [
+            "Velg antall kolonner for arrangementsoppsettet på hver enhet."
+         ],
+         "Stack Columns On Tablet": [
+            "Stable kolonner på nettbrettet"
+         ],
+         "Choose to stack the list layout columns on Tablet.": [
+            "Velg å stable listelayoutkolonnene på nettbrettet."
+         ],
+         "Show Events By Month With Headings": [
+            "Vis hendelser etter måned med overskrifter"
+         ],
+         "Choose to group the events by month with headings showing the month and year.": [
+            "Velg å gruppere hendelsene etter måned med overskrifter som viser måned og år."
+         ],
+         "Month Separator Background Color": [
+            "Måned Separator Bakgrunnsfarge"
+         ],
+         "Set a color for the background of the month separator.": [
+            "Angi en farge for månedens bakgrunnsskilletegn."
+         ],
+         "Details Background Color": [
+            "Detaljer Bakgrunnsfarge"
+         ],
+         "Set a color for the background of the event details.": [
+            "Angi en farge for bakgrunnen til arrangementsdetaljene."
+         ],
+         "Show Image Overlay": [
+            "Vis bildeoverlegg"
+         ],
+         "Choose to show an overlay color over the event featured image.": [
+            "Velg å vise en overleggsfarge over det fremhevede bildet."
+         ],
+         "Image Overlay Color": [
+            "Bildeoverleggsfarge"
+         ],
+         "Set a color for the image overlay.": [
+            "Angi en farge for bildeoverlegget."
+         ],
+         "Callout Background Color": [
+            "Bildetekst Bakgrunnsfarge"
+         ],
+         "Set a color for the background of the event callout box.": [
+            "Angi en farge for bakgrunnen til meldingsboksen for arrangementet."
+         ],
+         "Details Label Color": [
+            "Detaljer Etikettfarge"
+         ],
+         "Choose a color for the label text in the event details.": [
+            "Velg en farge for etikettteksten i arrangementsdetaljene."
+         ],
+         "More Info": [
+            "Mer informasjon"
+         ],
+         "Featured Image Overlay": [
+            "Utvalgt bildeoverlegg"
+         ],
+         "If enabled, an overlay color and icon will be displayed when a visitors hovers over the featured image of a post.": [
+            "Hvis aktivert, vil en overleggsfarge og et ikon vises når en besøkende holder musepekeren over det fremhevede bildet av et innlegg."
+         ],
+         "Overlay Icon Color": [
+            "Overleggsikonfarge"
+         ],
+         "Here you can define a custom color for the overlay icon": [
+            "Her kan du definere en egendefinert farge for overleggsikonet"
+         ],
+         "Overlay Background Color": [
+            "Overlegg bakgrunnsfarge"
+         ],
+         "Here you can define a custom color for the overlay": [
+            "Her kan du definere en egendefinert farge for overlegget"
+         ],
+         "Overlay Icon": [
+            "Overleggsikon"
+         ],
+         "Here you can define a custom icon for the overlay": [
+            "Her kan du definere et tilpasset ikon for overlegget"
+         ],
+         "Details Margin": [
+            "Detaljer Margin"
+         ],
+         "Adjust the spacing around the outside of the event details.": [
+            "Juster avstanden rundt utsiden av arrangementsdetaljene."
+         ],
+         "Numeric Padding": [
+            "Numerisk polstring"
+         ],
+         "Adjust the spacing around the inside of the numeric pagination.": [
+            "Juster avstanden rundt innsiden av den numeriske pagineringen."
+         ],
+         "Details Padding": [
+            "Detaljer padding"
+         ],
+         "Adjust the spacing around the inside of the event details.": [
+            "Juster avstanden rundt innsiden av arrangementsdetaljene."
+         ],
+         "Callout Margin": [
+            "Nummer Margin"
+         ],
+         "Adjust the spacing around the outside of the event callout box.": [
+            "Juster avstanden rundt utsiden av meldingsboksen for hendelse."
+         ],
+         "Callout Padding": [
+            "Infoboks padding"
+         ],
+         "Adjust the spacing around the inside of the event callout box.": [
+            "Juster avstanden rundt innsiden av hendelsesforklaringsboksen."
+         ],
+         "Make Fullwidth": [
+            "Lag fullbredde"
+         ],
+         "Choose to make the more info button fullwidth.": [
+            "Velg å gjøre mer info-knappen i full bredde."
+         ],
+         "Equal Height": [
+            "lik høyde"
+         ],
+         "Choose to a equal heights of events.": [
+            "Velg til lik høyde på arrangementene."
+         ],
+         "Show Pagination": [
+            "Vis sideinndeling"
+         ],
+         "Choose to use pagination for showing additional events.": [
+            "Velg å bruke sideinndeling for å vise flere arrangementer."
+         ],
+         "Pagination Type": [
+            "Sideinndelingsmetode"
+         ],
+         "Paged": [
+            "Søket"
+         ],
+         "Numeric": [
+            "Nummerisk"
+         ],
+         "Load More Button": [
+            "Last mer-knapp"
+         ],
+         "Choose a method of pagination you would like to use to load additional events. You can choose to use a standard Paged pagination or a Load More Button.": [
+            "Velg en sideinndelingsmetode du vil bruke for å laste inn flere hendelser. Du kan velge å bruke en standard sideinndelt paginering eller en Last inn mer-knapp."
+         ],
+         "Number Of Events To Load": [
+            "Antall arrangement som skal lastes"
+         ],
+         "Choose the number of events that load each time the load more button is clicked.": [
+            "Velg antall arrangementer som skal lastes inn hver gang du klikker på last mer-knappen."
+         ],
+         "Load More": [
+            "Last Flere"
+         ],
+         "Upload your desired image, or type in the URL to the image you would like to display.": [
+            "Last opp ønsket bilde, eller skriv inn nettadressen til bildet du vil vise."
+         ],
+         "Load More Text": [
+            "Last flere tekst"
+         ],
+         "Google Calendar": [
+            "Google Kalender"
+         ],
+         "google caledar Text": [
+            "google kalender tekst"
+         ],
+         "Ical Export": [
+            "Ical eksport"
+         ],
+         "ICAL Text": [
+            "ICAL tekst"
+         ],
+         "Date Time Seprator": [
+            "Dato Tid Separator"
+         ],
+         "Time Range Seprator": [
+            "Tidsområde Separator"
+         ],
+         "Make Entire Event Clickable": [
+            "Gjør hele arrangementet klikkbart"
+         ],
+         "Choose to make the entire event clickable instead of just the title, image, and button": [
+            "Velg å gjøre hele arrangementet klikkbart i stedet for bare tittelen, bildet og knappen"
+         ],
+         "Choose whether the category links open in the same window or new tab.": [
+            "Velg om kategorikoblingene skal åpnes i samme vindu eller ny fane."
+         ],
+         "Choose whether the website link opens in the same window or new tab.": [
+            "Velg om nettsiden åpnes i samme vindu eller ny fane."
+         ],
+         "Pagination Alignment": [
+            "Pagineringsjustering"
+         ],
+         "Choose to align the pagination to the left, center, or right.": [
+            "Velg å justere pagineringen til venstre, senter eller høyre."
+         ],
+         "Paged pagination Background Color": [
+            "Sidet paginering Bakgrunnsfarge"
+         ],
+         "Set a color for the background of the paged pagination.": [
+            "Angi en farge for bakgrunnen til sideinndelingen."
+         ],
+         "Paged Padding": [
+            "Sidepolstring"
+         ],
+         "Paged Margin": [
+            "Sidet marg"
+         ],
+         "First & Last Button Background Color": [
+            "Bakgrunnsfarge for første og siste knapp"
+         ],
+         "Set a color for the background of the first and last pagination buttons.": [
+            "Angi en farge for bakgrunnen til den første og siste pagineringsknappen."
+         ],
+         "First & Last Button Text Color": [
+            "Tekstfarge på første og siste knapp"
+         ],
+         "Set a color for the text of the first and last pagination buttons.": [
+            "Angi en farge for teksten til den første og siste pagineringsknappen."
+         ],
+         "Page Number Background Color": [
+            "Sidenummer Bakgrunnsfarge"
+         ],
+         "Set a color for the background of the pagination page numbers.": [
+            "Angi en farge for bakgrunnen til sidetallene for paginering."
+         ],
+         "Page Number Text Color": [
+            "Sidenummer Tekstfarge"
+         ],
+         "Set a color for the text of the pagination page numbers.": [
+            "Angi en farge for teksten til sidetallene for paginering."
+         ],
+         "Current Page Number Background Color": [
+            "Gjeldende sidenummer Bakgrunnsfarge"
+         ],
+         "Set a color for the background of the pagination current page number.": [
+            "Angi en farge for bakgrunnen til pagineringen gjeldende sidenummer."
+         ],
+         "Current Page Number Text Color": [
+            "Gjeldende sidenummer Tekstfarge"
+         ],
+         "Set a color for the text of the pagination current page number.": [
+            "Angi en farge for teksten til pagineringen gjeldende sidenummer."
+         ],
+         "Previous Events Link Custom Text": [
+            "Tidligere arrangementer Link Egendefinert tekst"
+         ],
+         "Enter custom text for the previous events pagination link.": [
+            "Skriv inn egendefinert tekst for pagineringslenken for tidligere hendelser."
+         ],
+         "Next Events Link Custom Text": [
+            "Link til neste hendelser Egendefinert tekst"
+         ],
+         "Enter custom text for the next events pagination link.": [
+            "Skriv inn egendefinert tekst for den neste hendelsens pagineringslenke."
+         ],
+         "in ": [
+            "i "
+         ],
+         "&laquo; ": [
+            "&laquo; "
+         ],
+         "Page": [
+            "Side"
+         ],
+         "First": [
+            "Første"
+         ],
+         "Last": [
+            "Siste"
+         ],
+         "Filter": [
+            "Filter"
+         ],
+         "Add Filter": [
+            "Legg til filter"
+         ],
+         "Filter Settings": [
+            "Filterindstillinger"
+         ],
+         "Filter Text": [
+            "Filtrer tekst"
+         ],
+         "Here you can choose to add any of the available filters and rearrange them as needed.": [
+            "Her kan du velge å legge til hvilke som helst av de tilgjengelige filtrene og omorganisere dem etter behov."
+         ],
+         "Search": [
+            "Søk"
+         ],
+         "Recurring": [
+            "Ricorrente"
+         ],
+         "Tag ": [
+            "Tag "
+         ],
+         "Venue ": [
+            "Lokasjon "
+         ],
+         "City ": [
+            "By "
+         ],
+         "Country ": [
+            "Land "
+         ],
+         "State/Province": [
+            "Stat/provins"
+         ],
+         "Cost ": [
+            "Kostnad "
+         ],
+         "Year ": [
+            "År "
+         ],
+         "Day ": [
+            "Dag "
+         ],
+         "Status ": [
+            "Status "
+         ],
+         "Time ": [
+            "Tid "
+         ],
+         "Date Range ": [
+            "Datointervall "
+         ],
+         "Order By": [
+            "Sorter etter"
+         ],
+         "Future/Past": [
+            "Fremtid/Fortid"
+         ],
+         "Enter custom text for the filter name that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for filternavnet som vises på grensesnittet."
+         ],
+         "Show Dropdown Options In Alphabetical Order": [
+            "Vis rullegardinalternativer i alfabetisk rekkefølge"
+         ],
+         "Choose to show the filter dropdown options in alphabetical order.": [
+            "Velg å vise alternativene for filterrullegardin i alfabetisk rekkefølge."
+         ],
+         "Selection Method": [
+            "Valgmetode"
+         ],
+         "Choose to allow filtering by selecting only single items or by selecting multiple items with checkboxes.": [
+            "Velg å tillate filtrering ved å bare velge enkeltelementer eller ved å velge flere elementer med avmerkingsbokser."
+         ],
+         "Single": [
+            "Enkel"
+         ],
+         "Multi": [
+            "Multi"
+         ],
+         "Choose to show the filter item as 100% width of the content area. Otherwise, it will show inline.": [
+            "Velg å vise filterelementet som 100 % bredde av innholdsområdet. Ellers vises den inline."
+         ],
+         "Which Options To Show": [
+            "Hvilke alternativer som skal vises"
+         ],
+         "Relevent Future Data": [
+            "Relevante fremtidige data"
+         ],
+         "Relevent Past Data": [
+            "Relevante tidligere data"
+         ],
+         "Relevent Past/Future Data": [
+            "Relevante tidligere/fremtidige data"
+         ],
+         "Show Category Filter Inline": [
+            "Vis kategorifilter innebygd"
+         ],
+         "Choose to show the event category filter options inline horizontally as buttons instead of a dropdown.": [
+            "Velg å vise filteralternativene for hendelseskategori horisontalt som knapper i stedet for en rullegardin."
+         ],
+         "Show Dropdown Icon": [
+            "Vis rullegardinikon"
+         ],
+         "Choose to show a dropdown icon on the filter item.": [
+            "Velg å vise et rullegardinikon på filterelementet."
+         ],
+         "Icon": [
+            "Ikon"
+         ],
+         "Choose an icon to display in event filters.": [
+            "Velg et ikon som skal vises i hendelsesfiltre."
+         ],
+         "Search Criteria": [
+            "Søkekriterier"
+         ],
+         "Choose to search keywords by the event title only, or by any keywords in both the event title and event content.": [
+            "Velg å søke nøkkelord kun etter hendelsestittelen, eller etter hvilke som helst nøkkelord i både hendelsestittelen og arrangementsinnholdet."
+         ],
+         "Title Only": [
+            "Kun tittel"
+         ],
+         "Both Title & Content": [
+            "Både tittel og innhold"
+         ],
+         "Keyword": [
+            "Nøkkelord"
+         ],
+         "Cost": [
+            "Kostnad"
+         ],
+         "Physical": [
+            "Fysisk"
+         ],
+         "Virtual": [
+            "Virtuell"
+         ],
+         "Hybrid": [
+            "Hybrid"
+         ],
+         "Upcoming": [
+            "Kommende"
+         ],
+         "City": [
+            "By"
+         ],
+         "Country": [
+            "Land"
+         ],
+         "Day": [
+            "Dag"
+         ],
+         "Morning": [
+            "Morgen"
+         ],
+         "Afternoon": [
+            "Ettermiddag"
+         ],
+         "Evening": [
+            "Kveld"
+         ],
+         "Night": [
+            "Natt"
+         ],
+         "Scheduled": [
+            "Planlagt"
+         ],
+         "Canceled": [
+            "Kansellert"
+         ],
+         "Postponed": [
+            "Utsatt"
+         ],
+         "Status": [
+            "Status"
+         ],
+         "Events Filter": [
+            "Arrangementsfilter"
+         ],
+         "Selection": [
+            "Utvalg"
+         ],
+         "Filters": [
+            "Filtre"
+         ],
+         "Active Filters": [
+            "Aktive filtre"
+         ],
+         "Filters Dropdown": [
+            "Filtre rullemeny"
+         ],
+         "Filters Dropdown Text": [
+            "Filtre rullegardintekst"
+         ],
+         "Collapse Filters": [
+            "Skjul filtre"
+         ],
+         "Reset Button": [
+            "Nullstillknapp"
+         ],
+         "Filters Alignment": [
+            "Filterjustering"
+         ],
+         "Choose to align the event filters to the left, center, or right.": [
+            "Velg å justere hendelsesfiltrene til venstre, senter eller høyre."
+         ],
+         "Filters Background Color": [
+            "Bakgrunnsfarge for filtre"
+         ],
+         "Set a color for the background of the individual event filters.": [
+            "Angi en farge for bakgrunnen til de individuelle hendelsesfiltrene."
+         ],
+         "Filters Margin": [
+            "Filtre margin"
+         ],
+         "Adjust the spacing around the outside of the event filter.": [
+            "Juster avstanden rundt utsiden av hendelsesfilteret."
+         ],
+         "Filters Padding": [
+            "Filtre padding"
+         ],
+         "Adjust the spacing around the inside of the event filter.": [
+            "Juster avstanden rundt innsiden av hendelsesfilteret."
+         ],
+         "Active Filters Background Color": [
+            "Aktive filtre Bakgrunnsfarge"
+         ],
+         "Set a color for the background of the individual active event filters.": [
+            "Angi en farge for bakgrunnen til de individuelle aktive hendelsesfiltrene."
+         ],
+         "Filters Dropdown Background Color": [
+            "Filtre rullegardin bakgrunnsfarge"
+         ],
+         "Set a color for the background of the event filters dropdown.": [
+            "Angi en farge for bakgrunnen til rullegardinlisten for hendelsesfiltre."
+         ],
+         "Active Filters Margin": [
+            "Margin for aktive filtre"
+         ],
+         "Adjust the spacing around the outside of the active event filters.": [
+            "Juster avstanden rundt utsiden av de aktive hendelsesfiltrene."
+         ],
+         "Active Filters Padding": [
+            "Aktive filtre padding"
+         ],
+         "Adjust the spacing around the inside of the active event filters.": [
+            "Juster avstanden rundt innsiden av de aktive hendelsesfiltrene."
+         ],
+         "Filters Dropdown Padding": [
+            "Filtre rullegardinpadding"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown.": [
+            "Juster avstanden rundt innsiden av rullegardinlisten for hendelsesfiltre."
+         ],
+         "Filter Layout": [
+            "Filteroppsett"
+         ],
+         "Choose the layout orientation of the filters.": [
+            "Velg layoutretningen til filtrene."
+         ],
+         "Horizontal": [
+            "Horisontal"
+         ],
+         "Filters Dropdown Scrollbar Color": [
+            "Filtre rullegardinfarge"
+         ],
+         "Set a color for the background of the event filters dropdown scrollbar.": [
+            "Angi en farge for bakgrunnen til rullegardinlisten for hendelsesfiltre."
+         ],
+         "Filters  Dropdown  Text Background Color": [
+            "Filtre rullegardintekst Bakgrunnsfarge"
+         ],
+         "Set a color for the background of the event filters dropdown text.": [
+            "Angi en farge for bakgrunnen til rullegardinteksten for hendelsesfiltrene."
+         ],
+         "Filters Text Dropdown Padding": [
+            "Filtrere tekstrullegardinutfylling"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown text.": [
+            "Juster avstanden rundt innsiden av rullegardinteksten for hendelsesfiltrene."
+         ],
+         "Show Option To Collapse Filters": [
+            "Vis alternativ for å skjule filtre"
+         ],
+         "Choose to show or hide the Collapse Filters.": [
+            "Velg å vise eller skjule Skjul filtrene."
+         ],
+         "Collapse Filters By Default": [
+            "Skjul filtre som standard"
+         ],
+         "Set the default open or closed state for the collapse filter option.": [
+            "Angi standard åpen eller lukket tilstand for alternativet for kollapsfilter."
+         ],
+         "Collapse Filters Icon Color": [
+            "Skjul filtre Ikon farge"
+         ],
+         "Set the color for the filter icon.": [
+            "Angi fargen for filterikonet."
+         ],
+         "Collapse Filters Icon Font Size": [
+            "Skjul filtre Ikon Skriftstørrelse"
+         ],
+         "Control the size of the icon by increasing or decreasing the font size.": [
+            "Kontroller størrelsen på ikonet ved å øke eller redusere skriftstørrelsen."
+         ],
+         "Customize and style the event filters with all the standard border settings.": [
+            "Tilpass og stil hendelsesfiltrene med alle standard kantinnstillinger."
+         ],
+         "Customize and style the active event filters with all the standard border settings.": [
+            "Tilpass og stil de aktive hendelsesfiltrene med alle standard kantinnstillinger."
+         ],
+         "Filters Text": [
+            "Filtrerer tekst"
+         ],
+         "Filters Box Shadow": [
+            "Filterboksskygge"
+         ],
+         "Customize and style the event filters with all the standard box shadow settings.": [
+            "Tilpass og stil hendelsesfiltrene med alle standard boksskyggeinnstillinger."
+         ],
+         "Active Filters Box Shadow": [
+            "Aktive filtrenes boksskygge"
+         ],
+         "Customize and style the active event filters with all the standard box shadow settings.": [
+            "Tilpass og stil de aktive arrangementsfiltrene med alle standard boksskyggeinnstillinger."
+         ],
+         "Filters Dropdown Box Shadow": [
+            "Filtrenes boksskygge på rullegardin"
+         ],
+         "Customize and style the event filters dropdown with all the standard box shadow settings.": [
+            "Tilpass og stil rullegardinlisten for arrangementsfiltre med alle standard boksskyggeinnstillinger."
+         ],
+         "Filters Dropdown Text Box Shadow": [
+            "Filtre rullegardintekst boksskygge"
+         ],
+         "Customize and style the event filters dropdown text with all the standard box shadow settings.": [
+            "Tilpass og stil rullegardinteksten for arrangementfiltrene med alle standard boksskyggeinnstillinger."
+         ],
+         "Customize and style the event filters dropdown text with all the standard font and text settings.": [
+            "Tilpass og stil rullegardinteksten for arrangementsfiltrene med alle standard font- og tekstinnstillinger."
+         ],
+         "Customize and style the event filters label text with all the standard font and text settings.": [
+            "Tilpass og stil etikettteksten for arrangementsfiltrene med alle standard font- og tekstinnstillinger."
+         ],
+         "Customize and style the active event filters label text with all the standard font and text settings.": [
+            "Tilpass og stil de aktive hendelsesfiltrene etiketttekst med alle standard font- og tekstinnstillinger."
+         ],
+         "Customize and style the Placeholder  text with all the standard font and text settings.": [
+            "Tilpass og stil plassholderteksten med alle standard font- og tekstinnstillinger."
+         ],
+         "Filter Search Button": [
+            "Filtersøk-knapp"
+         ],
+         "Enable this feature to customize the appearance of the button.": [
+            "Aktiver denne funksjonen for å tilpasse utseendet på knappen."
+         ],
+         "Show Filters": [
+            "Vis filtre"
+         ],
+         "Hide Filters": [
+            "Skjul filtre"
+         ],
+         " Reset ": [
+            " Nullstill "
+         ],
+         " Today ": [
+            "I dag"
+         ],
+         " Tomorrow ": [
+            "I morgen"
+         ],
+         " Next 7 Days ": [
+            "Neste 7 dager"
+         ],
+         " Next 30 Days ": [
+            "Neste 30 dager"
+         ],
+         " This Month ": [
+            "Denne måneden"
+         ],
+         " Next Month ": [
+            "Neste måned"
+         ],
+         " Custom Range ": [
+            "Egendefinert område"
+         ],
+         "Su": [
+            "søn"
+         ],
+         "Mo": [
+            "man"
+         ],
+         "Tu": [
+            "tirs"
+         ],
+         "We": [
+            "ons"
+         ],
+         "Th": [
+            "Tors"
+         ],
+         "Fr": [
+            "fre"
+         ],
+         "Sa": [
+            "lør"
+         ],
+         "Cancel": [
+            "Avbryt"
+         ],
+         "Apply": [
+            "Søke om"
+         ],
+         "Events Page": [
+            "Arrangementside"
+         ],
+         "Notices": [
+            "Varsler"
+         ],
+         "Virtual Events": [
+            "Virtuelle hendelser"
+         ],
+         "Google Maps": [
+            "Google Kart"
+         ],
+         "Add To Calendar Buttons": [
+            "Legg til i kalender-knapper"
+         ],
+         "Past Event Notice": [
+            "Varsel om tidligere hendelser"
+         ],
+         "Event Status Notice": [
+            "Melding om hendelsesstatus"
+         ],
+         "Organizer Featured Image": [
+            "Arrangør Utvalgt bilde"
+         ],
+         "Venue Featured Image": [
+            "Sted Utvalgt bilde"
+         ],
+         "Description Heading Text": [
+            "Beskrivelse Overskrift Tekst"
+         ],
+         "Description Text": [
+            "Beskrivelse tekst"
+         ],
+         "Map": [
+            "Kart"
+         ],
+         "Add To Calendar Button": [
+            "Legg til i kalender-knapp"
+         ],
+         "Add To Calendar Links": [
+            "Legg til i kalenderlenker"
+         ],
+         "Virtual Event Button": [
+            "Knapp for virtuell begivenhet"
+         ],
+         "Map Border": [
+            "Kartgrense"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box border settings.": [
+            "Legg til og tilpass boksskyggen for hendelseskartet med alle standard bokskantinnstillinger."
+         ],
+         "Pasts Events Notice": [
+            "Varsel om tidligere hendelser"
+         ],
+         "Add and customize the border for the past events notice with all the standard border settings.": [
+            "Legg til og tilpass grensen for tidligere hendelser med alle standard kantinnstillinger."
+         ],
+         "Add and customize the border for the past events message with all the standard border settings.": [
+            "Legg til og tilpass grensen for den tidligere hendelsesmeldingen med alle standard kantinnstillinger."
+         ],
+         "Map Box Shadow Settings": [
+            "Innstillinger for kartboksskygge"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box shadow settings.": [
+            "Legg til og tilpass boksskyggen for hendelseskartet med alle standard boksskyggeinnstillinger."
+         ],
+         "Past Events Notice Box Shadow Settings": [
+            "Tidligere hendelser Notice Box Shadow Settings"
+         ],
+         "Add and customize the box shadow for the past events notice with all the standard box shadow settings.": [
+            "Legg til og tilpass boksskyggen for tidligere begivenheter med alle standard boksskyggeinnstillinger."
+         ],
+         "Add and customize the box shadow for the organizer featured image with all the standard box shadow settings.": [
+            "Legg til og tilpass boksskyggen for arrangørbildet med alle standard boksskyggeinnstillinger."
+         ],
+         "Add and customize the box shadow for the venue featured image with all the standard box shadow settings.": [
+            "Legg til og tilpass boksskyggen for det aktuelle bildet med alle standard boksskyggeinnstillinger."
+         ],
+         "Unordered List": [
+            "Uordnet liste"
+         ],
+         "Ordered List": [
+            "Bestilt liste"
+         ],
+         "Blockquote": [
+            "Blockquote"
+         ],
+         "Heading 2": [
+            "Overskrift 2"
+         ],
+         "Heading 3": [
+            "Overskrift 3"
+         ],
+         "Heading 4": [
+            "Overskrift 4"
+         ],
+         "Heading 5": [
+            "Overskrift 5"
+         ],
+         "Heading 6": [
+            "Overskrift 9"
+         ],
+         "Past Events Notice": [
+            "Varsel om tidligere hendelser"
+         ],
+         "Details Label": [
+            "Detaljer Etikett"
+         ],
+         "Add To Calendar Link": [
+            "Legg til i kalenderkobling"
+         ],
+         "Zoom Button": [
+            "Zoomknapp"
+         ],
+         "Show Past Event Notice": [
+            "Vis varsel om tidligere hendelser"
+         ],
+         "Choose to show or hide the past event notice. If enabled, the notice will show in this module when the event has passed.": [
+            "Velg å vise eller skjule varselet om tidligere hendelser. Hvis aktivert, vil varselet vises i denne modulen når arrangementet har passert."
+         ],
+         "Show Event Status Notice": [
+            "Vis hendelsesstatusvarsel"
+         ],
+         "Choose to show the event status as a notice if it is canceled or postponed.": [
+            "Velg å vise hendelsesstatusen som en melding hvis den blir avlyst eller utsatt."
+         ],
+         "Show Event Status Reason": [
+            "Vis årsak til hendelsesstatus"
+         ],
+         "Choose to show the reason for the canceled or postponed event.": [
+            "Velg å vise årsaken til det avlyste eller utsatte arrangementet."
+         ],
+         "Show Label": [
+            "Vis etikett"
+         ],
+         "Choose to show or hide the event series label.": [
+            "Velg å vise eller skjule etiketten for arrangementsserien."
+         ],
+         "Show Icon": [
+            "Vis ikon"
+         ],
+         "Choose to show or hide the event series icon.": [
+            "Velg å vise eller skjule hendelsesserieikonet."
+         ],
+         "Show Virtual/Hybrid Event Notice": [
+            "Vis varsel om virtuell/hybrid hendelse"
+         ],
+         "Choose to show a notice if the event is marked as a virtual and/or hybrid event.": [
+            "Velg å vise et varsel hvis arrangementet er merket som en virtuell og/eller hybrid hendelse."
+         ],
+         "Show Event Description": [
+            "Vis hendelsesbeskrivelse"
+         ],
+         "Choose to show or hide the event description. The event description is the text written within the backend text editor of the single event pages using the classic WordPress editor. This Show Event Description setting is intended for simple text descriptions and is not recommended in most cases. Instead, you should use the Divi Post Content module, which is much more suited for showing content from pages build with Gutenberg or the Divi Builder.": [
+            "Velg å vise eller skjule aktivitetsbeskrivelsen. Begivenhetsbeskrivelsen er teksten som er skrevet i backend-tekstredigereren til enkelthendelsessidene ved å bruke den klassiske WordPress-editoren. Denne Vis hendelsesbeskrivelse-innstillingen er ment for enkle tekstbeskrivelser og anbefales ikke i de fleste tilfeller. I stedet bør du bruke Divi Post Content-modulen, som er mye mer egnet for å vise innhold fra sider bygget med Gutenberg eller Divi Builder."
+         ],
+         "Choose to show or hide the description of the event.": [
+            "Velg å vise eller skjule beskrivelsen av arrangementet."
+         ],
+         "Choose to show or hide the event location street address in the tooltip.": [
+            "Velg å vise eller skjule gateadressen til arrangementsstedet i verktøytipset."
+         ],
+         "Choose to show or hide the event location locality in the tooltip.": [
+            "Velg å vise eller skjule begivenhetslokaliteten i verktøytipset."
+         ],
+         "Choose to show or hide the event location postal code in the tooltip.": [
+            "Velg å vise eller skjule postnummeret for arrangementsstedet i verktøytipset."
+         ],
+         "Show Google Map Link": [
+            "Vis Google Map Link"
+         ],
+         "Choose to show or hide the event location Google Map link.": [
+            "Velg å vise eller skjule Google Map-lenken for arrangementsplasseringen."
+         ],
+         "Venue Google Map Link Label": [
+            "Venue Google Map Link Label"
+         ],
+         "Enter custom text for the venue google map link label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for lenkeetiketten for lokalets google map som vises på frontend."
+         ],
+         "Show Venue Featured image": [
+            "Vis spillested Utvalgt bilde"
+         ],
+         "Choose to show or hide the venue featured image.": [
+            "Velg å vise eller skjule bildet som vises på stedet."
+         ],
+         "Show Venue Phone": [
+            "Vis spillestedstelefon"
+         ],
+         "Choose to show or hide the event venue phone number.": [
+            "Velg å vise eller skjule telefonnummeret til arrangementsstedet."
+         ],
+         "Venue Phone Label": [
+            "Venue Phone Label"
+         ],
+         "Enter custom text for the venue phone label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for spillestedets telefonetikett som vises på frontend."
+         ],
+         "Show Venue Website": [
+            "Vise stedets nettsted"
+         ],
+         "Choose to show or hide the event venue Website.": [
+            "Velg å vise eller skjule nettstedet for arrangementsstedet."
+         ],
+         "Venue Website Label": [
+            "Etikett for lokale nettsted"
+         ],
+         "Enter custom text for the venue website label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for spillestedets nettstedsetikett som vises på frontend."
+         ],
+         "Show Organizer Featured image": [
+            "Vis Organizer Utvalgt bilde"
+         ],
+         "Choose to show or hide the organizer featured image.": [
+            "Velg å vise eller skjule arrangørbildet."
+         ],
+         "Show Organizer Phone": [
+            "Vis arrangørtelefon"
+         ],
+         "Choose to show or hide the event organizer phone number.": [
+            "Velg å vise eller skjule telefonnummeret til arrangementsarrangøren."
+         ],
+         "Organizer Phone Label": [
+            "Arrangørtelefonetikett"
+         ],
+         "Enter custom text for the organizer phone label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for arrangørtelefonetiketten som vises på frontend."
+         ],
+         "Show Organizer Email": [
+            "Vis e-post for arrangør"
+         ],
+         "Choose to show or hide the event organizer email address.": [
+            "Velg å vise eller skjule e-postadressen for arrangementsarrangøren."
+         ],
+         "Organizer Email Label": [
+            "E-postetikett for arrangør"
+         ],
+         "Enter custom text for the organizer email label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for e-postetiketten for arrangør som vises i frontend."
+         ],
+         "Show Organizer Website": [
+            "Vis arrangørnettstedet"
+         ],
+         "Choose to show or hide the event organizer website.": [
+            "Velg å vise eller skjule nettstedet for arrangementsarrangøren."
+         ],
+         "Organizer Website Label": [
+            "Arrangørnettstedsetikett"
+         ],
+         "Enter custom text for the organizer website label that displays on the frontend.": [
+            "Skriv inn egendefinert tekst for arrangørnettstedets etikett som vises på frontend."
+         ],
+         "Show Add To Calendar Button": [
+            "Vis Legg til i kalender-knappen"
+         ],
+         "Choose to show or hide the add to calendar button and links.": [
+            "Velg å vise eller skjule legg til i kalender-knappen og koblingene."
+         ],
+         "Show Google Calendar Link": [
+            "Vis Google Kalender-kobling"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Google Calendar.": [
+            "Velg å vise eller skjule linken for å legge til arrangementet i den besøkendes Google-kalender."
+         ],
+         "Show Apple Calendar Link": [
+            "Vis Apple Calendar Link"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Apple Calendar.": [
+            "Velg å vise eller skjule koblingen for å legge til hendelsen i den besøkendes Apple-kalender."
+         ],
+         "Show Outlook 360 Link": [
+            "Vis Outlook 360-kobling"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Outlook calendar.": [
+            "Velg å vise eller skjule koblingen for å legge til hendelsen i den besøkendes Outlook-kalender."
+         ],
+         "Show Outlook Live Link": [
+            "Vis Outlook Live Link"
+         ],
+         "Show Google Map": [
+            "Vis Google-kart"
+         ],
+         "Choose to show or hide the event location map. Remember to have an active Google Maps API key entered in the Divi Theme Options.": [
+            "Velg å vise eller skjule kartet for arrangementets plassering. Husk å ha en aktiv Google Maps API-nøkkel oppgitt i Divi Theme Options."
+         ],
+         "Show Zoom Meeting": [
+            "Vis Zoom-møte"
+         ],
+         "Choose to show or hide the Zoom meeting video.": [
+            "Velg å vise eller skjule Zoom-møtevideoen."
+         ],
+         "Show Webex Meeting": [
+            "Vis Webex Meeting"
+         ],
+         "Choose to show or hide the Webex meeting video.": [
+            "Velg å vise eller skjule Webex-møtevideoen."
+         ],
+         "Show Facebook Live Video": [
+            "Vis Facebook Live Video"
+         ],
+         "Choose to show or hide the Facebook Live video.": [
+            "Velg å vise eller skjule Facebook Live-videoen."
+         ],
+         "Show YouTube Live Video": [
+            "Vis YouTube Live Video"
+         ],
+         "Choose to show or hide the YouTube live video.": [
+            "Velg å vise eller skjule YouTube-livevideoen."
+         ],
+         "All Categories": [
+            "Alle kategorier"
+         ],
+         "Current Category": [
+            "Gjeldende kategori"
+         ],
+         "Google Maps API Key": [
+            "Google Maps API-nøkkel"
+         ],
+         "Enter your Google Maps API key. Please note that this is not necessary if you are using the default API key provided in The Events Calendar settings.": [
+            "Skriv inn Google Maps API-nøkkelen din. Vær oppmerksom på at dette ikke er nødvendig hvis du bruker standard API-nøkkel som er gitt i innstillingene for hendelseskalenderen."
+         ],
+         "Add Custom Api key": [
+            "Legg til egendefinert API-nøkkel"
+         ],
+         "Past Events Notice Background Color": [
+            "Bakgrunnsfarge for varsel om tidligere hendelser"
+         ],
+         "Set a color for the background of the past events Notice.": [
+            "Angi en farge for bakgrunnen for de tidligere hendelsene Merknad."
+         ],
+         "Event Status Notice Background Color": [
+            "Melding om hendelsesstatus Bakgrunnsfarge"
+         ],
+         "Past Events Message Margin": [
+            "Meldingsmargin for tidligere hendelser"
+         ],
+         "Adjust the spacing around the outside of the past events message.": [
+            "Juster avstanden rundt utsiden av meldingen for tidligere hendelser."
+         ],
+         "Past Events Message Padding": [
+            "Meldingsutfylling for tidligere hendelser"
+         ],
+         "Adjust the spacing around the inside of the past events message.": [
+            "Juster avstanden rundt innsiden av meldingen for tidligere hendelser."
+         ],
+         "Event Status Notice Margin": [
+            "Meldingsmargin for hendelsesstatus"
+         ],
+         "Event Status Notice Padding": [
+            "Utfylling av varsel om hendelsesstatus"
+         ],
+         "Add To Calendar Button Text": [
+            "Legg til i kalenderknapptekst"
+         ],
+         "Add To Calendar": [
+            "Legg til i kalender"
+         ],
+         "Virtual Event Button Text": [
+            "Knapptekst for virtuell hendelse"
+         ],
+         "Watch Now": [
+            "Se nå"
+         ],
+         "Add To Calendar Text": [
+            "Legg til i kalendertekst"
+         ],
+         "Google Calendar Link Text": [
+            "Linktekst til Google Kalender"
+         ],
+         "Apple Calendar Link Text": [
+            "Apple kalenderlinktekst"
+         ],
+         "Apple Calendar": [
+            "Apples kalender"
+         ],
+         "Outlook 360 Calendar Link Text": [
+            "Outlook 360-kalenderkoblingstekst"
+         ],
+         "Outlook 360": [
+            "Outlook 360"
+         ],
+         "Outlook Live Calendar Link Text": [
+            "Outlook Live Kalenderkoblingstekst"
+         ],
+         "Outlook Live": [
+            "Outlook Live"
+         ],
+         "Export .ics file": [
+            "Eksporter .ics-fil"
+         ],
+         "Use Grayscale Filter": [
+            "Bruk gråtonefilter"
+         ],
+         "Apply a grayscale filter to change the event location map to black and white.": [
+            "Bruk et gråtonefilter for å endre arrangementskartet til svart-hvitt."
+         ],
+         "Grayscale Filter Amount (%)": [
+            "Gråtonefiltermengde (%)"
+         ],
+         "Adjust the grayscale filter to change the color saturation of the event location map.": [
+            "Juster gråtonefilteret for å endre fargemetningen til hendelseskartet."
+         ],
+         "Map Width": [
+            "Kartbredde"
+         ],
+         "Adjust the width of the event map.": [
+            "Juster bredden på hendelseskartet."
+         ],
+         "Map Height": [
+            "Karthøyde"
+         ],
+         "Adjust the height of the event map.": [
+            "Juster høyden på hendelseskartet."
+         ],
+         "Enable Organizer Email Address Link": [
+            "Aktiver Organizer Email Address Link"
+         ],
+         "Choose to add links to the organizer email addresses to link to their mailto URL.": [
+            "Velg å legge til lenker til arrangørens e-postadresser for å koble til deres mailto-URL."
+         ],
+         "Enable Organizer Website Link": [
+            "Aktiver nettstedkobling for arrangør"
+         ],
+         "Choose to add a link to the organizer website.": [
+            "Velg å legge til en lenke til arrangørens nettsted."
+         ],
+         "Organizer Website Link Target": [
+            "Arrangørnettstedskoblingsmål"
+         ],
+         "Choose whether the organizer website link opens in the same window or a new tab.": [
+            "Velg om lenken til arrangørnettstedet åpnes i samme vindu eller en ny fane."
+         ],
+         "Enable Venue Website Link": [
+            "Aktiver lenke til lokale nettsted"
+         ],
+         "Choose to add a link to the venue website.": [
+            "Velg å legge til en lenke til stedets nettside."
+         ],
+         "Venue Website Link Target": [
+            "Lenkemål for lokale nettsted"
+         ],
+         "Choose whether the venue website link opens in the same window or a new tab.": [
+            "Velg om lenken til lokalets nettsted åpnes i samme vindu eller en ny fane."
+         ],
+         "Enable Location Address Link": [
+            "Aktiver posisjonsadressekobling"
+         ],
+         "Choose to add links to the location venue address link.": [
+            "Velg å legge til lenker til adresselenken til stedet."
+         ],
+         "Location Address Links Target": [
+            "Sted Adresse Linker Mål"
+         ],
+         "Choose whether the location venue address link open in the same window or new tab.": [
+            "Velg om koblingen til stedsadressen skal åpnes i samme vindu eller ny fane."
+         ],
+         "Choose whether the category links open in the same window or a new tab.": [
+            "Velg om kategorilenkene åpnes i samme vindu eller en ny fane."
+         ],
+         "This event has passed.": [
+            "Denne begivenheten har passert."
+         ],
+         " Hybrid Event": [
+            "Hybrid hendelse"
+         ],
+         "Organizer Phone": [
+            "Arrangør telefon"
+         ],
+         "Organizer Email": [
+            "Arrangørens epost"
+         ],
+         "Organizer Website": [
+            "Arrangørens nettsted"
+         ],
+         "View Organizer Website": [
+            "Se arrangørens nettsted"
+         ],
+         "Venue Google Map Link": [
+            "Sted Google Map Link"
+         ],
+         "Venue Phone": [
+            "Lokaltelefon"
+         ],
+         "Venue Website": [
+            "Stedets nettsted"
+         ],
+         "View Venue Website": [
+            "Se stedets nettsted"
+         ],
+         "Events Subscribe": [
+            "Arrangementer Abonner"
+         ],
+         "Event Subscribe Button": [
+            "Abonner-knapp for arrangement"
+         ],
+         "Button Link URL": [
+            "URL for knappkobling"
+         ],
+         "Input the destination URL for your button.": [
+            "Skriv inn destinasjonsadressen for knappen."
+         ],
+         "Button Link Target": [
+            "Knapplenkemål"
+         ],
+         "In The New Tab": [
+            "I en ny fane"
+         ],
+         "Here you can choose whether or not your link opens in a new window": [
+            "Her kan du velge om lenken skal åpnes i et nytt vindu eller ikke"
+         ],
+         "Button": [
+            "Knapp"
+         ],
+         "Input your desired button text.": [
+            "Skriv inn ønsket knappetekst."
+         ],
+         "Button Alignment": [
+            "Knappejustering"
+         ],
+         "Align your button to the left, right or center of the module.": [
+            "Juster knappen til venstre, høyre eller midten av modulen."
+         ],
+         "Here you can define the alignment of Button": [
+            "Her kan du definere justeringen av knappen"
+         ],
+         "iCalendar": [
+            "iCalendar"
+         ],
+         " Outlook 365": [
+            "Outlook 365"
+         ],
+         " Outlook Live": [
+            "Outlook Live"
+         ],
+         "Export Outlook .ics file": [
+            "Eksporter Outlook .ics-fil"
+         ],
+         "Events Ticket": [
+            "Eventbillett"
+         ],
+         "Show Event Tickets": [
+            "Vis arrangementsbilletter"
+         ],
+         "Display the event tickets information.": [
+            "Vis informasjon om arrangementsbilletter."
+         ],
+         "Show Event RSVP": [
+            "Vis RSVP på arrangementet"
+         ],
+         "Display the event RSVP information.": [
+            "Vis RSVP-informasjonen for arrangementet."
+         ],
+         "Show User Confirmations": [
+            "Vis brukerbekreftelser"
+         ],
+         "Choose to display a list of events to which a specific user has confirmed attendance.": [
+            "Velg å vise en liste over hendelser som en spesifikk bruker har bekreftet deltagelse på."
+         ],
+         "Show The Checkout": [
+            "Vis The Checkout"
+         ],
+         "Choose to display the checkout experience.": [
+            "Velg å vise betalingsopplevelsen."
+         ],
+         "Show Success Message": [
+            "Vis suksessmelding"
+         ],
+         "Choose to show the success message after successful checkout.": [
+            "Velg å vise suksessmeldingen etter vellykket betaling."
+         ],
+         "Show Attendees": [
+            "Vis deltakere"
+         ],
+         "Choose to show a list of all confirmed event attendees.": [
+            "Velg å vise en liste over alle bekreftede arrangementsdeltakere."
+         ],
+         "Show Protected Content": [
+            "Vis beskyttet innhold"
+         ],
+         "Choose to show protected content only to registered event attendees.": [
+            "Velg å vise beskyttet innhold kun til registrerte deltakere."
+         ],
+         "Show Attendee Registration": [
+            "Vis deltakerregistrering"
+         ],
+         "Choose to show the attendee registration.": [
+            "Velg å vise deltakerregistreringen."
+         ],
+         "Easily integrate The Events Calendar plugin into Divi using our custom event modules to display beautiful highly-customizable grids, calendars, lists, and single event pages with incredible options and features for selecting, displaying, and styling events in the Visual Builder.": [
+            "Integrer enkelt Eventkalender-pluginet i Divi ved å bruke våre egendefinerte hendelsesmoduler for å vise vakre, svært tilpassbare rutenett, kalendere, lister og enkelthendelsessider med utrolige alternativer og funksjoner for å velge, vise og style hendelser i Visual Builder."
+         ],
+         "Pee-Aye Creative": [
+            "Pee-Aye Creative"
+         ],
+         "https://peeayecreative.com": [
+            "https://peeayecreative.com"
+         ]
+      }
+   }
+}

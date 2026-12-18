@@ -1,0 +1,43 @@
+/* Loader Styling */
+.pac_dec_loader {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background: var(--pac-upui-white);
+    border-radius: 8px;
+}
+
+#pac-dec-admin-app-inner>.pac_dec_loader {
+  height: calc(100vh - 92px);
+  width: calc(100% - 40px);
+  margin:30px 30px 30px 10px;
+}
+
+
+/* Hide Footer Styling */
+.pee-aye-creative_page_divi-events-calendar #wpbody-content>div:not(#pac-dec-admin-app,
+.pac-misc-message) {
+    display: none;
+}
+
+.pee-aye-creative_page_divi-events-calendar #wpfooter {
+    display: none;
+}
+
+.pee-aye-creative_page_divi-events-calendar #wpbody-content {
+    padding-bottom: 0px !important;
+}
+
+/* Display changelog warnings as highlighted notes instead of list items. */
+.pee-aye-creative_page_divi-events-calendar li.pac-dec-changelog-important {
+    list-style: none;
+    margin: 18px 0 34px;
+}
+
+.pee-aye-creative_page_divi-events-calendar li.pac-dec-changelog-important::marker {
+    content: "";
+}
+
+.pee-aye-creative_page_divi-events-calendar li.pac-dec-changelog-important strong {
+    font-weight: 700;
+}

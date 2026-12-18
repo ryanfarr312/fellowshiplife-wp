@@ -1,0 +1,83 @@
+{
+  "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+  "advanced": {
+    "admin_label": "module.meta.adminLabel",
+    "animation": "module.decoration.animation",
+    "background": "module.decoration.background",
+    "box_shadow": {
+      "default": "module.decoration.boxShadow"
+    },
+    "disabled_on": "module.decoration.disabledOn",
+    "display_conditions": "module.decoration.conditions",
+    "filters": {
+      "default": "module.decoration.filters"
+    },
+    "margin_padding": "module.decoration.spacing",
+    "module": "module.advanced.htmlAttributes",
+    "overflow": "module.decoration.overflow",
+    "position_fields": "module.decoration.position",
+    "scroll": "module.decoration.scroll",
+    "sticky": "module.decoration.sticky",
+    "text": "module.advanced.text",
+    "transform": "module.decoration.transform",
+    "transition": "module.decoration.transition",
+    "z_index": "module.decoration.zIndex",
+    "interactions": "module.decoration.interactions",
+    "button": {
+      "event_subscribe": "EventSubscribeButton.decoration.button"
+    }
+  },
+  "css": {
+    "after": "css.*.after",
+    "free_form": "css.*.freeForm",
+    "before": "css.*.before",
+    "main_element": "css.*.mainElement"
+  },
+  "module": {
+    "module_css_class": "module.advanced.htmlAttributes.class",
+    "use_shortcode": "use_shortcode.innerContent.*",
+    "shortcode_param": "shortcode_param.innerContent.*",
+    "button_url": "button_url.innerContent.*",
+    "url_new_window": "url_new_window.innerContent.*",
+    "button_text": "button_text.innerContent.*",
+    "button_alignment": "EventSubscribeButton.decoration.sizing.*.alignment",
+    "event_subscribe_icons_list": "event_subscribe_icons_list.innerContent.*",
+    "background_color": "module.decoration.background.*.color",
+    "event_subscribe_icon": "EventSubscribeButton.decoration.button.*.icon.settings",
+    "event_subscribe_icon_phone": "EventSubscribeButton.decoration.button.*.icon.settings",
+    "event_subscribe_icon_tablet": "EventSubscribeButton.decoration.button.*.icon.settings",
+    "event_subscribe_on_hover": "EventSubscribeButton.decoration.button.*.icon.onHover",
+    "event_subscribe_icon_placement": "EventSubscribeButton.decoration.button.*.icon.placement",
+    "custom_event_subscribe": "EventSubscribeButton.decoration.button.*.enable",
+    "event_subscribe_use_icon": "EventSubscribeButton.decoration.button.*.icon.enable",
+    "event_subscribe_icon_color": "EventSubscribeButton.decoration.button.*.icon.color",
+    "event_subscribe_alignment": "EventSubscribeButton.decoration.button.*.alignment",
+    "event_subscribe_bg_color": "EventSubscribeButton.decoration.background.*.color",
+    "event_subscribe_button_bg_color": "EventSubscribeButton.decoration.background.*.color",
+    "event_subscribe_background_color": "EventSubscribeButton.decoration.background.*.color",
+    "event_subscribe_use_background_color": "EventSubscribeButton.decoration.background.*.enable",
+    "event_subscribe_text_color": "EventSubscribeButton.decoration.font.font.*.color",
+    "event_subscribe_border_color": "EventSubscribeButton.decoration.border.*.styles.all.color",
+    "event_subscribe_border_width": "EventSubscribeButton.decoration.border.*.styles.all.width",
+    "event_subscribe_border_style": "EventSubscribeButton.decoration.border.*.styles.all.style",
+    "event_subscribe_border_radius": "EventSubscribeButton.decoration.border.*.radius",
+    "event_subscribe_font_size": "EventSubscribeButton.decoration.font.font.*.size",
+    "event_subscribe_line_height": "EventSubscribeButton.decoration.font.font.*.lineHeight",
+    "event_subscribe_letter_spacing": "EventSubscribeButton.decoration.font.font.*.letterSpacing",
+    "event_subscribe_font_weight": "EventSubscribeButton.decoration.font.font.*.fontWeight",
+    "event_subscribe_font_style": "EventSubscribeButton.decoration.font.font.*.fontStyle",
+    "event_subscribe_text_transform": "EventSubscribeButton.decoration.font.font.*.textTransform",
+    "event_subscribe_text_decoration": "EventSubscribeButton.decoration.font.font.*.textDecoration",
+    "event_subscribe_custom_margin": "EventSubscribeButton.decoration.spacing.*.margin",
+    "event_subscribe_custom_padding": "EventSubscribeButton.decoration.spacing.*.padding"
+  },
+  "valueExpansionFunctionMap": {
+    "event_subscribe_icon": "convertFontIcon",
+    "event_subscribe_icon_phone": "convertFontIcon",
+    "event_subscribe_icon_tablet": "convertFontIcon",
+    "event_subscribe_icons_list": "convertFontIcon",
+    "event_subscribe_use_icon": "enableIconWhenIconPresent",
+    "event_subscribe_custom_margin": "convertSpacing",
+    "event_subscribe_custom_padding": "convertSpacing"
+  }
+}

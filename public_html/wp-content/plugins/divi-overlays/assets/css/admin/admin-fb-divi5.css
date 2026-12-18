@@ -1,0 +1,106 @@
+body.et-db.et-fb .overlay-close {
+  --dov-svg-size: 30px;
+}
+
+body.et-db.et-fb #page-container {
+	padding:5px;
+}
+
+body.et-db.et-fb #main-content {
+  background: none !important;
+}
+
+body.divi_overlay-template-default {
+	padding: 10px 0 0 !important;
+}
+
+body .overlay-close-container {
+    position: absolute;
+    z-index: 99999;
+}
+body .overlay-close-container[data-origintype="top_left"] {
+    left: 0;
+    top: 0;
+}
+body .overlay-close-container[data-origintype="top_center"] {
+    right: auto;
+    left: 50%;
+    top: 0;
+    -moz-transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+    transform: translate(-50%, 0%);
+}
+body .overlay-close-container[data-origintype="top_right"] {
+    left: auto;
+    right: 0;
+    top: 0;
+}
+body .overlay-close-container[data-origintype="bottom_left"] {
+    left: 0;
+    top: auto;
+    bottom: 0;
+}
+body .overlay-close-container[data-origintype="bottom_center"] {
+    right: auto;
+    left: 50%;
+    top: auto;
+    bottom: 0;
+    -moz-transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+    transform: translate(-50%, 0%);
+}
+body .overlay-close-container[data-origintype="bottom_right"] {
+    left: auto;
+    right: 0;
+    top: auto;
+    bottom: 0;
+}
+body .overlay-close {
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    position: relative;
+    border: none;
+    outline: none;
+    z-index: 99999;
+    min-height: 15px;
+    min-width: 15px;
+    color: #333;
+	background: none;
+	display: flex;
+	width: auto;
+	height: auto;
+    left: 97%;
+    top: 5px;
+    padding: 3px;
+    -moz-border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -khtml-border-radius: 50%;
+    border-radius: 50%;
+    font-size: 30px;
+    --dov-svg-size: 30px;
+    background-color: #FFF;
+}
+html body .overlay-close span {
+	margin: 0 auto;
+	display: flex;
+	align-items: center;
+}
+html body .overlay-close span svg {
+	padding: 5px;
+	width: var(--dov-svg-size);
+	height: var(--dov-svg-size);
+}
+html body .overlay-close:hover {
+    opacity: 0.8;
+}
+html body .overlay-customclose-btn span {
+    position: relative;
+    top: -2px;
+}
+.divilife_meta_box,
+.et-fb-post-content {
+    position: relative;
+}

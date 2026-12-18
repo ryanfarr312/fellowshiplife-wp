@@ -1,0 +1,1677 @@
+{
+   "domain": "decm-divi-event-calendar-module",
+   "locale_data": {
+      "decm-divi-event-calendar-module": {
+         "": {
+            "domain": "decm-divi-event-calendar-module",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "en_GB"
+         },
+         "Divi Events Calendar requires The Events Calendar to be installed and active. You can download ": [
+            "Divi Events Calendar requires The Events Calendar to be installed and active. You can download "
+         ],
+         "Organizer": [
+            "Organiser"
+         ],
+         "Venue": [
+            "Venue"
+         ],
+         "Location": [
+            "Location"
+         ],
+         "Category": [
+            "Category"
+         ],
+         "Price": [
+            "Price"
+         ],
+         "View Events Website": [
+            "View Events Website"
+         ],
+         "All Day Event": [
+            "All Day Event"
+         ],
+         "all-day": [
+            "all-day"
+         ],
+         "postponed": [
+            ""
+         ],
+         "canceled": [
+            "Cancelled"
+         ],
+         "Website": [
+            "Website"
+         ],
+         "Date": [
+            "Date"
+         ],
+         "Time": [
+            "Time"
+         ],
+         "Events Calendar": [
+            "Events Calendar"
+         ],
+         "Events": [
+            "Events"
+         ],
+         "Navigation Buttons": [
+            "Navigation Buttons"
+         ],
+         "View Buttons": [
+            "View Buttons"
+         ],
+         "Tooltip": [
+            "Tooltip"
+         ],
+         "Heading": [
+            "Heading"
+         ],
+         "Days of the Week": [
+            "Days of the Week"
+         ],
+         "Calendar Days": [
+            "Calendar Days"
+         ],
+         "Details": [
+            "Details"
+         ],
+         "Details Labels": [
+            "Details Labels Text"
+         ],
+         "Content": [
+            "Content"
+         ],
+         "Views": [
+            "Views"
+         ],
+         "Links": [
+            "Links"
+         ],
+         "Heading Text": [
+            "Heading Text"
+         ],
+         "Details Labels Text": [
+            "Details Labels Text"
+         ],
+         "Details Text": [
+            "Details Text"
+         ],
+         "No": [
+            "No"
+         ],
+         "Yes": [
+            "Yes"
+         ],
+         "Default View": [
+            "Default View"
+         ],
+         "Month View": [
+            "Month View"
+         ],
+         "List View": [
+            "List View"
+         ],
+         "Start Time": [
+            "Start Time"
+         ],
+         "Duration": [
+            "Duration"
+         ],
+         "All Day": [
+            "All Day"
+         ],
+         "Title": [
+            "Title"
+         ],
+         "Show Tooltip": [
+            "Show Tooltip"
+         ],
+         "Show Title": [
+            "Show Title"
+         ],
+         "Show Date": [
+            "Show Date"
+         ],
+         "Date Format": [
+            "Date Format"
+         ],
+         "Show Time": [
+            "Show Time"
+         ],
+         "Time Format": [
+            "Time Format"
+         ],
+         "Show End Time": [
+            "Show End Time"
+         ],
+         "Show Location": [
+            "Show Location"
+         ],
+         "Show Location Street Address": [
+            "Show Location Street Address"
+         ],
+         "Choose to show or hide the event location street address.": [
+            "Choose to show or hide the event location street address."
+         ],
+         "Show Location Locality": [
+            "Show Location Locality"
+         ],
+         "Choose to show or hide the event location locality.": [
+            "Choose to show or hide the event location locality."
+         ],
+         "Show Location Postal Code": [
+            "Show Location Postal Code"
+         ],
+         "Choose to show or hide the event location postal code.": [
+            "Choose to show or hide the event location postal code."
+         ],
+         "Show Location Country": [
+            "Show Location Country"
+         ],
+         "Choose to show or hide the event location country.": [
+            "Choose to show or hide the event location country."
+         ],
+         "Show Organizer": [
+            "Show Organiser"
+         ],
+         "Show Price": [
+            "Show Price"
+         ],
+         "Show Category": [
+            "Show Category"
+         ],
+         "Show Website": [
+            "Show Website"
+         ],
+         "Show Excerpt": [
+            "Show Excerpt"
+         ],
+         "Show Labels/Icons": [
+            "Show Labels/Icons"
+         ],
+         "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details.": [
+            "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details."
+         ],
+         "None": [
+            "None"
+         ],
+         "Labels": [
+            "Labels"
+         ],
+         "Icons": [
+            "Icons"
+         ],
+         "Labels And Icons": [
+            "Labels And Icons"
+         ],
+         "Stack Labels/Icons": [
+            "Stack Labels/Icons"
+         ],
+         "Choose to stack each of the labels/icons on their own lines above the event detail instead of on the left.": [
+            "Choose to stack each of the labels/icons on their own lines above the event detail instead of on the left."
+         ],
+         "Show Colon After Labels": [
+            "Show Colon After Labels"
+         ],
+         "Choose to show a colon after the labels text.": [
+            "Choose to show a colon after the labels text."
+         ],
+         "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the feed. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range.": [
+            ""
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more categories are selected.": [
+            ""
+         ],
+         "Organizers": [
+            "Organisers"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more organizer are selected.": [
+            ""
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more veneues are selected.": [
+            ""
+         ],
+         "Limit Past/Future Events": [
+            ""
+         ],
+         "Choose to prevent the user from navigating or viewing months beyond the selected number of past or future months limit.": [
+            ""
+         ],
+         "Hide Months Beyond Range": [
+            ""
+         ],
+         "Full Name": [
+            "Full Name"
+         ],
+         "Navigation Button Background Color": [
+            "Navigation Button Background Colour"
+         ],
+         "View Buttons Background Color": [
+            "View Buttons Background Colour"
+         ],
+         "Set the background color for the view buttons.": [
+            "Set the background colour for the view buttons."
+         ],
+         "View Buttons Text Color": [
+            "View Buttons Text Colour"
+         ],
+         "Set the background color for the current view button.": [
+            "Set the background colour for the current view button."
+         ],
+         "Current View Button Text Color": [
+            "Current View Button Text Colour"
+         ],
+         "Set the text color for the current view button.": [
+            "Set the text colour for the current view button."
+         ],
+         "Details Link Color": [
+            "Details Link Colour"
+         ],
+         "Choose a color for the link text in the event details.": [
+            "Choose a colur for the link text in the event details."
+         ],
+         "Details Icon Color": [
+            "Details Icon Color"
+         ],
+         "Choose a color for the icons in the event details.": [
+            "Choose a colur for the link text in the event details."
+         ],
+         "Calendar Days Border Color": [
+            "Calendar Days Border Colour"
+         ],
+         "Days of Week Border Color": [
+            "Days of Week Border Colour"
+         ],
+         "Sunday": [
+            "Sunday"
+         ],
+         "Monday": [
+            "Monday"
+         ],
+         "Tuesday": [
+            "Tuesday"
+         ],
+         "Wednesday": [
+            "Wednesday"
+         ],
+         "Thursday": [
+            "Thursday"
+         ],
+         "Friday": [
+            "Friday"
+         ],
+         "Saturday": [
+            "Saturday"
+         ],
+         "Show Canceled And Postponed Events": [
+            "Show Cancelled And Postponed Events"
+         ],
+         "Choose to show canceled and postponed events in the calendar. A badge will be displayed on the event.": [
+            "Choose to show cancelled and postponed events in the calendar. A badge will be displayed on the event."
+         ],
+         "Show Recurring Events": [
+            "Show Recurring Events"
+         ],
+         "Default": [
+            "Default"
+         ],
+         "Disable Event Title Link": [
+            "Disable Event Title Link"
+         ],
+         "Choose to disable the event title from linking to the single event page.": [
+            "Choose to disable the event title from linking to the single event page."
+         ],
+         "Disable Event Image Link": [
+            "Disable Event Image Link"
+         ],
+         "Choose to disable the event featured image from linking to the single event page.": [
+            "Choose to disable the event featured image from linking to the single event page."
+         ],
+         "Disable Event Button Link": [
+            "Disable Event Button Link"
+         ],
+         "Choose to disable the event more info button from linking to the single event pages.": [
+            "Choose to disable the event more info button from linking to the single event pages."
+         ],
+         "Enable Organizer Links": [
+            "Enable Organiser Links"
+         ],
+         "Choose to add links to the organizers to link to their own archive pages.": [
+            "Choose to add links to the organisers to link to their own archive pages."
+         ],
+         "Organizer Links Target": [
+            "Organiser Links Target"
+         ],
+         "Choose whether the organizer links open in the same window or new tab.": [
+            "Choose whether the organiser page links open in the same window or new tab."
+         ],
+         "Enable Venue Links": [
+            "Enable Venue Links"
+         ],
+         "Choose to add links to the venues to link to their own archive pages.": [
+            "Choose to add links to the venues to link to their own archive pages."
+         ],
+         "Show Custom Text": [
+            "Show Custom Text"
+         ],
+         "Image Width": [
+            "Image Width"
+         ],
+         "Elements": [
+            "Elements"
+         ],
+         "Carousel Options": [
+            "Carousel Options"
+         ],
+         "Layout": [
+            "Layout"
+         ],
+         "Image": [
+            "Image"
+         ],
+         "Carousel": [
+            "Carousel"
+         ],
+         "Image Border": [
+            "Image Border"
+         ],
+         "Excerpt": [
+            "Excerpt"
+         ],
+         "Enable this feature to customize the appearance of the button": [
+            "Enable this feature to customize the appearance of the button"
+         ],
+         "Divi Events Calendar": [
+            "Divi Events Calendar"
+         ],
+         "Divi Events Calendar ": [
+            "Divi Events Calendar "
+         ],
+         "Total number of events to show.": [
+            "Total number of events to show."
+         ],
+         "Show Featured Image": [
+            "Show Featured Image"
+         ],
+         "Show More Info Button": [
+            "Show More Info Button"
+         ],
+         "Events Count": [
+            "Events Count"
+         ],
+         "Choose the total number of events to show in the feed. Remember, you can use pagination options as well for the website visitor to load more events.": [
+            "Choose the total number of events to show in the feed. Remember, you can use pagination options as well for the website visitor to load more events."
+         ],
+         "Included Categories": [
+            "Included Categories"
+         ],
+         "Choose which event categories you would like to show in the feed.": [
+            "Choose which event categories you would like to show in the feed."
+         ],
+         "Excerpt Length": [
+            "Excerpt Length"
+         ],
+         "Only Show Past Events": [
+            "Only Show Past Events"
+         ],
+         "Columns": [
+            "Columns"
+         ],
+         "1 Column": [
+            "1 Column"
+         ],
+         "2 Columns": [
+            "2 Columns"
+         ],
+         "3 Columns": [
+            "3 Columns"
+         ],
+         "4 Columns": [
+            "4 Columns"
+         ],
+         "Alignment": [
+            "Alignment"
+         ],
+         "Event Background Color": [
+            "Event Background Colour"
+         ],
+         "Set a color for the background of the individual events.": [
+            "Set a colour for the background of the individual events."
+         ],
+         "You can pick unique background colors for Events.": [
+            "You can pick unique background colurs for Events."
+         ],
+         "Icon Color Picker": [
+            "Colour picker"
+         ],
+         "Label Color Picker": [
+            "Label Colour Picker"
+         ],
+         "Navigation Background Color": [
+            "Navigation Background Colour"
+         ],
+         "Event Margin": [
+            "Past Events Message Margin"
+         ],
+         "Event Padding": [
+            "Past Events Message Padding"
+         ],
+         "Button Text": [
+            "Button Text"
+         ],
+         "Image Alignment": [
+            "Image Alignment"
+         ],
+         "Image Margin": [
+            "Image Margin"
+         ],
+         "Show Navigation Arrows": [
+            "Show Navigation Arrows"
+         ],
+         "Show Navigation Dots": [
+            "Show Navigation Dots"
+         ],
+         "Mouse Drag": [
+            "Mouse Drag"
+         ],
+         "Enable the ability to drag the carousel slides using a mouse.": [
+            "Enable the ability to drag the carousel slides using a mouse."
+         ],
+         "Touch Drag": [
+            "Touch Drag"
+         ],
+         "Enable the ability to drag the carousel slides on touch screens.": [
+            "Enable the ability to drag the carousel slides on touch screens."
+         ],
+         "Navigation Font size": [
+            "Navigation Font size"
+         ],
+         "Manually set the font size for navigation link.": [
+            "Manually set the font size for navigation link."
+         ],
+         "Navigation Arrow Color": [
+            "Navigation Arrow Color"
+         ],
+         "Dot Navigation Color": [
+            "Dot Navigation Colour"
+         ],
+         "Autoplay": [
+            "Autoplay"
+         ],
+         "Autoplay Speed": [
+            "Autoplay Speed"
+         ],
+         " by ": [
+            " by "
+         ],
+         "true": [
+            "true"
+         ],
+         "at": [
+            "at"
+         ],
+         "in": [
+            "in"
+         ],
+         "View All %s": [
+            "View All %s"
+         ],
+         "&laquo; Older Entries": [
+            "&laquo; Older Entries"
+         ],
+         "Next Entries &raquo;": [
+            "Next Entries &raquo;"
+         ],
+         "Pagination": [
+            "Pagination"
+         ],
+         "Connection": [
+            "Connection"
+         ],
+         "Callout": [
+            "Callout"
+         ],
+         "Details ": [
+            "Details "
+         ],
+         "Add and customize the border for the event callout box with all the standard border settings.": [
+            "Add and customize the border for the event callout box with all the standard border settings."
+         ],
+         "Filter Border": [
+            "Filter Border"
+         ],
+         "Active Filter Border": [
+            "Active Filter Border"
+         ],
+         "Add and customize the box shadow for the event details with all the standard box shadow settings.": [
+            "Add and customize the box shadow for the event details with all the standard box shadow settings."
+         ],
+         "Add and customize the box shadow for the event callout box with all the standard box shadow settings.": [
+            "Add and customize the box shadow for the event callout box with all the standard box shadow settings."
+         ],
+         "Filter Box Shadow Settings": [
+            "Filter Box Shadow Settings"
+         ],
+         "Callout Date": [
+            "Callout Date"
+         ],
+         "Callout Month": [
+            "Callout Month"
+         ],
+         "Callout Day Of The Week": [
+            "Callout Day Of The Week"
+         ],
+         "Callout Year": [
+            "Callout Year"
+         ],
+         "Customize and style the event results message text with all the standard font and text settings.": [
+            "Customize and style the event results message text with all the standard font and text settings."
+         ],
+         "Customize and style the event pagination text with all the standard font and text settings.": [
+            "Customize and style the event pagination text with all the standard font and text settings."
+         ],
+         "Label": [
+            "Label"
+         ],
+         "Customize and style the lable text with all the standard font and text settings.": [
+            "Customize and style the lable text with all the standard font and text settings."
+         ],
+         "alignment of era": [
+            "alignment of era"
+         ],
+         "Load More Button": [
+            "Load More Button"
+         ],
+         "Connection ID": [
+            "Connection ID"
+         ],
+         "Enter a module connection identification keyword to link the functionality of multiple modules together.": [
+            "Enter a module connection identification keyword to link the functionality of multiple modules together."
+         ],
+         "Related Events": [
+            "Related Events"
+         ],
+         "Customize which events show in the feed by organizer. All events will show by default unless one or more organizers are selected.": [
+            "Customize which events show in the feed by organizer. All events will show by default unless one or more organizers are selected."
+         ],
+         "Customize which events show in the feed by venue. All events will show by default unless one or more venues are selected.": [
+            "Customize which events show in the feed by venue. All events will show by default unless one or more venues are selected."
+         ],
+         "Choose to show either future or past events in the feed.": [
+            "Choose to show either future or past events in the feed."
+         ],
+         "Date Range": [
+            "Date Range"
+         ],
+         "Relative Date": [
+            ""
+         ],
+         "Date Range Start": [
+            "Date Range Start"
+         ],
+         "Choose a start date to customize which events show in the feed.": [
+            "Choose a start date to customize which events show in the feed."
+         ],
+         "Date Range End": [
+            "Date Range End"
+         ],
+         "Choose a End date to customize which events show in the feed.": [
+            "Choose a End date to customize which events show in the feed."
+         ],
+         "Events Happening By Relative Date": [
+            ""
+         ],
+         "Choose to display events based on when the event is happening relative to the current date.": [
+            ""
+         ],
+         "Today": [
+            ""
+         ],
+         "This Week": [
+            ""
+         ],
+         "Choose to turn on or off dynamic content which allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment.": [
+            "Choose to turn on or off dynamic content which allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment."
+         ],
+         "Events Status": [
+            "Events Status"
+         ],
+         "Future": [
+            "Future"
+         ],
+         "Past": [
+            "Past"
+         ],
+         "Cutoff Point For Ongoing Events": [
+            ""
+         ],
+         "Show Ongoing Events Until End Date/Time Is Reached ": [
+            ""
+         ],
+         "Hide Events If Start Date/Time Is Already Reached": [
+            ""
+         ],
+         "Details Date Format": [
+            "Details Date Format"
+         ],
+         "Details Time Format": [
+            "Details Time Format"
+         ],
+         "Show Location State/Province": [
+            "Show Location State/Province"
+         ],
+         "Choose to show or hide the event location state/province.": [
+            "Choose to show or hide the event location state/province."
+         ],
+         "Show Callout Box": [
+            "Show Callout Box"
+         ],
+         "Choose to show or hide the callout box.": [
+            "Choose to show or hide the callout box."
+         ],
+         "Show Callout Box Date": [
+            "Show Callout Box Date"
+         ],
+         "Choose to show or hide the  callout box date.": [
+            "Choose to show or hide the  callout box date."
+         ],
+         "Callout Box Date Format": [
+            "Callout Box Date Format"
+         ],
+         "Show Callout Box Month": [
+            "Show Callout Box Month"
+         ],
+         "Choose to show or hide the  callout month.": [
+            "Choose to show or hide the  callout month."
+         ],
+         "Callout Box Month Format": [
+            "Callout Box Month Format"
+         ],
+         "Show Callout Box Day of the Week": [
+            "Show Callout Box Day of the Week"
+         ],
+         "Choose to show or hide the  callout box day of the week.": [
+            "Choose to show or hide the  callout box day of the week."
+         ],
+         "Callout Box Day of the Week Format": [
+            "Callout Box Day of the Week Format"
+         ],
+         "Show Callout Box Year": [
+            "Show Callout Box Year"
+         ],
+         "Choose to show or hide the  callout box year.": [
+            "Choose to show or hide the  callout box year."
+         ],
+         "Callout Box year Format": [
+            "Callout Box year Format"
+         ],
+         "Show Google Calendar": [
+            "Google Calendar"
+         ],
+         "Choose to show or hide the button to add the event to your Google Calendar.": [
+            "Choose to show or hide the button to add the event to your Google Calendar."
+         ],
+         "Show Ical Export": [
+            "Ical Export"
+         ],
+         "Choose to show or hide the button to export the event Apple iCal.": [
+            "Choose to show or hide the button to export the event Apple iCal."
+         ],
+         "Events Order": [
+            "Events Order"
+         ],
+         "Choose the order of events in the feed.": [
+            "Choose the order of events in the feed."
+         ],
+         "Descending": [
+            "Descending"
+         ],
+         "Ascending": [
+            "Ascending"
+         ],
+         "Choose to show or hide the featured events in the feed.": [
+            "Choose to show or hide the featured events in the feed."
+         ],
+         "Choose to show canceled and postponed events in the feed. A badge will be displayed on the event.": [
+            "Choose to show cancelled and postponed events in the feed. A badge will be displayed on the event."
+         ],
+         "Choose to show all recurring events in the feed.": [
+            "Choose to show all recurring events in the feed."
+         ],
+         "Limit Number Of Recurring Events To Show In Series": [
+            ""
+         ],
+         "Enter custom text to show for the no results message.": [
+            "Enter custom text to show for the no results message."
+         ],
+         "Past/Future Cutoff": [
+            ""
+         ],
+         "This is the date the countdown timer is counting down to. Your countdown timer is based on your timezone settings in your <a href=\"%1$s\" target=\"_blank\" title=\"WordPress General Settings\">WordPress General Settings</a>": [
+            ""
+         ],
+         "Choose the type of layout you want to use to display your events.": [
+            "Choose the type of layout you want to use to display your events."
+         ],
+         "Grid": [
+            "Grid"
+         ],
+         "List": [
+            "List"
+         ],
+         "Cover": [
+            "Cover"
+         ],
+         "List Type": [
+            "List Type"
+         ],
+         "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right.": [
+            "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right."
+         ],
+         "Image, Details": [
+            "Image Details"
+         ],
+         "Callout, Image, Details": [
+            "Callout, Image, Details"
+         ],
+         "Callout, Image, Details, Button": [
+            "Callout, Image, Details, Button"
+         ],
+         "Details, Image": [
+            "Details, Image"
+         ],
+         "Callout, Details, Image": [
+            "Callout, Details, Image"
+         ],
+         "Callout, Details, Image, Button": [
+            "Callout, Details, Image, Button"
+         ],
+         "Number of Columns": [
+            "Number of Columns"
+         ],
+         "Choose the number of columns for the events layout on each device.": [
+            "Choose the number of columns for the events layout on each device."
+         ],
+         "Details Background Color": [
+            "Details Background Color"
+         ],
+         "Set a color for the background of the event details.": [
+            "Set a color for the background of the event details."
+         ],
+         "Show Image Overlay": [
+            "Show Image Overlay"
+         ],
+         "Choose to show an overlay color over the event featured image.": [
+            "Choose to show an overlay color over the event featured image."
+         ],
+         "Image Overlay Color": [
+            "Image Overlay Color"
+         ],
+         "Set a color for the image overlay.": [
+            "Set a color for the image overlay."
+         ],
+         "Callout Background Color": [
+            "Callout Background Color"
+         ],
+         "Set a color for the background of the event callout box.": [
+            "Set a color for the background of the event callout box."
+         ],
+         "Details Label Color": [
+            "Details Label Color"
+         ],
+         "Choose a color for the label text in the event details.": [
+            "Choose a colur for the link text in the event details."
+         ],
+         "More Info": [
+            "More Info"
+         ],
+         "Details Margin": [
+            "Details Margin"
+         ],
+         "Adjust the spacing around the outside of the event details.": [
+            "Adjust the spacing around the outside of the event details."
+         ],
+         "Details Padding": [
+            "Details Padding"
+         ],
+         "Adjust the spacing around the inside of the event details.": [
+            "Adjust the spacing around the inside of the event details."
+         ],
+         "Callout Margin": [
+            "Callout Margin"
+         ],
+         "Adjust the spacing around the outside of the event callout box.": [
+            "Adjust the spacing around the outside of the event callout box."
+         ],
+         "Callout Padding": [
+            "Callout Padding"
+         ],
+         "Adjust the spacing around the inside of the event callout box.": [
+            "Adjust the spacing around the inside of the event callout box."
+         ],
+         "Make Fullwidth": [
+            "Make Fullwidth"
+         ],
+         "Choose to make the more info button fullwidth.": [
+            "Choose to make the more info button fullwidth."
+         ],
+         "Equal Height": [
+            "Equal Height"
+         ],
+         "Choose to a equal heights of events.": [
+            "Choose to a equal heights of events."
+         ],
+         "Show Pagination": [
+            "Show Pagination"
+         ],
+         "Choose to use pagination for showing additional events.": [
+            "Choose to use pagination for showing additional events."
+         ],
+         "Pagination Type": [
+            "Pagination Type"
+         ],
+         "Paged": [
+            "Paged"
+         ],
+         "Numeric": [
+            "Numeric"
+         ],
+         "Choose a method of pagination you would like to use to load additional events. You can choose to use a standard Paged pagination or a Load More Button.": [
+            "Choose a method of pagination you would like to use to load additional events. You can choose to use a standard Paged pagination or a Load More Button."
+         ],
+         "Number Of Events To Load": [
+            "Number Of Events To Load"
+         ],
+         "Choose the number of events that load each time the load more button is clicked.": [
+            "Choose the number of events that load each time the load more button is clicked."
+         ],
+         "Load More": [
+            "Load More"
+         ],
+         "Load More Text": [
+            "Load More Text"
+         ],
+         "Google Calendar": [
+            "Google Calendar"
+         ],
+         "google caledar Text": [
+            "google caledar Text"
+         ],
+         "Ical Export": [
+            "Ical Export"
+         ],
+         "ICAL Text": [
+            "ICAL Text"
+         ],
+         "Date Time Seprator": [
+            "Date Time Seprator"
+         ],
+         "Time Range Seprator": [
+            "Time Range Seprator"
+         ],
+         "Choose whether the category links open in the same window or new tab.": [
+            "Choose whether the category links open in the same window or new tab."
+         ],
+         "Choose whether the website link opens in the same window or new tab.": [
+            "Choose whether the website link opens in the same window or new tab."
+         ],
+         "in ": [
+            "in "
+         ],
+         "Page": [
+            "Page"
+         ],
+         "First": [
+            "First"
+         ],
+         "Last": [
+            "Last"
+         ],
+         "Filter": [
+            "Filter"
+         ],
+         "Add Filter": [
+            "Add Filter"
+         ],
+         "Filter Settings": [
+            "Filter Settings"
+         ],
+         "Selection": [
+            "Selection"
+         ],
+         "Filter Text": [
+            "Filter Text"
+         ],
+         "Filters": [
+            "Filtres"
+         ],
+         "Here you can choose to add any of the available filters and rearrange them as needed.": [
+            "Here you can choose to add any of the available filters and rearrange them as needed."
+         ],
+         "Search": [
+            "Search"
+         ],
+         "Tag ": [
+            "Tag "
+         ],
+         "Venue ": [
+            "Venue "
+         ],
+         "City ": [
+            "City "
+         ],
+         "Country ": [
+            "Country "
+         ],
+         "State/Province": [
+            "State/Province"
+         ],
+         "Location ": [
+            "Location "
+         ],
+         "Cost ": [
+            "Cost "
+         ],
+         "Year ": [
+            "Year "
+         ],
+         "Month": [
+            "Month"
+         ],
+         "Day ": [
+            "Day "
+         ],
+         "Status ": [
+            "Status "
+         ],
+         "Time ": [
+            "Time "
+         ],
+         "Date Range ": [
+            "Date Range "
+         ],
+         "Order By": [
+            "Order By"
+         ],
+         "Show Dropdown Options In Alphabetical Order": [
+            ""
+         ],
+         "Selection Method": [
+            "Selection Method"
+         ],
+         "Choose to allow filtering by selecting only single items or by selecting multiple items with checkboxes.": [
+            "Choose to allow filtering by selecting only single items or by selecting multiple items with checkboxes."
+         ],
+         "Single": [
+            "Single"
+         ],
+         "Multi": [
+            "Multi"
+         ],
+         "Choose to show the filter item as 100% width of the content area. Otherwise, it will show inline.": [
+            "Choose to show the filter item as 100% width of the content area. Otherwise, it will show inline."
+         ],
+         "Which Options To Show": [
+            "Which Options To Show"
+         ],
+         "Relevent Future Data": [
+            "Relevent Future Data"
+         ],
+         "Relevent Past Data": [
+            "Relevent Past Data"
+         ],
+         "Choose to show the event category filter options inline horizontally as buttons instead of a dropdown.": [
+            ""
+         ],
+         "Show Dropdown Icon": [
+            ""
+         ],
+         "Keyword": [
+            "Keyword"
+         ],
+         "Cost": [
+            "Cost"
+         ],
+         "City": [
+            "City"
+         ],
+         "Country": [
+            "Country"
+         ],
+         "Year": [
+            "Year"
+         ],
+         "January": [
+            "January"
+         ],
+         "February": [
+            "February"
+         ],
+         "March": [
+            "March"
+         ],
+         "April": [
+            "April"
+         ],
+         "May": [
+            "May"
+         ],
+         "June": [
+            "June"
+         ],
+         "July": [
+            "July"
+         ],
+         "August": [
+            "August"
+         ],
+         "September": [
+            "September"
+         ],
+         "October": [
+            "October"
+         ],
+         "November": [
+            "November"
+         ],
+         "December": [
+            "December"
+         ],
+         "Tag": [
+            "Tag"
+         ],
+         "Day": [
+            "Day"
+         ],
+         "Morning": [
+            "Morning"
+         ],
+         "Afternoon": [
+            "Afternoon"
+         ],
+         "Evening": [
+            "Evening"
+         ],
+         "Night": [
+            "Night"
+         ],
+         "Scheduled": [
+            ""
+         ],
+         "Canceled": [
+            "Cancelled"
+         ],
+         "Postponed": [
+            ""
+         ],
+         "Events Filter": [
+            "Events Filter"
+         ],
+         "Active Filters": [
+            "Active Filters"
+         ],
+         "Filters Dropdown": [
+            "Filters Dropdown Text Box Shadow"
+         ],
+         "Filters Dropdown Text": [
+            "Filters Dropdown Text"
+         ],
+         "Collapse Filters": [
+            "Collapse Filters"
+         ],
+         "Filters Background Color": [
+            "Filters Background Color"
+         ],
+         "Set a color for the background of the individual event filters.": [
+            "Set a color for the background of the individual event filters."
+         ],
+         "Filters Margin": [
+            "Filters Margin"
+         ],
+         "Adjust the spacing around the outside of the event filter.": [
+            "Adjust the spacing around the outside of the event filter."
+         ],
+         "Filters Padding": [
+            "Filters Padding"
+         ],
+         "Adjust the spacing around the inside of the event filter.": [
+            "Adjust the spacing around the inside of the event filter."
+         ],
+         "Active Filters Background Color": [
+            "Active Filters Background Color"
+         ],
+         "Set a color for the background of the individual active event filters.": [
+            "Set a color for the background of the individual active event filters."
+         ],
+         "Filters Dropdown Background Color": [
+            "Filters Dropdown Background Colour"
+         ],
+         "Set a color for the background of the event filters dropdown.": [
+            "Set a color for the background of the event filters dropdown."
+         ],
+         "Active Filters Margin": [
+            "Active Filters Margin"
+         ],
+         "Adjust the spacing around the outside of the active event filters.": [
+            "Adjust the spacing around the outside of the active event filters."
+         ],
+         "Active Filters Padding": [
+            "Active Filters Padding"
+         ],
+         "Adjust the spacing around the inside of the active event filters.": [
+            "Adjust the spacing around the inside of the active event filters."
+         ],
+         "Filters Dropdown Padding": [
+            "Filters Dropdown Padding"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown.": [
+            "Adjust the spacing around the inside of the event filters dropdown."
+         ],
+         "Filter Layout": [
+            "Filter Layout"
+         ],
+         "Choose the layout orientation of the filters.": [
+            "Choose the layout orientation of the filters."
+         ],
+         "Horizontal": [
+            "Horizontal"
+         ],
+         "Filters Dropdown Scrollbar Color": [
+            "Filters Dropdown Scrollbar Color"
+         ],
+         "Set a color for the background of the event filters dropdown scrollbar.": [
+            "Set a color for the background of the event filters dropdown scrollbar."
+         ],
+         "Filters  Dropdown  Text Background Color": [
+            "Filters Dropdown Background Color"
+         ],
+         "Set a color for the background of the event filters dropdown text.": [
+            "Set a color for the background of the event filters dropdown text."
+         ],
+         "Filters Text Dropdown Padding": [
+            "Filters Text Dropdown Padding"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown text.": [
+            "Adjust the spacing around the inside of the event filters dropdown text."
+         ],
+         "Show Option To Collapse Filters": [
+            "Show Option To Collapse Filters"
+         ],
+         "Choose to show or hide the Collapse Filters.": [
+            "Choose to show or hide the Collapse Filters."
+         ],
+         "Collapse Filters By Default": [
+            "Collapse Filters By Default"
+         ],
+         "Set the default open or closed state for the collapse filter option.": [
+            "Set the default open or closed state for the collapse filter option."
+         ],
+         "Collapse Filters Icon Color": [
+            "Collapse Filters Icon Color"
+         ],
+         "Set the color for the filter icon.": [
+            "Set the color for the filter icon."
+         ],
+         "Collapse Filters Icon Font Size": [
+            "Collapse Filters Icon Font Size"
+         ],
+         "Control the size of the icon by increasing or decreasing the font size.": [
+            "Control the size of the icon by increasing or decreasing the font size."
+         ],
+         "Choose which options to show in the filter. Please make sure to match the future or past setting in the Events Feed module. ": [
+            ""
+         ],
+         "Customize and style the event filters with all the standard border settings.": [
+            "Customize and style the event filters with all the standard border settings."
+         ],
+         "Customize and style the active event filters with all the standard border settings.": [
+            "Customize and style the active event filters with all the standard box shadow settings."
+         ],
+         "Filters Text": [
+            "Filters Text"
+         ],
+         "Filters Box Shadow": [
+            "Filters Box Shadow"
+         ],
+         "Customize and style the event filters with all the standard box shadow settings.": [
+            "Customize and style the active event filters with all the standard box shadow settings."
+         ],
+         "Active Filters Box Shadow": [
+            "Active Filters Box Shadow"
+         ],
+         "Customize and style the active event filters with all the standard box shadow settings.": [
+            "Customize and style the active event filters with all the standard box shadow settings."
+         ],
+         "Filters Dropdown Box Shadow": [
+            "Filters Dropdown Box Shadow"
+         ],
+         "Customize and style the event filters dropdown with all the standard box shadow settings.": [
+            "Customize and style the event filters dropdown with all the standard box shadow settings."
+         ],
+         "Filters Dropdown Text Box Shadow": [
+            "Filters Dropdown Text Box Shadow"
+         ],
+         "Customize and style the event filters dropdown text with all the standard box shadow settings.": [
+            "Customize and style the event filters dropdown text with all the standard box shadow settings."
+         ],
+         "Customize and style the event filters label text with all the standard font and text settings.": [
+            "Customize and style the event filters label text with all the standard font and text settings."
+         ],
+         "Customize and style the event filters dropdown text with all the standard font and text settings.": [
+            "Customize and style the event filters dropdown text with all the standard font and text settings."
+         ],
+         "Customize and style the active event filters label text with all the standard font and text settings.": [
+            "Customize and style the active event filters label text with all the standard font and text settings."
+         ],
+         "Customize and style the Placeholder  text with all the standard font and text settings.": [
+            "Customize and style the Placeholder  text with all the standard font and text settings."
+         ],
+         "Filter Search Button": [
+            "Filter Search Button"
+         ],
+         "Enable this feature to customize the appearance of the button.": [
+            "Enable this feature to customize the appearance of the button."
+         ],
+         "Show Filters": [
+            "Show Filters"
+         ],
+         "Hide Filters": [
+            "Hide Filters"
+         ],
+         " Reset ": [
+            " Reset "
+         ],
+         "Events Page": [
+            "Events Page"
+         ],
+         "Notices": [
+            "Notices"
+         ],
+         "Google Maps": [
+            "Google Maps"
+         ],
+         "Add To Calendar Buttons": [
+            "Add To Calendar Buttons"
+         ],
+         "Past Event Notice": [
+            "Past Event Notice"
+         ],
+         "Event Status Notice": [
+            "Event Status Notice"
+         ],
+         "Description Text": [
+            "Description text"
+         ],
+         "Map": [
+            "Map"
+         ],
+         "Add To Calendar Button": [
+            "Add To Calendar Button"
+         ],
+         "Add To Calendar Links": [
+            "Add To Calendar Links"
+         ],
+         "Map Border": [
+            "Map Border"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box border settings.": [
+            "Add and customize the box shadow for the event location map with all the standard box border settings."
+         ],
+         "Pasts Events Notice": [
+            "Pasts Events Notice"
+         ],
+         "Add and customize the border for the past events notice with all the standard border settings.": [
+            "Add and customize the border for the past events notice with all the standard border settings."
+         ],
+         "Add and customize the border for the past events message with all the standard border settings.": [
+            "Add and customize the border for the past events message with all the standard border settings."
+         ],
+         "Map Box Shadow Settings": [
+            "Map Box Shadow Settings"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box shadow settings.": [
+            "Add and customize the box shadow for the event location map with all the standard box shadow settings."
+         ],
+         "Past Events Notice Box Shadow Settings": [
+            "Past Events Notice Box Shadow Settings"
+         ],
+         "Add and customize the box shadow for the past events notice with all the standard box shadow settings.": [
+            "Add and customize the box shadow for the past events notice with all the standard box shadow settings."
+         ],
+         "Description": [
+            "Description"
+         ],
+         "Past Events Notice": [
+            "Past Events Notice"
+         ],
+         "Details Label": [
+            "Details Label"
+         ],
+         "Add To Calendar Link": [
+            "Add To Calendar Link"
+         ],
+         "Show Past Event Notice": [
+            "Show Past Event Notice"
+         ],
+         "Choose to show or hide the past event notice. If enabled, the notice will show in this module when the event has passed.": [
+            "Choose to show or hide the past event notice. If enabled, the notice will show in this module when the event has passed."
+         ],
+         "Show Event Status Notice": [
+            "Show Event Status Notice"
+         ],
+         "Choose to show the event status as a notice if it is canceled or postponed.": [
+            "Choose to show the event status as a notice if it is cancelled or postponed."
+         ],
+         "Show Event Status Reason": [
+            "Show Event Status Reason"
+         ],
+         "Choose to show the reason for the canceled or postponed event.": [
+            "Choose to show the reason for the cancelled or postponed event."
+         ],
+         "Show Event Description": [
+            "Show Event Description"
+         ],
+         "Choose to show or hide the event description. The event description is the text written within the backend text editor of the single event pages using the classic WordPress editor. This Show Event Description setting is intended for simple text descriptions and is not recommended in most cases. Instead, you should use the Divi Post Content module, which is much more suited for showing content from pages build with Gutenberg or the Divi Builder.": [
+            "Choose to show or hide the event description. The event description is the text written within the backend text editor of the single event pages using the classic WordPress editor. This Show Event Description setting is intended for simple text descriptions and is not recommended in most cases. Instead, you should use the Divi Post Content module, which is much more suited for showing content from pages build with Gutenberg or the Divi Builder."
+         ],
+         "Choose to show or hide the description of the event.": [
+            "Choose to show or hide the description of the event."
+         ],
+         "Show Google Map Link": [
+            "Show Google Map"
+         ],
+         "Choose to show or hide the event location Google Map link.": [
+            "Choose to show or hide the event location Google Map link."
+         ],
+         "Show Venue Phone": [
+            "Show Venue Phone"
+         ],
+         "Show Venue Website": [
+            "Show Venue Website"
+         ],
+         "Show Organizer Phone": [
+            "Show Organiser Phone"
+         ],
+         "Show Organizer Email": [
+            "Show Organiser Email"
+         ],
+         "Show Organizer website": [
+            "Show Organiser website"
+         ],
+         "Show Event Tags": [
+            "Show Event Tags"
+         ],
+         "Choose to show or hide the event tags.": [
+            "Choose to show or hide the event tags."
+         ],
+         "Show Add To Calendar Button": [
+            "Show Add To Calendar Button"
+         ],
+         "Choose to show or hide the add to calendar button and links.": [
+            "Choose to show or hide the add to calendar button and links."
+         ],
+         "Show Google Calendar Link": [
+            "Google Calendar Link Text"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Google Calendar.": [
+            "Choose to show or hide the link for adding the event to the the visitor's Google Calendar."
+         ],
+         "Show Apple Calendar Link": [
+            "Show Apple Calendar Link"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Apple Calendar.": [
+            "Choose to show or hide the link for adding the event to the the visitor's Apple Calendar."
+         ],
+         "Show Outlook Link": [
+            "Show Outlook Link"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Outlook calendar.": [
+            "Choose to show or hide the link for adding the event to the the visitor's Outlook calendar."
+         ],
+         "Show Google Map": [
+            "Show Google Map"
+         ],
+         "Choose to show or hide the event location map. Remember to have an active Google Maps API key entered in the Divi Theme Options.": [
+            "Choose to show or hide the event location map. Remember to have an active Google Maps API key entered in the Divi Theme Options."
+         ],
+         "Show Facebook Live Video": [
+            ""
+         ],
+         "Show YouTube Live Video": [
+            ""
+         ],
+         "All Categories": [
+            "All Categories"
+         ],
+         "Current Category": [
+            "Current Category"
+         ],
+         "Google Maps API Key": [
+            "Google Maps API Key"
+         ],
+         "Enter your Google Maps API key. Please note that this is not necessary if you are using the default API key provided in The Events Calendar settings.": [
+            "Enter your Google Maps API key. Please note that this is not necessary if you are using the default API key provided in The Events Calendar settings."
+         ],
+         "Add Custom Api key": [
+            "Add Custom Api key"
+         ],
+         "Past Events Notice Background Color": [
+            "Past Events Notice Background Color"
+         ],
+         "Set a color for the background of the past events Notice.": [
+            "Set a color for the background of the past events Notice."
+         ],
+         "Event Status Notice Background Color": [
+            "Event Status Notice Background Color"
+         ],
+         "Past Events Message Margin": [
+            "Past Events Message Margin"
+         ],
+         "Adjust the spacing around the outside of the past events message.": [
+            "Adjust the spacing around the outside of the past events message."
+         ],
+         "Past Events Message Padding": [
+            "Past Events Message Padding"
+         ],
+         "Adjust the spacing around the inside of the past events message.": [
+            "Adjust the spacing around the inside of the past events message."
+         ],
+         "Event Status Notice Margin": [
+            "Event Status Notice Margin"
+         ],
+         "Event Status Notice Padding": [
+            "Event Status Notice Padding"
+         ],
+         "Add To Calendar Button Text": [
+            "Add To Calendar Button Text"
+         ],
+         "Add To Calendar": [
+            "Add To Calendar"
+         ],
+         "Watch Now": [
+            ""
+         ],
+         "Add To Calendar Text": [
+            "Add To Calendar Text"
+         ],
+         "Google Calendar Link Text": [
+            "Google Calendar Link Text"
+         ],
+         "Apple Calendar Link Text": [
+            "Apple Calendar Link Text"
+         ],
+         "Apple Calendar": [
+            "Apple Calendar"
+         ],
+         "Outlook Calendar Link Text": [
+            "Outlook Calendar Link Text"
+         ],
+         "Outlook": [
+            "Outlook"
+         ],
+         "Use Grayscale Filter": [
+            "Use Grayscale Filter"
+         ],
+         "Apply a grayscale filter to change the event location map to black and white.": [
+            "Apply a grayscale filter to change the event location map to black and white."
+         ],
+         "Grayscale Filter Amount (%)": [
+            "Grayscale Filter Amount (%)"
+         ],
+         "Adjust the grayscale filter to change the color saturation of the event location map.": [
+            "Adjust the grayscale filter to change the colour saturation of the event location map."
+         ],
+         "Enable Email Address Links": [
+            "Enable Email Address Links"
+         ],
+         "Choose to add links to the email addresses to link to their mailto URL.": [
+            "Choose to add links to the email addresses to link to their mailto URL."
+         ],
+         "This event has passed.": [
+            "This event has passed."
+         ],
+         "Organizer Phone": [
+            "Organiser Phone"
+         ],
+         "Organizer Email": [
+            "Organiser Email"
+         ],
+         "Organizer Website": [
+            "Organiser Website"
+         ],
+         "Event Tags": [
+            "Event Tags"
+         ],
+         "Venue Google Map Link": [
+            "Venue Google Map Link"
+         ],
+         "Venue Phone": [
+            "Venue Phone"
+         ],
+         "Venue Website": [
+            "Venue Website"
+         ],
+         "Events Subscribe": [
+            "Events Subscribe"
+         ],
+         "Event Subscribe Button": [
+            "Event Subscribe Button"
+         ],
+         "Button Link URL": [
+            "Button Link URL"
+         ],
+         "Input the destination URL for your button.": [
+            "Input the destination URL for your button."
+         ],
+         "Button Link Target": [
+            "Button Link Target"
+         ],
+         "In The New Tab": [
+            "In The New Tab"
+         ],
+         "Here you can choose whether or not your link opens in a new window": [
+            "Here you can choose whether or not your link opens in a new window"
+         ],
+         "Input your desired button text.": [
+            "Input your desired button text."
+         ],
+         "Button Alignment": [
+            "Alignment"
+         ],
+         "Align your button to the left, right or center of the module.": [
+            "Align your button to the left, right or center of the module."
+         ],
+         "Here you can define the alignment of Button": [
+            "Here you can define the alignment of Button"
+         ],
+         "Export .ics file": [
+            ""
+         ],
+         "Events Ticket": [
+            "Events Ticket"
+         ],
+         "Show Event Tickets": [
+            "Show Event Tickets"
+         ],
+         "Display the event tickets information.": [
+            "Display the event tickets information."
+         ],
+         "Show Event RSVP": [
+            "Show Event RSVP"
+         ],
+         "Display the event RSVP information.": [
+            "Display the event RSVP information."
+         ],
+         "Show User Confirmations": [
+            "Show User Confirmations"
+         ],
+         "Choose to display a list of events to which a specific user has confirmed attendance.": [
+            "Choose to display a list of events to which a specific user has confirmed attendance."
+         ],
+         "Show The Checkout": [
+            "Show The Checkout"
+         ],
+         "Choose to display the checkout experience.": [
+            "Choose to display the checkout experience."
+         ],
+         "Show Success Message": [
+            "Show Success Message"
+         ],
+         "Choose to show the success message after successful checkout.": [
+            "Choose to show the success message after successful checkout."
+         ],
+         "Show Attendees": [
+            "Show Attendees"
+         ],
+         "Choose to show a list of all confirmed event attendees.": [
+            "Choose to show a list of all confirmed event attendees."
+         ],
+         "Show Protected Content": [
+            "Show Protected Content"
+         ],
+         "Choose to show protected content only to registered event attendees.": [
+            "Choose to show protected content only to registered event attendees."
+         ],
+         "Show Attendee Registration": [
+            "Show Attendee Registration"
+         ],
+         "Choose to show the attendee registration.": [
+            "Choose to show the attendee registration."
+         ],
+         "View details": [
+            "View details"
+         ],
+         "More information about %s": [
+            "More information about %s"
+         ],
+         "Check for updates": [
+            "Check for updates"
+         ],
+         "Unknown update checker status \"%s\"": [
+            "Unknown update checker status “%s”"
+         ],
+         "There is no changelog available.": [
+            "There is no changelog available."
+         ],
+         "Easily display and style The Events Calendar with custom Divi modules!": [
+            "Easily display and style The Events Calendar with custom Divi modules!"
+         ],
+         "Pee-Aye Creative": [
+            "Pee-Aye Creative"
+         ],
+         "https://peeayecreative.com": [
+            "https://peeayecreative.com"
+         ],
+         "the plugin title\u0004The %s plugin is up to date.": [
+            "The %s plugin is up to date."
+         ],
+         "the plugin title\u0004A new version of the %s plugin is available.": [
+            "A new version of the %s plugin is available."
+         ],
+         "the plugin title\u0004Could not determine if updates are available for %s.": [
+            "Could not determine if updates are available for %s."
+         ]
+      }
+   }
+}

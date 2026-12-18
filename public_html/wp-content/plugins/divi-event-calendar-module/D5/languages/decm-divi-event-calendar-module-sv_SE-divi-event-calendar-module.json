@@ -1,0 +1,3465 @@
+{
+   "domain": "decm-divi-event-calendar-module",
+   "locale_data": {
+      "decm-divi-event-calendar-module": {
+         "1": [
+            "1"
+         ],
+         "2": [
+            "2"
+         ],
+         "3": [
+            "3"
+         ],
+         "4": [
+            "4"
+         ],
+         "5": [
+            "5"
+         ],
+         "6": [
+            "6"
+         ],
+         "7": [
+            "7"
+         ],
+         "8": [
+            "8"
+         ],
+         "9": [
+            "9"
+         ],
+         "10": [
+            "10"
+         ],
+         "2023": [
+            "2023"
+         ],
+         "2024": [
+            "2024"
+         ],
+         "2025": [
+            "2025"
+         ],
+         "2026": [
+            "2026"
+         ],
+         "2027": [
+            "2027"
+         ],
+         "2028": [
+            "2028"
+         ],
+         "2029": [
+            "2029"
+         ],
+         "2030": [
+            "2030"
+         ],
+         "2031": [
+            "2031"
+         ],
+         "2032": [
+            "2032"
+         ],
+         "2033": [
+            "2033"
+         ],
+         "": {
+            "domain": "decm-divi-event-calendar-module",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "sv_SE"
+         },
+         "Divi Events Calendar requires The Events Calendar to be installed and active. You can download ": [
+            "Divi Event Calendar kräver att Event Calendar är installerad och aktiv. Du kan ladda ner "
+         ],
+         "The Events Calendar": [
+            "Evenemangskalendern"
+         ],
+         " here": [
+            " här"
+         ],
+         "Time": [
+            "Tid"
+         ],
+         "Date": [
+            "Datum"
+         ],
+         "Venue": [
+            "Plats"
+         ],
+         "Tags": [
+            "Taggar"
+         ],
+         "Category": [
+            "Kategori"
+         ],
+         "Website": [
+            "Webbplats"
+         ],
+         "Price": [
+            "Pris"
+         ],
+         "Ticket": [
+            "Biljett"
+         ],
+         "RSVP": [
+            "OSA"
+         ],
+         "Organizer": [
+            "Arrangör"
+         ],
+         "Location": [
+            "Plats"
+         ],
+         "Event Series": [
+            "Eventserie"
+         ],
+         "Virtual Event": [
+            "Virtuell händelse"
+         ],
+         "Hybrid Event": [
+            "Hybrid händelse"
+         ],
+         "View Events Website": [
+            "Se eventwebbplatsen"
+         ],
+         "All Day Event": [
+            "Heldagsevenemang"
+         ],
+         "all-day": [
+            "hela dagen"
+         ],
+         "postponed": [
+            "uppskjuten"
+         ],
+         "canceled": [
+            "inställt"
+         ],
+         "- Sold Out": [
+            "- Slutsåld"
+         ],
+         "Unlimited": [
+            "Obegränsat"
+         ],
+         "Places Left": [
+            "Platser kvar"
+         ],
+         "Place Left": [
+            "Plats vänster"
+         ],
+         "Purchase Now": [
+            "Köp nu"
+         ],
+         "Currently Full": [
+            "För närvarande full"
+         ],
+         "Respond Now": [
+            "Svara nu"
+         ],
+         "Events Calendar": [
+            "Aktivitetskalender"
+         ],
+         "Events": [
+            "Evenemang"
+         ],
+         "Add and customize the border for the upcoming events with all the standard border settings.": [
+            "Lägg till och anpassa gränsen för kommande evenemang med alla standard gränsinställningar."
+         ],
+         "Navigation Buttons": [
+            "Navigeringsknappar"
+         ],
+         "Add and customize the border for the calendar month navigation with all the standard border settings.": [
+            "Lägg till och anpassa gränsen för kalendermånadsnavigeringen med alla standardgränsinställningar."
+         ],
+         "View Buttons": [
+            "Visa knappar"
+         ],
+         "Tooltip": [
+            "Tips"
+         ],
+         "Details Image": [
+            "Detaljer Bild"
+         ],
+         "Add and customize the border for the Details image with all the standard border settings.": [
+            "Lägg till och anpassa gränsen för detaljbilden med alla standardgränsinställningar."
+         ],
+         "Calendar Thumbnail": [
+            "Vignette du calendrier"
+         ],
+         "Heading": [
+            "Rubrik"
+         ],
+         "Customize and style the calendar Heading text with all the standard font and text settings.": [
+            "Anpassa och utforma kalenderns rubriktext med alla standardinställningar för teckensnitt och text."
+         ],
+         "View Button": [
+            "Visa knapp"
+         ],
+         "Choose to show or hide the event time zone.": [
+            "Välj att visa eller dölja händelsens tidszon."
+         ],
+         "Navigation Button": [
+            "Navigeringsknapp"
+         ],
+         "Days of the Week": [
+            "Veckans dagar"
+         ],
+         "Customize and style the days of the week text with all the standard font and text settings.": [
+            "Anpassa och stil veckodagarnas text med alla vanliga teckensnitt och textinställningar."
+         ],
+         "Calendar Days": [
+            "Kalenderdagar"
+         ],
+         "Customize and style the days on the calendar number text with all the standard font and text settings.": [
+            "Anpassa och stil dagarna på kalendernummertexten med alla standardtypsnitt och textinställningar."
+         ],
+         "Customize and style the upcoming events text with all the standard font and text settings.": [
+            "Anpassa och utforma texten för kommande evenemang med alla vanliga teckensnitt och textinställningar."
+         ],
+         "Details Title": [
+            "Detaljer Titel"
+         ],
+         "Customize and style the Details title text with all the standard font and text settings.": [
+            "Anpassa och utforma detaljtiteltexten med alla standardtypsnitt och textinställningar."
+         ],
+         "Details": [
+            "Detaljer"
+         ],
+         "Details Excerpt": [
+            "Detaljer Utdrag"
+         ],
+         "Details Labels": [
+            "Detaljer Etiketter"
+         ],
+         "Navigation Button Box Shadow Settings": [
+            "Skugginställningar för navigeringsknappar"
+         ],
+         "Add and customize the box shadow for the event featured image with all the standard box shadow settings.": [
+            "Lägg till och anpassa boxskuggan för evenemangsbilden med alla standardinställningar för boxskugga."
+         ],
+         "View Buttons Box Shadow Settings": [
+            "Visa knappar Box Skugginställningar"
+         ],
+         "Content": [
+            "Innehåll"
+         ],
+         "Views": [
+            "Visningar"
+         ],
+         "Links": [
+            "Länkar"
+         ],
+         "Heading Text": [
+            "Rubriktext"
+         ],
+         "Thumbnails In Calendar Days": [
+            "Vignettes en jours calendaires"
+         ],
+         "Details Labels Text": [
+            "Detaljer Etiketter Text"
+         ],
+         "Details Title Text": [
+            "Detaljer Titel Text"
+         ],
+         "Details Text": [
+            "Detaljer Text"
+         ],
+         "Details Excerpt Text": [
+            "Detaljer Utdrag Text"
+         ],
+         "Admin Label": [
+            "Étiquette d'administration"
+         ],
+         "Dynamic Events": [
+            "Dynamiska händelser"
+         ],
+         "No": [
+            "Nej"
+         ],
+         "Yes": [
+            "Ja"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display events for the current category or page.": [
+            "Välj att aktivera eller inaktivera dynamiskt innehåll för modulen, vilket gör att du kan placera modulen i en Divi Theme Builder-layout för att dynamiskt visa händelser för den aktuella kategorin eller sidan."
+         ],
+         "Default View": [
+            "Standardvy"
+         ],
+         "Choose which view is set by default.": [
+            "Välj vilken vy som är inställd som standard."
+         ],
+         "Month View": [
+            "Månadsvisning"
+         ],
+         "Week View": [
+            "Veckovy"
+         ],
+         "Days View": [
+            "Dagsvy"
+         ],
+         "List View": [
+            "Listvy"
+         ],
+         "List View Range": [
+            "Plage d'affichage de la liste"
+         ],
+         "Choose the default time range per page for showing events in the list view.": [
+            "Choisissez la plage de temps par défaut par page pour afficher les événements dans la vue de liste."
+         ],
+         "Week": [
+            "Semaine"
+         ],
+         "Month": [
+            "Månad"
+         ],
+         "Year": [
+            "År"
+         ],
+         "Show Thumbnails In Calendar": [
+            "Afficher les vignettes dans le calendrier"
+         ],
+         "Choose to show or hide the event image thumbnails in the month view of the calendar.": [
+            "Choisissez d'afficher ou de masquer les vignettes des images d'événements dans la vue mensuelle du calendrier."
+         ],
+         "Show Month View Button": [
+            "Visa månadsvy-knapp"
+         ],
+         "Choose to show or hide the button that toggles the month view.": [
+            "Välj att visa eller dölja knappen som växlar månadsvyn."
+         ],
+         "Show Week View Button": [
+            "Visa veckovy-knapp"
+         ],
+         "Choose to show or hide the button that toggles the week view.": [
+            "Välj att visa eller dölja knappen som växlar veckovyn."
+         ],
+         "Show Day View Button": [
+            "Visa knapp för dagsvy"
+         ],
+         "Choose to show or hide the button that toggles the day view.": [
+            "Välj att visa eller dölja knappen som växlar dagvyn."
+         ],
+         "Show List View Button": [
+            "Visa listvy-knapp"
+         ],
+         "Choose to show or hide the button that toggles the list view.": [
+            "Välj att visa eller dölja knappen som växlar listvyn."
+         ],
+         "Same Day Event Order": [
+            "Evenemangsbeställning samma dag"
+         ],
+         "Choose the criteria for showing the order of events in a single day grid from top to bottom. ": [
+            "Välj kriterier för att visa ordningen på händelser i ett endagsrutnät uppifrån och ned. "
+         ],
+         "Start Time": [
+            "Starttid"
+         ],
+         "Duration": [
+            "Varaktighet"
+         ],
+         "All Day": [
+            "Hela dagen"
+         ],
+         "Title": [
+            "Titel"
+         ],
+         "Time Format": [
+            "Tidsformat"
+         ],
+         "By default, the module will use the the same time format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP time format here.": [
+            "Som standard kommer modulen att använda samma tidsformat som du har ställt in i WordPress Inställningar>Allmänt. Men om du vill åsidosätta dessa kan du ange lämpligt PHP-tidsformat här."
+         ],
+         "Show Event Time": [
+            "Visa händelsetid"
+         ],
+         "Choose to show or hide the upcoming event time above the title.": [
+            "Välj att visa eller dölja tidpunkten för kommande evenemang ovanför titeln."
+         ],
+         "Show End Time": [
+            "Visa sluttid"
+         ],
+         "Choose to show or hide the event end time.": [
+            "Välj att visa eller dölja händelsens sluttid."
+         ],
+         "Show Time Zone On Calendar": [
+            "Visa tidszon i kalendern"
+         ],
+         "Hide Time For All Day Events": [
+            "Masquer l'heure pour les événements de toute la journée"
+         ],
+         "Choose to hide the time for all day events.": [
+            "Choisissez de masquer l'heure pour les événements de toute la journée."
+         ],
+         "Hide Time For Multi-Day Events": [
+            "Göm tid för flerdagarsevenemang"
+         ],
+         "Choose to hide the time for events that span more than one day.": [
+            "Choisissez de masquer l'heure des événements qui s'étendent sur plus d'une journée."
+         ],
+         "Show Event Venue": [
+            "Visa evenemangsplats"
+         ],
+         "Choose to show the event venue name below the event title.": [
+            "Välj att visa evenemangsplatsens namn under evenemangets titel."
+         ],
+         "Limit Event Title Length": [
+            "Begränsa händelsens titellängd"
+         ],
+         "Choose to limit the length of the event title that shows in the calendar days.": [
+            "Välj att begränsa längden på händelsetiteln som visas under kalenderdagarna."
+         ],
+         "Event Title Length": [
+            "Längd på evenemangets titel"
+         ],
+         "Set the number of characters for the event title length.": [
+            "Ställ in antalet tecken för händelsens titellängd."
+         ],
+         "Hide Events From Previous And Next Months In Current Month View": [
+            "Dölj händelser från föregående och nästa månader i aktuell månadsvy"
+         ],
+         "Choose to hide any events from the previous month and next month from appearing in the current month view.": [
+            "Välj att dölja eventuella händelser från föregående månad och nästa månad från att visas i den aktuella månadsvyn."
+         ],
+         "Use Locally Hosted Files (GDPR)": [
+            "Använd lokalt värdbaserade filer (GDPR)"
+         ],
+         "A content delivery network (CDN) is hosting some files required for this module to function in an effort to provide the best performance as possible. However, due to GDPR laws you may be required to use locally hosted files instead. In this case, you can enable this setting to disable the CDN and activate the locally hosted code in the plugin instead.": [
+            "Ett innehållsleveransnätverk (CDN) är värd för några filer som krävs för att denna modul ska fungera i ett försök att ge bästa möjliga prestanda. Men på grund av GDPR-lagar kan du bli tvungen att använda lokalt lagrade filer istället. I det här fallet kan du aktivera den här inställningen för att inaktivera CDN:n och aktivera den lokalt lagrade koden i plugin-programmet istället."
+         ],
+         "Show Tooltip": [
+            "Visa verktygsbeskrivning"
+         ],
+         "Choose to show or hide the entire tooltip.": [
+            "Välj att visa eller dölja hela verktygstipset."
+         ],
+         "Show Image": [
+            "Visa bild"
+         ],
+         "Choose to show or hide the event featured image.": [
+            "Välj att visa eller dölja händelsens utvalda bild."
+         ],
+         "Show Title": [
+            "Visa rubrik"
+         ],
+         "Choose to show or hide the event title.": [
+            "Välj att visa eller dölja händelsetiteln."
+         ],
+         "Show Series Name": [
+            "Visa serienamn"
+         ],
+         "Choose to show or hide the event series name.": [
+            "Välj att visa eller dölja händelseseriens namn."
+         ],
+         "Series Label": [
+            "Serieetikett"
+         ],
+         "Enter custom text for the series name label that displays on the frontend.": [
+            "Ange anpassad text för serienamnsetiketten som visas på frontend."
+         ],
+         "Show Date": [
+            "Visa datum"
+         ],
+         "Choose to show or hide the event date.": [
+            "Välj att visa eller dölja händelsedatumet."
+         ],
+         "Date Label": [
+            "Datumetikett"
+         ],
+         "Enter custom text for the date label that displays on the frontend.": [
+            "Ange anpassad text för datumetiketten som visas i gränssnittet."
+         ],
+         "Date Format": [
+            "Datumformat"
+         ],
+         "By default, the module will use the the same date format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP date format here.": [
+            "Som standard kommer modulen att använda samma datumformat som du har ställt in i WordPress Inställningar>Allmänt. Men om du vill åsidosätta dessa kan du ange lämpligt PHP-datumformat här."
+         ],
+         "Show Time": [
+            "Visa tid"
+         ],
+         "Choose to show or hide the event time.": [
+            "Välj att visa eller dölja händelsetiden."
+         ],
+         "Time Label": [
+            "Tidsetikett"
+         ],
+         "Enter custom text for the time label that displays on the frontend.": [
+            "Ange anpassad text för tidsetiketten som visas på frontend."
+         ],
+         "Show Time Zone": [
+            "Visa tidszon"
+         ],
+         "Show Time Zone Abbrivation": [
+            "Afficher l'abréviation du fuseau horaire"
+         ],
+         "Show Venue": [
+            "Visa plats"
+         ],
+         "Choose to show or hide the event venue.": [
+            "Välj att visa eller dölja evenemangsplatsen."
+         ],
+         "Venue Label": [
+            "Platsetikett"
+         ],
+         "Enter custom text for the venue label that displays on the frontend.": [
+            "Ange anpassad text för platsetiketten som visas på frontend."
+         ],
+         "Show Location": [
+            "Visa Plats"
+         ],
+         "Choose to show or hide the event location.": [
+            "Välj att visa eller dölja händelseplatsen."
+         ],
+         "Location Label": [
+            "Platsetikett"
+         ],
+         "Enter custom text for the location label that displays on the frontend.": [
+            "Ange anpassad text för platsetiketten som visas på gränssnittet."
+         ],
+         "Show Location Street Address": [
+            "Visa plats Gatuadress"
+         ],
+         "Choose to show or hide the event location street address.": [
+            "Välj att visa eller dölja evenemangsplatsens gatuadress."
+         ],
+         "Show Comma After Location Street Address": [
+            "Afficher une virgule après l'adresse de l'emplacement"
+         ],
+         "Choose to show or hide the comma after the location street address.": [
+            "Choisissez d'afficher ou de masquer la virgule après l'adresse de l'emplacement."
+         ],
+         "Show Location Locality": [
+            "Visa plats"
+         ],
+         "Choose to show or hide the event location locality.": [
+            "Välj att visa eller dölja platsen för händelseplatsen."
+         ],
+         "Show Comma After Location Locality": [
+            "Afficher la virgule après l'emplacement Localité"
+         ],
+         "Choose to show or hide the comma after the location locality.": [
+            "Choisissez d'afficher ou de masquer la virgule après la localité."
+         ],
+         "Show Location State": [
+            "Visa platsstatus"
+         ],
+         "Choose to show or hide the event location State.": [
+            "Välj att visa eller dölja händelsens platsstatus."
+         ],
+         "Show Comma After Location State/Province": [
+            "Afficher une virgule après l'état/la province de l'emplacement"
+         ],
+         "Choose to show or hide the comma after the location state/province.": [
+            "Choisissez d'afficher ou de masquer la virgule après l'état/la province de l'emplacement."
+         ],
+         "Show Location Postal Code": [
+            "Visa plats postnummer"
+         ],
+         "Choose to show or hide the event location postal code.": [
+            "Välj att visa eller dölja evenemangsplatsens postnummer."
+         ],
+         "Show Comma After Location Postal Code": [
+            "Afficher une virgule après le code postal de l'emplacement"
+         ],
+         "Choose to show or hide the comma after the location postal code.": [
+            "Choisissez d'afficher ou de masquer la virgule après le code postal de l'emplacement."
+         ],
+         "Show Location Country": [
+            "Visa platsland"
+         ],
+         "Choose to show or hide the event location country.": [
+            "Välj att visa eller dölja evenemangsplatsens land."
+         ],
+         "Show Comma After Location Country": [
+            "Afficher la virgule après le pays de l'emplacement"
+         ],
+         "Choose to show or hide the comma after the location country.": [
+            "Choisissez d'afficher ou de masquer la virgule après le pays de localisation."
+         ],
+         "Show Postal Code Before Locality": [
+            "Afficher le code postal avant la localité"
+         ],
+         "Choose to change the order of the location items to move the postal code in front of the locality.": [
+            "Choisissez de modifier l'ordre des éléments de localisation pour déplacer le code postal devant la localité."
+         ],
+         "Show Organizer": [
+            "Visa arrangör"
+         ],
+         "Choose to show or hide the event Organizer.": [
+            "Välj att visa eller dölja arrangören."
+         ],
+         "Organizer Label": [
+            "Arrangörsetikett"
+         ],
+         "Enter custom text for the organizer label that displays on the frontend.": [
+            "Ange anpassad text för arrangörsetiketten som visas på gränssnittet."
+         ],
+         "Show Price": [
+            "Visa pris"
+         ],
+         "Choose to show or hide the event price.": [
+            "Välj att visa eller dölja evenemangspriset."
+         ],
+         "Price Label": [
+            "Prisetikett"
+         ],
+         "Enter custom text for the price label that displays on the frontend.": [
+            "Ange anpassad text för prisetiketten som visas på frontend."
+         ],
+         "Show Ticket": [
+            "Visa biljett"
+         ],
+         "Ticket Label": [
+            "Biljettetikett"
+         ],
+         "Show Purchase Now Link": [
+            "Visa Köp nu-länk"
+         ],
+         "Choose to show or hide the text and link to purchase tickets.": [
+            "Välj att visa eller dölja texten och länken för att köpa biljetter."
+         ],
+         "Show Places Left": [
+            "Visa platser kvar"
+         ],
+         "Choose to show or hide the number of tickets left.": [
+            "Välj att visa eller dölja antalet kvarvarande biljetter."
+         ],
+         "Show RSVP": [
+            "Visa OSA"
+         ],
+         "Choose to show the event RSVP link to the single event page if the event has a RSVP associated with it.": [
+            "Välj att visa länken för evenemangets OSA till den enskilda evenemangssidan om evenemanget har en OSA kopplad till sig."
+         ],
+         "RSVP Label": [
+            "OSA-etikett"
+         ],
+         "Enter custom text for the rsvp label that displays on the frontend.": [
+            "Ange anpassad text för rsvp-etiketten som visas på frontend."
+         ],
+         "Show Respond Now Link": [
+            "Visa Svara nu-länk"
+         ],
+         "Choose to show or hide the text and link to respond to the RSVP.": [
+            "Välj att visa eller dölja texten och länken för att svara på OSA."
+         ],
+         "Choose to show or hide the number of RSVP places left.": [
+            "Välj att visa eller dölja antalet OSA-platser kvar."
+         ],
+         "Show Category": [
+            "Visa kategori"
+         ],
+         "Choose to show or hide the event excerpt.": [
+            "Välj att visa eller dölja händelseutdraget."
+         ],
+         "Category Label": [
+            "Kategorietikett"
+         ],
+         "Enter custom text for the category label that displays on the frontend.": [
+            "Ange anpassad text för kategorietiketten som visas i gränssnittet."
+         ],
+         "Hide Comma After Categories": [
+            "Dölj komma efter kategorier"
+         ],
+         "Choose to hide the comma that shows after each category when more than one category is added.": [
+            "Välj att dölja kommatecken som visas efter varje kategori när mer än en kategori läggs till."
+         ],
+         "Show Tags": [
+            "Visa taggar"
+         ],
+         "Choose to show or hide the event tags.": [
+            "Välj att visa eller dölja händelsetaggarna."
+         ],
+         "Tags Label": [
+            "Taggar Etikett"
+         ],
+         "Enter custom text for the tags label that displays on the frontend.": [
+            "Ange anpassad text för taggetiketten som visas i gränssnittet."
+         ],
+         "Hide Comma After Tags": [
+            "Dölj kommatecken efter taggar"
+         ],
+         "Choose to hide the comma that shows after each tag when more than one tag is added.": [
+            "Välj att dölja kommatecken som visas efter varje tagg när mer än en tagg läggs till."
+         ],
+         "Show Website": [
+            "Visa webbplats"
+         ],
+         "Choose to show or hide the event website URL.": [
+            "Välj att visa eller dölja evenemangets webbadress."
+         ],
+         "Website Label": [
+            "Webbplatsetikett"
+         ],
+         "Enter custom text for the website label that displays on the frontend.": [
+            "Ange anpassad text för webbplatsetiketten som visas på gränssnittet."
+         ],
+         "Show Excerpt": [
+            "Visa utdrag"
+         ],
+         "Show Labels/Icons": [
+            "Visa etiketter/ikoner"
+         ],
+         "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details.": [
+            "Välj att lägga till etiketter eller ikoner före varje händelseobjekt. Den här inställningen används bäst med alternativt att stapla händelsedetaljer."
+         ],
+         "None": [
+            "Ingen"
+         ],
+         "Labels": [
+            "Etiketter"
+         ],
+         "Icons": [
+            "Ikoner"
+         ],
+         "Labels And Icons": [
+            "Etiketter Och Ikoner"
+         ],
+         "Stack Labels/Icons": [
+            "Stack etiketter/ikoner"
+         ],
+         "Choose to stack each of the labels/icons on their own lines above the event detail instead of on the left.": [
+            "Välj att stapla var och en av etiketterna/ikonerna på sina egna rader ovanför händelsedetaljen istället för till vänster."
+         ],
+         "Show Colon After Labels": [
+            "Visa kolon efter etiketter"
+         ],
+         "Choose to show a colon after the labels text.": [
+            "Välj att visa ett kolon efter etikettens text."
+         ],
+         "Event Selection": [
+            "Händelseval"
+         ],
+         "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the feed. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range.": [
+            "Alla händelser är standardinställningen för att visa alla händelser. Dynamiska händelser låter dig placera modulen i en Divi Theme Builder-layout för att dynamiskt visa händelser baserat på malltilldelningen. Relaterade händelser används på de enskilda händelsesidorna för att dölja den aktuella händelsen och visa andra händelser relaterade till den aktuella händelsen. Utvalda händelser visar endast utvalda händelser i flödet. Val av anpassade evenemang ger dig full kontroll att använda bockmarkeringar för att välja evenemang baserat på specifika kriterier som kategori, arrangör, plats och datumintervall."
+         ],
+         "All Events": [
+            "Alla evenemang"
+         ],
+         "Featured Events": [
+            "Utvalda evenemang"
+         ],
+         "Custom Events Selection": [
+            "Val av anpassade händelser"
+         ],
+         "Categories": [
+            "Kategorier"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more categories are selected.": [
+            "Anpassa vilka händelser som visas i flödet efter kategori. Alla händelser visas som standard om inte en eller flera kategorier är valda."
+         ],
+         "Organizers": [
+            "Arrangörer"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more organizer are selected.": [
+            "Anpassa vilka händelser som visas i flödet efter kategori. Alla händelser visas som standard om inte en eller flera arrangörer har valts."
+         ],
+         "Venues": [
+            "Spelplatser"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more veneues are selected.": [
+            "Anpassa vilka händelser som visas i flödet efter kategori. Alla händelser visas som standard om inte en eller flera lokaler är valda."
+         ],
+         "Series": [
+            "Série"
+         ],
+         "Customize which events show in the feed by venue. All events will show by default unless one or more venues are selected.": [
+            "Anpassa vilka evenemang som visas i flödet efter plats. Alla evenemang visas som standard om inte en eller flera arenor har valts."
+         ],
+         "Number Of Events Per Day": [
+            "Nombre d'événements par jour"
+         ],
+         "Default": [
+            "Standard"
+         ],
+         "Set the maximum number of events that show each day in the month calendar view.": [
+            "Définissez le nombre maximal d'événements qui s'affichent chaque jour dans la vue du calendrier mensuel."
+         ],
+         "Limit Loading Of Past/Future Events": [
+            "Limiter le chargement des événements passés/futurs"
+         ],
+         "Choose to limit how far in the past and future events should load in the calendar.": [
+            "Välj att begränsa hur långt i tidigare och framtida händelser som ska laddas i kalendern."
+         ],
+         "Hide Past Events": [
+            "Göm tidigare händelser"
+         ],
+         "Choose to hide past events from showing in the calendar.": [
+            "Välj att dölja tidigare händelser från att visas i kalendern."
+         ],
+         "Number Of Past Months To Load": [
+            "Antal senaste månader att ladda"
+         ],
+         "Enter a number of months to set the limit on how far in the past events should load and show in the calendar.": [
+            "Ange ett antal månader för att ställa in gränsen för hur långt tidigare händelser ska laddas och visas i kalendern."
+         ],
+         "Number Of Future Months To Load": [
+            "Antal framtida månader att ladda"
+         ],
+         "Enter a number of months to set the limit on how far in the future events should load and show in the calendar.": [
+            "Ange ett antal månader för att sätta gränsen för hur långt i framtiden händelser ska laddas och visas i kalendern."
+         ],
+         "Limit Navigation Range": [
+            "Begränsa navigeringsräckvidd"
+         ],
+         "Choose to prevent the user from navigating or viewing months beyond the selected number of past or future months limit.": [
+            "Välj att hindra användaren från att navigera eller visa månader utöver det valda antalet tidigare eller framtida månaders gräns."
+         ],
+         "Disable Navigation": [
+            "Inaktivera navigering"
+         ],
+         "Hide Months Beyond Range": [
+            "Göm månader bortom intervallet"
+         ],
+         "Only Show Featured Events": [
+            "Visa endast utvalda evenemang"
+         ],
+         "Choose to only show featured events in the calendar.": [
+            "Välj att bara visa utvalda händelser i kalendern."
+         ],
+         "Day of the Week Name": [
+            "Namn på veckans dag"
+         ],
+         "Choose whether the days of the week should be abbreviated to show the full name.": [
+            "Välj om veckodagarna ska förkortas för att visa hela namnet."
+         ],
+         "Abbreviated": [
+            "Förkortad"
+         ],
+         "Full Name": [
+            "Fullständigt namn"
+         ],
+         "Days of Week Background Color": [
+            "Veckodagar Bakgrundsfärg"
+         ],
+         "Add a background color to the days of the week.": [
+            "Lägg till en bakgrundsfärg till veckodagarna."
+         ],
+         "Calendars Days Background Color": [
+            "Bakgrundsfärg för kalenderdagar"
+         ],
+         "Add a background color to the days on the calendar.": [
+            "Lägg till en bakgrundsfärg till dagarna i kalendern."
+         ],
+         "Current Calendar Day Background Color": [
+            "Aktuell kalenderdag bakgrundsfärg"
+         ],
+         "Set the background color for the current day on the calendar.": [
+            "Ställ in bakgrundsfärgen för den aktuella dagen i kalendern."
+         ],
+         "Current Calendar Day Text Color": [
+            "Aktuell kalenderdag textfärg"
+         ],
+         "Set the text color for the current day on the calendar.": [
+            "Ställ in textfärgen för den aktuella dagen i kalendern."
+         ],
+         "Past Calendar Days Background Color": [
+            "Tidigare kalenderdagar bakgrundsfärg"
+         ],
+         "Set the background color for the past days on the calendar.": [
+            "Ställ in bakgrundsfärgen för de senaste dagarna i kalendern."
+         ],
+         "Past Calendar Days Text Color": [
+            "Tidigare kalenderdagars textfärg"
+         ],
+         "Set the text color for the past days on the calendar.": [
+            "Ställ in textfärgen för de senaste dagarna i kalendern."
+         ],
+         "Other Month Days Text Opacity": [
+            "Andra månadsdagar Textopacitet"
+         ],
+         "Set the text opacity for the other month days on the calendar.": [
+            "Ställ in textopaciteten för de andra månadsdagarna i kalendern."
+         ],
+         "Events Background Color": [
+            "Händelser bakgrundsfärg"
+         ],
+         "Set the background color for the upcoming events.": [
+            "Ställ in bakgrundsfärgen för de kommande evenemangen."
+         ],
+         "Navigation Button Background Color": [
+            "Navigeringsknapp Bakgrundsfärg"
+         ],
+         "Set the background color for the calendar navigation.": [
+            "Ställ in bakgrundsfärgen för kalendernavigeringen."
+         ],
+         "Navigation Button Text Color": [
+            "Navigeringsknapp Textfärg"
+         ],
+         "Set the text color for the calendar navigation.": [
+            "Ställ in textfärgen för kalendernavigeringen."
+         ],
+         "View Buttons Background Color": [
+            "Visa Knappar Bakgrundsfärg"
+         ],
+         "Set the background color for the view buttons.": [
+            "Ställ in bakgrundsfärgen för visningsknapparna."
+         ],
+         "View Buttons Text Color": [
+            "Visa knappar Textfärg"
+         ],
+         "Set the text color for the view buttons.": [
+            "Ställ in textfärgen för visningsknapparna."
+         ],
+         "Current View Button Background Color": [
+            "Aktuell vyknapp bakgrundsfärg"
+         ],
+         "Set the background color for the current view button.": [
+            "Ställ in bakgrundsfärgen för den aktuella vyknappen."
+         ],
+         "Current View Button Text Color": [
+            "Nuvarande vyknapp Textfärg"
+         ],
+         "Set the text color for the current view button.": [
+            "Ställ in textfärgen för den aktuella vyknappen."
+         ],
+         "Background Color": [
+            "Bakgrundsfärg"
+         ],
+         "Set the background color for the calendar Details.": [
+            "Ställ in bakgrundsfärgen för kalendern Detaljer."
+         ],
+         "Details Link Color": [
+            "Detaljer Länkfärg"
+         ],
+         "Choose a color for the link text in the event details.": [
+            "Välj en färg för länktexten i händelseinformationen."
+         ],
+         "Details Icon Color": [
+            "Detaljer Ikon Färg"
+         ],
+         "Choose a color for the icons in the event details.": [
+            "Välj en färg för ikonerna i händelseinformationen."
+         ],
+         "Details Icon Size": [
+            "Detaljer Ikonstorlek"
+         ],
+         "Adjust the size of the details icons.": [
+            "Justera storleken på detaljikonerna."
+         ],
+         "Events Margin": [
+            "Händelser Marginal"
+         ],
+         "Adjust the spacing around the outside of the upcoming events.": [
+            "Justera avståndet runt utsidan av de kommande evenemangen."
+         ],
+         "Events Padding": [
+            "Händelser Utfyllnad"
+         ],
+         "Adjust the spacing around the inside of the upcoming events.": [
+            "Justera avståndet runt insidan av de kommande evenemangen."
+         ],
+         "Days of the Week Padding": [
+            "Utfyllnad av veckans dagar"
+         ],
+         "Adjust the spacing around the inside of the days of the week": [
+            "Justera avståndet runt insidan av veckodagarna"
+         ],
+         "Calendar Days Padding": [
+            "Utfyllnad för kalenderdagar"
+         ],
+         "Adjust the spacing around the inside of the days of the week.": [
+            "Justera avståndet runt insidan av veckodagarna."
+         ],
+         "Navigation Buttons Margin": [
+            "Navigeringsknappar Marginal"
+         ],
+         "Adjust the spacing around the outside of the navigation buttons.": [
+            "Ajustez l'espacement autour de l'extérieur des boutons de navigation."
+         ],
+         "Navigation Buttons Padding": [
+            "Navigeringsknappar Utfyllnad"
+         ],
+         "Adjust the spacing around the inside of the navigation buttons.": [
+            "Justera avståndet runt insidan av navigeringsknapparna."
+         ],
+         "View Buttons Margin": [
+            "Visa knappar Marginal"
+         ],
+         "Adjust the spacing around the outside of the View buttons.": [
+            "Justera avståndet runt utsidan av Visa-knapparna."
+         ],
+         "View Buttons Padding": [
+            "Visa knappar Vaddering"
+         ],
+         "Adjust the spacing around the inside of the View buttons.": [
+            "Justera avståndet runt insidan av Visa-knapparna."
+         ],
+         "Calendar Days Border Width": [
+            "Kantbredd för kalenderdagar"
+         ],
+         "Set the border width for the days on the calendar.": [
+            "Ställ in kantbredden för dagarna i kalendern."
+         ],
+         "Calendar Days Border Color": [
+            "Kalenderdagar kantfärg"
+         ],
+         "Choose a border color for the days on the calendar.": [
+            "Välj en kantfärg för dagarna i kalendern."
+         ],
+         "Days of Week Border Width": [
+            "Veckodagar kantbredd"
+         ],
+         "Set the border width for the days of the week.": [
+            "Ställ in kantbredden för veckodagarna."
+         ],
+         "Days of Week Border Color": [
+            "Veckodagar kantfärg"
+         ],
+         "Choose a border color for the days of the week.": [
+            "Välj en kantfärg för veckodagarna."
+         ],
+         "Disable Days Of The Week": [
+            "Désactiver les jours de la semaine"
+         ],
+         "Sunday": [
+            "Söndag"
+         ],
+         "Monday": [
+            "Måndag"
+         ],
+         "Tuesday": [
+            "Tisdag"
+         ],
+         "Wednesday": [
+            "Onsdag"
+         ],
+         "Thursday": [
+            "Torsdag"
+         ],
+         "Friday": [
+            "Fredag"
+         ],
+         "Saturday": [
+            "Lördag"
+         ],
+         "Choose which days of the week to show or hide in the calendar. All days show by default. Selecting a day will disable it from showing in the calendar.": [
+            "Välj vilka dagar i veckan som ska visas eller döljas i kalendern. Alla dagar visas som standard. Om du väljer en dag avaktiveras den från att visas i kalendern."
+         ],
+         "Week Starts On": [
+            "Veckan börjar på"
+         ],
+         "Choose which day of the week should be the first day in the calendar view.": [
+            "Välj vilken veckodag som ska vara den första dagen i kalendervyn."
+         ],
+         "Hide Time Range In Week and Day Views": [
+            "Dölj tidsintervall i vecko- och dagvyer"
+         ],
+         "Choose to hide the hour intervals in the Week and Day views by time range.": [
+            "Välj att dölja timintervallen i vyerna Vecka och Dag efter tidsintervall."
+         ],
+         "Start Time For Hidden Time Range": [
+            "Starttid för dolda tidsintervall"
+         ],
+         "Enter the start time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            "Ange starttiden för att dölja timintervall i vyn Vecka och Dag. Tiden måste inkludera AM- eller PM-enheter. OBS: Detta kommer att dölja alla timintervall i vyerna Vecka och Dag, oavsett om några händelser är inom dessa tider eller inte."
+         ],
+         "End Time For Hidden Time Range": [
+            "Sluttid för dolda tidsintervall"
+         ],
+         "Enter the end time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            "Ange sluttid för att dölja timintervall i vyn Vecka och Dag. Tiden måste inkludera AM- eller PM-enheter. OBS: Detta kommer att dölja alla timintervall i vyerna Vecka och Dag, oavsett om några händelser är inom dessa tider eller inte."
+         ],
+         "Show Specific Month By Default": [
+            "Visa specifik månad som standard"
+         ],
+         "Choose a specific month as the first month a visitor will see in the calendar when they view the page. If you only want to show this specific month without viewing others, you can disable the navigation buttons.": [
+            "Välj en specifik månad som den första månaden en besökare kommer att se i kalendern när de tittar på sidan. Om du bara vill visa denna specifika månad utan att se andra kan du inaktivera navigeringsknapparna."
+         ],
+         "Choose Month": [
+            "Välj månad"
+         ],
+         "January": [
+            "Januari"
+         ],
+         "February": [
+            "Februari"
+         ],
+         "March": [
+            "Mars"
+         ],
+         "April": [
+            "April"
+         ],
+         "May": [
+            "Maj"
+         ],
+         "June": [
+            "Juni"
+         ],
+         "July": [
+            "Juli"
+         ],
+         "August": [
+            "Augusti"
+         ],
+         "September": [
+            "September"
+         ],
+         "October": [
+            "Oktober"
+         ],
+         "November": [
+            "November"
+         ],
+         "December": [
+            "December"
+         ],
+         "Choose which specific month you want to show.": [
+            "Välj vilken månad du vill visa."
+         ],
+         "Choose Year": [
+            "Välj år"
+         ],
+         "Choose which specific year you want to show.": [
+            "Välj vilket specifikt år du vill visa."
+         ],
+         "Show Canceled And Postponed Events": [
+            "Visa inställda och uppskjutna evenemang"
+         ],
+         "Choose to show canceled and postponed events in the calendar. A badge will be displayed on the event.": [
+            "Välj att visa inställda och uppskjutna händelser i kalendern. Ett märke kommer att visas på evenemanget."
+         ],
+         "Show Virtual Events": [
+            "Visa virtuella evenemang"
+         ],
+         "Choose to show virtual events in the calendar. A badge will be displayed on the event.": [
+            "Välj att visa virtuella händelser i kalendern. Ett märke kommer att visas på evenemanget."
+         ],
+         "Show Hybrid Events": [
+            "Visa återkommande händelser"
+         ],
+         "Choose to show hybrid events in the calendar. A badge will be displayed on the event.": [
+            "Välj att visa hybridhändelser i kalendern. Ett märke kommer att visas på evenemanget."
+         ],
+         "Show Recurring Events": [
+            "Visa återkommande händelser"
+         ],
+         "Choose to show all recurring events in the calendar. ": [
+            "Välj att visa alla återkommande händelser i kalendern. "
+         ],
+         "Show Details Below Calendar On Phone": [
+            "Visa detaljer under kalender på telefon"
+         ],
+         "Choose to show the event details below the calendar on Phone sizes instead of in the tooltip.": [
+            "Välj att visa händelsedetaljerna under kalendern på telefonstorlekar istället för i verktygstipset."
+         ],
+         "Single Event Page Links": [
+            "Länkar till enstaka evenemangssidor"
+         ],
+         "Choose to disable or replace the links to the single event page.": [
+            "Välj att inaktivera eller ersätta länkarna till den enskilda händelsesidan."
+         ],
+         "Disable Links": [
+            "Inaktivera länkar"
+         ],
+         "Replace With Custom Link": [
+            "Ersätt med anpassad länk"
+         ],
+         "Redirect To Website Link": [
+            "Omdirigera till webbplatslänk"
+         ],
+         "Disable Event Calendar Title Link": [
+            "Inaktivera händelsekalendertitellänk"
+         ],
+         "Choose to disable the event calendar title from linking to the single event page.": [
+            "Välj att inaktivera händelsekalendertiteln från att länka till den enskilda händelsesidan."
+         ],
+         "Disable Event Title Link": [
+            "Inaktivera länk till händelsetitel"
+         ],
+         "Choose to disable the event title from linking to the single event page.": [
+            "Välj att inaktivera händelsetiteln från att länka till den enskilda händelsesidan."
+         ],
+         "Disable Event Image Link": [
+            "Inaktivera Event Image Link"
+         ],
+         "Choose to disable the event featured image from linking to the single event page.": [
+            "Välj att inaktivera händelsebilden från att länka till den enskilda händelsesidan."
+         ],
+         "Disable Event Button Link": [
+            "Inaktivera länk till händelseknapp"
+         ],
+         "Choose to disable the event more info button from linking to the single event pages.": [
+            "Välj att inaktivera knappen för mer info om händelsen från att länka till de enskilda händelsesidorna."
+         ],
+         "Custom Single Event Page Link URL": [
+            "Anpassad webbadress för länk till en enda händelsesida"
+         ],
+         "Enter a custom URL to use instead of the default single event page link.": [
+            "Ange en anpassad webbadress att använda istället för standardlänken för singelhändelsesidan."
+         ],
+         "Custom Single Event Page Link Target": [
+            "Anpassad länkmål för enstaka händelser"
+         ],
+         "Choose whether the custom single event page link opens in the same window or new tab.": [
+            "Välj om länken för den anpassade enstaka händelsesidan öppnas i samma fönster eller ny flik."
+         ],
+         "In The Same Window": [
+            "I samma fönster"
+         ],
+         "In A New Tab": [
+            "På en ny flik"
+         ],
+         "Enable Category Links": [
+            "Aktivera kategorilänkar"
+         ],
+         "Choose to add links to the categories to link to their own archive pages.": [
+            "Välj att lägga till länkar till kategorierna för att länka till deras egna arkivsidor."
+         ],
+         "Category Links Target": [
+            "Kategori Länkar Mål"
+         ],
+         "Choose whether the category page links open in the same window or new tab.": [
+            "Välj om länkarna till kategorisidan ska öppnas i samma fönster eller ny flik."
+         ],
+         "Enable Tag Links": [
+            "Aktivera tagglänkar"
+         ],
+         "Choose to add links to the tags to link to their own archive pages.": [
+            "Välj att lägga till länkar till taggarna för att länka till deras egna arkivsidor."
+         ],
+         "Tag Links Target": [
+            "Tagg Länkar Target"
+         ],
+         "Choose whether the tag links open in the same window or new tab.": [
+            "Välj om tagglänkarna öppnas i samma fönster eller ny flik."
+         ],
+         "Enable Series Links": [
+            "Aktivera serielänkar"
+         ],
+         "Choose to add links to the series names to link to their own archive pages": [
+            "Välj att lägga till länkar till serienamnen för att länka till deras egna arkivsidor"
+         ],
+         "Series Links Target": [
+            "Mål för serielänkar"
+         ],
+         "Choose whether the organizer links open in the same window or new tab.": [
+            "Välj om arrangörslänkarna ska öppnas i samma fönster eller ny flik."
+         ],
+         "Enable Organizer Links": [
+            "Aktivera arrangörslänkar"
+         ],
+         "Choose to add links to the organizers to link to their own archive pages.": [
+            "Välj att lägga till länkar till arrangörerna för att länka till deras egna arkivsidor."
+         ],
+         "Organizer Links Target": [
+            "Mål för arrangörslänkar"
+         ],
+         "Enable Venue Links": [
+            "Aktivera platslänkar"
+         ],
+         "Choose to add links to the venues to link to their own archive pages.": [
+            "Välj att lägga till länkar till lokalerna för att länka till deras egna arkivsidor."
+         ],
+         "Venue Links Target": [
+            "Mål för lokallänkar"
+         ],
+         "Choose whether the venue links open in the same window or new tab.": [
+            "Välj om lokallänkarna öppnas i samma fönster eller ny flik."
+         ],
+         "Website Link": [
+            "Webbplatslänk"
+         ],
+         "Choose an option for displaying the website link.": [
+            "Välj ett alternativ för att visa webbplatslänken."
+         ],
+         "Show Default Text": [
+            "Visa standardtext"
+         ],
+         "Show URL": [
+            "Visa URL"
+         ],
+         "Show Custom Text": [
+            "Visumanpassad text"
+         ],
+         "Custom Website Link Text": [
+            "Anpassad webbplatslänktext"
+         ],
+         "Enter custom text for the website link.": [
+            "Ange anpassad text för webbplatslänken."
+         ],
+         "Website Link Target": [
+            "Webbplatslänksmål"
+         ],
+         "Image Aspect Ratio": [
+            "Bild, detaljer"
+         ],
+         "Set the aspect ratio of the event featured image.": [
+            "Définissez le rapport d'aspect de l'image en vedette de l'événement."
+         ],
+         "Square 1:1": [
+            "Ruta 1:1"
+         ],
+         "Landscape 16:9": [
+            "Landskap 16:9"
+         ],
+         "Landscape 4:3": [
+            "Landskap 4:3"
+         ],
+         "Landscape 3:2": [
+            "Landskap 3:2"
+         ],
+         "Portrait 9:16": [
+            "Porträtt 9:16"
+         ],
+         "Portrait 3:4": [
+            "Porträtt 3:4"
+         ],
+         "Portrait 2:3": [
+            "Porträtt 2:3"
+         ],
+         "Original As Uploaded": [
+            "Original som uppladdat"
+         ],
+         "Tooltip Image Alignment": [
+            "Alignement de l'image de l'info-bulle"
+         ],
+         "Choose to align the event featured image to the left, center, or right.": [
+            "Välj att justera händelsebilden till vänster, centrerad eller höger."
+         ],
+         "Calendar Thumbnail Alignment": [
+            "Kalenderminiatyrjustering"
+         ],
+         "Image Width": [
+            "Bild brädd"
+         ],
+         "Manually set a fixed width for the event featured image.": [
+            "Ställ in en fast bredd manuellt för händelsebilden."
+         ],
+         "Image Height": [
+            "Bildhöjd"
+         ],
+         "Calendar Thumbnail Width": [
+            "Largeur des vignettes du calendrier"
+         ],
+         "Calendar Thumbnail Height": [
+            "Kalenderminiatyrhöjd"
+         ],
+         "Tooltip Width": [
+            "Verktygstips bredd"
+         ],
+         "Set the width of the tooltip.": [
+            "Ställ in bredden på verktygstipset."
+         ],
+         "Tag": [
+            "Tagg"
+         ],
+         "Sold Out": [
+            "Slutsåld"
+         ],
+         "Events Carousel": [
+            "Events Carousel"
+         ],
+         "Elements": [
+            "Element"
+         ],
+         "Carousel Options": [
+            "Karusellalternativ"
+         ],
+         "More Info Button": [
+            "Mer info-knapp"
+         ],
+         "No Results Message": [
+            "Inget Resultat meddelande"
+         ],
+         "Layout": [
+            "Layout"
+         ],
+         "Image": [
+            "Bild"
+         ],
+         "Carousel": [
+            "Karusell"
+         ],
+         "Image Border": [
+            "Bildkant"
+         ],
+         "Navigation Border": [
+            "Navigationsgräns"
+         ],
+         "Event Border": [
+            "Händelsegräns"
+         ],
+         "Image Box Shadow Settings": [
+            "Bildruta Skugginställningar"
+         ],
+         "Event Box Shadow Settings": [
+            "Event Box Shadow Settings"
+         ],
+         "Add and customize the box shadow for the individual events with all the standard box shadow settings.": [
+            "Lägg till och anpassa boxskuggan för de enskilda händelserna med alla standardinställningar för boxskugga."
+         ],
+         "Customize and style the event title text with all the standard font and text settings.": [
+            "Anpassa och stil evenemangets titeltext med alla standardinställningar för teckensnitt och text."
+         ],
+         "Excerpt": [
+            "Utdrag"
+         ],
+         "Customize and style the event excerpt text with all the standard font and text settings.": [
+            "Anpassa och utforma händelseutdragstexten med alla vanliga teckensnitt och textinställningar."
+         ],
+         "Sizing": [
+            "Storlek"
+         ],
+         "Enable this feature to customize the appearance of the button": [
+            "Aktivera den här funktionen för att anpassa utseendet på knappen"
+         ],
+         "Rows can be aligned to the left, right or center. By default, rows are centered within their parent section.": [
+            "Rader kan justeras till vänster, höger eller centreras. Som standard är raderna centrerade inom deras överordnade del."
+         ],
+         "Divi Events Calendar": [
+            "Divi evenemangskalender"
+         ],
+         "Divi Events Calendar ": [
+            "Använd kortkod för händelsekalendern "
+         ],
+         "shortcode_param": [
+            "shortcode_param"
+         ],
+         "Total number of events to show.": [
+            "Totalt antal händelser att visa."
+         ],
+         "Dynamic Event Content": [
+            "Dynamiskt händelseinnehåll"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display event categories for the current category or page. This will also work on the single event pages and for the Theme Builder search results page!": [
+            "Välj att slå på eller stänga av dynamiskt innehåll för modulen, vilket gör att du kan placera modulen i en Divi Theme Builder-layout för att dynamiskt visa händelsekategorier för den aktuella kategorin eller sidan. Detta kommer också att fungera på sidorna för enskilda händelser och för sökresultatsidan för Theme Builder!"
+         ],
+         "Show Featured Image": [
+            "Visa utvald bild"
+         ],
+         "Choose to show or hide the event organizer.": [
+            "Välj att visa eller dölja arrangören."
+         ],
+         "Choose to show or hide the event category.": [
+            "Välj att visa eller dölja händelsekategorin."
+         ],
+         "Show More Info Button": [
+            "Visa mer info-knapp"
+         ],
+         "Choose to show or hide the event more info button.": [
+            "Välj att visa eller dölja knappen för mer info om händelsen."
+         ],
+         "Show Prepositions & Dividers": [
+            "Visa prepositioner och avdelare"
+         ],
+         "Choose to show or hide the prepositions and dividers in the event details. This setting is best used with the option to stack event details.": [
+            "Välj att visa eller dölja prepositioner och avdelare i händelsedetaljerna. Den här inställningen används bäst med alternativet att stapla händelsedetaljer."
+         ],
+         "Stack Event Details": [
+            "Stack Event Detaljer"
+         ],
+         "Choose to stack each of the event details on their own lines instead of showing them in the default sentence format.": [
+            "Välj att stapla varje händelseinformation på sina egna rader istället för att visa dem i standardmeningsformatet."
+         ],
+         "Show Labels Or Icons": [
+            "Visa etiketter eller ikoner"
+         ],
+         "Events Count": [
+            "Antal händelser"
+         ],
+         "Choose the total number of events to show in the feed. Remember, you can use pagination options as well for the website visitor to load more events.": [
+            "Välj det totala antalet händelser som ska visas i flödet. Kom ihåg att du kan använda pagineringsalternativ också för webbplatsbesökaren för att ladda fler händelser."
+         ],
+         "Included Categories": [
+            "Inkluderade kategorier"
+         ],
+         "Choose which event categories you would like to show in the feed.": [
+            "Välj vilka händelsekategorier du vill visa i flödet."
+         ],
+         "Excerpt Length": [
+            "Längd på utdrag"
+         ],
+         "If you are showing the event excerpt, this setting allows you to set a specific character limit for the text. The WordPress default is 270 characters.": [
+            "Om du visar händelseutdraget låter den här inställningen dig ställa in en specifik teckengräns för texten. WordPress standard är 270 tecken."
+         ],
+         "Events Offset Number": [
+            "Händelser Offset Number"
+         ],
+         "Choose how many events you want to skip in the feed. This is helpful if you want to feature one event at the top in a different module or style, then add a second module and start with the second event by inputting the number 1.": [
+            "Välj hur många händelser du vill hoppa över i flödet. Detta är användbart om du vill visa en händelse högst upp i en annan modul eller stil, sedan lägga till en andra modul och börja med den andra händelsen genom att ange siffran 1."
+         ],
+         "Only Show Past Events": [
+            "Visa endast tidigare händelser"
+         ],
+         "Choose to use the module to show an archive of past events instead of upcoming events.": [
+            "Välj att använda modulen för att visa ett arkiv med tidigare händelser istället för kommande händelser."
+         ],
+         "Columns": [
+            "Kolumner"
+         ],
+         "Choose the number of columns you want to use to display your events. Note that the number of columns is sometimes dependent on the alignment options chosen.": [
+            "Välj antalet kolumner du vill använda för att visa dina händelser. Observera att antalet kolumner ibland beror på de valda justeringsalternativen."
+         ],
+         "1 Column": [
+            "1 kolumn"
+         ],
+         "2 Columns": [
+            "2 kolumner"
+         ],
+         "3 Columns": [
+            "3 kolumner"
+         ],
+         "4 Columns": [
+            "4 kolumner"
+         ],
+         "Alignment": [
+            "Justering"
+         ],
+         "Choose the alignment of the event featured image and details. Note that the alignment is sometimes dependent on the number of columns chosen.": [
+            "Välj justering av händelsens utvalda bild och detaljer. Observera att justeringen ibland beror på antalet valda kolumner."
+         ],
+         "Image Left, Details Right": [
+            "Bild Vänster, Detaljer Höger"
+         ],
+         "Image Top,  Details  Bottom": [
+            "Bild Överst, Detaljer Nederst"
+         ],
+         "Image Right, Details Left": [
+            "Bild höger, detaljer vänster"
+         ],
+         "Event Background Color": [
+            "Händelse bakgrundsfärg"
+         ],
+         "Set a color for the background of the individual events.": [
+            "Ställ in en färg för bakgrunden för de enskilda händelserna."
+         ],
+         "You can pick unique background colors for Events.": [
+            "Du kan välja unika bakgrundsfärger för evenemang."
+         ],
+         "Icon Color Picker": [
+            "Ikon färgväljare"
+         ],
+         "Label Color Picker": [
+            "Etikettfärgväljare"
+         ],
+         "Navigation Background Color": [
+            "Navigationsbakgrundsfärg"
+         ],
+         "You can pick unique background colors for Event Carousel Arrows.": [
+            "Du kan välja unika bakgrundsfärger för Event Carousel Arrows."
+         ],
+         "Event Margin": [
+            "Händelsemarginal"
+         ],
+         "Adjust the spacing around the outside of the individual events.": [
+            "Justera avståndet runt utsidan av de enskilda händelserna."
+         ],
+         "Event Padding": [
+            "Event Padding"
+         ],
+         "Adjust the spacing around the inside of the individual events.": [
+            "Justera avståndet runt insidan av de enskilda händelserna."
+         ],
+         "More Info Button Text": [
+            "Mer info Knapptext"
+         ],
+         "Enter custom text for the button.": [
+            "Ange anpassad text för knappen."
+         ],
+         "Button Text": [
+            "Knapptext"
+         ],
+         "Post button.": [
+            "Post-knapp."
+         ],
+         "Image Alignment": [
+            "Bildjustering"
+         ],
+         "Image Margin": [
+            "Bildmarginal"
+         ],
+         "Adjust the spacing around the outside of the event featured image.": [
+            "Justera avståndet runt utsidan av den utvalda bilden."
+         ],
+         "Image Padding": [
+            "Bildstoppning"
+         ],
+         "Adjust the spacing around the inside of the event featured image.": [
+            "Justera avståndet runt insidan av evenemangsbilden."
+         ],
+         "Align To Bottom": [
+            "Justera till botten"
+         ],
+         "Choose to align the button to the bottom.": [
+            "Välj att justera knappen till botten."
+         ],
+         "Show Navigation Arrows": [
+            "Visa navigeringspilar"
+         ],
+         "Choose to show or hide the carousel next and previous navigation arrows.": [
+            "Välj att visa eller dölja navigeringspilarna för nästa och föregående karusell."
+         ],
+         "Show Navigation Dots": [
+            "Navigationspunkter"
+         ],
+         "Choose to show or hide the carousel navigation dots.": [
+            "Välj att visa eller dölja karusellnavigeringspunkterna."
+         ],
+         "Mouse Drag": [
+            "Dra med musen"
+         ],
+         "Enable the ability to drag the carousel slides using a mouse.": [
+            "Aktivera möjligheten att dra karusellbilderna med hjälp av en mus."
+         ],
+         "Touch Drag": [
+            "Peka och dra"
+         ],
+         "Enable the ability to drag the carousel slides on touch screens.": [
+            "Aktivera möjligheten att dra karusellbilderna på pekskärmar."
+         ],
+         "Navigation Font size": [
+            "Navigation Teckenstorlek"
+         ],
+         "Manually set the font size for navigation link.": [
+            "Ställ in teckenstorleken för navigeringslänken manuellt."
+         ],
+         "Navigation Arrow Color": [
+            "Navigeringspilfärg"
+         ],
+         "Set a color for the carousel next and previous navigation arrows.": [
+            "Ställ in en färg för navigeringspilarna för nästa och föregående karusell."
+         ],
+         "Dot Navigation Color": [
+            "Färg för punktnavigation"
+         ],
+         "Set a color for the carousel navigation dots.": [
+            "Ställ in en färg för karusellnavigeringspunkterna."
+         ],
+         "Active Dot Navigation Color": [
+            "Aktiv prick Navigationsfärg"
+         ],
+         "Set a color for the carousel navigation active dot.": [
+            "Ställ in en färg för karusellnavigeringens aktiva punkt."
+         ],
+         "Autoplay": [
+            "Autospela"
+         ],
+         "When enabled, carousel will start rotating automatically without the visitor needing to click the next and previous arrows.": [
+            "När den är aktiverad kommer karusellen att börja rotera automatiskt utan att besökaren behöver klicka på nästa och föregående pilar."
+         ],
+         "Autoplay Speed": [
+            "Hastighet på automatisk uppspelning"
+         ],
+         "Set the speed for the carousel automatic rotation in milliseconds. The higher the number the longer the pause between rotations.": [
+            "Ställ in hastigheten för karusellens automatiska rotation i millisekunder. Ju högre siffra desto längre paus mellan rotationerna."
+         ],
+         "Continue Autoplay On Hover": [
+            "Fortsätt automatisk uppspelning vid svävning"
+         ],
+         "Choose to contine the carousel rotation even on mouse hover.": [
+            "Välj att fortsätta karusellrotationen även när du håller musen."
+         ],
+         "Enter custom text to show for the no results message.": [
+            "Ange anpassad text som ska visas för meddelandet utan resultat."
+         ],
+         "There are no upcoming events at this time.": [
+            "Det finns inga kommande evenemang just nu."
+         ],
+         " by ": [
+            " av "
+         ],
+         "true": [
+            "sant"
+         ],
+         "at": [
+            "på"
+         ],
+         "in": [
+            "i"
+         ],
+         "View All %s": [
+            "Visa alla %s"
+         ],
+         "&laquo; Older Entries": [
+            "&laquo; Äldre Inlägg"
+         ],
+         "Next Entries &raquo;": [
+            "Nästa poster &raquo;"
+         ],
+         "Free": [
+            "Gratis"
+         ],
+         " All Day Event ": [
+            "Heldagsevent"
+         ],
+         "at ": [
+            "på "
+         ],
+         "Events Feed": [
+            "Evenemangsflöde"
+         ],
+         "Callout Box": [
+            "Bildruta"
+         ],
+         "Pagination": [
+            "Sidindelning"
+         ],
+         "Google Calendar Button": [
+            "Google Kalender-knapp"
+         ],
+         "ICAL Export Button": [
+            "ICAL exportknapp"
+         ],
+         "Connection": [
+            "Anslutning"
+         ],
+         "Callout": [
+            "Callout"
+         ],
+         "Month Separator": [
+            "Månadsavskiljare"
+         ],
+         "Paged Pagination": [
+            "Sidad paginering"
+         ],
+         "Numeric Pagination": [
+            "Numerisk paginering"
+         ],
+         "Details ": [
+            "Detaljer "
+         ],
+         "Add and customize the border for the event details with all the standard border settings.": [
+            "Lägg till och anpassa gränsen för händelsedetaljerna med alla standardgränsinställningar."
+         ],
+         "Add and customize the border for the event callout box with all the standard border settings.": [
+            "Lägg till och anpassa gränsen för händelsebeskrivningsrutan med alla standardgränsinställningar."
+         ],
+         "Filter Border": [
+            "Filtergräns"
+         ],
+         "Active Filter Border": [
+            "Aktiv filterkant"
+         ],
+         "Details Box Shadow Settings": [
+            "Information Box Shadow Settings"
+         ],
+         "Add and customize the box shadow for the event details with all the standard box shadow settings.": [
+            "Lägg till och anpassa boxskuggan för händelsedetaljerna med alla standardinställningar för boxskugga."
+         ],
+         "Callout Box Shadow Settings": [
+            "Bildtext Box Skugginställningar"
+         ],
+         "Add and customize the box shadow for the event callout box with all the standard box shadow settings.": [
+            "Lägg till och anpassa boxskuggan för händelsebeskrivningsrutan med alla standardinställningar för boxskugga."
+         ],
+         "Filter Box Shadow Settings": [
+            "Filterbox-skugginställningar"
+         ],
+         "Filter Dropdown Box Shadow Settings": [
+            "Filter rullgardinsruta Skugginställningar"
+         ],
+         "Active Filter Box Shadow Settings": [
+            "Skugginställningar för aktiv filterruta"
+         ],
+         "Callout Date": [
+            "Bildtext Datum"
+         ],
+         "Callout Month": [
+            "Bildtext månad"
+         ],
+         "Callout Day Of The Week": [
+            "Bildtext Veckans dag"
+         ],
+         "Callout Year": [
+            "Bildår"
+         ],
+         "Callout Time": [
+            "Bildtexttid"
+         ],
+         "Customize and style the event results message text with all the standard font and text settings.": [
+            "Anpassa och utforma meddelandetexten för händelseresultaten med alla standardinställningar för teckensnitt och text."
+         ],
+         "Customize and style the event pagination text with all the standard font and text settings.": [
+            "Anpassa och utforma händelsepagineringstexten med alla vanliga teckensnitt och textinställningar."
+         ],
+         "Label": [
+            "Etikett"
+         ],
+         "Customize and style the lable text with all the standard font and text settings.": [
+            "Anpassa och stil etiketttexten med alla vanliga teckensnitt och textinställningar."
+         ],
+         "alignment of era": [
+            "epokens anpassning"
+         ],
+         "Load More Button Pagination": [
+            "Ladda mer knapppaginering"
+         ],
+         "Connection ID": [
+            "Anslutnings-ID"
+         ],
+         "Enter a module connection identification keyword to link the functionality of multiple modules together.": [
+            "Ange ett nyckelord för identifiering av modulanslutningen för att länka funktionaliteten för flera moduler tillsammans."
+         ],
+         "Events Type": [
+            "Typ av händelser"
+         ],
+         "Dynamic Events For Series": [
+            "Dynamiska händelser för serier"
+         ],
+         "Related Events": [
+            "Relaterade händelser"
+         ],
+         "Events By Category,Tags, Organizer, Venue, Series, Time": [
+            "Händelser efter kategori, taggar, arrangör, plats, serie, tid"
+         ],
+         "Related Event Criteria": [
+            "Relaterade händelsekriterier"
+         ],
+         "Same Category": [
+            "Samma kategori"
+         ],
+         "Same Tag": [
+            "Samma tagg"
+         ],
+         "Same Venue": [
+            "Samma plats"
+         ],
+         "Same Organizer": [
+            "Samma arrangör"
+         ],
+         "Same Series": [
+            "Samma serie"
+         ],
+         "Choose the criteria used to define which events are related to the current event.": [
+            "Välj de kriterier som används för att definiera vilka händelser som är relaterade till den aktuella händelsen."
+         ],
+         "Customize which events show in the feed by tag. All events will show by default unless one or more categories are selected.": [
+            "Anpassa vilka händelser som visas i flödet efter tagg. Alla händelser visas som standard om inte en eller flera kategorier är valda."
+         ],
+         "Customize which events show in the feed by organizer. All events will show by default unless one or more organizers are selected.": [
+            "Anpassa vilka händelser som visas i flödet efter arrangör. Alla händelser visas som standard om inte en eller flera arrangörer har valts."
+         ],
+         "Date Selection Type": [
+            "Datumvalstyp"
+         ],
+         "Choose to show either future or past events in the feed.": [
+            "Välj att visa antingen framtida eller tidigare händelser i flödet."
+         ],
+         "Date Range": [
+            "Datumintervall"
+         ],
+         "Relative Date": [
+            "Relativt datum"
+         ],
+         "Date Range Start": [
+            "Datumintervall Start"
+         ],
+         "Choose a start date to customize which events show in the feed.": [
+            "Välj ett startdatum för att anpassa vilka händelser som visas i flödet."
+         ],
+         "Date Range End": [
+            "Datumintervall slut"
+         ],
+         "Choose a End date to customize which events show in the feed.": [
+            "Välj ett slutdatum för att anpassa vilka händelser som visas i flödet."
+         ],
+         "Events Happening By Relative Date": [
+            "Händelser som händer efter relativt datum"
+         ],
+         "Choose to display events based on when the event is happening relative to the current date.": [
+            "Välj att visa händelser baserat på när händelsen äger rum i förhållande till det aktuella datumet."
+         ],
+         "Today": [
+            "I dag"
+         ],
+         "This Week": [
+            "Denna vecka"
+         ],
+         "This Month": [
+            "Den här månaden"
+         ],
+         "Choose to turn on or off dynamic content which allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment.": [
+            "Välj att slå på eller stänga av dynamiskt innehåll som låter dig placera modulen i en Divi Theme Builder-layout för att dynamiskt visa händelser baserat på malltilldelningen."
+         ],
+         "Choose to show canceled and postponed events in the feed. A badge will be displayed on the event.": [
+            "Välj att visa inställda och uppskjutna händelser i flödet. Ett märke kommer att visas på evenemanget."
+         ],
+         "Choose to show virtual events in the feed. A badge will be displayed on the event.": [
+            "Välj att visa virtuella händelser i flödet. Ett märke kommer att visas på evenemanget."
+         ],
+         "Choose to show hybrid events in the feed. A badge will be displayed on the event.": [
+            "Välj att visa hybridhändelser i flödet. Ett märke kommer att visas på evenemanget."
+         ],
+         "Show Virtual And Hybrid Events": [
+            "Visa virtuella och hybridhändelser"
+         ],
+         "Choose to show all recurring events in the feed.": [
+            "Välj att visa alla återkommande händelser i flödet."
+         ],
+         "Limit Number Of Recurring Events To Show In Series": [
+            "Begränsa antalet återkommande händelser som ska visas i serier"
+         ],
+         "Enter a number to set the maximum limit of events from each recurring events series to show in the feed at one time.": [
+            "Ange ett nummer för att ställa in maxgränsen för händelser från varje serie med återkommande händelser som ska visas i flödet samtidigt."
+         ],
+         "Events Past/Future Status": [
+            "Händelser Tidigare/Framtida status"
+         ],
+         "Future": [
+            "Framtid"
+         ],
+         "Past": [
+            "Tidigare"
+         ],
+         "Both Past & Future": [
+            "Både dåtid & framtid"
+         ],
+         "Cutoff Point For Ongoing Events": [
+            "Brytpunkt för pågående evenemang"
+         ],
+         "Choose the point for ongoing events in the feed.": [
+            "Välj punkt för pågående händelser i flödet."
+         ],
+         "Show Ongoing Events Until End Date/Time Is Reached ": [
+            "Visa pågående händelser tills slutdatum/tid uppnås "
+         ],
+         "Hide Events If Start Date/Time Is Already Reached": [
+            "Dölj händelser om startdatum/tid redan har uppnåtts"
+         ],
+         "Cutoff Point For Multi-Day Events": [
+            "Brytpunkt för flerdagarsevenemang"
+         ],
+         "Choose how long you want multi-day events to display in the feed.": [
+            "Välj hur länge du vill att flerdagarshändelser ska visas i flödet."
+         ],
+         "Entire Event Duration": [
+            "Hela händelsens längd"
+         ],
+         "First Day Of Event Only": [
+            "Endast första evenemangsdagen"
+         ],
+         "Details Date Format": [
+            "Detaljer Datumformat"
+         ],
+         "Shorten Multi-Day Dates": [
+            "Förkorta flerdagarsdatum"
+         ],
+         "Choose to only show the month and year of multi-day events once.": [
+            "Välj att bara visa månaden och året för flerdagarshändelser en gång."
+         ],
+         "Details Start Date Format": [
+            "Detaljer Startdatum Format"
+         ],
+         "Show End Date": [
+            "Visa slutdatum"
+         ],
+         "Choose to show or hide the event end date.": [
+            "Välj att visa eller dölja händelsens slutdatum."
+         ],
+         "Details Time Format": [
+            "Detaljer Tidsformat"
+         ],
+         "Choose to abbreviate the event time zone.": [
+            "Välj att förkorta händelsens tidszon."
+         ],
+         "Show Location State/Province": [
+            "Visa plats stat/provins"
+         ],
+         "Choose to show or hide the event location state/province.": [
+            "Välj att visa eller dölja händelseplatsens stat/provins."
+         ],
+         "Choose to show or hide the event location country in the tooltip.": [
+            "Välj att visa eller dölja händelseplatsens land i verktygstipset."
+         ],
+         "Choose to show or hide the event ticket.": [
+            "Välj att visa eller dölja evenemangsbiljetten."
+         ],
+         "Enter custom text for the ticket label that displays on the frontend.": [
+            "Ange anpassad text för biljettetiketten som visas på frontend."
+         ],
+         "Choose to show or hide the event RSVP.": [
+            "Välj att visa eller dölja evenemanget OSA."
+         ],
+         "Enter custom text for the RSVP label that displays on the frontend.": [
+            "Ange anpassad text för RSVP-etiketten som visas på frontend."
+         ],
+         "Excerpt Content": [
+            "Utdrag innehåll"
+         ],
+         "Show Description": [
+            "Visa beskrivning"
+         ],
+         "Choose which content to show in the except.": [
+            "Välj vilket innehåll som ska visas i utom."
+         ],
+         "Show Callout Box": [
+            "Visa bildtextruta"
+         ],
+         "Choose to show or hide the callout box.": [
+            "Välj att visa eller dölja informationsrutan."
+         ],
+         "Show Callout Box Date": [
+            "Visa bildtextrutans datum"
+         ],
+         "Choose to show or hide the  callout box date.": [
+            "Välj att visa eller dölja informationsrutans datum."
+         ],
+         "Show Callout Box Date As Range": [
+            "Visa bildtextrutans datum som intervall"
+         ],
+         "Choose to show the date in the callout box as a date range for any events that are more than one day.": [
+            "Välj att visa datumet i informationsrutan som ett datumintervall för alla händelser som är mer än en dag."
+         ],
+         "Callout Box Date Format": [
+            "Bildtext Box Datumformat"
+         ],
+         "Show Callout Box Month": [
+            "Visa bildruta månad"
+         ],
+         "Choose to show or hide the  callout month.": [
+            "Välj att visa eller dölja informationsmånaden."
+         ],
+         "Show Callout Box Month As Range": [
+            "Visa bildrutamånad som intervall"
+         ],
+         "Choose to show the months in the callout box as a range for any events that are in more than one month.": [
+            "Välj att visa månaderna i informationsrutan som ett intervall för alla händelser som är på mer än en månad."
+         ],
+         "Callout Box Month Format": [
+            "Bildtext Box månadsformat"
+         ],
+         "Show Callout Box Day of the Week": [
+            "Visa bildtext Box Day of the Week"
+         ],
+         "Choose to show or hide the  callout box day of the week.": [
+            "Välj att visa eller dölja textrutans dag i veckan."
+         ],
+         "Show Callout Box Day Of The Week As Range": [
+            "Visa bildtext Box Day of Week som intervall"
+         ],
+         "Choose to show the day of the week in the callout box as a range for any events that are in more than one day of the week.": [
+            "Välj att visa veckodagen i informationsrutan som ett intervall för alla händelser som är under mer än en dag i veckan."
+         ],
+         "Callout Box Day of the Week Format": [
+            "Bildtext Box Day of the Week Format"
+         ],
+         "Show Callout Box Year": [
+            "Visa bildruta år"
+         ],
+         "Choose to show or hide the  callout box year.": [
+            "Välj att visa eller dölja bildtextens år."
+         ],
+         "Show Callout Box Year As Range": [
+            "Visa bildruta år som intervall"
+         ],
+         "Choose to show the year in the callout box as a range for any events that are in more than one year.": [
+            "Välj att visa året i informationsrutan som ett intervall för alla händelser som är på mer än ett år."
+         ],
+         "Callout Box year Format": [
+            "Bildtext Box årsformat"
+         ],
+         "Show Callout Box Time": [
+            "Visa bildtextboxtid"
+         ],
+         "Choose to show or hide the  callout box time.": [
+            "Välj att visa eller dölja informationsrutans tid."
+         ],
+         "Show Callout Box Time As Range": [
+            "Visa bildtextens tid som intervall"
+         ],
+         "Choose to show the time in the callout box as a range for any events that have a start and end time.": [
+            "Välj att visa tiden i informationsrutan som ett intervall för alla händelser som har en start- och sluttid."
+         ],
+         "Callout Box Time Format": [
+            "Bildtext Box Tidsformat"
+         ],
+         "Show Google Calendar": [
+            "Visa Google Kalender"
+         ],
+         "Choose to show or hide the button to add the event to your Google Calendar.": [
+            "Välj att visa eller dölja knappen för att lägga till händelsen i din Google-kalender."
+         ],
+         "Show Ical Export": [
+            "Visa Ical Export"
+         ],
+         "Choose to show or hide the button to export the event Apple iCal.": [
+            "Välj att visa eller dölja knappen för att exportera händelsen Apple iCal."
+         ],
+         "Events Order": [
+            "Evenemangsordning"
+         ],
+         "Choose the order of events in the feed.": [
+            "Välj ordningen på händelserna i flödet."
+         ],
+         "Descending": [
+            "Fallande"
+         ],
+         "Ascending": [
+            "Stigande"
+         ],
+         "Choose to show or hide the featured events in the feed.": [
+            "Välj att visa eller dölja de utvalda händelserna i flödet."
+         ],
+         "Past/Future Cutoff": [
+            "Tidigare/Framtida Cutoff"
+         ],
+         "Choose the start and end date  of events in the feed.": [
+            "Välj start- och slutdatum för händelser i flödet."
+         ],
+         "Start Date": [
+            "Start Date"
+         ],
+         "End Date": [
+            "Slutdatum"
+         ],
+         "This is the date the countdown timer is counting down to. Your countdown timer is based on your timezone settings in your <a href=\"%1$s\" target=\"_blank\" title=\"WordPress General Settings\">WordPress General Settings</a>": [
+            "Detta är datumet som timern räknar ner till. Din nedräkningstimer baseras på dina tidszoninställningar i dina <a href=\"%1$s\" target=\"_blank\" title=\"WordPress General Settings\">Allmänna inställningar för WordPress</a>"
+         ],
+         "Choose the type of layout you want to use to display your events.": [
+            "Välj vilken typ av layout du vill använda för att visa dina händelser."
+         ],
+         "Grid": [
+            "Rutnät"
+         ],
+         "List": [
+            "Lista"
+         ],
+         "Cover": [
+            "Täck"
+         ],
+         "List Type": [
+            "Kategori"
+         ],
+         "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right.": [
+            "Välj vilka objekt som ska inkluderas i din listlayout. Varje objekt skapar en separat kolumn inom varje händelse. Objekten visas i ordning från vänster till höger."
+         ],
+         "Image, Details": [
+            "Bild, Detaljer"
+         ],
+         "Callout On Image, Details": [
+            "Bildtext På Bild, Detaljer"
+         ],
+         "Callout, Image, Details": [
+            "Bildtext, bild, detaljer"
+         ],
+         "Callout, Image, Details, Button": [
+            "Bildtext, bild, detaljer, knapp"
+         ],
+         "Callout On Image, Details, Button": [
+            "Bildtext På Bild, Detaljer, Knapp"
+         ],
+         "Details, Image": [
+            "Detaljer, bild"
+         ],
+         "Callout, Details, Image": [
+            "Bildtext, Detaljer, Bild"
+         ],
+         "Callout, Details, Image, Button": [
+            "Bildtext, Detaljer, Bild, Knapp"
+         ],
+         "Number of Columns": [
+            "Antal kolumner"
+         ],
+         "Choose the number of columns for the events layout on each device.": [
+            "Välj antalet kolumner för händelselayouten på varje enhet."
+         ],
+         "Stack Columns On Tablet": [
+            "Stapla Kolumner På Tablet"
+         ],
+         "Choose to stack the list layout columns on Tablet.": [
+            "Välj att stapla listlayoutkolumnerna på pekdatorn."
+         ],
+         "Show Events By Month With Headings": [
+            "Visa händelser efter månad med rubriker"
+         ],
+         "Choose to group the events by month with headings showing the month and year.": [
+            "Välj att gruppera händelserna efter månad med rubriker som visar månad och år."
+         ],
+         "Month Separator Background Color": [
+            "Month Separator Background Color"
+         ],
+         "Set a color for the background of the month separator.": [
+            "Ställ in en färg för månadsavgränsarens bakgrund."
+         ],
+         "Details Background Color": [
+            "Detaljer Bakgrundsfärg"
+         ],
+         "Set a color for the background of the event details.": [
+            "Ställ in en färg för bakgrunden för händelsedetaljerna."
+         ],
+         "Show Image Overlay": [
+            "Visa bildöverlägg"
+         ],
+         "Choose to show an overlay color over the event featured image.": [
+            "Välj att visa en överlagringsfärg över händelsebilden."
+         ],
+         "Image Overlay Color": [
+            "Bildöverläggsfärg"
+         ],
+         "Set a color for the image overlay.": [
+            "Ställ in en färg för bildöverlägget."
+         ],
+         "Callout Background Color": [
+            "Bildtext Bakgrundsfärg"
+         ],
+         "Set a color for the background of the event callout box.": [
+            "Ställ in en färg för bakgrunden för händelsebeskrivningsrutan."
+         ],
+         "Details Label Color": [
+            "Detaljer Etikett Färg"
+         ],
+         "Choose a color for the label text in the event details.": [
+            "Välj en färg för etiketttexten i händelseinformationen."
+         ],
+         "More Info": [
+            "Mer info"
+         ],
+         "Featured Image Overlay": [
+            "Utvald bildöverlägg"
+         ],
+         "If enabled, an overlay color and icon will be displayed when a visitors hovers over the featured image of a post.": [
+            "Om det är aktiverat kommer en överlagringsfärg och ikon att visas när en besökare håller muspekaren över den utvalda bilden av ett inlägg."
+         ],
+         "Overlay Icon Color": [
+            "Överlagringsikonens färg"
+         ],
+         "Here you can define a custom color for the overlay icon": [
+            "Här kan du definiera en anpassad färg för överläggsikonen"
+         ],
+         "Overlay Background Color": [
+            "Överlägg bakgrundsfärg"
+         ],
+         "Here you can define a custom color for the overlay": [
+            "Här kan du definiera en anpassad färg för överlägget"
+         ],
+         "Overlay Icon": [
+            "Överlagringsikon"
+         ],
+         "Here you can define a custom icon for the overlay": [
+            "Här kan du definiera en anpassad ikon för överlägget"
+         ],
+         "Month Separator Margin": [
+            "Månadsseparatormarginal"
+         ],
+         "Month Separator Padding": [
+            "Månad Separator stoppning"
+         ],
+         "Details Margin": [
+            "Detaljer Marginal"
+         ],
+         "Adjust the spacing around the outside of the event details.": [
+            "Justera avståndet runt utsidan av händelsedetaljerna."
+         ],
+         "Numeric Padding": [
+            "Numerisk stoppning"
+         ],
+         "Adjust the spacing around the inside of the numeric pagination.": [
+            "Justera avståndet runt insidan av den numeriska sideringen."
+         ],
+         "Details Padding": [
+            "Detaljer Vaddering"
+         ],
+         "Adjust the spacing around the inside of the event details.": [
+            "Justera avståndet runt insidan av händelsedetaljerna."
+         ],
+         "Callout Margin": [
+            "Bildtext Marginal"
+         ],
+         "Adjust the spacing around the outside of the event callout box.": [
+            "Justera avståndet runt utsidan av händelseinformationsrutan."
+         ],
+         "Callout Padding": [
+            "Bildtext Vaddering"
+         ],
+         "Adjust the spacing around the inside of the event callout box.": [
+            "Justera avståndet runt insidan av händelseinformationsrutan."
+         ],
+         "Make Fullwidth": [
+            "Gör fullbredd"
+         ],
+         "Choose to make the more info button fullwidth.": [
+            "Välj att göra knappen mer info i full bredd."
+         ],
+         "Equal Height": [
+            "Lika höjd"
+         ],
+         "Choose to a equal heights of events.": [
+            "Välj till samma höjd av händelser."
+         ],
+         "Show Pagination": [
+            "Visa Sidnumrering"
+         ],
+         "Choose to use pagination for showing additional events.": [
+            "Välj att använda sidnumrering för att visa ytterligare händelser."
+         ],
+         "Pagination Type": [
+            "Sidbrytningstyp"
+         ],
+         "Paged": [
+            "Sidade"
+         ],
+         "Numeric": [
+            "﻿Numerisk"
+         ],
+         "Load More Button": [
+            "Ladda fler-knappen"
+         ],
+         "Choose a method of pagination you would like to use to load additional events. You can choose to use a standard Paged pagination or a Load More Button.": [
+            "Välj en sidnumreringsmetod som du vill använda för att ladda ytterligare händelser. Du kan välja att använda en vanlig paginering eller en Ladda mer-knapp."
+         ],
+         "Number Of Events To Load": [
+            "Antal händelser att ladda"
+         ],
+         "Choose the number of events that load each time the load more button is clicked.": [
+            "Välj antalet händelser som ska laddas varje gång knappen ladda fler klickas."
+         ],
+         "Load More": [
+            "Ladda fler"
+         ],
+         "Choose an Image": [
+            "Välj en bild"
+         ],
+         "Set As Image": [
+            "Ställ in som bild"
+         ],
+         "Upload your desired image, or type in the URL to the image you would like to display.": [
+            "Ladda upp önskad bild, eller skriv in webbadressen till bilden du vill visa."
+         ],
+         "Load More Text": [
+            "Ladda mer text"
+         ],
+         "Google Calendar": [
+            "Google Kalender"
+         ],
+         "google caledar Text": [
+            "google kalender Text"
+         ],
+         "Ical Export": [
+            "Ical Export"
+         ],
+         "ICAL Text": [
+            "ICAL-text"
+         ],
+         "Date Time Seprator": [
+            "Datum Tid Separator"
+         ],
+         "Time Range Seprator": [
+            "Tidsintervallseparator"
+         ],
+         "Make Entire Event Clickable": [
+            "Gör hela händelsen klickbar"
+         ],
+         "Choose to make the entire event clickable instead of just the title, image, and button": [
+            "Välj att göra hela händelsen klickbar istället för bara titeln, bilden och knappen"
+         ],
+         "Choose whether the category links open in the same window or new tab.": [
+            "Välj om kategorilänkarna öppnas i samma fönster eller ny flik."
+         ],
+         "Choose whether the website link opens in the same window or new tab.": [
+            "Välj om webbplatslänken öppnas i samma fönster eller ny flik."
+         ],
+         "Pagination Alignment": [
+            "Pagineringsjustering"
+         ],
+         "Choose to align the pagination to the left, center, or right.": [
+            "Välj att justera sidnumren till vänster, centrera eller höger."
+         ],
+         "Paged pagination Background Color": [
+            "Sidad paginering Bakgrundsfärg"
+         ],
+         "Set a color for the background of the paged pagination.": [
+            "Ställ in en färg för bakgrunden för den sidad sideringen."
+         ],
+         "Paged Padding": [
+            "Sidad stoppning"
+         ],
+         "Paged Margin": [
+            "Sidad stoppning"
+         ],
+         "First & Last Button Background Color": [
+            "Första och sista knappens bakgrundsfärg"
+         ],
+         "Set a color for the background of the first and last pagination buttons.": [
+            "Ställ in en färg för bakgrunden för de första och sista sideringsknapparna."
+         ],
+         "First & Last Button Text Color": [
+            "Första och sista knappens textfärg"
+         ],
+         "Set a color for the text of the first and last pagination buttons.": [
+            "Ställ in en färg för texten på de första och sista sideringsknapparna."
+         ],
+         "Page Number Background Color": [
+            "Sidnummer Bakgrundsfärg"
+         ],
+         "Set a color for the background of the pagination page numbers.": [
+            "Ställ in en färg för bakgrunden för sidnumren för sidnumren."
+         ],
+         "Page Number Text Color": [
+            "Sidnummer Textfärg"
+         ],
+         "Set a color for the text of the pagination page numbers.": [
+            "Ställ in en färg för texten i sidnumren för sidnumren."
+         ],
+         "Current Page Number Background Color": [
+            "Aktuellt sidnummer Bakgrundsfärg"
+         ],
+         "Set a color for the background of the pagination current page number.": [
+            "Ställ in en färg för bakgrunden för sidnumret för sidnumret."
+         ],
+         "Current Page Number Text Color": [
+            "Aktuellt sidnummer Textfärg"
+         ],
+         "Set a color for the text of the pagination current page number.": [
+            "Ställ in en färg för texten i sidnumret för sidnumret."
+         ],
+         "Previous Events Link Custom Text": [
+            "Tidigare evenemang Länk anpassad text"
+         ],
+         "Enter custom text for the previous events pagination link.": [
+            "Ange anpassad text för sideringslänken för tidigare händelser."
+         ],
+         "Next Events Link Custom Text": [
+            "Nästa händelselänk Anpassad text"
+         ],
+         "Enter custom text for the next events pagination link.": [
+            "Ange anpassad text för nästa händelsepagineringslänk."
+         ],
+         "in ": [
+            "i"
+         ],
+         "&laquo; ": [
+            "&laquo; "
+         ],
+         "Page": [
+            "Sida"
+         ],
+         "First": [
+            "Första"
+         ],
+         "Last": [
+            "Sista"
+         ],
+         "Filter": [
+            "Filtrera"
+         ],
+         "Add Filter": [
+            "Lägg till filter"
+         ],
+         "Filter Settings": [
+            "Filterinställningar"
+         ],
+         "Filter Text": [
+            "Filtrera text"
+         ],
+         "Here you can choose to add any of the available filters and rearrange them as needed.": [
+            "Här kan du välja att lägga till något av de tillgängliga filtren och ordna om dem efter behov."
+         ],
+         "Search": [
+            "Sök"
+         ],
+         "Recurring": [
+            "Återkommande"
+         ],
+         "Tag ": [
+            "Märka"
+         ],
+         "Venue ": [
+            "Mötesplats "
+         ],
+         "City ": [
+            "Stad"
+         ],
+         "Country ": [
+            "Land "
+         ],
+         "State/Province": [
+            "Län"
+         ],
+         "Format ": [
+            "Formatera"
+         ],
+         "Cost ": [
+            "Kosta"
+         ],
+         "Year ": [
+            "År "
+         ],
+         "Day ": [
+            "Dag"
+         ],
+         "Status ": [
+            "Status"
+         ],
+         "Time ": [
+            "Tid "
+         ],
+         "Date Range ": [
+            "Datumintervall"
+         ],
+         "Order By": [
+            "Sortera efter"
+         ],
+         "Future/Past": [
+            "Framtid/förflutna"
+         ],
+         "Enter custom text for the filter name that displays on the frontend.": [
+            "Ange anpassad text för filternamnet som visas i gränssnittet."
+         ],
+         "Show Dropdown Options In Alphabetical Order": [
+            "Visa rullgardinsalternativ i alfabetisk ordning"
+         ],
+         "Choose to show the filter dropdown options in alphabetical order.": [
+            "Välj att visa filteralternativen i alfabetisk ordning."
+         ],
+         "Selection Method": [
+            "Urvalsmetod"
+         ],
+         "Choose to allow filtering by selecting only single items or by selecting multiple items with checkboxes.": [
+            "Välj att tillåta filtrering genom att bara välja enstaka objekt eller genom att markera flera objekt med kryssrutor."
+         ],
+         "Single": [
+            "Singel"
+         ],
+         "Multi": [
+            "Multi"
+         ],
+         "Choose to show the filter item as 100% width of the content area. Otherwise, it will show inline.": [
+            "Välj att visa filterobjektet som 100 % bredd av innehållsområdet. Annars kommer det att visas inline."
+         ],
+         "Which Options To Show": [
+            "Vilka alternativ som ska visas"
+         ],
+         "Relevent Future Data": [
+            "Relevanta framtidsdata"
+         ],
+         "Relevent Past Data": [
+            "Relevanta tidigare data"
+         ],
+         "Relevent Past/Future Data": [
+            "Relevanta tidigare/framtidsdata"
+         ],
+         "Show Category Filter Inline": [
+            "Visa kategorifilter Inline"
+         ],
+         "Choose to show the event category filter options inline horizontally as buttons instead of a dropdown.": [
+            "Välj att visa filteralternativen för händelsekategorin horisontellt som knappar istället för en rullgardinsmeny."
+         ],
+         "Show Dropdown Icon": [
+            "Visa rullgardinsikon"
+         ],
+         "Choose to show a dropdown icon on the filter item.": [
+            "Välj att visa en rullgardinsikon på filterobjektet."
+         ],
+         "Icon": [
+            "Ikon"
+         ],
+         "Choose an icon to display in event filters.": [
+            "Välj en ikon att visa i händelsefilter."
+         ],
+         "Search Criteria": [
+            "Sökkriterier"
+         ],
+         "Choose to search keywords by the event title only, or by any keywords in both the event title and event content.": [
+            "Välj att söka efter nyckelord enbart efter evenemangets titel eller efter valfria nyckelord i både evenemangets titel och evenemangsinnehåll."
+         ],
+         "Title Only": [
+            "Endast titel"
+         ],
+         "Both Title & Content": [
+            "Både titel och innehåll"
+         ],
+         "Keyword": [
+            "Nyckelord"
+         ],
+         "Cost": [
+            "Kostnad"
+         ],
+         "Format": [
+            "Formatera"
+         ],
+         "Physical": [
+            "Fysisk"
+         ],
+         "Virtual": [
+            "Virtuell"
+         ],
+         "Hybrid": [
+            "Hybrid"
+         ],
+         "Upcoming": [
+            "Kommande"
+         ],
+         "City": [
+            "Stad"
+         ],
+         "Country": [
+            "Land"
+         ],
+         "Day": [
+            "Dag"
+         ],
+         "Morning": [
+            "Förmiddag"
+         ],
+         "Afternoon": [
+            "Eftermiddag"
+         ],
+         "Evening": [
+            "Kväll"
+         ],
+         "Night": [
+            "Natt"
+         ],
+         "Scheduled": [
+            "Schemalagt"
+         ],
+         "Canceled": [
+            "Inställt"
+         ],
+         "Postponed": [
+            "Uppskjuten"
+         ],
+         "Status": [
+            "Status"
+         ],
+         "Events Filter": [
+            "Evenemangs Filter"
+         ],
+         "Selection": [
+            "Urval"
+         ],
+         "Filters": [
+            "Filter"
+         ],
+         "Active Filters": [
+            "Aktiv Filters"
+         ],
+         "Filters Dropdown": [
+            "Nedrullningsbara filter"
+         ],
+         "Filters Dropdown Text": [
+            "Filtrera rullgardinstext"
+         ],
+         "Collapse Filters": [
+            "Komprimera filter"
+         ],
+         "Reset Button": [
+            "Återställningsknapp"
+         ],
+         "Filters Alignment": [
+            "Filterjustering"
+         ],
+         "Choose to align the event filters to the left, center, or right.": [
+            "Välj att justera händelsefiltren till vänster, centrera eller höger."
+         ],
+         "Filters Background Color": [
+            "Filtrerar bakgrundsfärg"
+         ],
+         "Set a color for the background of the individual event filters.": [
+            "Ställ in en färg för bakgrunden för de enskilda händelsefiltren."
+         ],
+         "Filters Margin": [
+            "Filtermarginal"
+         ],
+         "Adjust the spacing around the outside of the event filter.": [
+            "Justera avståndet runt utsidan av händelsefiltret."
+         ],
+         "Filters Padding": [
+            "Filter Vaddering"
+         ],
+         "Adjust the spacing around the inside of the event filter.": [
+            "Justera avståndet runt insidan av händelsefiltret."
+         ],
+         "Active Filters Background Color": [
+            "Aktiva filter Bakgrundsfärg"
+         ],
+         "Set a color for the background of the individual active event filters.": [
+            "Ställ in en färg för bakgrunden för de enskilda aktiva händelsefiltren."
+         ],
+         "Filters Dropdown Background Color": [
+            "Filter Dropdown Bakgrundsfärg"
+         ],
+         "Set a color for the background of the event filters dropdown.": [
+            "Ställ in en färg för bakgrunden för rullgardinsmenyn för händelsefilter."
+         ],
+         "Active Filters Margin": [
+            "Marginal för aktiva filter"
+         ],
+         "Adjust the spacing around the outside of the active event filters.": [
+            "Justera avståndet runt utsidan av de aktiva händelsefiltren."
+         ],
+         "Active Filters Padding": [
+            "Utfyllnad av aktiva filter"
+         ],
+         "Adjust the spacing around the inside of the active event filters.": [
+            "Justera avståndet runt insidan av de aktiva händelsefiltren."
+         ],
+         "Filters Dropdown Padding": [
+            "Filter rullgardinsmeny"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown.": [
+            "Justera avståndet runt insidan av rullgardinsmenyn för händelsefilter."
+         ],
+         "Filter Layout": [
+            "Filterlayout"
+         ],
+         "Choose the layout orientation of the filters.": [
+            "Välj layoutorientering för filtren."
+         ],
+         "Horizontal": [
+            "Horisontell"
+         ],
+         "Filters Dropdown Scrollbar Color": [
+            "Filter rullgardinsmenyns färg"
+         ],
+         "Set a color for the background of the event filters dropdown scrollbar.": [
+            "Ställ in en färg för bakgrunden för rullningslisten för händelsefilter."
+         ],
+         "Filters  Dropdown  Text Background Color": [
+            "Filter rullgardinsmeny Text Bakgrundsfärg"
+         ],
+         "Set a color for the background of the event filters dropdown text.": [
+            "Ställ in en färg för bakgrunden för rullgardinstexten för händelsefiltren."
+         ],
+         "Filters Text Dropdown Padding": [
+            "Filtrerar textrullgardinsmeny"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown text.": [
+            "Justera avståndet runt insidan av rullgardinstexten för händelsefiltren."
+         ],
+         "Show Option To Collapse Filters": [
+            "Visa alternativ för att komprimera filter"
+         ],
+         "Choose to show or hide the Collapse Filters.": [
+            "Välj att visa eller dölja komprimeringsfiltren."
+         ],
+         "Collapse Filters By Default": [
+            "Komprimera filter som standard"
+         ],
+         "Set the default open or closed state for the collapse filter option.": [
+            "Ställ in standardläget öppet eller stängt för alternativet för kollapsfilter."
+         ],
+         "Collapse Filters Icon Color": [
+            "Collapse Filter Ikon Färg"
+         ],
+         "Set the color for the filter icon.": [
+            "Ställ in färgen för filterikonen."
+         ],
+         "Collapse Filters Icon Font Size": [
+            "Komprimera filterikon Teckenstorlek"
+         ],
+         "Control the size of the icon by increasing or decreasing the font size.": [
+            "Styr storleken på ikonen genom att öka eller minska teckenstorleken."
+         ],
+         "Customize and style the event filters with all the standard border settings.": [
+            "Anpassa och utforma händelsefiltren med alla standardgränsinställningar."
+         ],
+         "Customize and style the active event filters with all the standard border settings.": [
+            "Anpassa och stil de aktiva händelsefiltren med alla standardgränsinställningar."
+         ],
+         "Filters Text": [
+            "v"
+         ],
+         "Filters Box Shadow": [
+            "Filter Box Shadow"
+         ],
+         "Customize and style the event filters with all the standard box shadow settings.": [
+            "Anpassa och utforma händelsefiltren med alla standardinställningar för boxskuggor."
+         ],
+         "Active Filters Box Shadow": [
+            "Aktiva filter Box Shadow"
+         ],
+         "Customize and style the active event filters with all the standard box shadow settings.": [
+            "Anpassa och stil de aktiva händelsefiltren med alla standardinställningar för boxskuggor."
+         ],
+         "Filters Dropdown Box Shadow": [
+            "Filter rullgardinsruta skugga"
+         ],
+         "Customize and style the event filters dropdown with all the standard box shadow settings.": [
+            "Anpassa och stil rullgardinsmenyn för händelsefilter med alla standardinställningar för boxskuggor."
+         ],
+         "Filters Dropdown Text Box Shadow": [
+            "Filter rullgardinsmeny textruta skugga"
+         ],
+         "Customize and style the event filters dropdown text with all the standard box shadow settings.": [
+            "Anpassa och stil rullgardinstexten för händelsefiltren med alla standardinställningar för boxskuggor."
+         ],
+         "Customize and style the event filters dropdown text with all the standard font and text settings.": [
+            "Anpassa och stil rullgardinstexten för händelsefiltren med alla vanliga teckensnitt och textinställningar."
+         ],
+         "Customize and style the event filters label text with all the standard font and text settings.": [
+            "Anpassa och utforma händelsefiltrens etiketttext med alla standardinställningar för teckensnitt och text."
+         ],
+         "Customize and style the active event filters label text with all the standard font and text settings.": [
+            "Anpassa och stil de aktiva händelsefiltren etiketttext med alla standardtypsnitt och textinställningar."
+         ],
+         "Customize and style the Placeholder  text with all the standard font and text settings.": [
+            "Anpassa och utforma platshållartexten med alla vanliga teckensnitt och textinställningar."
+         ],
+         "Filter Search Button": [
+            "Filtersökningsknapp"
+         ],
+         "Enable this feature to customize the appearance of the button.": [
+            "Aktivera den här funktionen för att anpassa utseendet på knappen."
+         ],
+         "Show Filters": [
+            "Visa filter"
+         ],
+         "Hide Filters": [
+            "Dölj filter"
+         ],
+         " Reset ": [
+            "Återställa"
+         ],
+         " Today ": [
+            "I dag"
+         ],
+         " Tomorrow ": [
+            "I morgon"
+         ],
+         " Next 7 Days ": [
+            "Nästa 7 dagar"
+         ],
+         " Next 30 Days ": [
+            "Nästa 30 dagar"
+         ],
+         " This Month ": [
+            "Den här månaden"
+         ],
+         " Next Month ": [
+            "Nästa månad"
+         ],
+         " Custom Range ": [
+            "Anpassat intervall"
+         ],
+         "Su": [
+            "Dom är"
+         ],
+         "Mo": [
+            "Mo"
+         ],
+         "Tu": [
+            "ti"
+         ],
+         "We": [
+            "Vi"
+         ],
+         "Th": [
+            "Th"
+         ],
+         "Fr": [
+            "Fr"
+         ],
+         "Sa": [
+            "på"
+         ],
+         "Cancel": [
+            "Annullera"
+         ],
+         "Apply": [
+            "Tillämpa"
+         ],
+         "Events Page": [
+            "Händelsesida"
+         ],
+         "Notices": [
+            "Lägger märke till"
+         ],
+         "Virtual Events": [
+            "Virtuella evenemang"
+         ],
+         "Google Maps": [
+            "Google kartor"
+         ],
+         "Add To Calendar Buttons": [
+            "Lägg till i kalenderknappar"
+         ],
+         "Past Event Notice": [
+            "Meddelande om tidigare händelser"
+         ],
+         "Event Status Notice": [
+            "Meddelande om händelsestatus"
+         ],
+         "Organizer Featured Image": [
+            "Organizer Utvald bild"
+         ],
+         "Venue Featured Image": [
+            "Utvald bild"
+         ],
+         "Description Heading Text": [
+            "Beskrivning Rubrik Text"
+         ],
+         "Description Text": [
+            "Beskrivningstext"
+         ],
+         "Map": [
+            "Karta"
+         ],
+         "Add To Calendar Button": [
+            "Lägg till i kalender-knappen"
+         ],
+         "Add To Calendar Links": [
+            "Lägg till i kalenderlänkar"
+         ],
+         "Virtual Event Button": [
+            "Knapp för virtuell händelse"
+         ],
+         "Map Border": [
+            "Kartgräns"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box border settings.": [
+            "Lägg till och anpassa boxskuggan för händelseplatskartan med alla standardinställningar för boxkanter."
+         ],
+         "Pasts Events Notice": [
+            "Meddelande om tidigare händelser"
+         ],
+         "Add and customize the border for the past events notice with all the standard border settings.": [
+            "Lägg till och anpassa gränsen för tidigare händelsemeddelanden med alla standardgränsinställningar."
+         ],
+         "Add and customize the border for the past events message with all the standard border settings.": [
+            "Lägg till och anpassa gränsen för tidigare händelsemeddelanden med alla standardgränsinställningar."
+         ],
+         "Map Box Shadow Settings": [
+            "Map Box Shadow Settings"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box shadow settings.": [
+            "Lägg till och anpassa boxskuggan för händelseplatskartan med alla standardinställningar för boxskuggor."
+         ],
+         "Past Events Notice Box Shadow Settings": [
+            "Tidigare händelser Notice Box Skugginställningar"
+         ],
+         "Add and customize the box shadow for the past events notice with all the standard box shadow settings.": [
+            "Lägg till och anpassa boxskuggan för tidigare händelsemeddelanden med alla standardinställningar för boxskuggor."
+         ],
+         "Add and customize the box shadow for the organizer featured image with all the standard box shadow settings.": [
+            "Lägg till och anpassa boxskuggan för arrangörsbilden med alla standardinställningar för boxskuggor."
+         ],
+         "Add and customize the box shadow for the venue featured image with all the standard box shadow settings.": [
+            "Lägg till och anpassa boxskuggan för den utvalda bilden med alla standardinställningar för boxskuggor."
+         ],
+         "Unordered List": [
+            "Oordnad lista"
+         ],
+         "Ordered List": [
+            "Beställd lista"
+         ],
+         "Blockquote": [
+            "Block citat"
+         ],
+         "Heading 2": [
+            "Rubrik 2"
+         ],
+         "Heading 3": [
+            "Rubrik 3"
+         ],
+         "Heading 4": [
+            "Rubrik 4"
+         ],
+         "Heading 5": [
+            "Rubrik 5"
+         ],
+         "Heading 6": [
+            "Rubrik 6"
+         ],
+         "Past Events Notice": [
+            "Meddelande om tidigare händelser"
+         ],
+         "Details Label": [
+            "Detaljer Etikett"
+         ],
+         "Add To Calendar Link": [
+            "Lägg till i kalenderlänk"
+         ],
+         "Zoom Button": [
+            "Zoomknapp"
+         ],
+         "Show Past Event Notice": [
+            "Visa tidigare händelsemeddelande"
+         ],
+         "Choose to show or hide the past event notice. If enabled, the notice will show in this module when the event has passed.": [
+            "Välj att visa eller dölja den tidigare händelsenotisen. Om det är aktiverat kommer meddelandet att visas i den här modulen när händelsen har passerat."
+         ],
+         "Show Event Status Notice": [
+            "Visa händelsestatusmeddelande"
+         ],
+         "Choose to show the event status as a notice if it is canceled or postponed.": [
+            "Visa händelsestatusorsak"
+         ],
+         "Show Event Status Reason": [
+            "Visa händelsestatusorsak"
+         ],
+         "Choose to show the reason for the canceled or postponed event.": [
+            "Välj att visa orsaken till det inställda eller uppskjutna evenemanget."
+         ],
+         "Show Label": [
+            "Visa etikett"
+         ],
+         "Choose to show or hide the event series label.": [
+            "Välj att visa eller dölja händelseseriens etikett."
+         ],
+         "Show Icon": [
+            "Visa ikon"
+         ],
+         "Choose to show or hide the event series icon.": [
+            "Välj att visa eller dölja ikonen för händelseserien."
+         ],
+         "Show Virtual/Hybrid Event Notice": [
+            "Visa meddelande om virtuell/hybrid händelse"
+         ],
+         "Choose to show a notice if the event is marked as a virtual and/or hybrid event.": [
+            "Välj att visa ett meddelande om händelsen är markerad som en virtuell och/eller hybridhändelse."
+         ],
+         "Show Event Description": [
+            "Visa händelsebeskrivning"
+         ],
+         "Choose to show or hide the event description. The event description is the text written within the backend text editor of the single event pages using the classic WordPress editor. This Show Event Description setting is intended for simple text descriptions and is not recommended in most cases. Instead, you should use the Divi Post Content module, which is much more suited for showing content from pages build with Gutenberg or the Divi Builder.": [
+            "Välj att visa eller dölja händelsebeskrivningen. Händelsebeskrivningen är texten skriven i backend-textredigeraren på de enskilda händelsesidorna med den klassiska WordPress-redigeraren. Den här inställningen Visa händelsebeskrivning är avsedd för enkla textbeskrivningar och rekommenderas inte i de flesta fall. Istället bör du använda modulen Divi Post Content, som är mycket mer lämpad för att visa innehåll från sidor byggda med Gutenberg eller Divi Builder."
+         ],
+         "Choose to show or hide the description of the event.": [
+            "Välj att visa eller dölja beskrivningen av händelsen."
+         ],
+         "Choose to show or hide the event location street address in the tooltip.": [
+            "Välj att visa eller dölja evenemangsplatsens gatuadress i verktygstipset."
+         ],
+         "Choose to show or hide the event location locality in the tooltip.": [
+            "Välj att visa eller dölja platsen för händelseplatsen i verktygstipset."
+         ],
+         "Choose to show or hide the event location postal code in the tooltip.": [
+            "Välj att visa eller dölja händelseplatsens postnummer i verktygstipset."
+         ],
+         "Show Google Map Link": [
+            "Visa Google Map Link"
+         ],
+         "Choose to show or hide the event location Google Map link.": [
+            "Välj att visa eller dölja evenemangsplatsen Google Map-länk."
+         ],
+         "Venue Google Map Link Label": [
+            "Plats Google Map Link Label"
+         ],
+         "Enter custom text for the venue google map link label that displays on the frontend.": [
+            "Ange anpassad text för lokalens google map-länketikett som visas på frontend."
+         ],
+         "Show Venue Featured image": [
+            "Visa plats Utvald bild"
+         ],
+         "Choose to show or hide the venue featured image.": [
+            "Välj att visa eller dölja den utvalda bilden."
+         ],
+         "Show Venue Phone": [
+            "Visa platstelefon"
+         ],
+         "Choose to show or hide the event venue phone number.": [
+            "Välj att visa eller dölja evenemangsplatsens telefonnummer."
+         ],
+         "Venue Phone Label": [
+            "Platstelefonetikett"
+         ],
+         "Enter custom text for the venue phone label that displays on the frontend.": [
+            "Ange anpassad text för lokalens telefonetikett som visas på fronten."
+         ],
+         "Show Venue Website": [
+            "Visa platsens webbplats"
+         ],
+         "Choose to show or hide the event venue Website.": [
+            "Välj att visa eller dölja evenemangsplatsens webbplats."
+         ],
+         "Venue Website Label": [
+            "Platsetikett"
+         ],
+         "Enter custom text for the venue website label that displays on the frontend.": [
+            "Ange anpassad text för platsens webbplatsetikett som visas på frontend."
+         ],
+         "Show Organizer Featured image": [
+            "Visa Organizer Utvald bild"
+         ],
+         "Choose to show or hide the organizer featured image.": [
+            "Välj att visa eller dölja organisatörens utvalda bild."
+         ],
+         "Show Organizer Phone": [
+            "Visa arrangörstelefon"
+         ],
+         "Choose to show or hide the event organizer phone number.": [
+            "Välj att visa eller dölja arrangörens telefonnummer."
+         ],
+         "Organizer Phone Label": [
+            "Arrangörstelefonetikett"
+         ],
+         "Enter custom text for the organizer phone label that displays on the frontend.": [
+            "Ange anpassad text för arrangörstelefonetiketten som visas på fronten."
+         ],
+         "Show Organizer Email": [
+            "Visa e-post för arrangören"
+         ],
+         "Choose to show or hide the event organizer email address.": [
+            "Välj att visa eller dölja e-postadressen för arrangören av evenemanget."
+         ],
+         "Organizer Email Label": [
+            "E-postetikett för arrangör"
+         ],
+         "Enter custom text for the organizer email label that displays on the frontend.": [
+            "Ange anpassad text för e-postetiketten för arrangören som visas i gränssnittet."
+         ],
+         "Show Organizer Website": [
+            "Visa arrangörens webbplats"
+         ],
+         "Choose to show or hide the event organizer website.": [
+            "Välj att visa eller dölja arrangörens webbplats."
+         ],
+         "Organizer Website Label": [
+            "Arrangörens webbplatsetikett"
+         ],
+         "Enter custom text for the organizer website label that displays on the frontend.": [
+            "Ange anpassad text för etiketten för arrangörens webbplats som visas i gränssnittet."
+         ],
+         "Show Add To Calendar Button": [
+            "Visa knappen Lägg till i kalendern"
+         ],
+         "Choose to show or hide the add to calendar button and links.": [
+            "Välj att visa eller dölja knappen Lägg till i kalendern och länkarna."
+         ],
+         "Show Google Calendar Link": [
+            "Visa länk till Google Kalender"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Google Calendar.": [
+            "Välj att visa eller dölja länken för att lägga till händelsen i besökarens Google-kalender."
+         ],
+         "Show Apple Calendar Link": [
+            "Visa Apple Calendar Link"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Apple Calendar.": [
+            "Välj att visa eller dölja länken för att lägga till händelsen i besökarens Apple-kalender."
+         ],
+         "Show Outlook 360 Link": [
+            "Visa Outlook 360-länk"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Outlook calendar.": [
+            "Välj att visa eller dölja länken för att lägga till händelsen i besökarens Outlook-kalender."
+         ],
+         "Show Outlook Live Link": [
+            "Visa Outlook Live Link"
+         ],
+         "Show Export .ics Link": [
+            "Visa Export .ics-länk"
+         ],
+         "Choose to show or hide the link for adding the event to the the export .ics calendar.": [
+            "Välj att visa eller dölja länken för att lägga till händelsen i exportens .ics-kalender."
+         ],
+         "Show Google Map": [
+            "Visa Google Map"
+         ],
+         "Choose to show or hide the event location map. Remember to have an active Google Maps API key entered in the Divi Theme Options.": [
+            "Välj att visa eller dölja evenemangets platskarta. Kom ihåg att ange en aktiv Google Maps API-nyckel i Divi Theme Options."
+         ],
+         "Show Zoom Meeting": [
+            "Visa Zoom-möte"
+         ],
+         "Choose to show or hide the Zoom meeting video.": [
+            "Välj att visa eller dölja Zoom-mötesvideon."
+         ],
+         "Show Webex Meeting": [
+            "Visa Webex Meeting"
+         ],
+         "Choose to show or hide the Webex meeting video.": [
+            "Välj att visa eller dölja Webex-mötesvideon."
+         ],
+         "Show Facebook Live Video": [
+            "Visa Facebook Live Video"
+         ],
+         "Choose to show or hide the Facebook Live video.": [
+            "Välj att visa eller dölja Facebook Live-videon."
+         ],
+         "Show YouTube Live Video": [
+            "Visa YouTube Live Video"
+         ],
+         "Choose to show or hide the YouTube live video.": [
+            "Välj att visa eller dölja YouTube-livevideon."
+         ],
+         "All Categories": [
+            "alla kategorier"
+         ],
+         "Current Category": [
+            "Aktuell kategori"
+         ],
+         "Google Maps API Key": [
+            "Google Maps API-nyckel"
+         ],
+         "Enter your Google Maps API key. Please note that this is not necessary if you are using the default API key provided in The Events Calendar settings.": [
+            "Ange din Google Maps API-nyckel. Observera att detta inte är nödvändigt om du använder standard-API-nyckeln som finns i inställningarna för Händelsekalendern."
+         ],
+         "Add Custom Api key": [
+            "Lägg till anpassad API-nyckel"
+         ],
+         "Past Events Notice Background Color": [
+            "Tidigare händelsemeddelande Bakgrundsfärg"
+         ],
+         "Set a color for the background of the past events Notice.": [
+            "Ställ in en färg för bakgrunden för tidigare händelser Meddelande."
+         ],
+         "Event Status Notice Background Color": [
+            "Händelsestatusmeddelande Bakgrundsfärg"
+         ],
+         "Past Events Message Margin": [
+            "Meddelandemarginal för tidigare händelser"
+         ],
+         "Adjust the spacing around the outside of the past events message.": [
+            "Justera avståndet runt utsidan av meddelandet om tidigare händelser."
+         ],
+         "Past Events Message Padding": [
+            "Tidigare händelser meddelandeutfyllnad"
+         ],
+         "Adjust the spacing around the inside of the past events message.": [
+            "Justera avståndet runt insidan av meddelandet om tidigare händelser."
+         ],
+         "Event Status Notice Margin": [
+            "Marginal för meddelande om händelsestatus"
+         ],
+         "Event Status Notice Padding": [
+            "Utfyllnad av meddelande om händelsestatus"
+         ],
+         "Add To Calendar Button Text": [
+            "Lägg till i kalenderknapptext"
+         ],
+         "Add To Calendar": [
+            "Lägg till i kalender"
+         ],
+         "Virtual Event Button Text": [
+            "Knapptext för virtuell händelse"
+         ],
+         "Watch Now": [
+            "Kolla nu"
+         ],
+         "Add To Calendar Text": [
+            "Lägg till i kalendertext"
+         ],
+         "Google Calendar Link Text": [
+            "Länktext för Google Kalender"
+         ],
+         "Apple Calendar Link Text": [
+            "Apple Calendar Link Text"
+         ],
+         "Apple Calendar": [
+            "Apple kalender"
+         ],
+         "Outlook 360 Calendar Link Text": [
+            "Outlook 360-kalenderlänktext"
+         ],
+         "Outlook 360": [
+            "Outlook 360"
+         ],
+         "Outlook Live Calendar Link Text": [
+            "Outlook Live-kalenderlänktext"
+         ],
+         "Outlook Live": [
+            "Outlook en direct"
+         ],
+         "Export .ics file Text": [
+            "Exportera .ics-fil Text"
+         ],
+         "Export .ics file": [
+            "Exportera .ics-fil"
+         ],
+         "Use Grayscale Filter": [
+            "Använd gråskalefilter"
+         ],
+         "Apply a grayscale filter to change the event location map to black and white.": [
+            "Använd ett gråskalefilter för att ändra händelseplatskartan till svartvit."
+         ],
+         "Grayscale Filter Amount (%)": [
+            "Gråskalefiltermängd (%)"
+         ],
+         "Adjust the grayscale filter to change the color saturation of the event location map.": [
+            "Justera gråskalefiltret för att ändra färgmättnaden för händelseplatskartan."
+         ],
+         "Map Width": [
+            "Kartbredd"
+         ],
+         "Adjust the width of the event map.": [
+            "Justera bredden på händelsekartan."
+         ],
+         "Map Height": [
+            "Karthöjd"
+         ],
+         "Adjust the height of the event map.": [
+            "Justera höjden på händelsekartan."
+         ],
+         "Enable Organizer Email Address Link": [
+            "Aktivera e-postadresslänk för organisatör"
+         ],
+         "Choose to add links to the organizer email addresses to link to their mailto URL.": [
+            "Välj att lägga till länkar till arrangörens e-postadresser för att länka till deras mailto-URL."
+         ],
+         "Enable Organizer Website Link": [
+            "Aktivera arrangörens webbplatslänk"
+         ],
+         "Choose to add a link to the organizer website.": [
+            "Välj att lägga till en länk till arrangörens webbplats."
+         ],
+         "Organizer Website Link Target": [
+            "Arrangörens webbplatslänksmål"
+         ],
+         "Choose whether the organizer website link opens in the same window or a new tab.": [
+            "Välj om länken till arrangörens webbplats öppnas i samma fönster eller en ny flik."
+         ],
+         "Enable Venue Website Link": [
+            "Aktivera länk till platswebbplats"
+         ],
+         "Choose to add a link to the venue website.": [
+            "Välj att lägga till en länk till lokalens webbplats."
+         ],
+         "Venue Website Link Target": [
+            "Länkmål för lokal webbplats"
+         ],
+         "Choose whether the venue website link opens in the same window or a new tab.": [
+            "Välj om länken till lokalens webbplats öppnas i samma fönster eller en ny flik."
+         ],
+         "Enable Location Address Link": [
+            "Aktivera platsadresslänk"
+         ],
+         "Choose to add links to the location venue address link.": [
+            "Välj att lägga till länkar till platsens adresslänk."
+         ],
+         "Location Address Links Target": [
+            "Plats Adress Länkar Mål"
+         ],
+         "Choose whether the location venue address link open in the same window or new tab.": [
+            "Välj om länken till platsadressen ska öppnas i samma fönster eller ny flik."
+         ],
+         "Choose whether the category links open in the same window or a new tab.": [
+            "Välj om kategorilänkarna ska öppnas i samma fönster eller en ny flik."
+         ],
+         "This event has passed.": [
+            "Hybrid händelse"
+         ],
+         " Hybrid Event": [
+            "Hybrid händelse"
+         ],
+         "Organizer Phone": [
+            "Arrangör telefon"
+         ],
+         "Organizer Email": [
+            "E-post för arrangör"
+         ],
+         "Organizer Website": [
+            "Arrangörens webbplats"
+         ],
+         "View Organizer Website": [
+            "Visa arrangörens webbplats"
+         ],
+         "Venue Google Map Link": [
+            "Plats Google Map Link"
+         ],
+         "Venue Phone": [
+            "Platstelefon"
+         ],
+         "Venue Website": [
+            "Plats webbplats"
+         ],
+         "View Venue Website": [
+            "Se platsens hemsida"
+         ],
+         "Events Subscribe": [
+            "Events Prenumerera"
+         ],
+         "Event Subscribe Button": [
+            "Händelse Prenumerera-knapp"
+         ],
+         "Button Link URL": [
+            "Knapplänk URL"
+         ],
+         "Input the destination URL for your button.": [
+            "Ange måladressen för din knapp."
+         ],
+         "Button Link Target": [
+            "Knapplänksmål"
+         ],
+         "In The New Tab": [
+            "I den nya fliken"
+         ],
+         "Here you can choose whether or not your link opens in a new window": [
+            "Här kan du välja om din länk öppnas i ett nytt fönster eller inte"
+         ],
+         "Button": [
+            "Knapp"
+         ],
+         "Input your desired button text.": [
+            "Mata in önskad knapptext."
+         ],
+         "Button Alignment": [
+            "Knappjustering"
+         ],
+         "Align your button to the left, right or center of the module.": [
+            "Rikta in knappen till vänster, höger eller mitt på modulen."
+         ],
+         "Here you can define the alignment of Button": [
+            "Här kan du definiera justeringen av knappen"
+         ],
+         "Subscribe To Calendar": [
+            "Prenumerera på Kalender"
+         ],
+         "iCalendar": [
+            "iCalendar"
+         ],
+         " Outlook 365": [
+            "Outlook 365"
+         ],
+         " Outlook Live": [
+            "Outlook Live"
+         ],
+         "Export Outlook .ics file": [
+            "Exportera Outlook .ics-fil"
+         ],
+         "Events Ticket": [
+            "Evenemangsbiljett"
+         ],
+         "Show Event Tickets": [
+            "Visa evenemangsbiljetter"
+         ],
+         "Display the event tickets information.": [
+            "Visa information om evenemangsbiljetter."
+         ],
+         "Show Event RSVP": [
+            "Visa Event OSA"
+         ],
+         "Display the event RSVP information.": [
+            "Visa information om evenemangets OSA."
+         ],
+         "Show User Confirmations": [
+            "Visa användarbekräftelser"
+         ],
+         "Choose to display a list of events to which a specific user has confirmed attendance.": [
+            "Välj att visa en lista över händelser som en specifik användare har bekräftat närvaro."
+         ],
+         "Show The Checkout": [
+            "Visa kassan"
+         ],
+         "Choose to display the checkout experience.": [
+            "Välj att visa kassaupplevelsen."
+         ],
+         "Show Success Message": [
+            "Visa framgångsmeddelande"
+         ],
+         "Choose to show the success message after successful checkout.": [
+            "Välj att visa framgångsmeddelandet efter framgångsrik utcheckning."
+         ],
+         "Show Attendees": [
+            "Visa deltagare"
+         ],
+         "Choose to show a list of all confirmed event attendees.": [
+            "Välj att visa en lista över alla bekräftade evenemangsdeltagare."
+         ],
+         "Show Protected Content": [
+            "Visa skyddat innehåll"
+         ],
+         "Choose to show protected content only to registered event attendees.": [
+            "Välj att endast visa skyddat innehåll för registrerade evenemangsdeltagare."
+         ],
+         "Show Attendee Registration": [
+            "Visa deltagarregistrering"
+         ],
+         "Choose to show the attendee registration.": [
+            "Välj att visa deltagarregistreringen."
+         ],
+         "Easily integrate The Events Calendar plugin into Divi using our custom event modules to display beautiful highly-customizable grids, calendars, lists, and single event pages with incredible options and features for selecting, displaying, and styling events in the Visual Builder.": [
+            "Integrera enkelt insticksprogrammet Event Calendar i Divi med hjälp av våra anpassade händelsemoduler för att visa vackra mycket anpassningsbara rutnät, kalendrar, listor och enstaka händelsesidor med otroliga alternativ och funktioner för att välja, visa och utforma händelser i Visual Builder."
+         ],
+         "Pee-Aye Creative": [
+            "Pee-Aye Creative"
+         ],
+         "https://peeayecreative.com": [
+            "https://peeayecreative.com"
+         ]
+      }
+   }
+}

@@ -1,0 +1,3045 @@
+{
+   "domain": "decm-divi-event-calendar-module",
+   "locale_data": {
+      "decm-divi-event-calendar-module": {
+         "1": [
+            "1"
+         ],
+         "2": [
+            "2"
+         ],
+         "3": [
+            "3"
+         ],
+         "4": [
+            "4"
+         ],
+         "5": [
+            "5"
+         ],
+         "6": [
+            "6"
+         ],
+         "7": [
+            "7"
+         ],
+         "8": [
+            "8"
+         ],
+         "9": [
+            "9"
+         ],
+         "10": [
+            "10"
+         ],
+         "2023": [
+            ""
+         ],
+         "2024": [
+            ""
+         ],
+         "2025": [
+            ""
+         ],
+         "2026": [
+            ""
+         ],
+         "2027": [
+            ""
+         ],
+         "2028": [
+            ""
+         ],
+         "2029": [
+            ""
+         ],
+         "2030": [
+            ""
+         ],
+         "2031": [
+            ""
+         ],
+         "2032": [
+            ""
+         ],
+         "2033": [
+            ""
+         ],
+         "": {
+            "domain": "decm-divi-event-calendar-module",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "it_IT"
+         },
+         "Divi Events Calendar requires The Events Calendar to be installed and active. You can download ": [
+            "Divi Events Calendar richiede che il Calendario Eventi sia installato e attivo. Puoi scaricare "
+         ],
+         "The Events Calendar": [
+            "Il calendario degli eventi"
+         ],
+         " here": [
+            " qui"
+         ],
+         "Time": [
+            "Orario"
+         ],
+         "Date": [
+            "Data"
+         ],
+         "Venue": [
+            "Luogo"
+         ],
+         "Tags": [
+            "Tag"
+         ],
+         "Category": [
+            "Categoria"
+         ],
+         "Website": [
+            "Sito web"
+         ],
+         "Price": [
+            "Prezzo"
+         ],
+         "Ticket": [
+            "Biglietto"
+         ],
+         "RSVP": [
+            "Rispondi"
+         ],
+         "Organizer": [
+            "Organizzatore"
+         ],
+         "Location": [
+            "Luogo"
+         ],
+         "Virtual Event": [
+            "Evento virtuale"
+         ],
+         "Hybrid Event": [
+            "Evento ibrido"
+         ],
+         "View Events Website": [
+            "Visualizza il sito web degli eventi"
+         ],
+         "All Day Event": [
+            "Evento Quotidiano"
+         ],
+         "all-day": [
+            "tutto il giorno"
+         ],
+         "postponed": [
+            "rinviata"
+         ],
+         "canceled": [
+            "annullata"
+         ],
+         "- Sold Out": [
+            "- Esaurito"
+         ],
+         "Unlimited": [
+            "Illimitato"
+         ],
+         "Places Left": [
+            "Luoghi rimasti"
+         ],
+         "Place Left": [
+            "Posiziona a sinistra"
+         ],
+         "Purchase Now": [
+            "Acquista ora"
+         ],
+         "Currently Full": [
+            "Attualmente pieno"
+         ],
+         "Respond Now": [
+            "Rispondi adesso"
+         ],
+         "Events Calendar": [
+            "Eventi calendario"
+         ],
+         "Events": [
+            "Eventi"
+         ],
+         "Add and customize the border for the upcoming events with all the standard border settings.": [
+            "Aggiungi e personalizza il bordo per i prossimi eventi con tutte le impostazioni di bordo standard."
+         ],
+         "Navigation Buttons": [
+            "Pulsanti Navigazione"
+         ],
+         "Add and customize the border for the calendar month navigation with all the standard border settings.": [
+            "Aggiungi e personalizza il bordo per la navigazione del mese di calendario con tutte le impostazioni di bordo standard."
+         ],
+         "View Buttons": [
+            "Pulsanti Visualizza"
+         ],
+         "Tooltip": [
+            "Tooltip"
+         ],
+         "Details Image": [
+            "Dettagli Immagine"
+         ],
+         "Add and customize the border for the Details image with all the standard border settings.": [
+            "Aggiungi e personalizza il bordo per l'immagine Dettagli con tutte le impostazioni standard del bordo."
+         ],
+         "Calendar Thumbnail": [
+            "Miniatura del calendario"
+         ],
+         "Heading": [
+            "Intestazione"
+         ],
+         "Customize and style the calendar Heading text with all the standard font and text settings.": [
+            "Personalizza e personalizza il testo dell'intestazione del calendario con tutte le impostazioni standard di font e testo."
+         ],
+         "View Button": [
+            "Pulsante Visualizza"
+         ],
+         "Choose to show or hide the event time zone.": [
+            "Scegli di mostrare o nascondere il fuso orario dell'evento."
+         ],
+         "Navigation Button": [
+            "Pulsante di navigazione"
+         ],
+         "Days of the Week": [
+            "Giorni della settimana"
+         ],
+         "Customize and style the days of the week text with all the standard font and text settings.": [
+            "Personalizza e dai uno stile al testo dei giorni della settimana con tutte le impostazioni standard di caratteri e testo."
+         ],
+         "Calendar Days": [
+            "Giorni di calendario"
+         ],
+         "Customize and style the days on the calendar number text with all the standard font and text settings.": [
+            "Personalizza e personalizza i giorni sul testo del numero di calendario con tutte le impostazioni standard di carattere e testo."
+         ],
+         "Customize and style the upcoming events text with all the standard font and text settings.": [
+            "Personalizza e imposta lo stile del testo degli eventi imminenti con tutte le impostazioni standard di caratteri e testo."
+         ],
+         "Details Title": [
+            "Dettagli TestDettagli Titoloo"
+         ],
+         "Customize and style the Details title text with all the standard font and text settings.": [
+            "Personalizza e applica uno stile al testo del titolo Dettagli con tutti i caratteri standard e le impostazioni del testo."
+         ],
+         "Details": [
+            "Dettagli"
+         ],
+         "Details Excerpt": [
+            "Estratto dei dettagli"
+         ],
+         "Details Labels": [
+            "Dettagli Etichette"
+         ],
+         "Navigation Button Box Shadow Settings": [
+            "Impostazioni dell'ombra della casella dei pulsanti di navigazione"
+         ],
+         "Add and customize the box shadow for the event featured image with all the standard box shadow settings.": [
+            "Aggiungi e personalizza l'ombra del riquadro per l'immagine in primo piano dell'evento con tutte le impostazioni standard dell'ombra del riquadro."
+         ],
+         "View Buttons Box Shadow Settings": [
+            "Visualizza le impostazioni dell'ombra della casella dei pulsanti"
+         ],
+         "Content": [
+            "Contenuto"
+         ],
+         "Views": [
+            "Visualizzazioni"
+         ],
+         "Links": [
+            "Link"
+         ],
+         "Heading Text": [
+            "Testo dell’intestazione"
+         ],
+         "Thumbnails In Calendar Days": [
+            "Miniature nei giorni di calendario"
+         ],
+         "Details Labels Text": [
+            "Dettagli Etichette Testo"
+         ],
+         "Details Title Text": [
+            "Dettagli Titolo Testo"
+         ],
+         "Details Text": [
+            "Dettagli Testo"
+         ],
+         "Details Excerpt Text": [
+            "Dettagli Estratto testo"
+         ],
+         "Admin Label": [
+            "Etichetta amministratore"
+         ],
+         "Dynamic Events": [
+            "Eventi dinamici"
+         ],
+         "No": [
+            "No"
+         ],
+         "Yes": [
+            "Sì"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display events for the current category or page.": [
+            "Scegli di attivare o disattivare il contenuto dinamico per il modulo, che ti consente di posizionare il modulo in un layout Divi Theme Builder per visualizzare dinamicamente gli eventi per la categoria o pagina corrente."
+         ],
+         "Default View": [
+            "Visualizzazione predefinita"
+         ],
+         "Choose which view is set by default.": [
+            "Scegli quale vista è impostata per impostazione predefinita."
+         ],
+         "Month View": [
+            "Vista Mensile"
+         ],
+         "Week View": [
+            "Vista Settimana"
+         ],
+         "Days View": [
+            "Vista giorni"
+         ],
+         "List View": [
+            "Vista elenco"
+         ],
+         "List View Range": [
+            "Intervallo visualizzazione elenco"
+         ],
+         "Choose the default time range per page for showing events in the list view.": [
+            "Scegli l'intervallo di tempo predefinito per pagina per la visualizzazione degli eventi nella visualizzazione elenco."
+         ],
+         "Week": [
+            "Settimana"
+         ],
+         "Month": [
+            "Mese"
+         ],
+         "Year": [
+            "Anno"
+         ],
+         "Show Thumbnails In Calendar": [
+            "Mostra miniature nel calendario"
+         ],
+         "Choose to show or hide the event image thumbnails in the month view of the calendar.": [
+            "Scegli di mostrare o nascondere le miniature delle immagini dell'evento nella vista mensile del calendario."
+         ],
+         "Show Month View Button": [
+            "Mostra pulsante Visualizza mese"
+         ],
+         "Choose to show or hide the button that toggles the month view.": [
+            "Scegli di mostrare o nascondere il pulsante che alterna la visualizzazione del mese."
+         ],
+         "Show Week View Button": [
+            "Mostra pulsante Visualizzazione settimana"
+         ],
+         "Choose to show or hide the button that toggles the week view.": [
+            "Scegli di mostrare o nascondere il pulsante che alterna la visualizzazione settimanale."
+         ],
+         "Show Day View Button": [
+            "Mostra pulsante Vista giorno"
+         ],
+         "Choose to show or hide the button that toggles the day view.": [
+            "Scegli di mostrare o nascondere il pulsante che alterna la visualizzazione giornaliera."
+         ],
+         "Show List View Button": [
+            "Mostra pulsante Visualizza elenco"
+         ],
+         "Choose to show or hide the button that toggles the list view.": [
+            "Scegli di mostrare o nascondere il pulsante che alterna la visualizzazione elenco."
+         ],
+         "Same Day Event Order": [
+            "Ordine dell'evento dello stesso giorno"
+         ],
+         "Choose the criteria for showing the order of events in a single day grid from top to bottom. ": [
+            "Scegli i criteri per mostrare l'ordine degli eventi in una griglia di un giorno dall'alto verso il basso. "
+         ],
+         "Start Time": [
+            "Ora Inizio"
+         ],
+         "Duration": [
+            "Durata"
+         ],
+         "All Day": [
+            "Tutto il giorno"
+         ],
+         "Title": [
+            "Titolo"
+         ],
+         "Time Format": [
+            "Formato ora"
+         ],
+         "By default, the module will use the the same time format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP time format here.": [
+            "Per impostazione predefinita, il modulo utilizzerà lo stesso formato dell'ora che hai impostato in Impostazioni di WordPress> Generali. Tuttavia, se desideri sovrascriverli, puoi inserire qui il formato dell'ora PHP appropriato."
+         ],
+         "Show Event Time": [
+            "Mostra l'ora dell'evento"
+         ],
+         "Choose to show or hide the upcoming event time above the title.": [
+            "Scegli di mostrare o nascondere l'ora dell'evento imminente sopra il titolo."
+         ],
+         "Show End Time": [
+            "Mostra ora di fine"
+         ],
+         "Choose to show or hide the event end time.": [
+            "Scegli di mostrare o nascondere l'ora di fine dell'evento."
+         ],
+         "Hide Time For All Day Events": [
+            "Nascondi il tempo per gli eventi di tutto il giorno"
+         ],
+         "Choose to hide the time for all day events.": [
+            "Scegliere di nascondere l'ora per gli eventi di tutto il giorno."
+         ],
+         "Hide Time For Multi-Day Events": [
+            "Nascondi l'ora per gli eventi di più giorni"
+         ],
+         "Choose to hide the time for events that span more than one day.": [
+            "Scegli di nascondere l'ora per gli eventi che durano più di un giorno."
+         ],
+         "Hide Events From Previous And Next Months In Current Month View": [
+            ""
+         ],
+         "Choose to hide any events from the previous month and next month from appearing in the current month view.": [
+            ""
+         ],
+         "Use Locally Hosted Files (GDPR)": [
+            "Usa file ospitati localmente (GDPR)"
+         ],
+         "A content delivery network (CDN) is hosting some files required for this module to function in an effort to provide the best performance as possible. However, due to GDPR laws you may be required to use locally hosted files instead. In this case, you can enable this setting to disable the CDN and activate the locally hosted code in the plugin instead.": [
+            "Una rete di distribuzione dei contenuti (CDN) ospita alcuni file necessari per il funzionamento di questo modulo nel tentativo di fornire le migliori prestazioni possibili. Tuttavia, a causa delle leggi GDPR, potrebbe essere necessario utilizzare file ospitati localmente. In questo caso, puoi abilitare questa impostazione per disabilitare il CDN e attivare invece il codice ospitato localmente nel plug-in."
+         ],
+         "Show Tooltip": [
+            "Mostra Tooltip"
+         ],
+         "Choose to show or hide the entire tooltip.": [
+            "Scegli di mostrare o nascondere l'intera descrizione comando."
+         ],
+         "Show Image": [
+            "Mostra immagine"
+         ],
+         "Choose to show or hide the event featured image.": [
+            "Scegli di mostrare o nascondere l'immagine in primo piano dell'evento."
+         ],
+         "Show Title": [
+            "Mostra Titolo"
+         ],
+         "Choose to show or hide the event title.": [
+            "Scegli di mostrare o nascondere il titolo dell'evento."
+         ],
+         "Show Date": [
+            "Mostra Data"
+         ],
+         "Choose to show or hide the event date.": [
+            "Scegli di mostrare o nascondere la data dell'evento."
+         ],
+         "Date Format": [
+            "Formato data"
+         ],
+         "By default, the module will use the the same date format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP date format here.": [
+            "Per impostazione predefinita, il modulo utilizzerà lo stesso formato della data che hai impostato in Impostazioni di WordPress> Generali. Tuttavia, se desideri sovrascriverli, puoi inserire qui il formato della data PHP appropriato."
+         ],
+         "Show Time": [
+            "Mostra orario"
+         ],
+         "Choose to show or hide the event time.": [
+            "Scegli di mostrare o nascondere l'ora dell'evento."
+         ],
+         "Show Time Zone": [
+            "Mostra fuso orario"
+         ],
+         "Show Time Zone Abbrivation": [
+            "Mostra l'abbreviazione del fuso orario"
+         ],
+         "Show Venue": [
+            "Mostra location"
+         ],
+         "Choose to show or hide the event venue.": [
+            "Scegli di mostrare o nascondere la sede dell'evento."
+         ],
+         "Show Location": [
+            "Mostra posizione"
+         ],
+         "Choose to show or hide the event location.": [
+            "Scegli di mostrare o nascondere il luogo dell'evento."
+         ],
+         "Show Location Street Address": [
+            "Mostra l'indirizzo della posizione"
+         ],
+         "Choose to show or hide the event location street address.": [
+            "Scegli di mostrare o nascondere l'indirizzo della sede dell'evento."
+         ],
+         "Show Comma After Location Street Address": [
+            "Mostra la virgola dopo l'indirizzo della posizione"
+         ],
+         "Choose to show or hide the comma after the location street address.": [
+            "Scegli di mostrare o nascondere la virgola dopo l'indirizzo della località."
+         ],
+         "Show Location Locality": [
+            "Mostra posizione Località"
+         ],
+         "Choose to show or hide the event location locality.": [
+            "Scegli di mostrare o nascondere la località del luogo dell'evento."
+         ],
+         "Show Comma After Location Locality": [
+            "Mostra la virgola dopo la posizione Località"
+         ],
+         "Choose to show or hide the comma after the location locality.": [
+            "Scegli di mostrare o nascondere la virgola dopo la località del luogo."
+         ],
+         "Show Location State": [
+            "Mostra lo stato della posizione"
+         ],
+         "Choose to show or hide the event location State.": [
+            "Scegli di mostrare o nascondere lo stato del luogo dell'evento."
+         ],
+         "Show Comma After Location State/Province": [
+            "Mostra la virgola dopo la località Stato/provincia"
+         ],
+         "Choose to show or hide the comma after the location state/province.": [
+            "Scegli di mostrare o nascondere la virgola dopo lo stato/provincia della località."
+         ],
+         "Show Location Postal Code": [
+            "Mostra il codice postale della località"
+         ],
+         "Choose to show or hide the event location postal code.": [
+            "Scegli di mostrare o nascondere il codice postale del luogo dell'evento."
+         ],
+         "Show Comma After Location Postal Code": [
+            "Mostra la virgola dopo il codice postale della località"
+         ],
+         "Choose to show or hide the comma after the location postal code.": [
+            "Scegli di mostrare o nascondere la virgola dopo il codice postale della posizione."
+         ],
+         "Show Location Country": [
+            "Mostra Paese di posizione"
+         ],
+         "Choose to show or hide the event location country.": [
+            "Scegli di mostrare o nascondere il paese in cui si trova l'evento."
+         ],
+         "Show Comma After Location Country": [
+            "Mostra la virgola dopo il paese della posizione"
+         ],
+         "Choose to show or hide the comma after the location country.": [
+            "Scegli di mostrare o nascondere la virgola dopo il paese della località."
+         ],
+         "Show Postal Code Before Locality": [
+            "Mostra il codice postale prima della località"
+         ],
+         "Choose to change the order of the location items to move the postal code in front of the locality.": [
+            "Scegliere di modificare l'ordine degli elementi della posizione per spostare il codice postale davanti alla località."
+         ],
+         "Show Organizer": [
+            "Mostra Organizzatore"
+         ],
+         "Choose to show or hide the event Organizer.": [
+            "Scegli di mostrare o nascondere l'Organizzatore dell'evento."
+         ],
+         "Show Price": [
+            "Mostra Prezzo"
+         ],
+         "Choose to show or hide the event price.": [
+            "Scegli di mostrare o nascondere il prezzo dell'evento."
+         ],
+         "Price Label": [
+            "Etichetta del prezzo"
+         ],
+         "Enter custom text for the price label that displays on the frontend.": [
+            "Inserisci un testo personalizzato per l'etichetta del prezzo visualizzata sul frontend."
+         ],
+         "Show Ticket": [
+            "Mostra biglietto"
+         ],
+         "Ticket Label": [
+            "Etichetta del biglietto"
+         ],
+         "Show Purchase Now Link": [
+            "Mostra il collegamento Acquista ora"
+         ],
+         "Choose to show or hide the text and link to purchase tickets.": [
+            "Scegli di mostrare o nascondere il testo e il collegamento per acquistare i biglietti."
+         ],
+         "Show Places Left": [
+            "Mostra luoghi rimasti"
+         ],
+         "Choose to show or hide the number of tickets left.": [
+            "Scegli di mostrare o nascondere il numero di biglietti rimasti."
+         ],
+         "Show RSVP": [
+            "Mostra risposta"
+         ],
+         "Choose to show the event RSVP link to the single event page if the event has a RSVP associated with it.": [
+            "Scegli di mostrare il collegamento RSVP dell'evento alla pagina del singolo evento se all'evento è associato un RSVP."
+         ],
+         "RSVP Label": [
+            "Etichetta RSVP"
+         ],
+         "Enter custom text for the rsvp label that displays on the frontend.": [
+            "Inserisci un testo personalizzato per l'etichetta RSVP visualizzata sul frontend."
+         ],
+         "Show Respond Now Link": [
+            "Mostra il collegamento Rispondi adesso"
+         ],
+         "Choose to show or hide the text and link to respond to the RSVP.": [
+            "Scegli di mostrare o nascondere il testo e il collegamento per rispondere alla risposta."
+         ],
+         "Choose to show or hide the number of RSVP places left.": [
+            "Scegli di mostrare o nascondere il numero di posti RSVP rimasti."
+         ],
+         "Show Category": [
+            "Mostra categoria"
+         ],
+         "Choose to show or hide the event excerpt.": [
+            "Scegli di mostrare o nascondere l'estratto dell'evento."
+         ],
+         "Category Label": [
+            "Etichetta di categoria"
+         ],
+         "Hide Comma After Categories": [
+            ""
+         ],
+         "Show Tags": [
+            "Mostra tag"
+         ],
+         "Choose to show or hide the event tags.": [
+            "Scegli di mostrare o nascondere i tag dell'evento."
+         ],
+         "Hide Comma After Tags": [
+            ""
+         ],
+         "Show Website": [
+            "Mostra Sito Web"
+         ],
+         "Choose to show or hide the event website URL.": [
+            "Scegli di mostrare o nascondere l'URL del sito web dell'evento."
+         ],
+         "Show Excerpt": [
+            "Mostra riassunto"
+         ],
+         "Show Labels/Icons": [
+            "Mostra etichette/icone"
+         ],
+         "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details.": [
+            "Scegli di aggiungere etichette o icone prima di ogni elemento dell'evento. Questa impostazione viene utilizzata al meglio con l'opzione per impilare i dettagli dell'evento."
+         ],
+         "None": [
+            "Nessuna"
+         ],
+         "Labels": [
+            "Etichette"
+         ],
+         "Icons": [
+            "Icone"
+         ],
+         "Labels And Icons": [
+            "Etichette e icone"
+         ],
+         "Stack Labels/Icons": [
+            "Etichette/icone dello stack"
+         ],
+         "Choose to stack each of the labels/icons on their own lines above the event detail instead of on the left.": [
+            "Scegli di impilare ciascuna delle etichette / icone sulle proprie linee sopra i dettagli dell'evento anziché a sinistra."
+         ],
+         "Show Colon After Labels": [
+            "Mostra due punti dopo le etichette"
+         ],
+         "Choose to show a colon after the labels text.": [
+            "Scegliere di visualizzare i due punti dopo il testo delle etichette."
+         ],
+         "Event Selection": [
+            "Selezione dell'evento"
+         ],
+         "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the feed. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range.": [
+            "Tutti gli eventi è l'impostazione predefinita per visualizzare tutti gli eventi. Eventi dinamici consente di posizionare il modulo in un layout Divi Theme Builder per visualizzare dinamicamente gli eventi in base all'assegnazione del modello. Eventi correlati viene utilizzato nelle pagine dei singoli eventi per nascondere l'evento corrente e mostrare altri eventi correlati all'evento corrente. Eventi in primo piano mostra solo gli eventi in primo piano nel feed. La selezione eventi personalizzati ti dà il pieno controllo per utilizzare i segni di spunta per selezionare gli eventi in base a criteri specifici come categoria, organizzatore, luogo e intervallo di date."
+         ],
+         "All Events": [
+            "Tutti gli eventi"
+         ],
+         "Featured Events": [
+            "Eventi in primo piano"
+         ],
+         "Custom Events Selection": [
+            "Selezione eventi personalizzati"
+         ],
+         "Categories": [
+            "Categorie"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more categories are selected.": [
+            "Personalizza quali eventi mostrare nel feed per categoria. Tutti gli eventi verranno visualizzati per impostazione predefinita a meno che non siano selezionate una o più categorie."
+         ],
+         "Organizers": [
+            "Organizzatrici"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more organizer are selected.": [
+            "Personalizza quali eventi mostrare nel feed per categoria. Tutti gli eventi verranno visualizzati per impostazione predefinita a meno che non siano selezionati uno o più organizzatori."
+         ],
+         "Venues": [
+            "Locali"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more veneues are selected.": [
+            "Personalizza quali eventi mostrare nel feed per categoria. Tutti gli eventi verranno visualizzati per impostazione predefinita, a meno che non siano selezionate una o più sedi."
+         ],
+         "Series": [
+            "Serie"
+         ],
+         "Customize which events show in the feed by venue. All events will show by default unless one or more venues are selected.": [
+            "Personalizza quali eventi mostrare nel feed in base all'organizzatore. Tutti gli eventi verranno visualizzati per selezionare uno predefinito, a meno che non siano o più organizzatori."
+         ],
+         "Number Of Events Per Day": [
+            "Numero di eventi al giorno"
+         ],
+         "Default": [
+            "Predefinito"
+         ],
+         "Set the maximum number of events that show each day in the month calendar view.": [
+            "Imposta il numero massimo di eventi che vengono visualizzati ogni giorno nella visualizzazione del calendario mensile."
+         ],
+         "Limit Loading Of Past/Future Events": [
+            "Limita il caricamento di eventi passati/futuri"
+         ],
+         "Choose to limit how far in the past and future events should load in the calendar.": [
+            "Scegli di limitare fino a che punto gli eventi passati e futuri dovrebbero essere caricati nel calendario."
+         ],
+         "Hide Past Events": [
+            "Nascondi eventi passati"
+         ],
+         "Choose to hide past events from showing in the calendar.": [
+            "Scegli di nascondere gli eventi passati dalla visualizzazione nel calendario."
+         ],
+         "Number Of Past Months To Load": [
+            "Numero di mesi passati da caricare"
+         ],
+         "Enter a number of months to set the limit on how far in the past events should load and show in the calendar.": [
+            "Inserisci un numero di mesi per impostare il limite per quanto tempo gli eventi passati devono essere caricati e visualizzati nel calendario."
+         ],
+         "Number Of Future Months To Load": [
+            "Numero di mesi futuri da caricare"
+         ],
+         "Enter a number of months to set the limit on how far in the future events should load and show in the calendar.": [
+            "Inserisci un numero di mesi per impostare il limite per quanto tempo gli eventi futuri devono essere caricati e visualizzati nel calendario."
+         ],
+         "Limit Navigation Range": [
+            "Limita la portata di navigazione"
+         ],
+         "Choose to prevent the user from navigating or viewing months beyond the selected number of past or future months limit.": [
+            "Scegliere di impedire all'utente di navigare o visualizzare i mesi oltre il limite del numero selezionato di mesi passati o futuri."
+         ],
+         "Disable Navigation": [
+            "Disabilita la navigazione"
+         ],
+         "Hide Months Beyond Range": [
+            "Nascondi mesi oltre l'intervallo"
+         ],
+         "Only Show Featured Events": [
+            "Mostra solo eventi in primo piano"
+         ],
+         "Choose to only show featured events in the calendar.": [
+            "Scegli di mostrare solo gli eventi in primo piano nel calendario."
+         ],
+         "Day of the Week Name": [
+            "Nome del giorno della settimana"
+         ],
+         "Choose whether the days of the week should be abbreviated to show the full name.": [
+            "Scegli se i giorni della settimana devono essere abbreviati per mostrare il nome completo."
+         ],
+         "Abbreviated": [
+            "Abbreviata"
+         ],
+         "Full Name": [
+            "Nome completo"
+         ],
+         "Days of Week Background Color": [
+            "Colore di sfondo dei giorni della settimana"
+         ],
+         "Add a background color to the days of the week.": [
+            "Aggiungi un colore di sfondo ai giorni della settimana."
+         ],
+         "Calendars Days Background Color": [
+            "Colore di sfondo di giorni di calendari"
+         ],
+         "Add a background color to the days on the calendar.": [
+            "Aggiungi un colore di sfondo ai giorni del calendario."
+         ],
+         "Current Calendar Day Background Color": [
+            "Colore di sfondo del giorno di calendario corrente"
+         ],
+         "Set the background color for the current day on the calendar.": [
+            "Imposta il colore di sfondo per il giorno corrente sul calendario."
+         ],
+         "Current Calendar Day Text Color": [
+            "Colore del testo del giorno di calendario corrente"
+         ],
+         "Set the text color for the current day on the calendar.": [
+            "Imposta il colore del testo per il giorno corrente sul calendario."
+         ],
+         "Past Calendar Days Background Color": [
+            "Colore di sfondo dei giorni di calendario passati"
+         ],
+         "Set the background color for the past days on the calendar.": [
+            "Imposta il colore di sfondo degli ultimi giorni sul calendario."
+         ],
+         "Past Calendar Days Text Color": [
+            "Colore del testo dei giorni di calendario passati"
+         ],
+         "Set the text color for the past days on the calendar.": [
+            "Imposta il colore del testo per gli ultimi giorni sul calendario."
+         ],
+         "Other Month Days Text Opacity": [
+            ""
+         ],
+         "Events Background Color": [
+            "Colore di sfondo degli eventi"
+         ],
+         "Set the background color for the upcoming events.": [
+            "Imposta il colore di sfondo per i prossimi eventi."
+         ],
+         "Navigation Button Background Color": [
+            "Colore di sfondo del pulsante di navigazione"
+         ],
+         "Set the background color for the calendar navigation.": [
+            "Imposta il colore di sfondo per la navigazione del calendario."
+         ],
+         "Navigation Button Text Color": [
+            "Colore del testo del pulsante di navigazione"
+         ],
+         "Set the text color for the calendar navigation.": [
+            "Imposta il colore del testo per la navigazione nel calendario."
+         ],
+         "View Buttons Background Color": [
+            "Colore di sfondo dei pulsanti di visualizzazione"
+         ],
+         "Set the background color for the view buttons.": [
+            "Imposta il colore di sfondo per i pulsanti di visualizzazione."
+         ],
+         "View Buttons Text Color": [
+            "Colore del testo dei pulsanti di visualizzazione"
+         ],
+         "Set the text color for the view buttons.": [
+            "Imposta il colore del testo per i pulsanti di visualizzazione."
+         ],
+         "Current View Button Background Color": [
+            "Colore di sfondo del pulsante di visualizzazione corrente"
+         ],
+         "Set the background color for the current view button.": [
+            "Imposta il colore di sfondo per il pulsante di visualizzazione corrente."
+         ],
+         "Current View Button Text Color": [
+            "Colore del testo del pulsante di visualizzazione corrente"
+         ],
+         "Set the text color for the current view button.": [
+            "Imposta il colore del testo per il pulsante di visualizzazione corrente."
+         ],
+         "Background Color": [
+            "Colore di sfondo"
+         ],
+         "Set the background color for the calendar Details.": [
+            "Imposta il colore di sfondo per i dettagli del calendario."
+         ],
+         "Details Link Color": [
+            "Dettagli Colore collegamento"
+         ],
+         "Choose a color for the link text in the event details.": [
+            "Scegli un colore per il testo del link nei dettagli dell'evento."
+         ],
+         "Details Icon Color": [
+            "Dettagli Icona Colore"
+         ],
+         "Choose a color for the icons in the event details.": [
+            "Scegli un colore per le icone nei dettagli dell'evento."
+         ],
+         "Events Margin": [
+            "Margine eventi"
+         ],
+         "Adjust the spacing around the outside of the upcoming events.": [
+            "Regola la spaziatura intorno all'esterno dei prossimi eventi."
+         ],
+         "Events Padding": [
+            "Imbottitura per eventi"
+         ],
+         "Adjust the spacing around the inside of the upcoming events.": [
+            "Regola la spaziatura all'interno dei prossimi eventi."
+         ],
+         "Days of the Week Padding": [
+            "Imbottitura dei giorni della settimana"
+         ],
+         "Adjust the spacing around the inside of the days of the week": [
+            "Regola la spaziatura all'interno dei giorni della settimana"
+         ],
+         "Calendar Days Padding": [
+            "Imbottitura dei giorni del calendario"
+         ],
+         "Adjust the spacing around the inside of the days of the week.": [
+            "Regola la spaziatura all'interno dei giorni della settimana."
+         ],
+         "Navigation Buttons Margin": [
+            "Margine dei pulsanti di navigazione"
+         ],
+         "Adjust the spacing around the outside of the navigation buttons.": [
+            "Regola la spaziatura all'esterno dei pulsanti di navigazione."
+         ],
+         "Navigation Buttons Padding": [
+            "Imbottitura dei pulsanti di navigazione"
+         ],
+         "Adjust the spacing around the inside of the navigation buttons.": [
+            "Regola la spaziatura all'interno dei pulsanti di navigazione."
+         ],
+         "View Buttons Margin": [
+            "Visualizza il margine dei pulsanti"
+         ],
+         "Adjust the spacing around the outside of the View buttons.": [
+            "Regola la spaziatura attorno all'esterno dei pulsanti Visualizza."
+         ],
+         "View Buttons Padding": [
+            "Visualizza l'imbottitura dei pulsanti"
+         ],
+         "Adjust the spacing around the inside of the View buttons.": [
+            "Regola la spaziatura all'interno dei pulsanti Visualizza."
+         ],
+         "Calendar Days Border Width": [
+            "Larghezza del bordo dei giorni di calendario"
+         ],
+         "Set the border width for the days on the calendar.": [
+            "Imposta la larghezza del bordo per i giorni del calendario."
+         ],
+         "Calendar Days Border Color": [
+            "Colore del bordo dei giorni di calendario"
+         ],
+         "Choose a border color for the days on the calendar.": [
+            "Scegli un colore del bordo per i giorni del calendario."
+         ],
+         "Days of Week Border Width": [
+            "Larghezza del bordo dei giorni della settimana"
+         ],
+         "Set the border width for the days of the week.": [
+            "Imposta la larghezza del bordo per i giorni della settimana."
+         ],
+         "Days of Week Border Color": [
+            "Colore del bordo dei giorni della settimana"
+         ],
+         "Choose a border color for the days of the week.": [
+            "Scegli un colore del bordo per i giorni della settimana."
+         ],
+         "Disable Days Of The Week": [
+            "Disabilita i giorni della settimana"
+         ],
+         "Sunday": [
+            "Domenica"
+         ],
+         "Monday": [
+            "Lunedì"
+         ],
+         "Tuesday": [
+            "Martedì"
+         ],
+         "Wednesday": [
+            "Mercoledì"
+         ],
+         "Thursday": [
+            "Giovedì"
+         ],
+         "Friday": [
+            "Venerdì"
+         ],
+         "Saturday": [
+            "Sabato"
+         ],
+         "Choose which days of the week to show or hide in the calendar. All days show by default. Selecting a day will disable it from showing in the calendar.": [
+            "Scegli i giorni della settimana da mostrare o nascondere nel calendario. Tutti i giorni vengono visualizzati per impostazione predefinita. La selezione di un giorno ne disabiliterà la visualizzazione nel calendario."
+         ],
+         "Week Starts On": [
+            "La settimana inizia il"
+         ],
+         "Choose which day of the week should be the first day in the calendar view.": [
+            "Scegli quale giorno della settimana dovrebbe essere il primo giorno nella vista calendario."
+         ],
+         "Hide Time Range In Week and Day Views": [
+            ""
+         ],
+         "Choose to hide the hour intervals in the Week and Day views by time range.": [
+            ""
+         ],
+         "Start Time For Hidden Time Range": [
+            ""
+         ],
+         "Enter the start time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            ""
+         ],
+         "End Time For Hidden Time Range": [
+            ""
+         ],
+         "Enter the end time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            ""
+         ],
+         "Show Specific Month By Default": [
+            ""
+         ],
+         "Choose a specific month as the first month a visitor will see in the calendar when they view the page. If you only want to show this specific month without viewing others, you can disable the navigation buttons.": [
+            ""
+         ],
+         "January": [
+            "Gennaio"
+         ],
+         "February": [
+            "Febbraio"
+         ],
+         "March": [
+            "Marzo"
+         ],
+         "April": [
+            "Aprile"
+         ],
+         "May": [
+            "Maggio"
+         ],
+         "June": [
+            "Giugno"
+         ],
+         "July": [
+            "Luglio"
+         ],
+         "August": [
+            "Agosto"
+         ],
+         "September": [
+            "Settembre"
+         ],
+         "October": [
+            "Ottobre"
+         ],
+         "November": [
+            "Novembre"
+         ],
+         "December": [
+            "Dicembre"
+         ],
+         "Choose which specific year you want to show.": [
+            ""
+         ],
+         "Show Canceled And Postponed Events": [
+            "Mostra eventi annullati e posticipati"
+         ],
+         "Choose to show canceled and postponed events in the calendar. A badge will be displayed on the event.": [
+            "Scegli di mostrare gli eventi annullati e posticipati nel calendario. Un badge verrà visualizzato sull'evento."
+         ],
+         "Show Virtual Events": [
+            "Mostra eventi virtuali"
+         ],
+         "Choose to show virtual events in the calendar. A badge will be displayed on the event.": [
+            "Scegli di mostrare gli eventi virtuali nel calendario. Un badge verrà visualizzato sull'evento."
+         ],
+         "Show Hybrid Events": [
+            "Mostra eventi ibridi"
+         ],
+         "Choose to show hybrid events in the calendar. A badge will be displayed on the event.": [
+            "Scegli di mostrare gli eventi ibridi nel calendario. Un badge verrà visualizzato sull'evento."
+         ],
+         "Show Recurring Events": [
+            "Mostra eventi ricorrenti"
+         ],
+         "Choose to show all recurring events in the calendar. ": [
+            "Scegli di mostrare tutti gli eventi ricorrenti nel calendario. "
+         ],
+         "Single Event Page Links": [
+            "Collegamenti a pagine di eventi singoli"
+         ],
+         "Choose to disable or replace the links to the single event page.": [
+            "Scegli di disabilitare o sostituire i collegamenti alla pagina del singolo evento."
+         ],
+         "Disable Links": [
+            "Disabilita collegamenti"
+         ],
+         "Replace With Custom Link": [
+            "Sostituisci con collegamento personalizzato"
+         ],
+         "Redirect To Website Link": [
+            "Reindirizzamento al collegamento al sito web"
+         ],
+         "Disable Event Calendar Title Link": [
+            "Disattiva il collegamento del titolo del calendario degli eventi"
+         ],
+         "Choose to disable the event calendar title from linking to the single event page.": [
+            "Scegli di disabilitare il collegamento del titolo del calendario degli eventi alla pagina del singolo evento."
+         ],
+         "Disable Event Title Link": [
+            "Disabilita collegamento titolo evento"
+         ],
+         "Choose to disable the event title from linking to the single event page.": [
+            "Scegliere di disabilitare il titolo dell'evento dal collegamento alla pagina del singolo evento."
+         ],
+         "Disable Event Image Link": [
+            "Disabilita collegamento immagine evento"
+         ],
+         "Choose to disable the event featured image from linking to the single event page.": [
+            "Scegli di disabilitare l'immagine in primo piano dell'evento dal collegamento alla pagina del singolo evento."
+         ],
+         "Disable Event Button Link": [
+            "Disabilita collegamento pulsante evento"
+         ],
+         "Choose to disable the event more info button from linking to the single event pages.": [
+            "Scegli di disabilitare il pulsante Per ulteriori informazioni sull'evento dal collegamento alle pagine del singolo evento."
+         ],
+         "Custom Single Event Page Link URL": [
+            "URL di collegamento alla pagina evento singolo personalizzato"
+         ],
+         "Enter a custom URL to use instead of the default single event page link.": [
+            "Immettere un URL personalizzato da utilizzare al posto del collegamento predefinito alla pagina dell'evento singolo."
+         ],
+         "Custom Single Event Page Link Target": [
+            "Target di collegamento alla pagina evento singolo personalizzato"
+         ],
+         "Choose whether the custom single event page link opens in the same window or new tab.": [
+            "Scegli se il collegamento alla pagina dell'evento singolo personalizzato si apre nella stessa finestra o in una nuova scheda."
+         ],
+         "In The Same Window": [
+            "Nella stessa finestra"
+         ],
+         "In A New Tab": [
+            "In una nuova scheda"
+         ],
+         "Enable Category Links": [
+            "Abilita i collegamenti alle categorie"
+         ],
+         "Choose to add links to the categories to link to their own archive pages.": [
+            "Scegliere di aggiungere collegamenti alle categorie per collegarsi alle proprie pagine di archivio."
+         ],
+         "Category Links Target": [
+            "Destinazione collegamenti di categoria"
+         ],
+         "Choose whether the category page links open in the same window or new tab.": [
+            "Scegli se i collegamenti alla pagina della categoria si aprono nella stessa finestra o in una nuova scheda."
+         ],
+         "Choose whether the organizer links open in the same window or new tab.": [
+            "Scegli se i collegamenti dell'organizzatore si aprono nella stessa finestra o in una nuova scheda."
+         ],
+         "Enable Organizer Links": [
+            "Abilita collegamenti dell'organizzatore"
+         ],
+         "Choose to add links to the organizers to link to their own archive pages.": [
+            "Scegli di aggiungere collegamenti agli organizzatori per collegarti alle loro pagine di archivio."
+         ],
+         "Organizer Links Target": [
+            "L'organizzatore collega l'obiettivo"
+         ],
+         "Enable Venue Links": [
+            "Abilita collegamenti alla sede"
+         ],
+         "Choose to add links to the venues to link to their own archive pages.": [
+            "Scegli di aggiungere collegamenti alle sedi per collegarti alle proprie pagine di archivio."
+         ],
+         "Venue Links Target": [
+            "Destinazione link sede"
+         ],
+         "Choose whether the venue links open in the same window or new tab.": [
+            "Scegli se i link della sede si aprono nella stessa finestra o in una nuova scheda."
+         ],
+         "Website Link": [
+            "Link sito web"
+         ],
+         "Choose an option for displaying the website link.": [
+            "Scegli un'opzione per visualizzare il collegamento al sito web."
+         ],
+         "Show Default Text": [
+            "Mostra testo predefinito"
+         ],
+         "Show URL": [
+            "Mostra URL"
+         ],
+         "Show Custom Text": [
+            "Mostra testo personalizzato"
+         ],
+         "Custom Website Link Text": [
+            "Testo del collegamento al sito Web personalizzato"
+         ],
+         "Enter custom text for the website link.": [
+            "Immettere un testo personalizzato per il collegamento al sito Web."
+         ],
+         "Website Link Target": [
+            "Destinazione del collegamento al sito web"
+         ],
+         "Image Aspect Ratio": [
+            "Proporzioni immagine"
+         ],
+         "Set the aspect ratio of the event featured image.": [
+            "Imposta le proporzioni dell'immagine in primo piano dell'evento."
+         ],
+         "Square 1:1": [
+            "Quadrato 1:1"
+         ],
+         "Landscape 16:9": [
+            "Paesaggio 16:9"
+         ],
+         "Landscape 4:3": [
+            "Paesaggio 4:3"
+         ],
+         "Landscape 3:2": [
+            "Paesaggio 3:2"
+         ],
+         "Portrait 9:16": [
+            "Ritratto 9:16"
+         ],
+         "Portrait 3:4": [
+            "Ritratto 3:4"
+         ],
+         "Portrait 2:3": [
+            "Ritratto 2:3"
+         ],
+         "Original As Uploaded": [
+            "Originale come caricato"
+         ],
+         "Tooltip Image Alignment": [
+            "Allineamento immagine descrizione comando"
+         ],
+         "Choose to align the event featured image to the left, center, or right.": [
+            "Scegli di allineare l'immagine in primo piano dell'evento a sinistra, al centro o a destra."
+         ],
+         "Calendar Thumbnail Alignment": [
+            "Allineamento delle miniature del calendario"
+         ],
+         "Image Width": [
+            "Larghezza immagine"
+         ],
+         "Manually set a fixed width for the event featured image.": [
+            "Imposta manualmente una larghezza fissa per l'immagine in primo piano dell'evento."
+         ],
+         "Image Height": [
+            "Altezza immagine"
+         ],
+         "Calendar Thumbnail Width": [
+            "Larghezza miniatura del calendario"
+         ],
+         "Calendar Thumbnail Height": [
+            "Altezza miniatura del calendario"
+         ],
+         "Tag": [
+            "Etichetta"
+         ],
+         "Sold Out": [
+            "Esaurito"
+         ],
+         "Events Carousel": [
+            "Carosello Eventi"
+         ],
+         "Elements": [
+            "Elementi"
+         ],
+         "Carousel Options": [
+            "Opzioni carosello"
+         ],
+         "More Info Button": [
+            "Pulsante Ulteriori informazioni"
+         ],
+         "No Results Message": [
+            "Nessun messaggio di risultati"
+         ],
+         "Layout": [
+            "Layout"
+         ],
+         "Image": [
+            "Immagine"
+         ],
+         "Carousel": [
+            "Carosello"
+         ],
+         "Image Border": [
+            "Bordo immagine"
+         ],
+         "Navigation Border": [
+            "Bordo di navigazione"
+         ],
+         "Event Border": [
+            "Confine evento"
+         ],
+         "Image Box Shadow Settings": [
+            "Impostazioni dell'ombra della casella immagine"
+         ],
+         "Event Box Shadow Settings": [
+            "Impostazioni dell'ombra della casella evento"
+         ],
+         "Add and customize the box shadow for the individual events with all the standard box shadow settings.": [
+            "Aggiungi e personalizza l'ombra del riquadro per i singoli eventi con tutte le impostazioni dell'ombra del riquadro standard."
+         ],
+         "Customize and style the event title text with all the standard font and text settings.": [
+            "Personalizza e applica uno stile al testo del titolo dell'evento con tutte le impostazioni standard di carattere e testo."
+         ],
+         "Excerpt": [
+            "Estratto"
+         ],
+         "Customize and style the event excerpt text with all the standard font and text settings.": [
+            "Personalizza e applica uno stile al testo dell'estratto dell'evento con tutti i caratteri standard e le impostazioni del testo."
+         ],
+         "Sizing": [
+            "Dimensionamento"
+         ],
+         "Enable this feature to customize the appearance of the button": [
+            "Abilita questa funzione per personalizzare l'aspetto del pulsante"
+         ],
+         "Rows can be aligned to the left, right or center. By default, rows are centered within their parent section.": [
+            "Le righe possono essere allineate a sinistra, a destra o al centro. Per impostazione predefinita, le righe sono centrate all'interno della loro sezione padre."
+         ],
+         "Divi Events Calendar": [
+            "Divi Calendario Eventi"
+         ],
+         "Divi Events Calendar ": [
+            "Usa il codice funzione del calendario degli eventi "
+         ],
+         "shortcode_param": [
+            "shortcode_param"
+         ],
+         "Total number of events to show.": [
+            "Numero totale di eventi da mostrare."
+         ],
+         "Dynamic Event Content": [
+            "Contenuto dinamico dell'evento"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display event categories for the current category or page. This will also work on the single event pages and for the Theme Builder search results page!": [
+            "Scegli di attivare o disattivare il contenuto dinamico per il modulo, che ti consente di posizionare il modulo in un layout Divi Theme Builder per visualizzare dinamicamente le categorie di eventi per la categoria o pagina corrente. Questo funzionerà anche sulle pagine dei singoli eventi e sulla pagina dei risultati di ricerca di Theme Builder!"
+         ],
+         "Show Featured Image": [
+            "Mostra Immagine in Evidenza"
+         ],
+         "Choose to show or hide the event organizer.": [
+            "Scegli di mostrare o nascondere l'organizzatore dell'evento."
+         ],
+         "Choose to show or hide the event category.": [
+            "Scegli di mostrare o nascondere la categoria dell'evento."
+         ],
+         "Show More Info Button": [
+            "Pulsante Mostra ulteriori informazioni"
+         ],
+         "Choose to show or hide the event more info button.": [
+            "Scegli di mostrare o nascondere il pulsante per maggiori informazioni sull'evento."
+         ],
+         "Show Prepositions & Dividers": [
+            "Mostra preposizioni e divisori"
+         ],
+         "Choose to show or hide the prepositions and dividers in the event details. This setting is best used with the option to stack event details.": [
+            "Scegli di mostrare o nascondere le preposizioni e i divisori nei dettagli dell'evento. Questa impostazione viene utilizzata al meglio con l'opzione per impilare i dettagli dell'evento."
+         ],
+         "Stack Event Details": [
+            "Impila i dettagli dell'evento"
+         ],
+         "Choose to stack each of the event details on their own lines instead of showing them in the default sentence format.": [
+            "Scegli di impilare ciascuno dei dettagli dell'evento su righe separate invece di mostrarli nel formato frase predefinito."
+         ],
+         "Show Labels Or Icons": [
+            "Mostra etichette o icone"
+         ],
+         "Events Count": [
+            "Conteggio appuntamenti"
+         ],
+         "Choose the total number of events to show in the feed. Remember, you can use pagination options as well for the website visitor to load more events.": [
+            "Scegli il numero totale di eventi da mostrare nel feed. Ricorda, puoi utilizzare anche le opzioni di impaginazione per consentire al visitatore del sito Web di caricare più eventi."
+         ],
+         "Included Categories": [
+            "Categorie incluse"
+         ],
+         "Choose which event categories you would like to show in the feed.": [
+            "Scegli le categorie di eventi che desideri mostrare nel feed."
+         ],
+         "Excerpt Length": [
+            "Lunghezza Estratto"
+         ],
+         "If you are showing the event excerpt, this setting allows you to set a specific character limit for the text. The WordPress default is 270 characters.": [
+            "Se stai mostrando l'estratto dell'evento, questa impostazione ti consente di impostare un limite di caratteri specifico per il testo. L'impostazione predefinita di WordPress è 270 caratteri."
+         ],
+         "Events Offset Number": [
+            "Numero di offset eventi"
+         ],
+         "Choose how many events you want to skip in the feed. This is helpful if you want to feature one event at the top in a different module or style, then add a second module and start with the second event by inputting the number 1.": [
+            "Scegli quanti eventi vuoi saltare nel feed. Questo è utile se vuoi presentare un evento in alto in un modulo o uno stile diverso, quindi aggiungi un secondo modulo e inizia con il secondo evento inserendo il numero 1."
+         ],
+         "Only Show Past Events": [
+            "Mostra solo eventi passati"
+         ],
+         "Choose to use the module to show an archive of past events instead of upcoming events.": [
+            "Scegli di utilizzare il modulo per mostrare un archivio di eventi passati invece di eventi imminenti."
+         ],
+         "Columns": [
+            "Colonne"
+         ],
+         "Choose the number of columns you want to use to display your events. Note that the number of columns is sometimes dependent on the alignment options chosen.": [
+            "Scegli il numero di colonne che desideri utilizzare per visualizzare i tuoi eventi. Si noti che il numero di colonne a volte dipende dalle opzioni di allineamento scelte."
+         ],
+         "1 Column": [
+            "1 Colonna"
+         ],
+         "2 Columns": [
+            "2 Colonne"
+         ],
+         "3 Columns": [
+            "3 Colonne"
+         ],
+         "4 Columns": [
+            "4 Colonne"
+         ],
+         "Alignment": [
+            "Allineamento"
+         ],
+         "Choose the alignment of the event featured image and details. Note that the alignment is sometimes dependent on the number of columns chosen.": [
+            "Scegli l'allineamento dell'immagine e dei dettagli in primo piano dell'evento. Si noti che l'allineamento a volte dipende dal numero di colonne scelte."
+         ],
+         "Image Left, Details Right": [
+            "Immagine a sinistra, dettagli a destra"
+         ],
+         "Image Top,  Details  Bottom": [
+            "Immagine in alto, dettagli in basso"
+         ],
+         "Image Right, Details Left": [
+            "Immagine a destra, dettagli a sinistra"
+         ],
+         "Event Background Color": [
+            "Colore di sfondo dell'evento"
+         ],
+         "Set a color for the background of the individual events.": [
+            "Impostare un colore per lo sfondo dei singoli eventi."
+         ],
+         "You can pick unique background colors for Events.": [
+            "Puoi scegliere colori di sfondo unici per gli eventi."
+         ],
+         "Icon Color Picker": [
+            "Selettore colore icona"
+         ],
+         "Label Color Picker": [
+            "Selettore colore etichetta"
+         ],
+         "Navigation Background Color": [
+            "Colore Sfondo Navigazione"
+         ],
+         "You can pick unique background colors for Event Carousel Arrows.": [
+            "Puoi scegliere colori di sfondo unici per le frecce del carosello di eventi."
+         ],
+         "Event Margin": [
+            "Margine dell'evento"
+         ],
+         "Adjust the spacing around the outside of the individual events.": [
+            "Regola la spaziatura intorno all'esterno dei singoli eventi."
+         ],
+         "Event Padding": [
+            "Imbottitura per eventi"
+         ],
+         "Adjust the spacing around the inside of the individual events.": [
+            "Adjust the spacing around the inside of the individual events."
+         ],
+         "More Info Button Text": [
+            "Ulteriori informazioni Testo del pulsante"
+         ],
+         "Enter custom text for the button.": [
+            "Immettere il testo personalizzato per il pulsante."
+         ],
+         "Button Text": [
+            "Testo Pulsante"
+         ],
+         "Post button.": [
+            "Pulsante Pubblica."
+         ],
+         "Image Alignment": [
+            "Allineamento Immagine"
+         ],
+         "Image Margin": [
+            "Margine immagine"
+         ],
+         "Adjust the spacing around the outside of the event featured image.": [
+            "Regola la spaziatura intorno all'esterno dell'immagine in primo piano dell'evento."
+         ],
+         "Image Padding": [
+            "Imbottitura immagine"
+         ],
+         "Adjust the spacing around the inside of the event featured image.": [
+            "Regola la spaziatura all'interno dell'immagine in primo piano dell'evento."
+         ],
+         "Align To Bottom": [
+            "Allinea in basso"
+         ],
+         "Choose to align the button to the bottom.": [
+            "Scegli di allineare il pulsante in basso."
+         ],
+         "Show Navigation Arrows": [
+            "Mostra frecce di navigazione"
+         ],
+         "Choose to show or hide the carousel next and previous navigation arrows.": [
+            "Scegli di mostrare o nascondere le frecce di navigazione successiva e precedente del carosello."
+         ],
+         "Show Navigation Dots": [
+            "Mostra Punti di Navigazione"
+         ],
+         "Choose to show or hide the carousel navigation dots.": [
+            "Scegli di mostrare o nascondere i punti di navigazione del carosello."
+         ],
+         "Mouse Drag": [
+            "Trascinamento Mouse"
+         ],
+         "Enable the ability to drag the carousel slides using a mouse.": [
+            "Abilita la possibilità di trascinare le diapositive del carosello usando un mouse."
+         ],
+         "Touch Drag": [
+            "Tocca Trascina"
+         ],
+         "Enable the ability to drag the carousel slides on touch screens.": [
+            "Abilita la possibilità di trascinare le diapositive del carosello sui touch screen."
+         ],
+         "Navigation Font size": [
+            "Dimensione carattere di navigazione"
+         ],
+         "Manually set the font size for navigation link.": [
+            "Imposta manualmente la dimensione del carattere per il collegamento di navigazione."
+         ],
+         "Navigation Arrow Color": [
+            "Colore della freccia di navigazione"
+         ],
+         "Set a color for the carousel next and previous navigation arrows.": [
+            "Imposta un colore per le frecce di navigazione successiva e precedente del carosello."
+         ],
+         "Dot Navigation Color": [
+            "Colore navigazione punti"
+         ],
+         "Set a color for the carousel navigation dots.": [
+            "Imposta un colore per i punti di navigazione del carosello."
+         ],
+         "Active Dot Navigation Color": [
+            "Colore di navigazione punto attivo"
+         ],
+         "Set a color for the carousel navigation active dot.": [
+            "Impostare un colore per il punto attivo di navigazione nel carosello."
+         ],
+         "Autoplay": [
+            "Autoplay"
+         ],
+         "When enabled, carousel will start rotating automatically without the visitor needing to click the next and previous arrows.": [
+            "Quando abilitato, il carosello inizierà a ruotare automaticamente senza che il visitatore debba fare clic sulla freccia successiva e precedente."
+         ],
+         "Autoplay Speed": [
+            "Velocità Riproduzione Automatica"
+         ],
+         "Set the speed for the carousel automatic rotation in milliseconds. The higher the number the longer the pause between rotations.": [
+            "Impostare la velocità per la rotazione automatica del carosello in millisecondi. Più alto è il numero, più lunga è la pausa tra le rotazioni."
+         ],
+         "Continue Autoplay On Hover": [
+            "Continua la riproduzione automatica al passaggio del mouse"
+         ],
+         "Choose to contine the carousel rotation even on mouse hover.": [
+            "Scegli di continuare la rotazione del carosello anche al passaggio del mouse."
+         ],
+         "Enter custom text to show for the no results message.": [
+            "Immettere il testo personalizzato da visualizzare per il messaggio senza risultati."
+         ],
+         "There are no upcoming events at this time.": [
+            "Non ci sono eventi in questo momento."
+         ],
+         " by ": [
+            " di "
+         ],
+         "true": [
+            "vero"
+         ],
+         "at": [
+            "a"
+         ],
+         "in": [
+            "in"
+         ],
+         "View All %s": [
+            "Vedi Tutti gli %s"
+         ],
+         "&laquo; Older Entries": [
+            "&laquo; Elementi precedenti"
+         ],
+         "Next Entries &raquo;": [
+            "Elementi successivi &raquo;"
+         ],
+         "Free": [
+            "Gratuito"
+         ],
+         " All Day Event ": [
+            "Evento tutto il giorno"
+         ],
+         "at ": [
+            "a "
+         ],
+         "Events Feed": [
+            "Feed eventi"
+         ],
+         "Callout Box": [
+            "Riquadro callout"
+         ],
+         "Pagination": [
+            "Paginazione"
+         ],
+         "Google Calendar Button": [
+            "Pulsante Google Calendar"
+         ],
+         "ICAL Export Button": [
+            "Pulsante di esportazione ICAL"
+         ],
+         "Connection": [
+            "Connessione"
+         ],
+         "Callout": [
+            "Chiamare"
+         ],
+         "Paged Pagination": [
+            "Impaginazione impaginata"
+         ],
+         "Numeric Pagination": [
+            "Impaginazione numerica"
+         ],
+         "Details ": [
+            "Dettagli "
+         ],
+         "Add and customize the border for the event details with all the standard border settings.": [
+            "Aggiungi e personalizza il bordo per i dettagli dell'evento con tutte le impostazioni del bordo standard."
+         ],
+         "Add and customize the border for the event callout box with all the standard border settings.": [
+            "Aggiungi e personalizza il bordo per la casella di richiamo dell'evento con tutte le impostazioni del bordo standard."
+         ],
+         "Filter Border": [
+            "Filtra bordo"
+         ],
+         "Active Filter Border": [
+            "Bordo filtro attivo"
+         ],
+         "Details Box Shadow Settings": [
+            "Dettagli Casella Impostazioni ombra"
+         ],
+         "Add and customize the box shadow for the event details with all the standard box shadow settings.": [
+            "Aggiungi e personalizza l'ombra del riquadro per i dettagli dell'evento con tutte le impostazioni dell'ombra del riquadro standard."
+         ],
+         "Callout Box Shadow Settings": [
+            "Impostazioni dell'ombra della casella di chiamata"
+         ],
+         "Add and customize the box shadow for the event callout box with all the standard box shadow settings.": [
+            "Aggiungi e personalizza l'ombreggiatura del riquadro per la casella di richiamo dell'evento con tutte le impostazioni standard dell'ombreggiatura del riquadro."
+         ],
+         "Filter Box Shadow Settings": [
+            "Impostazioni dell'ombra della casella filtro"
+         ],
+         "Filter Dropdown Box Shadow Settings": [
+            "Impostazioni dell'ombra della casella a discesa del filtro"
+         ],
+         "Active Filter Box Shadow Settings": [
+            "Impostazioni ombra casella filtro attivo"
+         ],
+         "Callout Date": [
+            "Data di richiamo"
+         ],
+         "Callout Month": [
+            "Mese di richiamo"
+         ],
+         "Callout Day Of The Week": [
+            "Mese di richiamo"
+         ],
+         "Callout Year": [
+            "Anno di richiamo"
+         ],
+         "Callout Time": [
+            "Tempo di richiamo"
+         ],
+         "Customize and style the event results message text with all the standard font and text settings.": [
+            "Personalizza e applica uno stile al testo del messaggio dei risultati dell'evento con tutte le impostazioni standard di caratteri e testo."
+         ],
+         "Customize and style the event pagination text with all the standard font and text settings.": [
+            "Personalizza e imposta lo stile del testo dell'impaginazione dell'evento con tutte le impostazioni standard di caratteri e testo."
+         ],
+         "Label": [
+            "Etichetta"
+         ],
+         "Customize and style the lable text with all the standard font and text settings.": [
+            "Personalizza e modella il testo dell'etichetta con tutti i caratteri standard e le impostazioni del testo."
+         ],
+         "alignment of era": [
+            "allineamento dell'epoca"
+         ],
+         "Load More Button Pagination": [
+            "Carica più impaginazione pulsanti"
+         ],
+         "Connection ID": [
+            "ID connessione"
+         ],
+         "Enter a module connection identification keyword to link the functionality of multiple modules together.": [
+            "Immettere una parola chiave di identificazione della connessione del modulo per collegare insieme la funzionalità di più moduli."
+         ],
+         "Related Events": [
+            "Eventi correlati"
+         ],
+         "Events By Category,Tags, Organizer, Venue, Series, Time": [
+            ""
+         ],
+         "Same Tag": [
+            ""
+         ],
+         "Customize which events show in the feed by organizer. All events will show by default unless one or more organizers are selected.": [
+            "Personalizza quali eventi mostrare nel feed in base all'organizzatore. Tutti gli eventi verranno visualizzati per impostazione predefinita, a meno che non siano selezionati uno o più organizzatori."
+         ],
+         "Date Selection Type": [
+            "Tipo di selezione della data"
+         ],
+         "Choose to show either future or past events in the feed.": [
+            "Scegli di mostrare gli eventi futuri o passati nel feed."
+         ],
+         "Date Range": [
+            "Intervallo di date"
+         ],
+         "Relative Date": [
+            "Data relativa"
+         ],
+         "Date Range Start": [
+            "Inizio intervallo di date"
+         ],
+         "Choose a start date to customize which events show in the feed.": [
+            "Scegli una data di inizio per personalizzare gli eventi da mostrare nel feed."
+         ],
+         "Date Range End": [
+            "Fine intervallo di date"
+         ],
+         "Choose a End date to customize which events show in the feed.": [
+            "Scegli una data di fine per personalizzare gli eventi da mostrare nel feed."
+         ],
+         "Events Happening By Relative Date": [
+            "Eventi che accadono per data relativa"
+         ],
+         "Choose to display events based on when the event is happening relative to the current date.": [
+            "Scegli di visualizzare gli eventi in base a quando si verifica l'evento rispetto alla data corrente."
+         ],
+         "Today": [
+            "In data odierna"
+         ],
+         "This Week": [
+            "Questa settimana"
+         ],
+         "This Month": [
+            "Questo mese"
+         ],
+         "Choose to turn on or off dynamic content which allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment.": [
+            "Scegli di attivare o disattivare il contenuto dinamico che ti consente di posizionare il modulo in un layout Divi Theme Builder per visualizzare dinamicamente gli eventi in base all'assegnazione del modello."
+         ],
+         "Choose to show canceled and postponed events in the feed. A badge will be displayed on the event.": [
+            "Scegli di mostrare gli eventi annullati e posticipati nel feed. Un badge verrà visualizzato sull'evento."
+         ],
+         "Choose to show virtual events in the feed. A badge will be displayed on the event.": [
+            "Scegli di mostrare gli eventi virtuali nel feed. Un badge verrà visualizzato sull'evento."
+         ],
+         "Choose to show hybrid events in the feed. A badge will be displayed on the event.": [
+            "Scegli di mostrare gli eventi ibridi nel feed. Un badge verrà visualizzato sull'evento."
+         ],
+         "Show Virtual And Hybrid Events": [
+            "Mostra eventi virtuali e ibridi"
+         ],
+         "Choose to show all recurring events in the feed.": [
+            "Scegli di mostrare tutti gli eventi ricorrenti nel feed."
+         ],
+         "Limit Number Of Recurring Events To Show In Series": [
+            "Limita il numero di eventi ricorrenti da mostrare in serie"
+         ],
+         "Enter a number to set the maximum limit of events from each recurring events series to show in the feed at one time.": [
+            "Inserisci un numero per impostare il limite massimo di eventi di ciascuna serie di eventi ricorrenti da mostrare nel feed contemporaneamente."
+         ],
+         "Future": [
+            "Futuro"
+         ],
+         "Past": [
+            "Passato"
+         ],
+         "Both Past & Future": [
+            "Passato e futuro"
+         ],
+         "Cutoff Point For Ongoing Events": [
+            "Punto di interruzione per eventi in corso"
+         ],
+         "Choose the point for ongoing events in the feed.": [
+            "Scegli il punto per gli eventi in corso nel feed."
+         ],
+         "Show Ongoing Events Until End Date/Time Is Reached ": [
+            "Mostra gli eventi in corso fino al raggiungimento della data/ora di fine "
+         ],
+         "Hide Events If Start Date/Time Is Already Reached": [
+            "Nascondi eventi se la data/ora di inizio è già raggiunta"
+         ],
+         "First Day Of Event Only": [
+            ""
+         ],
+         "Details Date Format": [
+            "Dettagli Formato data"
+         ],
+         "Shorten Multi-Day Dates": [
+            "Riduci le date di più giorni"
+         ],
+         "Choose to only show the month and year of multi-day events once.": [
+            "Scegli di mostrare solo una volta il mese e l'anno degli eventi di più giorni."
+         ],
+         "Details Start Date Format": [
+            "Dettagli Formato data di inizio"
+         ],
+         "Show End Date": [
+            "Mostra data di fine"
+         ],
+         "Details Time Format": [
+            "Mostra data di fine"
+         ],
+         "Choose to abbreviate the event time zone.": [
+            "Scegli di abbreviare il fuso orario dell'evento."
+         ],
+         "Show Location State/Province": [
+            "Mostra posizione Stato/Provincia"
+         ],
+         "Choose to show or hide the event location state/province.": [
+            "Scegli di mostrare o nascondere lo stato/provincia del luogo dell'evento."
+         ],
+         "Choose to show or hide the event location country in the tooltip.": [
+            "Scegli di mostrare o nascondere il Paese del luogo dell'evento nel suggerimento."
+         ],
+         "Excerpt Content": [
+            "Contenuto estratto"
+         ],
+         "Show Description": [
+            "Mostra descrizione"
+         ],
+         "Choose which content to show in the except.": [
+            "Scegli quale contenuto mostrare nell'eccezione."
+         ],
+         "Show Callout Box": [
+            "Mostra casella didascalia"
+         ],
+         "Choose to show or hide the callout box.": [
+            "Scegli di mostrare o nascondere la casella del callout."
+         ],
+         "Show Callout Box Date": [
+            "Mostra data casella callout"
+         ],
+         "Choose to show or hide the  callout box date.": [
+            "Scegli di mostrare o nascondere la data del riquadro di richiamo."
+         ],
+         "Callout Box Date Format": [
+            "Formato data casella callout"
+         ],
+         "Show Callout Box Month": [
+            "Mostra Mese casella callout"
+         ],
+         "Choose to show or hide the  callout month.": [
+            "Scegli di mostrare o nascondere il mese di callout."
+         ],
+         "Callout Box Month Format": [
+            "Formato mese casella didascalia"
+         ],
+         "Show Callout Box Day of the Week": [
+            "Mostra Callout Box Giorno della settimana"
+         ],
+         "Choose to show or hide the  callout box day of the week.": [
+            "Scegliere di mostrare o nascondere la casella di didascalia giorno della settimana."
+         ],
+         "Callout Box Day of the Week Format": [
+            "Formato Callout Box Day of the Week"
+         ],
+         "Show Callout Box Year": [
+            "Mostra anno casella didascalia"
+         ],
+         "Choose to show or hide the  callout box year.": [
+            "Scegliere di mostrare o nascondere l'anno della casella di didascalia."
+         ],
+         "Callout Box year Format": [
+            "Formato anno casella didascalia"
+         ],
+         "Show Callout Box Time": [
+            "Mostra l'ora della casella di chiamata"
+         ],
+         "Choose to show or hide the  callout box time.": [
+            "Scegli di mostrare o nascondere l'ora della casella di chiamata."
+         ],
+         "Choose to show the time in the callout box as a range for any events that have a start and end time.": [
+            ""
+         ],
+         "Callout Box Time Format": [
+            "Formato ora casella callout"
+         ],
+         "Show Google Calendar": [
+            "Mostra Google Calendar"
+         ],
+         "Choose to show or hide the button to add the event to your Google Calendar.": [
+            "Scegli di mostrare o nascondere il pulsante per aggiungere l'evento a Google Calendar."
+         ],
+         "Show Ical Export": [
+            "Mostra Ical Export"
+         ],
+         "Choose to show or hide the button to export the event Apple iCal.": [
+            "Scegli di mostrare o nascondere il pulsante per esportare l'evento Apple iCal."
+         ],
+         "Events Order": [
+            "Ordine Eventi"
+         ],
+         "Choose the order of events in the feed.": [
+            "Scegli l'ordine degli eventi nel feed."
+         ],
+         "Descending": [
+            "Discendente"
+         ],
+         "Ascending": [
+            "Ascendente"
+         ],
+         "Choose to show or hide the featured events in the feed.": [
+            "Scegli di mostrare o nascondere gli eventi in primo piano nel feed."
+         ],
+         "Past/Future Cutoff": [
+            "Taglio passato/futuro"
+         ],
+         "Choose the start and end date  of events in the feed.": [
+            "Scegli la data di inizio e di fine degli eventi nel feed."
+         ],
+         "Start Date": [
+            "Data d'inizio"
+         ],
+         "End Date": [
+            "DataData di fine"
+         ],
+         "This is the date the countdown timer is counting down to. Your countdown timer is based on your timezone settings in your <a href=\"%1$s\" target=\"_blank\" title=\"WordPress General Settings\">WordPress General Settings</a>": [
+            "Questa è la data alla quale il conto alla rovescia sta effettuando il conto alla rovescia. Il tuo conto alla rovescia si basa sulle impostazioni del tuo fuso orario nelle tue <a href=\"%1$s\" target=\"_blank\" title=\"Impostazioni generali di WordPress\">Impostazioni generali di WordPress</a>"
+         ],
+         "Choose the type of layout you want to use to display your events.": [
+            "Scegli il tipo di layout che desideri utilizzare per visualizzare i tuoi eventi."
+         ],
+         "Grid": [
+            "Griglia"
+         ],
+         "List": [
+            "Lista"
+         ],
+         "Cover": [
+            "Cover"
+         ],
+         "List Type": [
+            "Tipo di lista"
+         ],
+         "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right.": [
+            "Scegli gli elementi da includere nel layout dell'elenco. Ogni elemento crea una colonna separata all'interno di ogni evento. Gli elementi vengono visualizzati in ordine da sinistra a destra."
+         ],
+         "Image, Details": [
+            "Immagine, Dettagli"
+         ],
+         "Callout, Image, Details": [
+            "Didascalia, Immagine, Dettagli"
+         ],
+         "Callout, Image, Details, Button": [
+            "Didascalia, Immagine, Dettagli, Pulsante"
+         ],
+         "Details, Image": [
+            "Dettagli, Immagine"
+         ],
+         "Callout, Details, Image": [
+            "Didascalia, Dettagli, Immagine"
+         ],
+         "Callout, Details, Image, Button": [
+            "Didascalia, Dettagli, Immagine, Pulsante"
+         ],
+         "Number of Columns": [
+            "Numero di colonne"
+         ],
+         "Choose the number of columns for the events layout on each device.": [
+            "Scegli il numero di colonne per il layout degli eventi su ciascun dispositivo."
+         ],
+         "Stack Columns On Tablet": [
+            ""
+         ],
+         "Choose to stack the list layout columns on Tablet.": [
+            ""
+         ],
+         "Show Events By Month With Headings": [
+            "Mostra eventi per mese con intestazioni"
+         ],
+         "Choose to group the events by month with headings showing the month and year.": [
+            "Scegli di raggruppare gli eventi per mese con intestazioni che mostrano il mese e l'anno."
+         ],
+         "Details Background Color": [
+            "Colore Sfondo Dettagli"
+         ],
+         "Set a color for the background of the event details.": [
+            "Imposta un colore per lo sfondo dei dettagli dell'evento."
+         ],
+         "Show Image Overlay": [
+            "Mostra sovrapposizione immagine"
+         ],
+         "Choose to show an overlay color over the event featured image.": [
+            "Scegli di mostrare un colore sovrapposto all'immagine in primo piano dell'evento."
+         ],
+         "Image Overlay Color": [
+            "Colore sovrapposizione immagine"
+         ],
+         "Set a color for the image overlay.": [
+            "Impostare un colore per la sovrapposizione dell'immagine."
+         ],
+         "Callout Background Color": [
+            "Colore di sfondo didascalia"
+         ],
+         "Set a color for the background of the event callout box.": [
+            "Impostare un colore per lo sfondo della casella di didascalia dell'evento."
+         ],
+         "Details Label Color": [
+            "Dettagli Colore etichetta"
+         ],
+         "Choose a color for the label text in the event details.": [
+            "Scegli un colore per il testo dell'etichetta nei dettagli dell'evento."
+         ],
+         "More Info": [
+            "Più Info"
+         ],
+         "If enabled, an overlay color and icon will be displayed when a visitors hovers over the featured image of a post.": [
+            ""
+         ],
+         "Here you can define a custom color for the overlay icon": [
+            ""
+         ],
+         "Overlay Icon": [
+            ""
+         ],
+         "Details Margin": [
+            "Dettagli Margine"
+         ],
+         "Adjust the spacing around the outside of the event details.": [
+            "Regola la spaziatura intorno all'esterno dei dettagli dell'evento."
+         ],
+         "Numeric Padding": [
+            "Imbottitura numerica"
+         ],
+         "Adjust the spacing around the inside of the numeric pagination.": [
+            "Regola la spaziatura all'interno dell'impaginazione numerica."
+         ],
+         "Details Padding": [
+            "Dettagli Imbottitura"
+         ],
+         "Adjust the spacing around the inside of the event details.": [
+            "Regola la spaziatura intorno all'interno dei dettagli dell'evento."
+         ],
+         "Callout Margin": [
+            "Margine di callout"
+         ],
+         "Adjust the spacing around the outside of the event callout box.": [
+            "Regolare la spaziatura intorno all'esterno della casella di callout dell'evento."
+         ],
+         "Callout Padding": [
+            "Imbottitura didascalia"
+         ],
+         "Adjust the spacing around the inside of the event callout box.": [
+            "Regolare la spaziatura intorno all'interno della casella di callout dell'evento."
+         ],
+         "Make Fullwidth": [
+            "Rendi a Larghezza Piena"
+         ],
+         "Choose to make the more info button fullwidth.": [
+            "Scegli di rendere il pulsante Più informazioni fullwidth."
+         ],
+         "Equal Height": [
+            "Uguale Altezza"
+         ],
+         "Choose to a equal heights of events.": [
+            "Scegli un'altezza uguale di eventi."
+         ],
+         "Show Pagination": [
+            "Mostra paginazione"
+         ],
+         "Choose to use pagination for showing additional events.": [
+            "Scegliere di utilizzare l'impaginazione per visualizzare eventi aggiuntivi."
+         ],
+         "Pagination Type": [
+            "Tipo di Paginazione"
+         ],
+         "Paged": [
+            "Paginato"
+         ],
+         "Numeric": [
+            "Numerico"
+         ],
+         "Load More Button": [
+            "Carica altri articoli"
+         ],
+         "Choose a method of pagination you would like to use to load additional events. You can choose to use a standard Paged pagination or a Load More Button.": [
+            "Scegliere un metodo di impaginazione che si desidera utilizzare per caricare eventi aggiuntivi. È possibile scegliere di utilizzare un'impaginazione paged standard o un pulsante Carica altro."
+         ],
+         "Number Of Events To Load": [
+            "Numero di eventi da caricare"
+         ],
+         "Choose the number of events that load each time the load more button is clicked.": [
+            "Scegli il numero di eventi che vengono caricati ogni volta che si fa clic sul pulsante Carica più."
+         ],
+         "Load More": [
+            "Carica altro"
+         ],
+         "Upload your desired image, or type in the URL to the image you would like to display.": [
+            ""
+         ],
+         "Load More Text": [
+            "Testo carica altro"
+         ],
+         "Google Calendar": [
+            "Calendario di Google"
+         ],
+         "google caledar Text": [
+            "google caledar Testo"
+         ],
+         "Ical Export": [
+            "Esporta iCal"
+         ],
+         "ICAL Text": [
+            "Testo ICAL"
+         ],
+         "Date Time Seprator": [
+            "Data Ora Seprator"
+         ],
+         "Time Range Seprator": [
+            "Intervallo di tempo Seprator"
+         ],
+         "Make Entire Event Clickable": [
+            "Rendi cliccabile l'intero evento"
+         ],
+         "Choose to make the entire event clickable instead of just the title, image, and button": [
+            "Scegli di rendere cliccabile l'intero evento anziché solo il titolo, l'immagine e il pulsante"
+         ],
+         "Choose whether the category links open in the same window or new tab.": [
+            "Scegli se i link alla categoria vengono aperti nella stessa finestra o in una nuova scheda."
+         ],
+         "Choose whether the website link opens in the same window or new tab.": [
+            "Scegli se il link al sito web si apre nella stessa finestra o in una nuova scheda."
+         ],
+         "Pagination Alignment": [
+            "Allineamento dell'impaginazione"
+         ],
+         "Choose to align the pagination to the left, center, or right.": [
+            "Scegliere di allineare l'impaginazione a sinistra, al centro oa destra."
+         ],
+         "Paged pagination Background Color": [
+            "Impaginazione impaginata Colore di sfondo"
+         ],
+         "Set a color for the background of the paged pagination.": [
+            "Imposta un colore per lo sfondo dell'impaginazione impaginata."
+         ],
+         "Paged Padding": [
+            "Imbottitura paginata"
+         ],
+         "Paged Margin": [
+            "Margine impaginato"
+         ],
+         "First & Last Button Background Color": [
+            "Colore di sfondo del primo e dell'ultimo pulsante"
+         ],
+         "Set a color for the background of the first and last pagination buttons.": [
+            "Imposta un colore per lo sfondo del primo e dell'ultimo pulsante di impaginazione."
+         ],
+         "First & Last Button Text Color": [
+            "Colore del testo del primo e dell'ultimo pulsante"
+         ],
+         "Set a color for the text of the first and last pagination buttons.": [
+            "Imposta un colore per il testo del primo e dell'ultimo pulsante di impaginazione."
+         ],
+         "Page Number Background Color": [
+            "Colore di sfondo del numero di pagina"
+         ],
+         "Set a color for the background of the pagination page numbers.": [
+            "Imposta un colore per lo sfondo dei numeri di pagina dell'impaginazione."
+         ],
+         "Page Number Text Color": [
+            "Colore del testo del numero di pagina"
+         ],
+         "Set a color for the text of the pagination page numbers.": [
+            "Imposta un colore per il testo dei numeri di pagina dell'impaginazione."
+         ],
+         "Current Page Number Background Color": [
+            "Colore di sfondo del numero di pagina corrente"
+         ],
+         "Set a color for the background of the pagination current page number.": [
+            "Imposta un colore per lo sfondo del numero di pagina corrente dell'impaginazione."
+         ],
+         "Current Page Number Text Color": [
+            "Colore del testo del numero di pagina corrente"
+         ],
+         "Set a color for the text of the pagination current page number.": [
+            "Imposta un colore per il testo del numero di pagina corrente dell'impaginazione."
+         ],
+         "Previous Events Link Custom Text": [
+            "Link eventi precedenti Testo personalizzato"
+         ],
+         "Enter custom text for the previous events pagination link.": [
+            "Inserisci un testo personalizzato per il link di impaginazione degli eventi precedenti."
+         ],
+         "Next Events Link Custom Text": [
+            "Prossimi Eventi Collega Testo Personalizzato"
+         ],
+         "Enter custom text for the next events pagination link.": [
+            "Inserisci un testo personalizzato per il link di impaginazione dei prossimi eventi."
+         ],
+         "in ": [
+            "nel "
+         ],
+         "&laquo; ": [
+            "&laquo;"
+         ],
+         "Page": [
+            "Pagina"
+         ],
+         "First": [
+            "Primo"
+         ],
+         "Last": [
+            "Ultimo"
+         ],
+         "Filter": [
+            "Filtro"
+         ],
+         "Add Filter": [
+            "Aggiungi file"
+         ],
+         "Filter Settings": [
+            "Filtra Impostazioni"
+         ],
+         "Filter Text": [
+            "Filtrare il testo"
+         ],
+         "Here you can choose to add any of the available filters and rearrange them as needed.": [
+            "Qui puoi scegliere di aggiungere uno qualsiasi dei filtri disponibili e riorganizzarli secondo necessità."
+         ],
+         "Search": [
+            "Cerca"
+         ],
+         "Recurring": [
+            "Ricorrente"
+         ],
+         "Tag ": [
+            "Cartellino "
+         ],
+         "Venue ": [
+            "Sede "
+         ],
+         "City ": [
+            "Città "
+         ],
+         "Country ": [
+            "Paese "
+         ],
+         "State/Province": [
+            "Provincia"
+         ],
+         "Cost ": [
+            "Costo "
+         ],
+         "Year ": [
+            "Anno "
+         ],
+         "Day ": [
+            "Giorno "
+         ],
+         "Status ": [
+            "Stato "
+         ],
+         "Time ": [
+            "Orario "
+         ],
+         "Date Range ": [
+            "Intervallo di date "
+         ],
+         "Order By": [
+            "Ordina per"
+         ],
+         "Future/Past": [
+            "Passato futuro"
+         ],
+         "Enter custom text for the filter name that displays on the frontend.": [
+            "Immettere un testo personalizzato per il nome del filtro visualizzato sul frontend."
+         ],
+         "Show Dropdown Options In Alphabetical Order": [
+            "Mostra le opzioni a discesa in ordine alfabetico"
+         ],
+         "Choose to show the filter dropdown options in alphabetical order.": [
+            "Scegli di mostrare le opzioni a discesa del filtro in ordine alfabetico."
+         ],
+         "Selection Method": [
+            "Metodo di selezione"
+         ],
+         "Choose to allow filtering by selecting only single items or by selecting multiple items with checkboxes.": [
+            "Scegliere di consentire il filtraggio selezionando solo singoli elementi o selezionando più elementi con caselle di controllo."
+         ],
+         "Single": [
+            "Singolo"
+         ],
+         "Multi": [
+            "Multicolore"
+         ],
+         "Choose to show the filter item as 100% width of the content area. Otherwise, it will show inline.": [
+            "Scegliere di visualizzare l'elemento del filtro con una larghezza del 100% dell'area di contenuto. In caso contrario, verrà visualizzato in linea."
+         ],
+         "Which Options To Show": [
+            "Quali opzioni mostrare"
+         ],
+         "Relevent Future Data": [
+            "Relevent Dati Futuri"
+         ],
+         "Relevent Past Data": [
+            "Dati passati relativi"
+         ],
+         "Relevent Past/Future Data": [
+            "Dati passati/futuri rilevanti"
+         ],
+         "Show Category Filter Inline": [
+            "Mostra filtro categoria in linea"
+         ],
+         "Choose to show the event category filter options inline horizontally as buttons instead of a dropdown.": [
+            "Scegli di mostrare le opzioni del filtro della categoria evento in linea orizzontalmente come pulsanti anziché come menu a discesa."
+         ],
+         "Show Dropdown Icon": [
+            "Mostra icona a discesa"
+         ],
+         "Choose to show a dropdown icon on the filter item.": [
+            "Scegli di mostrare un'icona a discesa sull'elemento del filtro."
+         ],
+         "Icon": [
+            "Icona"
+         ],
+         "Choose an icon to display in event filters.": [
+            "Scegli un'icona da visualizzare nei filtri degli eventi."
+         ],
+         "Search Criteria": [
+            "Criterio di ricerca"
+         ],
+         "Choose to search keywords by the event title only, or by any keywords in both the event title and event content.": [
+            "Scegli di cercare le parole chiave solo per il titolo dell'evento o per qualsiasi parola chiave sia nel titolo che nel contenuto dell'evento."
+         ],
+         "Title Only": [
+            "Solo titolo"
+         ],
+         "Both Title & Content": [
+            "Sia titolo che contenuto"
+         ],
+         "Keyword": [
+            "Parola chiave"
+         ],
+         "Cost": [
+            "Costo"
+         ],
+         "Physical": [
+            "Fisico"
+         ],
+         "Virtual": [
+            "Virtuale"
+         ],
+         "Hybrid": [
+            "Ibrida"
+         ],
+         "Upcoming": [
+            "In arrivo"
+         ],
+         "City": [
+            "Città"
+         ],
+         "Country": [
+            "Nazione"
+         ],
+         "Day": [
+            "Giorno"
+         ],
+         "Morning": [
+            "Mattina"
+         ],
+         "Afternoon": [
+            "Pomeriggio"
+         ],
+         "Evening": [
+            "Sera"
+         ],
+         "Night": [
+            "Notte"
+         ],
+         "Scheduled": [
+            "Programmata"
+         ],
+         "Canceled": [
+            "Annullata"
+         ],
+         "Postponed": [
+            "Rinviata"
+         ],
+         "Status": [
+            "Stato"
+         ],
+         "Events Filter": [
+            "Filtro Eventi"
+         ],
+         "Selection": [
+            "Selezione"
+         ],
+         "Filters": [
+            "Filtri"
+         ],
+         "Active Filters": [
+            "Filtri attivi"
+         ],
+         "Filters Dropdown": [
+            "Elenco a discesa Filtri"
+         ],
+         "Filters Dropdown Text": [
+            "Testo a discesa Filtri"
+         ],
+         "Collapse Filters": [
+            "Comprimi filtri"
+         ],
+         "Reset Button": [
+            "Pulsante di reset"
+         ],
+         "Filters Alignment": [
+            "Allineamento filtri"
+         ],
+         "Filters Background Color": [
+            "Filtri Colore di sfondo"
+         ],
+         "Set a color for the background of the individual event filters.": [
+            "Impostare un colore per lo sfondo dei singoli filtri evento."
+         ],
+         "Filters Margin": [
+            "Filtro Margine"
+         ],
+         "Adjust the spacing around the outside of the event filter.": [
+            "Regolare la spaziatura intorno all'esterno del filtro eventi."
+         ],
+         "Filters Padding": [
+            "Filtri Imbottitura"
+         ],
+         "Adjust the spacing around the inside of the event filter.": [
+            "Regola la spaziatura intorno all'interno del filtro eventi."
+         ],
+         "Active Filters Background Color": [
+            "Filtri attivi Colore di sfondo"
+         ],
+         "Set a color for the background of the individual active event filters.": [
+            "Impostare un colore per lo sfondo dei singoli filtri di eventi attivi."
+         ],
+         "Filters Dropdown Background Color": [
+            "Filtri a discesa Colore di sfondo"
+         ],
+         "Set a color for the background of the event filters dropdown.": [
+            "Imposta un colore per lo sfondo del menu a discesa dei filtri degli eventi."
+         ],
+         "Active Filters Margin": [
+            "Margine filtri attivi"
+         ],
+         "Adjust the spacing around the outside of the active event filters.": [
+            "Regolare la spaziatura intorno all'esterno dei filtri degli eventi attivi."
+         ],
+         "Active Filters Padding": [
+            "Filtri attivi Imbottitura"
+         ],
+         "Adjust the spacing around the inside of the active event filters.": [
+            "Regola la spaziatura intorno all'interno dei filtri degli eventi attivi."
+         ],
+         "Filters Dropdown Padding": [
+            "Filtri Dropdown Imbottitura"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown.": [
+            "Regola la spaziatura intorno all'interno del menu a discesa dei filtri degli eventi."
+         ],
+         "Filter Layout": [
+            "Layout filtro"
+         ],
+         "Choose the layout orientation of the filters.": [
+            "Scegliere l'orientamento del layout dei filtri."
+         ],
+         "Horizontal": [
+            "Orizzontale"
+         ],
+         "Filters Dropdown Scrollbar Color": [
+            "Filtri a discesa Colore della barra di scorrimento"
+         ],
+         "Set a color for the background of the event filters dropdown scrollbar.": [
+            "Imposta un colore per lo sfondo della barra di scorrimento a discesa dei filtri evento."
+         ],
+         "Filters  Dropdown  Text Background Color": [
+            "Filtri a discesa Colore di sfondo del testo"
+         ],
+         "Set a color for the background of the event filters dropdown text.": [
+            "Imposta un colore per lo sfondo del testo a discesa dei filtri evento."
+         ],
+         "Filters Text Dropdown Padding": [
+            "Filtri Testo Menu a discesa Padding"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown text.": [
+            "Regola la spaziatura intorno all'interno del testo a discesa dei filtri evento."
+         ],
+         "Show Option To Collapse Filters": [
+            "Mostra opzione per comprimere i filtri"
+         ],
+         "Choose to show or hide the Collapse Filters.": [
+            "Scegliere di mostrare o nascondere i filtri comprimi."
+         ],
+         "Collapse Filters By Default": [
+            "Comprimi i filtri per impostazione predefinita"
+         ],
+         "Set the default open or closed state for the collapse filter option.": [
+            "Impostate lo stato di apertura o chiusura predefinito per l'opzione di compressione del filtro."
+         ],
+         "Collapse Filters Icon Color": [
+            "Comprimi filtri Icona Colore"
+         ],
+         "Set the color for the filter icon.": [
+            "Impostare il colore per l'icona del filtro."
+         ],
+         "Collapse Filters Icon Font Size": [
+            "Comprimi filtri Icona Dimensione carattere"
+         ],
+         "Control the size of the icon by increasing or decreasing the font size.": [
+            "Controllare la dimensione dell'icona aumentando o diminuendo la dimensione del carattere."
+         ],
+         "Customize and style the event filters with all the standard border settings.": [
+            "Personalizza e personalizza i filtri degli eventi con tutte le impostazioni standard dei bordi."
+         ],
+         "Customize and style the active event filters with all the standard border settings.": [
+            "Personalizza e personalizza i filtri degli eventi attivi con tutte le impostazioni standard del bordo."
+         ],
+         "Filters Text": [
+            "Filtra il testo"
+         ],
+         "Filters Box Shadow": [
+            "Filtri Box Shadow"
+         ],
+         "Customize and style the event filters with all the standard box shadow settings.": [
+            "Personalizza e personalizza i filtri degli eventi con tutte le impostazioni standard dell'ombra della casella."
+         ],
+         "Active Filters Box Shadow": [
+            "Filtri attivi Box Shadow"
+         ],
+         "Customize and style the active event filters with all the standard box shadow settings.": [
+            "Personalizza e applica uno stile ai filtri degli eventi attivi con tutte le impostazioni standard dell'ombra della casella."
+         ],
+         "Filters Dropdown Box Shadow": [
+            "Filtri Menu a discesa Box Shadow"
+         ],
+         "Customize and style the event filters dropdown with all the standard box shadow settings.": [
+            "Personalizza e personalizza il menu a discesa dei filtri degli eventi con tutte le impostazioni standard dell'ombra della casella."
+         ],
+         "Filters Dropdown Text Box Shadow": [
+            "Filtro a discesa Casella di testo Ombra"
+         ],
+         "Customize and style the event filters dropdown text with all the standard box shadow settings.": [
+            "Personalizza e personalizza il testo a discesa dei filtri degli eventi con tutte le impostazioni standard dell'ombra della casella."
+         ],
+         "Customize and style the event filters dropdown text with all the standard font and text settings.": [
+            "Personalizza e personalizza il testo a discesa dei filtri degli eventi con tutte le impostazioni standard di font e testo."
+         ],
+         "Customize and style the event filters label text with all the standard font and text settings.": [
+            "Personalizza e applica uno stile al testo dell'etichetta dei filtri evento con tutte le impostazioni standard di font e testo."
+         ],
+         "Customize and style the active event filters label text with all the standard font and text settings.": [
+            "Personalizza e applica uno stile al testo dell'etichetta dei filtri evento attivi con tutte le impostazioni standard di font e testo."
+         ],
+         "Customize and style the Placeholder  text with all the standard font and text settings.": [
+            "Personalizza e personalizza il testo segnaposto con tutte le impostazioni standard di font e testo."
+         ],
+         "Filter Search Button": [
+            "Pulsante Filtra ricerca"
+         ],
+         "Enable this feature to customize the appearance of the button.": [
+            "Abilitare questa funzione per personalizzare l'aspetto del pulsante."
+         ],
+         "Show Filters": [
+            "Mostra Filtri"
+         ],
+         "Hide Filters": [
+            "Nascondi Filtri"
+         ],
+         " Reset ": [
+            " Resettare "
+         ],
+         " Today ": [
+            "Oggi"
+         ],
+         " Tomorrow ": [
+            "Domani"
+         ],
+         " Next 7 Days ": [
+            "Prossimi 7 giorni"
+         ],
+         " Next 30 Days ": [
+            "Prossimi 30 giorni"
+         ],
+         " This Month ": [
+            "Questo mese"
+         ],
+         " Next Month ": [
+            "Il prossimo mese"
+         ],
+         " Custom Range ": [
+            "Gamma personalizzata"
+         ],
+         "Su": [
+            ""
+         ],
+         "Mo": [
+            ""
+         ],
+         "Tu": [
+            ""
+         ],
+         "Th": [
+            ""
+         ],
+         "Fr": [
+            ""
+         ],
+         "Sa": [
+            ""
+         ],
+         "Apply": [
+            ""
+         ],
+         "Events Page": [
+            "Pagina Eventi"
+         ],
+         "Notices": [
+            "Avvisi"
+         ],
+         "Virtual Events": [
+            "Eventi virtuali"
+         ],
+         "Google Maps": [
+            "Google Maps"
+         ],
+         "Add To Calendar Buttons": [
+            "Pulsanti Aggiungi al calendario"
+         ],
+         "Past Event Notice": [
+            "Avviso di evento passato"
+         ],
+         "Event Status Notice": [
+            "Avviso sullo stato dell'evento"
+         ],
+         "Description Text": [
+            "Testo descrittivo"
+         ],
+         "Map": [
+            "Carta geografica"
+         ],
+         "Add To Calendar Button": [
+            "Pulsante Aggiungi al calendario"
+         ],
+         "Add To Calendar Links": [
+            "Aggiungi ai collegamenti del calendario"
+         ],
+         "Virtual Event Button": [
+            "Pulsante Evento Virtuale"
+         ],
+         "Map Border": [
+            "Mappa Confine"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box border settings.": [
+            "Aggiungi e personalizza l'ombra della casella per la mappa della posizione dell'evento con tutte le impostazioni standard del bordo della casella."
+         ],
+         "Pasts Events Notice": [
+            "Avviso eventi passati"
+         ],
+         "Add and customize the border for the past events notice with all the standard border settings.": [
+            "Aggiungi e personalizza il bordo per l'avviso di eventi passati con tutte le impostazioni del bordo standard."
+         ],
+         "Add and customize the border for the past events message with all the standard border settings.": [
+            "Aggiungere e personalizzare il bordo per il messaggio degli eventi passati con tutte le impostazioni standard del bordo."
+         ],
+         "Map Box Shadow Settings": [
+            "Impostazioni ombra casella mappa"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box shadow settings.": [
+            "Aggiungi e personalizza l'ombra della casella per la mappa della posizione dell'evento con tutte le impostazioni standard dell'ombra della casella."
+         ],
+         "Past Events Notice Box Shadow Settings": [
+            "Eventi passati Avviso Box Shadow Impostazioni"
+         ],
+         "Add and customize the box shadow for the past events notice with all the standard box shadow settings.": [
+            "Aggiungi e personalizza l'ombra della casella per l'avviso degli eventi passati con tutte le impostazioni standard dell'ombra della casella."
+         ],
+         "Unordered List": [
+            ""
+         ],
+         "Blockquote": [
+            ""
+         ],
+         "Past Events Notice": [
+            "Avviso eventi passati"
+         ],
+         "Details Label": [
+            "Etichetta Dettagli"
+         ],
+         "Add To Calendar Link": [
+            "Aggiungi al collegamento al calendario"
+         ],
+         "Zoom Button": [
+            "Pulsante Zoom"
+         ],
+         "Show Past Event Notice": [
+            "Mostra avviso di evento passato"
+         ],
+         "Choose to show or hide the past event notice. If enabled, the notice will show in this module when the event has passed.": [
+            "Scegli di mostrare o nascondere l'avviso di evento passato. Se abilitato, l'avviso verrà visualizzato in questo modulo quando l'evento è passato."
+         ],
+         "Show Event Status Notice": [
+            "Mostra avviso sullo stato dell'evento"
+         ],
+         "Choose to show the event status as a notice if it is canceled or postponed.": [
+            "Scegli di mostrare lo stato dell'evento come avviso se viene annullato o posticipato."
+         ],
+         "Show Event Status Reason": [
+            "Mostra motivo dello stato dell'evento"
+         ],
+         "Choose to show the reason for the canceled or postponed event.": [
+            "Scegli di mostrare il motivo dell'evento annullato o posticipato."
+         ],
+         "Show Virtual/Hybrid Event Notice": [
+            "Mostra avviso di evento virtuale/ibrido"
+         ],
+         "Choose to show a notice if the event is marked as a virtual and/or hybrid event.": [
+            "Scegli di mostrare un avviso se l'evento è contrassegnato come evento virtuale e/o ibrido."
+         ],
+         "Show Event Description": [
+            "Mostra descrizione dell'evento"
+         ],
+         "Choose to show or hide the event description. The event description is the text written within the backend text editor of the single event pages using the classic WordPress editor. This Show Event Description setting is intended for simple text descriptions and is not recommended in most cases. Instead, you should use the Divi Post Content module, which is much more suited for showing content from pages build with Gutenberg or the Divi Builder.": [
+            "Scegli di mostrare o nascondere la descrizione dell'evento. La descrizione dell'evento è il testo scritto all'interno dell'editor di testo backend delle singole pagine evento utilizzando il classico editor WordPress. Questa impostazione Mostra descrizione evento è destinata a semplici descrizioni di testo e nella maggior parte dei casi non è consigliata. Invece, dovresti usare il modulo Divi Post Content, che è molto più adatto per mostrare contenuti da pagine create con Gutenberg o Divi Builder."
+         ],
+         "Choose to show or hide the description of the event.": [
+            "Scegli di mostrare o nascondere la descrizione dell'evento."
+         ],
+         "Choose to show or hide the event location street address in the tooltip.": [
+            "Scegli di mostrare o nascondere l'indirizzo della sede dell'evento nel suggerimento."
+         ],
+         "Choose to show or hide the event location locality in the tooltip.": [
+            "Scegli di mostrare o nascondere la località del luogo dell'evento nella descrizione comando."
+         ],
+         "Choose to show or hide the event location postal code in the tooltip.": [
+            "Scegli di mostrare o nascondere il codice postale del luogo dell'evento nel suggerimento."
+         ],
+         "Show Google Map Link": [
+            "Mostra link mappa di Google"
+         ],
+         "Choose to show or hide the event location Google Map link.": [
+            "Scegli di mostrare o nascondere il link posizione dell'evento Google Map."
+         ],
+         "Show Venue Phone": [
+            "Mostra sede Telefono"
+         ],
+         "Choose to show or hide the event venue phone number.": [
+            "Scegli di mostrare o nascondere il numero di telefono della sede dell'evento."
+         ],
+         "Show Venue Website": [
+            "Mostra sito web della sede"
+         ],
+         "Choose to show or hide the event venue Website.": [
+            "Scegli di mostrare o nascondere il sito Web della sede dell'evento."
+         ],
+         "Show Organizer Phone": [
+            "Mostra Organizer Telefono"
+         ],
+         "Choose to show or hide the event organizer phone number.": [
+            "Scegli di mostrare o nascondere il numero di telefono dell'organizzatore dell'evento."
+         ],
+         "Show Organizer Email": [
+            "Mostra e-mail dell'organizzatore"
+         ],
+         "Choose to show or hide the event organizer email address.": [
+            "Scegli di mostrare o nascondere l'indirizzo email dell'organizzatore dell'evento."
+         ],
+         "Show Organizer Website": [
+            "Mostra il sito web dell'organizzatore"
+         ],
+         "Choose to show or hide the event organizer website.": [
+            "Scegli di mostrare o nascondere il sito web dell'organizzatore dell'evento."
+         ],
+         "Show Add To Calendar Button": [
+            "Pulsante Mostra Aggiungi al calendario"
+         ],
+         "Choose to show or hide the add to calendar button and links.": [
+            "Scegli di mostrare o nascondere il pulsante Aggiungi al calendario e i collegamenti."
+         ],
+         "Show Google Calendar Link": [
+            "Mostra link di Google Calendar"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Google Calendar.": [
+            "Scegli di mostrare o nascondere il link per aggiungere l'evento al Google Calendar del visitatore."
+         ],
+         "Show Apple Calendar Link": [
+            "Mostra collegamento al calendario Apple"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Apple Calendar.": [
+            "Scegli di mostrare o nascondere il link per aggiungere l'evento al calendario Apple del visitatore."
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Outlook calendar.": [
+            "Scegli di mostrare o nascondere il link per aggiungere l'evento al calendario di Outlook del visitatore."
+         ],
+         "Show Outlook Live Link": [
+            "Mostra collegamento in tempo reale di Outlook"
+         ],
+         "Show Google Map": [
+            "Mostra mappa di Google"
+         ],
+         "Choose to show or hide the event location map. Remember to have an active Google Maps API key entered in the Divi Theme Options.": [
+            "Scegli di mostrare o nascondere la mappa della posizione dell'evento. Ricorda di avere una chiave API di Google Maps attiva inserita nelle Opzioni del tema Divi."
+         ],
+         "Show Zoom Meeting": [
+            "Mostra Riunione Zoom"
+         ],
+         "Choose to show or hide the Zoom meeting video.": [
+            "Scegli di mostrare o nascondere il video della riunione Zoom."
+         ],
+         "Show Webex Meeting": [
+            "Mostra Webex Meeting"
+         ],
+         "Choose to show or hide the Webex meeting video.": [
+            "Scegliere di mostrare o nascondere il video della riunione Webex."
+         ],
+         "Show Facebook Live Video": [
+            "Mostra il video in diretta di Facebook"
+         ],
+         "Choose to show or hide the Facebook Live video.": [
+            "Scegli di mostrare o nascondere il video in diretta di Facebook."
+         ],
+         "Show YouTube Live Video": [
+            "Mostra il video in diretta di YouTube"
+         ],
+         "Choose to show or hide the YouTube live video.": [
+            "Scegli di mostrare o nascondere il video live di YouTube."
+         ],
+         "All Categories": [
+            "Tutte le categorie"
+         ],
+         "Current Category": [
+            "Categoria Corrente"
+         ],
+         "Google Maps API Key": [
+            "Google Maps API Key"
+         ],
+         "Enter your Google Maps API key. Please note that this is not necessary if you are using the default API key provided in The Events Calendar settings.": [
+            "Inserisci la chiave API di Google Maps. Si noti che questo non è necessario se si utilizza la chiave API predefinita fornita nelle impostazioni del calendario eventi."
+         ],
+         "Add Custom Api key": [
+            "Aggiungi chiave API personalizzata"
+         ],
+         "Past Events Notice Background Color": [
+            "Eventi passati Avviso colore di sfondo"
+         ],
+         "Set a color for the background of the past events Notice.": [
+            "Impostare un colore per lo sfondo dell'avviso degli eventi passati."
+         ],
+         "Event Status Notice Background Color": [
+            "Colore di sfondo dell'avviso di stato dell'evento"
+         ],
+         "Past Events Message Margin": [
+            "Margine dei messaggi degli eventi passati"
+         ],
+         "Adjust the spacing around the outside of the past events message.": [
+            "Regolare la spaziatura intorno all'esterno del messaggio degli eventi passati."
+         ],
+         "Past Events Message Padding": [
+            "Padding dei messaggi degli eventi passati"
+         ],
+         "Adjust the spacing around the inside of the past events message.": [
+            "Regolare la spaziatura intorno all'interno del messaggio degli eventi passati."
+         ],
+         "Event Status Notice Margin": [
+            "Margine di avviso sullo stato dell'evento"
+         ],
+         "Event Status Notice Padding": [
+            "Riempimento avviso stato evento"
+         ],
+         "Add To Calendar Button Text": [
+            "Aggiungi al testo del pulsante Aggiungi al calendario"
+         ],
+         "Add To Calendar": [
+            "Aggiungi al calendario"
+         ],
+         "Virtual Event Button Text": [
+            "Testo pulsante evento virtuale"
+         ],
+         "Watch Now": [
+            "Guarda ora"
+         ],
+         "Add To Calendar Text": [
+            "Aggiungi al testo del calendario"
+         ],
+         "Google Calendar Link Text": [
+            "Testo del link di Google Calendar"
+         ],
+         "Apple Calendar Link Text": [
+            "Testo del collegamento al calendario Apple"
+         ],
+         "Apple Calendar": [
+            "Calendario Apple"
+         ],
+         "Outlook Live": [
+            "Prospettiva dal vivo"
+         ],
+         "Export .ics file": [
+            "Esporta file .ics"
+         ],
+         "Use Grayscale Filter": [
+            "Usa Filtro in Scala di grigio"
+         ],
+         "Apply a grayscale filter to change the event location map to black and white.": [
+            "Applicare un filtro in scala di grigi per modificare la mappa della posizione dell'evento in bianco e nero."
+         ],
+         "Grayscale Filter Amount (%)": [
+            "Valore del Filtro in Scala di grigio (%)"
+         ],
+         "Adjust the grayscale filter to change the color saturation of the event location map.": [
+            "Regolare il filtro in scala di grigi per modificare la saturazione del colore della mappa di posizione dell'evento."
+         ],
+         "Enable Organizer Email Address Link": [
+            "Abilita il collegamento all'indirizzo e-mail dell'organizzatore"
+         ],
+         "Choose to add links to the organizer email addresses to link to their mailto URL.": [
+            "Scegliere di aggiungere collegamenti agli indirizzi e-mail dell'organizzatore per collegarsi al loro URL mailto."
+         ],
+         "Organizer Website Link Target": [
+            "Obiettivo del collegamento al sito Web dell'organizzatore"
+         ],
+         "Choose whether the organizer website link opens in the same window or a new tab.": [
+            "Scegli se il collegamento al sito web dell'organizzatore si apre nella stessa finestra o in una nuova scheda."
+         ],
+         "Venue Website Link Target": [
+            "Obiettivo del collegamento al sito Web della sede"
+         ],
+         "Choose whether the venue website link opens in the same window or a new tab.": [
+            "Scegli se il link al sito web della sede si apre nella stessa finestra o in una nuova scheda."
+         ],
+         "Choose to add links to the location venue address link.": [
+            "Scegliere di aggiungere collegamenti al collegamento dell'indirizzo della sede della posizione."
+         ],
+         "Location Address Links Target": [
+            "Posizione Indirizzo Collegamenti Target"
+         ],
+         "Choose whether the location venue address link open in the same window or new tab.": [
+            "Scegli se il link dell'indirizzo della sede della posizione si apre nella stessa finestra o in una nuova scheda."
+         ],
+         "Choose whether the category links open in the same window or a new tab.": [
+            "Scegli se i link di categoria si aprono nella stessa finestra o in una nuova scheda."
+         ],
+         "This event has passed.": [
+            "Questo evento è passato."
+         ],
+         " Hybrid Event": [
+            " Evento ibrido"
+         ],
+         "Organizer Phone": [
+            "Telefono Organizzatore"
+         ],
+         "Organizer Email": [
+            "Email Organizzatore"
+         ],
+         "Organizer Website": [
+            "Sito Web Organizzatore"
+         ],
+         "View Organizer Website": [
+            "Visualizza il sito web dell'organizzatore"
+         ],
+         "Venue Google Map Link": [
+            "Link della mappa di Google della sede"
+         ],
+         "Venue Phone": [
+            "Telefono Sede"
+         ],
+         "Venue Website": [
+            "Sito Web"
+         ],
+         "View Venue Website": [
+            "Visualizza il sito web della sede"
+         ],
+         "Events Subscribe": [
+            "Eventi Iscriviti"
+         ],
+         "Event Subscribe Button": [
+            "Pulsante Iscriviti all'evento"
+         ],
+         "Button Link URL": [
+            "URL collegamento pulsante"
+         ],
+         "Input the destination URL for your button.": [
+            "Digita l'URL di destinazione per il pulsante."
+         ],
+         "Button Link Target": [
+            "Collegamento bottone bersaglio"
+         ],
+         "In The New Tab": [
+            "In una nuova scheda"
+         ],
+         "Here you can choose whether or not your link opens in a new window": [
+            "Qui è possibile scegliere se aprire o meno il link in una nuova finestra"
+         ],
+         "Button": [
+            "Pulsante"
+         ],
+         "Input your desired button text.": [
+            "Digita il testo desiderato per il pulsante."
+         ],
+         "Button Alignment": [
+            "Allineamento pulsante"
+         ],
+         "Align your button to the left, right or center of the module.": [
+            "Allinea il pulsante a sinistra, a destra o al centro del modulo."
+         ],
+         "Here you can define the alignment of Button": [
+            "Qui puoi definire l'allineamento di Button"
+         ],
+         "iCalendar": [
+            "iCalendar"
+         ],
+         " Outlook 365": [
+            "Outlook 365"
+         ],
+         " Outlook Live": [
+            "Prospettiva dal vivo"
+         ],
+         "Export Outlook .ics file": [
+            "Esporta il file .ics di Outlook"
+         ],
+         "Events Ticket": [
+            "Biglietto Eventi"
+         ],
+         "Show Event Tickets": [
+            "Mostra i biglietti per gli eventi"
+         ],
+         "Display the event tickets information.": [
+            "Visualizza le informazioni sui biglietti dell'evento."
+         ],
+         "Show Event RSVP": [
+            "Mostra Evento RSVP"
+         ],
+         "Display the event RSVP information.": [
+            "Visualizzare le informazioni RSVP dell'evento."
+         ],
+         "Show User Confirmations": [
+            "Mostra conferme utente"
+         ],
+         "Choose to display a list of events to which a specific user has confirmed attendance.": [
+            "Scegliere di visualizzare un elenco di eventi a cui un utente specifico ha confermato la partecipazione."
+         ],
+         "Show The Checkout": [
+            "Mostra il Checkout"
+         ],
+         "Choose to display the checkout experience.": [
+            "Scegli di visualizzare l'esperienza di pagamento."
+         ],
+         "Show Success Message": [
+            "Mostra messaggio di successo"
+         ],
+         "Choose to show the success message after successful checkout.": [
+            "Scegli di mostrare il messaggio di successo dopo il checkout riuscito."
+         ],
+         "Show Attendees": [
+            "Mostra partecipanti"
+         ],
+         "Choose to show a list of all confirmed event attendees.": [
+            "Scegli di mostrare un elenco di tutti i partecipanti all'evento confermati."
+         ],
+         "Show Protected Content": [
+            "Mostra contenuto protetto"
+         ],
+         "Choose to show protected content only to registered event attendees.": [
+            "Scegli di mostrare il contenuto protetto solo ai partecipanti all'evento registrati."
+         ],
+         "Show Attendee Registration": [
+            "Mostra registrazione partecipanti"
+         ],
+         "Choose to show the attendee registration.": [
+            "Scegli di mostrare la registrazione del partecipante."
+         ],
+         "Easily integrate The Events Calendar plugin into Divi using our custom event modules to display beautiful highly-customizable grids, calendars, lists, and single event pages with incredible options and features for selecting, displaying, and styling events in the Visual Builder.": [
+            ""
+         ],
+         "Pee-Aye Creative": [
+            "Pee-Aye Creativo"
+         ],
+         "https://peeayecreative.com": [
+            "https://peeayecreative.com"
+         ]
+      }
+   }
+}

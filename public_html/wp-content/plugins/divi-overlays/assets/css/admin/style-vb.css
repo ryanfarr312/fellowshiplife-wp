@@ -1,0 +1,11 @@
+#main-header,
+#sidebar,
+#main-footer,
+#et-main-area > header,
+#et-main-area > footer,
+header.et-l.et-l--header.et-fb-root-area,
+footer.et-l.et-l--footer.et-fb-root-area,
+#top-header {
+	
+	display:none !important;
+}

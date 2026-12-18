@@ -1,0 +1,580 @@
+{
+  "name": "decm/event-ticket",
+  "d4Shortcode": "dcet_event_ticket",
+  "title": "Events Ticket",
+  "titles": "Events Ticket",
+  "folder": "divi-events-calendar",
+  "moduleOrderClassName": "event_ticket",
+  "category": "module",
+  "moduleIcon": "decm/event-ticket",
+  "attributes": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "default": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Events Ticket"
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "bodyFont": {
+          "selector": "{{selector}}"
+        }
+      },
+      "settings": {
+        "meta": {
+          "adminLabel": {}
+        },
+        "advanced": {
+          "link": {},
+          "text": {},
+          "htmlAttributes": {}
+        },
+        "decoration": {
+          "background": {},
+          "bodyFont": {},
+          "sizing": {},
+          "spacing": {},
+          "border": {},
+          "boxShadow": {},
+          "filters": {},
+          "transform": {},
+          "animation": {},
+          "overflow": {},
+          "disabledOn": {},
+          "transition": {},
+          "position": {},
+          "zIndex": {},
+          "scroll": {},
+          "sticky": {}
+        }
+      }
+    },
+    "show_cdn_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_event_ticket": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_event_ticket"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_event_rsvp": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_event_rsvp"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_event_confirmations": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_event_confirmations"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_success_message": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_success_message"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_event_checkout": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_event_checkout"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "ticketContainer": {
+      "type": "object",
+      "selector": "{{selector}} form.tribe-tickets__tickets-form, {{selector}} .tribe-tickets__tickets-form, {{selector}} .event-tickets .tribe-tickets__tickets-form, {{selector}} .tribe-tickets__tickets-wrapper > .tribe-tickets__tickets-form, {{selector}} .tribe-tickets__tickets-wrapper > .tribe-tickets__form, {{selector}} form.tribe-tickets, {{selector}} form.tribe-tickets.tribe-common",
+      "styleProps": {
+        "background": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "boxShadow": {
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "ticketTitle": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__tickets-title, {{selector}} .tribe-tickets__tickets-item-content-title, {{selector}} .tribe-tickets__title, {{selector}} .tribe-tickets__item__content__title",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "ticketDescription": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__tickets-item-details-content, {{selector}} .tribe-tickets__item__details__content, {{selector}} .tribe-tickets__item__details__summary",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "ticketPrice": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__tickets-item-extra-price, {{selector}} .tribe-tickets__tickets-item-extra-price .tribe-amount, {{selector}} .tribe-tickets__tickets-sale-price, {{selector}} .tribe-tickets__item__extra__price, {{selector}} .tribe-tickets__sale_price",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "ticketAvailability": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__tickets-item-extra-available, {{selector}} .tribe-tickets__tickets-item-extra-available-quantity, {{selector}} .tribe-tickets__item__extra__available, {{selector}} .tribe-tickets__item__extra__available__quantity",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "quantityControls": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__tickets-item-quantity, {{selector}} .tribe-tickets__item__quantity",
+      "styleProps": {
+        "background": {
+          "important": true,
+          "selector": "{{selector}} .tribe-tickets__tickets-item-quantity, {{selector}} .tribe-tickets__item__quantity"
+        },
+        "border": {
+          "important": true,
+          "selector": "{{selector}} .tribe-tickets__tickets-item-quantity, {{selector}} .tribe-tickets__item__quantity"
+        },
+        "boxShadow": {
+          "important": true,
+          "selector": "{{selector}} .tribe-tickets__tickets-item-quantity, {{selector}} .tribe-tickets__item__quantity"
+        },
+        "spacing": {
+          "important": true,
+          "selector": "{{selector}} .tribe-tickets__tickets-item-quantity, {{selector}} .tribe-tickets__item__quantity"
+        },
+        "font": {
+          "important": true,
+          "selector": "{{selector}} .tribe-tickets__tickets-item-quantity, {{selector}} .tribe-tickets__tickets-item-quantity-remove, {{selector}} .tribe-tickets__tickets-item-quantity-add, {{selector}} .tribe-tickets__tickets-item-quantity-number, {{selector}} .tribe-tickets__tickets-item-quantity-number-input, {{selector}} .tribe-tickets__item__quantity, {{selector}} .tribe-tickets__item__quantity__remove, {{selector}} .tribe-tickets__item__quantity__add, {{selector}} .tribe-tickets-quantity"
+        }
+      }
+    },
+    "ticketFooterQuantity": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__tickets-footer-quantity, {{selector}} .tribe-tickets__footer__quantity",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "ticketFooterTotal": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__tickets-footer-total, {{selector}} .tribe-tickets__footer__total",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "ticketButton": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__tickets-buy, {{selector}} button.tribe-tickets__tickets-buy, {{selector}} #tribe-tickets__tickets-buy, {{selector}} .tribe-tickets__tickets-footer .tribe-common-c-btn, {{selector}} .tribe-tickets__buy, {{selector}} button.tribe-tickets__buy",
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#334aff"
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": "#ffffff"
+                }
+              }
+            }
+          },
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "color": "#ffffff",
+                  "onHover": "on"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "button": {
+          "important": true
+        },
+        "font": {
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "rsvpContainer": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__rsvp-wrapper, {{selector}} .event-tickets .tribe-tickets__rsvp-wrapper, {{selector}} #rsvp-now .tribe-tickets__rsvp-wrapper",
+      "styleProps": {
+        "background": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "boxShadow": {
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "rsvpTitle": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__rsvp-title, {{selector}} .tribe-tickets__rsvp-header",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "rsvpText": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__rsvp-description, {{selector}} .tribe-tickets__rsvp-description p, {{selector}} .tribe-tickets__rsvp-attendance, {{selector}} .tribe-tickets__rsvp-attendance-number, {{selector}} .tribe-tickets__rsvp-attendance-going, {{selector}} .tribe-tickets__rsvp-availability, {{selector}} .tribe-tickets__rsvp-availability-quantity, {{selector}} .tribe-tickets__rsvp-availability-days-to-rsvp, {{selector}} .tribe-tickets__rsvp-actions-rsvp, {{selector}} .tribe-tickets__rsvp-details",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "rsvpButton": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__rsvp-actions-button-going, {{selector}} .tribe-tickets__rsvp-actions .tribe-common-c-btn:not(.tribe-tickets__rsvp-form-button--cancel), {{selector}} .tribe-tickets__rsvp-actions .tribe-common-cta:not(.tribe-tickets__rsvp-form-button--cancel), {{selector}} .tribe-tickets__rsvp-wrapper button:not(.tribe-tickets__rsvp-form-button--cancel):not(.tribe-tickets__rsvp-actions-button-not-going), {{selector}} .tribe-tickets__rsvp-form-button:not(.tribe-tickets__rsvp-form-button--cancel)",
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#334aff"
+              }
+            }
+          },
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": "#ffffff"
+                }
+              }
+            }
+          },
+          "button": {
+            "desktop": {
+              "value": {
+                "icon": {
+                  "color": "#ffffff",
+                  "onHover": "on"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "button": {
+          "important": true
+        },
+        "font": {
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "checkoutContainer": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__commerce-checkout, {{selector}} .event-tickets .tribe-tickets__commerce-checkout",
+      "styleProps": {
+        "background": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "boxShadow": {
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "checkoutTitle": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__commerce-checkout-header-title, {{selector}} .tribe-tickets__commerce-checkout-cart-header-title",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "checkoutText": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__commerce-checkout-cart, {{selector}} .tribe-tickets__commerce-checkout-footer, {{selector}} .tribe-tickets__commerce-checkout-header",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "checkoutLinks": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__commerce-checkout a, {{selector}} .tribe-tickets__commerce-checkout-header-link-modify-attendees, {{selector}} .tribe-tickets__commerce-checkout-header-link-back-to-event",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "checkoutFields": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__commerce-checkout input, {{selector}} .tribe-tickets__commerce-checkout select, {{selector}} .tribe-tickets__commerce-checkout textarea, {{selector}} .tribe-tickets__commerce-checkout .card_field",
+      "styleProps": {
+        "background": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "boxShadow": {
+          "important": true
+        },
+        "font": {
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "checkoutButton": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__commerce-checkout button:not(.paypal-button), {{selector}} .tribe-tickets__commerce-checkout input[type='submit'], {{selector}} .tribe-tickets__commerce-checkout .tribe-common-c-btn",
+      "styleProps": {
+        "background": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "button": {
+          "important": true
+        },
+        "font": {
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "successContainer": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__commerce-order",
+      "styleProps": {
+        "background": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "boxShadow": {
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "successTitle": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__commerce-order-header-title",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "successText": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__commerce-order-description, {{selector}} .tribe-tickets__commerce-order-details",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "successLinks": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__commerce-order-footer-link, {{selector}} .tribe-tickets__commerce-order a",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "notice": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-tickets__notice, {{selector}} #tribe-tickets__notice__tickets-in-cart",
+      "styleProps": {
+        "background": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "boxShadow": {
+          "important": true
+        },
+        "font": {
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "confirmationContainer": {
+      "type": "object",
+      "selector": "{{selector}} .my-attendance-list, {{selector}} ul.tribe-tickets.my-attendance-list",
+      "styleProps": {
+        "background": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "boxShadow": {
+          "important": true
+        },
+        "spacing": {
+          "important": true
+        }
+      }
+    },
+    "confirmationText": {
+      "type": "object",
+      "selector": "{{selector}} .my-attendance-list li, {{selector}} .my-attendance-list .datetime",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "confirmationLinks": {
+      "type": "object",
+      "selector": "{{selector}} .my-attendance-list a, {{selector}} .my-attendance-list .event-post-link, {{selector}} .my-attendance-list .event-post-direct-tickets-link",
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    }
+  },
+  "customCssFields": {},
+  "settings": {}
+}

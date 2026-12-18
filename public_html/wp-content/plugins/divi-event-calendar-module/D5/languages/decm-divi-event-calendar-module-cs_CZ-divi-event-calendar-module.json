@@ -1,0 +1,3042 @@
+{
+   "domain": "decm-divi-event-calendar-module",
+   "locale_data": {
+      "decm-divi-event-calendar-module": {
+         "1": [
+            "1"
+         ],
+         "2": [
+            "2"
+         ],
+         "3": [
+            "3"
+         ],
+         "4": [
+            "4"
+         ],
+         "5": [
+            "5"
+         ],
+         "6": [
+            "6"
+         ],
+         "7": [
+            "7"
+         ],
+         "8": [
+            "8"
+         ],
+         "9": [
+            "9"
+         ],
+         "10": [
+            "10"
+         ],
+         "2023": [
+            ""
+         ],
+         "2024": [
+            ""
+         ],
+         "2025": [
+            ""
+         ],
+         "2026": [
+            ""
+         ],
+         "2027": [
+            ""
+         ],
+         "2028": [
+            ""
+         ],
+         "2029": [
+            ""
+         ],
+         "2030": [
+            ""
+         ],
+         "2031": [
+            ""
+         ],
+         "2032": [
+            ""
+         ],
+         "2033": [
+            ""
+         ],
+         "": {
+            "domain": "decm-divi-event-calendar-module",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "cs"
+         },
+         "Divi Events Calendar requires The Events Calendar to be installed and active. You can download ": [
+            "Kalendář událostí Divi vyžaduje, aby byl kalendář událostí nainstalován a aktivní. Zde si můžete stáhnout "
+         ],
+         "The Events Calendar": [
+            "The Events Calendar"
+         ],
+         " here": [
+            " zde"
+         ],
+         "Time": [
+            "Čas"
+         ],
+         "Date": [
+            "Datum"
+         ],
+         "Venue": [
+            "Místo konání"
+         ],
+         "Tags": [
+            "Tagy"
+         ],
+         "Category": [
+            "Kategorie"
+         ],
+         "Website": [
+            "Webová stránka"
+         ],
+         "Price": [
+            "Cena"
+         ],
+         "Ticket": [
+            "Lístek"
+         ],
+         "RSVP": [
+            "RSVP"
+         ],
+         "Organizer": [
+            "Organizátor"
+         ],
+         "Location": [
+            "Umístění"
+         ],
+         "Virtual Event": [
+            "Virtuální událost"
+         ],
+         "Hybrid Event": [
+            "Hybridní akce"
+         ],
+         "View Events Website": [
+            "Zobrazit webové stránky událostí"
+         ],
+         "All Day Event": [
+            "Celodenní Akce"
+         ],
+         "all-day": [
+            "celodenní"
+         ],
+         "postponed": [
+            "odloženo"
+         ],
+         "canceled": [
+            "zrušeno"
+         ],
+         "- Sold Out": [
+            "- Vyprodáno"
+         ],
+         "Unlimited": [
+            "Neomezený"
+         ],
+         "Places Left": [
+            "Místa vlevo"
+         ],
+         "Place Left": [
+            "Místo vlevo"
+         ],
+         "Purchase Now": [
+            "Koupit hned"
+         ],
+         "Currently Full": [
+            "Aktuálně Plno"
+         ],
+         "Respond Now": [
+            "Odpovězte hned"
+         ],
+         "Events Calendar": [
+            "Kalendář akcí"
+         ],
+         "Events": [
+            "Události"
+         ],
+         "Add and customize the border for the upcoming events with all the standard border settings.": [
+            "Přidejte a přizpůsobte ohraničení nadcházejících událostí se všemi standardními nastaveními ohraničení."
+         ],
+         "Navigation Buttons": [
+            "Navigační tlačítka"
+         ],
+         "Add and customize the border for the calendar month navigation with all the standard border settings.": [
+            "Přidejte a přizpůsobte ohraničení pro navigaci v kalendářním měsíci se všemi standardními nastaveními ohraničení."
+         ],
+         "View Buttons": [
+            "Tlačítka zobrazení"
+         ],
+         "Tooltip": [
+            "Vysvětlivka"
+         ],
+         "Details Image": [
+            "Podrobnosti Obrázek"
+         ],
+         "Add and customize the border for the Details image with all the standard border settings.": [
+            "Přidejte a přizpůsobte ohraničení pro obrázek Podrobnosti se všemi standardními nastaveními ohraničení."
+         ],
+         "Calendar Thumbnail": [
+            "Miniatura kalendáře"
+         ],
+         "Heading": [
+            "Nadpis"
+         ],
+         "Customize and style the calendar Heading text with all the standard font and text settings.": [
+            "Přizpůsobte a upravte styl textu záhlaví kalendáře pomocí všech standardních nastavení písma a textu."
+         ],
+         "View Button": [
+            "Tlačítko Zobrazit"
+         ],
+         "Choose to show or hide the event time zone.": [
+            "Zvolte zobrazení nebo skrytí časového pásma události."
+         ],
+         "Navigation Button": [
+            "Navigační tlačítko"
+         ],
+         "Days of the Week": [
+            "Dny v týdnu"
+         ],
+         "Customize and style the days of the week text with all the standard font and text settings.": [
+            "Přizpůsobte a upravte text dnů v týdnu se všemi standardními nastaveními písma a textu."
+         ],
+         "Calendar Days": [
+            "Kalendářní dny"
+         ],
+         "Customize and style the days on the calendar number text with all the standard font and text settings.": [
+            "Přizpůsobte a upravte dny textu čísla kalendáře se všemi standardními nastaveními písma a textu."
+         ],
+         "Customize and style the upcoming events text with all the standard font and text settings.": [
+            "Přizpůsobte a upravte text nadcházejících událostí se všemi standardními nastaveními písma a textu."
+         ],
+         "Details Title": [
+            "Podrobnost textu"
+         ],
+         "Customize and style the Details title text with all the standard font and text settings.": [
+            "Přizpůsobte a upravte text nadpisu Podrobnosti pomocí všech standardních nastavení písma a textu."
+         ],
+         "Details": [
+            "Detaily"
+         ],
+         "Details Excerpt": [
+            "Podrobnosti Výňatek"
+         ],
+         "Details Labels": [
+            "Podrobnosti Štítky"
+         ],
+         "Navigation Button Box Shadow Settings": [
+            "Nastavení stínu navigačního tlačítka"
+         ],
+         "Add and customize the box shadow for the event featured image with all the standard box shadow settings.": [
+            "Přidejte a přizpůsobte stín rámečku pro vybraný obrázek události se všemi standardními nastaveními stínů rámečku."
+         ],
+         "View Buttons Box Shadow Settings": [
+            "Nastavení stínu pole Tlačítka"
+         ],
+         "Content": [
+            "Obsah"
+         ],
+         "Views": [
+            "Zobrazení"
+         ],
+         "Links": [
+            "Odkazy"
+         ],
+         "Heading Text": [
+            "Nadpis"
+         ],
+         "Thumbnails In Calendar Days": [
+            "Miniatury V Kalendářních Dnech"
+         ],
+         "Details Labels Text": [
+            "Podrobnosti Popisek Text"
+         ],
+         "Details Title Text": [
+            "Podrobnosti Text nadpisu"
+         ],
+         "Details Text": [
+            "Text podrobností"
+         ],
+         "Details Excerpt Text": [
+            "Podrobnosti Text úryvku"
+         ],
+         "Admin Label": [
+            "Štítek správce"
+         ],
+         "Dynamic Events": [
+            "Dynamické události"
+         ],
+         "No": [
+            "Ne"
+         ],
+         "Yes": [
+            "Ano"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display events for the current category or page.": [
+            "Zvolte zapnutí nebo vypnutí dynamického obsahu modulu, který umožňuje umístit modul do rozložení Divi Theme Builder pro dynamické zobrazení událostí pro aktuální kategorii nebo stránku."
+         ],
+         "Default View": [
+            "Výchozí zobrazení"
+         ],
+         "Choose which view is set by default.": [
+            "Zvolte, které zobrazení je ve výchozím nastavení nastaveno."
+         ],
+         "Month View": [
+            "Zobrazení měsíce"
+         ],
+         "Week View": [
+            "Zobrazení týdne"
+         ],
+         "Days View": [
+            "Zobrazení dnů"
+         ],
+         "List View": [
+            "Zobrazit seznam"
+         ],
+         "List View Range": [
+            "Rozsah zobrazení seznamu"
+         ],
+         "Choose the default time range per page for showing events in the list view.": [
+            "Choose the default time range per page for showing events in the list view."
+         ],
+         "Week": [
+            "Týden"
+         ],
+         "Month": [
+            "Měsíc"
+         ],
+         "Year": [
+            "Rok"
+         ],
+         "Show Thumbnails In Calendar": [
+            "Zobrazit miniatury v kalendáři"
+         ],
+         "Choose to show or hide the event image thumbnails in the month view of the calendar.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt miniatury obrázků události v měsíčním zobrazení kalendáře."
+         ],
+         "Show Month View Button": [
+            "Tlačítko Zobrazit zobrazení měsíce"
+         ],
+         "Choose to show or hide the button that toggles the month view.": [
+            "Zvolte zobrazení nebo skrytí tlačítka, které přepíná zobrazení měsíce."
+         ],
+         "Show Week View Button": [
+            "Tlačítko Zobrazit zobrazení týdne"
+         ],
+         "Choose to show or hide the button that toggles the week view.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt tlačítko, které přepíná zobrazení týdne."
+         ],
+         "Show Day View Button": [
+            "Tlačítko Zobrazit zobrazení dne"
+         ],
+         "Choose to show or hide the button that toggles the day view.": [
+            "Zvolte zobrazení nebo skrytí tlačítka, které přepíná zobrazení dne."
+         ],
+         "Show List View Button": [
+            "Tlačítko Zobrazit zobrazení seznamu"
+         ],
+         "Choose to show or hide the button that toggles the list view.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt tlačítko, které přepíná zobrazení seznamu."
+         ],
+         "Same Day Event Order": [
+            "Pořadí událostí ve stejný den"
+         ],
+         "Choose the criteria for showing the order of events in a single day grid from top to bottom. ": [
+            "Zvolte kritéria pro zobrazení pořadí událostí v jedné denní mřížce shora dolů. "
+         ],
+         "Start Time": [
+            "Čas zahájení"
+         ],
+         "Duration": [
+            "Délka"
+         ],
+         "All Day": [
+            "Celý deň"
+         ],
+         "Title": [
+            "Nadpis"
+         ],
+         "Time Format": [
+            "Formát času"
+         ],
+         "By default, the module will use the the same time format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP time format here.": [
+            "Ve výchozím nastavení bude modul používat stejný formát času, který jste nastavili v nastavení WordPress>General. Nicméně, pokud byste chtěli přepsat ty, můžete zadat příslušný formát času PHP zde."
+         ],
+         "Show Event Time": [
+            "Zobrazit čas události"
+         ],
+         "Choose to show or hide the upcoming event time above the title.": [
+            "Vyberte, zda chcete zobrazit nebo skrýt nadcházející čas události nad názvem."
+         ],
+         "Show End Time": [
+            "Zobrazit čas ukončení"
+         ],
+         "Choose to show or hide the event end time.": [
+            "Zvolte zobrazení nebo skrytí koncového času události."
+         ],
+         "Hide Time For All Day Events": [
+            "Skrýt čas na celodenní události"
+         ],
+         "Choose to hide the time for all day events.": [
+            "Zvolte skrytí času pro celodenní události."
+         ],
+         "Hide Time For Multi-Day Events": [
+            "Skrýt čas pro vícedenní akce"
+         ],
+         "Choose to hide the time for events that span more than one day.": [
+            "Zvolte skrytí času pro události, které trvají déle než jeden den."
+         ],
+         "Hide Events From Previous And Next Months In Current Month View": [
+            ""
+         ],
+         "Choose to hide any events from the previous month and next month from appearing in the current month view.": [
+            ""
+         ],
+         "Use Locally Hosted Files (GDPR)": [
+            "Použít lokálně hostované soubory (GDPR)"
+         ],
+         "A content delivery network (CDN) is hosting some files required for this module to function in an effort to provide the best performance as possible. However, due to GDPR laws you may be required to use locally hosted files instead. In this case, you can enable this setting to disable the CDN and activate the locally hosted code in the plugin instead.": [
+            "Síť pro doručování obsahu (CDN) hostí některé soubory potřebné pro fungování tohoto modulu ve snaze poskytnout co nejlepší výkon. Kvůli zákonům GDPR však můžete být požádáni, abyste místo toho používali lokálně hostované soubory. V tomto případě můžete povolit toto nastavení, abyste deaktivovali CDN a místo toho aktivovali lokálně hostovaný kód v pluginu."
+         ],
+         "Show Tooltip": [
+            "Zobrazit Tooltip"
+         ],
+         "Choose to show or hide the entire tooltip.": [
+            "Vyberte, zda chcete zobrazit nebo skrýt celý popisek."
+         ],
+         "Show Image": [
+            "Zobrazit obrázek"
+         ],
+         "Choose to show or hide the event featured image.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt vybraný obrázek události."
+         ],
+         "Show Title": [
+            "Zobrazit název"
+         ],
+         "Choose to show or hide the event title.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt název události."
+         ],
+         "Show Date": [
+            "Zobrazit datum"
+         ],
+         "Choose to show or hide the event date.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt datum události."
+         ],
+         "Date Format": [
+            "Formát data"
+         ],
+         "By default, the module will use the the same date format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP date format here.": [
+            "Ve výchozím nastavení bude modul používat stejný formát data, který jste nastavili v nastavení WordPress>General. Nicméně, pokud byste chtěli přepsat ty, můžete zadat příslušný formát data PHP zde."
+         ],
+         "Show Time": [
+            "Zobrazit čas"
+         ],
+         "Choose to show or hide the event time.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt čas události."
+         ],
+         "Show Time Zone": [
+            "Zobrazit časové pásmo"
+         ],
+         "Show Time Zone Abbrivation": [
+            "Zobrazit zkratku časového pásma"
+         ],
+         "Show Venue": [
+            "Zobrazit místo konání"
+         ],
+         "Choose to show or hide the event venue.": [
+            "Zvolte, zda chcete místo konání události zobrazit nebo skrýt."
+         ],
+         "Show Location": [
+            "Zobrazit lokalitu"
+         ],
+         "Choose to show or hide the event location.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt umístění události."
+         ],
+         "Show Location Street Address": [
+            "Zobrazit adresu ulice Umístění"
+         ],
+         "Choose to show or hide the event location street address.": [
+            "Zvolte zobrazení nebo skrytí adresy ulice umístění události."
+         ],
+         "Show Comma After Location Street Address": [
+            "Zobrazit čárku za umístěním Ulice"
+         ],
+         "Choose to show or hide the comma after the location street address.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt čárku za adresou ulice."
+         ],
+         "Show Location Locality": [
+            "Zobrazit lokalitu umístění"
+         ],
+         "Choose to show or hide the event location locality.": [
+            "Zvolte zobrazení nebo skrytí lokality místa události."
+         ],
+         "Show Comma After Location Locality": [
+            "Zobrazit čárku za lokalitou"
+         ],
+         "Choose to show or hide the comma after the location locality.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt čárku za lokalitou umístění."
+         ],
+         "Show Location State": [
+            "Zobrazit stav umístění"
+         ],
+         "Choose to show or hide the event location State.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt stav umístění události."
+         ],
+         "Show Comma After Location State/Province": [
+            "Zobrazit čárku za umístěním Stát/provincie"
+         ],
+         "Choose to show or hide the comma after the location state/province.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt čárku za státem/provincií místa."
+         ],
+         "Show Location Postal Code": [
+            "Zobrazit POŠTOVNÍ SMĚROVACÍ ČÍSLO umístění"
+         ],
+         "Choose to show or hide the event location postal code.": [
+            "Zvolte zobrazení nebo skrytí poštovního směrovacího čísla místa události."
+         ],
+         "Show Comma After Location Postal Code": [
+            "Zobrazit čárku za umístěním PSČ"
+         ],
+         "Choose to show or hide the comma after the location postal code.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt čárku za PSČ místa."
+         ],
+         "Show Location Country": [
+            "Zobrazit zemi polohy"
+         ],
+         "Choose to show or hide the event location country.": [
+            "Zvolte zobrazení nebo skrytí země umístění události."
+         ],
+         "Show Comma After Location Country": [
+            "Zobrazit čárku za zemí umístění"
+         ],
+         "Choose to show or hide the comma after the location country.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt čárku za zemí umístění."
+         ],
+         "Show Postal Code Before Locality": [
+            "Zobrazit PSČ před lokalitou"
+         ],
+         "Choose to change the order of the location items to move the postal code in front of the locality.": [
+            "Zobrazit umístění umístění"
+         ],
+         "Show Organizer": [
+            "Zobrazit organizátora"
+         ],
+         "Choose to show or hide the event Organizer.": [
+            "Vyberte, zda chcete zobrazit nebo skrýt organizátora události."
+         ],
+         "Show Price": [
+            "Ukaž cenu"
+         ],
+         "Choose to show or hide the event price.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt cenu události."
+         ],
+         "Price Label": [
+            "Cenový štítek"
+         ],
+         "Enter custom text for the price label that displays on the frontend.": [
+            "Zadejte vlastní text pro cenový štítek, který se zobrazí na frontendu."
+         ],
+         "Show Ticket": [
+            "Zobrazit vstupenku"
+         ],
+         "Ticket Label": [
+            "Štítek vstupenky"
+         ],
+         "Show Purchase Now Link": [
+            "Zobrazit odkaz Koupit"
+         ],
+         "Choose to show or hide the text and link to purchase tickets.": [
+            "Vyberte, zda chcete zobrazit nebo skrýt text a odkaz pro nákup vstupenek."
+         ],
+         "Show Places Left": [
+            "Zobrazit místa vlevo"
+         ],
+         "Choose to show or hide the number of tickets left.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt zbývající počet vstupenek."
+         ],
+         "Show RSVP": [
+            "Zobrazit RSVP"
+         ],
+         "Choose to show the event RSVP link to the single event page if the event has a RSVP associated with it.": [
+            "Vyberte, zda chcete zobrazit odkaz na potvrzení účasti na události na stránku jedné události, pokud je k události přiřazeno potvrzení účasti."
+         ],
+         "RSVP Label": [
+            "Štítek RSVP"
+         ],
+         "Enter custom text for the rsvp label that displays on the frontend.": [
+            "Zadejte vlastní text pro štítek rsvp, který se zobrazí na frontendu."
+         ],
+         "Show Respond Now Link": [
+            "Zobrazit odkaz Odpovědět nyní"
+         ],
+         "Choose to show or hide the text and link to respond to the RSVP.": [
+            "Vyberte, zda chcete zobrazit nebo skrýt text a odkaz pro odpověď na RSVP."
+         ],
+         "Choose to show or hide the number of RSVP places left.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt počet zbývajících míst k potvrzení účasti."
+         ],
+         "Show Category": [
+            "Zobrazit kategorii"
+         ],
+         "Choose to show or hide the event excerpt.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt výpis události."
+         ],
+         "Hide Comma After Categories": [
+            ""
+         ],
+         "Show Tags": [
+            "Zobrazit značky"
+         ],
+         "Choose to show or hide the event tags.": [
+            "Zvolte zobrazení nebo skrytí značek událostí."
+         ],
+         "Hide Comma After Tags": [
+            ""
+         ],
+         "Show Website": [
+            "Zobrazit web"
+         ],
+         "Choose to show or hide the event website URL.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt adresu URL webu události."
+         ],
+         "Show Excerpt": [
+            "Ukázat stručný obsah"
+         ],
+         "Show Labels/Icons": [
+            "Zobrazit popisky/ikony"
+         ],
+         "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details.": [
+            "Zvolte přidání štítků nebo ikon před každou položku události. Toto nastavení se nejlépe používá s možností skládat podrobnosti o událostech."
+         ],
+         "None": [
+            "Žádný"
+         ],
+         "Labels": [
+            "Popisky"
+         ],
+         "Icons": [
+            "Ikony"
+         ],
+         "Labels And Icons": [
+            "Štítky a ikony"
+         ],
+         "Stack Labels/Icons": [
+            "Stohovat popisky/ikony"
+         ],
+         "Choose to stack each of the labels/icons on their own lines above the event detail instead of on the left.": [
+            "Zvolte, zda chcete každý z popisků/ikon naskládat na vlastní řádky nad detail událostí namísto vlevo."
+         ],
+         "Show Colon After Labels": [
+            "Zobrazit dvojtečku za štítky"
+         ],
+         "Choose to show a colon after the labels text.": [
+            "Zvolte zobrazení dvojtečky za textem štítků."
+         ],
+         "Event Selection": [
+            "Výběr události"
+         ],
+         "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the feed. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range.": [
+            "Všechny události je výchozí nastavení pro zobrazení všech událostí. Dynamické události umožňují umístit modul do rozvržení Divi Theme Builder pro dynamické zobrazení událostí na základě přiřazení šablony. Související události se používají na stránkách jednotlivých událostí ke skrytí aktuální události a zobrazení dalších událostí souvisejících s aktuální událostí. Vybrané události zobrazují ve zdroji pouze vybrané události. Výběr vlastních událostí vám dává plnou kontrolu nad použitím zaškrtávacích značek k výběru událostí na základě konkrétních kritérií, jako je kategorie, organizátor, místo konání a časové období."
+         ],
+         "All Events": [
+            "Všechny události"
+         ],
+         "Featured Events": [
+            "Preferované akce"
+         ],
+         "Custom Events Selection": [
+            "Výběr vlastních událostí"
+         ],
+         "Categories": [
+            "Kategorie"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more categories are selected.": [
+            "Přizpůsobte si, které události se budou zobrazovat ve zdroji podle kategorie. Všechny události se budou ve výchozím nastavení zobrazovat, pokud není vybrána jedna nebo více kategorií."
+         ],
+         "Organizers": [
+            "Organizátoři"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more organizer are selected.": [
+            "Přizpůsobte si, které události se budou zobrazovat ve zdroji podle kategorie. Všechny události se budou zobrazovat ve výchozím nastavení, pokud není vybrán jeden nebo více organizátorů."
+         ],
+         "Venues": [
+            "Místa činu"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more veneues are selected.": [
+            "Přizpůsobte si, které události se budou zobrazovat ve zdroji podle kategorie. Všechny události se budou ve výchozím nastavení zobrazovat, pokud není vybrána jedna nebo více pohlavních jednotek."
+         ],
+         "Series": [
+            "Série"
+         ],
+         "Customize which events show in the feed by venue. All events will show by default unless one or more venues are selected.": [
+            "Přizpůsobte si, které události se budou zobrazovat ve zdroji podle místa konání. Všechny události se budou zobrazovat ve výchozím nastavení, pokud není vybráno jedno nebo více míst."
+         ],
+         "Number Of Events Per Day": [
+            "Počet akcí za den"
+         ],
+         "Default": [
+            "Výchozí"
+         ],
+         "Set the maximum number of events that show each day in the month calendar view.": [
+            "Nastavte maximální počet událostí, které se zobrazí každý den v zobrazení měsíčního kalendáře."
+         ],
+         "Limit Loading Of Past/Future Events": [
+            "Omezit načítání minulých/budoucích událostí"
+         ],
+         "Choose to limit how far in the past and future events should load in the calendar.": [
+            "Zvolte, zda chcete omezit, jak daleko v minulosti a v budoucnu se mají události v kalendáři načíst."
+         ],
+         "Hide Past Events": [
+            "Skrýt minulé události"
+         ],
+         "Choose to hide past events from showing in the calendar.": [
+            "Zvolte, aby se minulé události nezobrazovaly v kalendáři."
+         ],
+         "Number Of Past Months To Load": [
+            "Počet posledních měsíců k načtení"
+         ],
+         "Enter a number of months to set the limit on how far in the past events should load and show in the calendar.": [
+            "Zadejte několik měsíců a nastavte limit, do jakéhodi se mají události v minulosti načítat a zobrazovat v kalendáři."
+         ],
+         "Number Of Future Months To Load": [
+            "Počet budoucích měsíců k načtení"
+         ],
+         "Enter a number of months to set the limit on how far in the future events should load and show in the calendar.": [
+            "Zadejte několik měsíců a nastavte limit, jak daleko se mají budoucí události načíst a zobrazit v kalendáři."
+         ],
+         "Limit Navigation Range": [
+            "Omezit rozsah navigace"
+         ],
+         "Choose to prevent the user from navigating or viewing months beyond the selected number of past or future months limit.": [
+            "Zvolte, zda chcete uživateli zabránit v navigaci nebo zobrazení měsíců, které překračují zvolený počet minulých nebo budoucích měsíců."
+         ],
+         "Disable Navigation": [
+            "Zakázat navigaci"
+         ],
+         "Hide Months Beyond Range": [
+            "Hide Months Beyond Range"
+         ],
+         "Only Show Featured Events": [
+            "Zobrazit pouze doporučené události"
+         ],
+         "Choose to only show featured events in the calendar.": [
+            "Zvolte, zda chcete zobrazit pouze vybrané události v kalendáři."
+         ],
+         "Day of the Week Name": [
+            "Název dne v týdnu"
+         ],
+         "Choose whether the days of the week should be abbreviated to show the full name.": [
+            "Vyberte, zda mají být dny v týdnu zkráceny, aby se zobrazil celý název."
+         ],
+         "Abbreviated": [
+            "Zkrácený"
+         ],
+         "Full Name": [
+            "Celé jméno"
+         ],
+         "Days of Week Background Color": [
+            "Barva pozadí dnů v týdnu"
+         ],
+         "Add a background color to the days of the week.": [
+            "Přidejte barvu pozadí ke dnům v týdnu."
+         ],
+         "Calendars Days Background Color": [
+            "Kalendář dny Barva pozadí"
+         ],
+         "Add a background color to the days on the calendar.": [
+            "Přidejte barvu pozadí ke dnům v kalendáři."
+         ],
+         "Current Calendar Day Background Color": [
+            "Aktuální barva pozadí kalendářního dne"
+         ],
+         "Set the background color for the current day on the calendar.": [
+            "Nastavte barvu pozadí pro aktuální den v kalendáři."
+         ],
+         "Current Calendar Day Text Color": [
+            "Barva textu aktuálního kalendářního dne"
+         ],
+         "Set the text color for the current day on the calendar.": [
+            "Nastavte barvu textu pro aktuální den v kalendáři."
+         ],
+         "Past Calendar Days Background Color": [
+            "Barva pozadí minulých kalendářních dnů"
+         ],
+         "Set the background color for the past days on the calendar.": [
+            "Nastavte barvu pozadí za poslední dny v kalendáři."
+         ],
+         "Past Calendar Days Text Color": [
+            "Barva textu minulých kalendářních dnů"
+         ],
+         "Set the text color for the past days on the calendar.": [
+            "Nastavte barvu textu za poslední dny v kalendáři."
+         ],
+         "Other Month Days Text Opacity": [
+            ""
+         ],
+         "Events Background Color": [
+            "Barva pozadí událostí"
+         ],
+         "Set the background color for the upcoming events.": [
+            "Nastavte barvu pozadí pro nadcházející události."
+         ],
+         "Navigation Button Background Color": [
+            "Barva pozadí navigačního tlačítka"
+         ],
+         "Set the background color for the calendar navigation.": [
+            "Nastavte barvu pozadí pro navigaci v kalendáři."
+         ],
+         "Navigation Button Text Color": [
+            "Barva textu navigačního tlačítka"
+         ],
+         "Set the text color for the calendar navigation.": [
+            "Nastavte barvu textu pro navigaci v kalendáři."
+         ],
+         "View Buttons Background Color": [
+            "Zobrazit tlačítka Barva pozadí"
+         ],
+         "Set the background color for the view buttons.": [
+            "Nastavte barvu pozadí pro tlačítka zobrazení."
+         ],
+         "View Buttons Text Color": [
+            "Barva textu tlačítek zobrazení"
+         ],
+         "Set the text color for the view buttons.": [
+            "Nastavte barvu textu pro tlačítka zobrazení."
+         ],
+         "Current View Button Background Color": [
+            "Barva pozadí tlačítka aktuálního zobrazení"
+         ],
+         "Set the background color for the current view button.": [
+            "Nastavte barvu pozadí pro aktuální tlačítko zobrazení."
+         ],
+         "Current View Button Text Color": [
+            "Barva textu tlačítka Aktuální zobrazení"
+         ],
+         "Set the text color for the current view button.": [
+            "Nastavte barvu textu pro aktuální tlačítko zobrazení."
+         ],
+         "Background Color": [
+            "Barva pozadí"
+         ],
+         "Set the background color for the calendar Details.": [
+            "Nastavte barvu pozadí pro podrobnosti kalendáře."
+         ],
+         "Details Link Color": [
+            "Barva odkazu podrobností"
+         ],
+         "Choose a color for the link text in the event details.": [
+            "Zvolte barvu textu odkazu v detailech události."
+         ],
+         "Details Icon Color": [
+            "Barva ikony podrobností"
+         ],
+         "Choose a color for the icons in the event details.": [
+            "Zvolte barvu ikon v detailech události."
+         ],
+         "Events Margin": [
+            "Okraj událostí"
+         ],
+         "Adjust the spacing around the outside of the upcoming events.": [
+            "Upravte mezery kolem vnější části nadcházejících událostí."
+         ],
+         "Events Padding": [
+            "Odsazení událostí"
+         ],
+         "Adjust the spacing around the inside of the upcoming events.": [
+            "Upravte mezery kolem vnitřku nadcházejících událostí."
+         ],
+         "Days of the Week Padding": [
+            "Výplň dnů v týdnu"
+         ],
+         "Adjust the spacing around the inside of the days of the week": [
+            "Upravte rozestupy uvnitř dnů v týdnu"
+         ],
+         "Calendar Days Padding": [
+            "Výplň kalendářních dnů"
+         ],
+         "Adjust the spacing around the inside of the days of the week.": [
+            "Upravte rozestupy uvnitř dnů v týdnu."
+         ],
+         "Navigation Buttons Margin": [
+            "Okraj navigačních tlačítek"
+         ],
+         "Adjust the spacing around the outside of the navigation buttons.": [
+            "Upravte rozestupy kolem vnější strany navigačních tlačítek."
+         ],
+         "Navigation Buttons Padding": [
+            "Výplň navigačních tlačítek"
+         ],
+         "Adjust the spacing around the inside of the navigation buttons.": [
+            "Upravte mezery kolem vnitřní strany navigačních tlačítek."
+         ],
+         "View Buttons Margin": [
+            "Zobrazit okraj tlačítek"
+         ],
+         "Adjust the spacing around the outside of the View buttons.": [
+            "Upravte rozestupy kolem vnější strany tlačítek Zobrazit."
+         ],
+         "View Buttons Padding": [
+            "Zobrazit odsazení tlačítek"
+         ],
+         "Adjust the spacing around the inside of the View buttons.": [
+            "Upravte mezery kolem vnitřní strany tlačítek Zobrazit."
+         ],
+         "Calendar Days Border Width": [
+            "Šířka ohraničení kalendářních dnů"
+         ],
+         "Set the border width for the days on the calendar.": [
+            "Nastavte šířku ohraničení pro dny v kalendáři."
+         ],
+         "Calendar Days Border Color": [
+            "Barva ohraničení kalendářních dnů"
+         ],
+         "Choose a border color for the days on the calendar.": [
+            "Zvolte barvu ohraničení pro dny v kalendáři."
+         ],
+         "Days of Week Border Width": [
+            "Šířka ohraničení dnů týdne"
+         ],
+         "Set the border width for the days of the week.": [
+            "Nastavte šířku ohraničení pro dny v týdnu."
+         ],
+         "Days of Week Border Color": [
+            "Barva ohraničení dnů v týdnu"
+         ],
+         "Choose a border color for the days of the week.": [
+            "Zvolte barvu ohraničení pro dny v týdnu."
+         ],
+         "Disable Days Of The Week": [
+            "Zakázat dny v týdnu"
+         ],
+         "Sunday": [
+            "Neděle"
+         ],
+         "Monday": [
+            "Pondělí"
+         ],
+         "Tuesday": [
+            "Úterý"
+         ],
+         "Wednesday": [
+            "Středa"
+         ],
+         "Thursday": [
+            "Čtvrtek"
+         ],
+         "Friday": [
+            "Pátek"
+         ],
+         "Saturday": [
+            "Sobota"
+         ],
+         "Choose which days of the week to show or hide in the calendar. All days show by default. Selecting a day will disable it from showing in the calendar.": [
+            "Zvolte, které dny v týdnu chcete v kalendáři zobrazit nebo skrýt. Ve výchozím nastavení se zobrazují všechny dny. Výběrem dne zakážete jeho zobrazování v kalendáři."
+         ],
+         "Week Starts On": [
+            "Týden začíná"
+         ],
+         "Choose which day of the week should be the first day in the calendar view.": [
+            "Vyberte, který den v týdnu má být prvním dnem v zobrazení kalendáře."
+         ],
+         "Hide Time Range In Week and Day Views": [
+            ""
+         ],
+         "Choose to hide the hour intervals in the Week and Day views by time range.": [
+            ""
+         ],
+         "Start Time For Hidden Time Range": [
+            ""
+         ],
+         "Enter the start time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            ""
+         ],
+         "End Time For Hidden Time Range": [
+            ""
+         ],
+         "Enter the end time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            ""
+         ],
+         "Show Specific Month By Default": [
+            ""
+         ],
+         "Choose a specific month as the first month a visitor will see in the calendar when they view the page. If you only want to show this specific month without viewing others, you can disable the navigation buttons.": [
+            ""
+         ],
+         "January": [
+            "Leden"
+         ],
+         "February": [
+            "Únor"
+         ],
+         "March": [
+            "Březen"
+         ],
+         "April": [
+            "Duben"
+         ],
+         "May": [
+            "Květen"
+         ],
+         "June": [
+            "Červen"
+         ],
+         "July": [
+            "Červenec"
+         ],
+         "August": [
+            "Srpen"
+         ],
+         "September": [
+            "Září"
+         ],
+         "October": [
+            "Říjen"
+         ],
+         "November": [
+            "Listopad"
+         ],
+         "December": [
+            "Prosinec"
+         ],
+         "Choose which specific year you want to show.": [
+            ""
+         ],
+         "Show Canceled And Postponed Events": [
+            "Zobrazit zrušené a odložené události"
+         ],
+         "Choose to show canceled and postponed events in the calendar. A badge will be displayed on the event.": [
+            "Zvolte, zda chcete v kalendáři zobrazit zrušené a odložené události. Na akci se zobrazí odznak."
+         ],
+         "Show Virtual Events": [
+            "Zobrazit virtuální události"
+         ],
+         "Choose to show virtual events in the calendar. A badge will be displayed on the event.": [
+            "Zvolte zobrazení virtuálních událostí v kalendáři. Na události bude zobrazen odznak."
+         ],
+         "Show Hybrid Events": [
+            "Zobrazit hybridní události"
+         ],
+         "Choose to show hybrid events in the calendar. A badge will be displayed on the event.": [
+            "Zvolte zobrazení hybridních událostí v kalendáři. Na události bude zobrazen odznak."
+         ],
+         "Show Recurring Events": [
+            "Zobrazit opakované události"
+         ],
+         "Choose to show all recurring events in the calendar. ": [
+            "Zvolte zobrazení všech opakovaných událostí v kalendáři. "
+         ],
+         "Single Event Page Links": [
+            "Odkazy na stránku s jednou událostí"
+         ],
+         "Choose to disable or replace the links to the single event page.": [
+            "Chcete-li zakázat nebo nahradit odkazy na jednu stránku události."
+         ],
+         "Disable Links": [
+            "Zakázat odkazy"
+         ],
+         "Replace With Custom Link": [
+            "Nahradit vlastním odkazem"
+         ],
+         "Redirect To Website Link": [
+            "Přesměrování na odkaz na web"
+         ],
+         "Disable Event Calendar Title Link": [
+            "Zakázat odkaz na název kalendáře událostí"
+         ],
+         "Choose to disable the event calendar title from linking to the single event page.": [
+            "Zvolte, zda chcete zakázat, aby název kalendáře událostí odkazoval na jednu stránku události."
+         ],
+         "Disable Event Title Link": [
+            "Zakázat odkaz na název události"
+         ],
+         "Choose to disable the event title from linking to the single event page.": [
+            "Zvolte, zda chcete název události zakázat z propojení na jednu stránku události."
+         ],
+         "Disable Event Image Link": [
+            "Zakázat odkaz na obrázek události"
+         ],
+         "Choose to disable the event featured image from linking to the single event page.": [
+            "Vyberte, zda chcete zakázat, aby se obrázek s událostí odkazoval na jednu stránku události."
+         ],
+         "Disable Event Button Link": [
+            "Zakázat odkaz na tlačítko události"
+         ],
+         "Choose to disable the event more info button from linking to the single event pages.": [
+            "Zvolte, zda chcete zakázat tlačítko další informace o události z propojení s jednotlivými stránkami události."
+         ],
+         "Custom Single Event Page Link URL": [
+            "Adresa URL odkazu na stránku vlastní události"
+         ],
+         "Enter a custom URL to use instead of the default single event page link.": [
+            "Místo výchozího odkazu na stránku s jednou událostí zadejte vlastní adresu URL, která se má použít."
+         ],
+         "Custom Single Event Page Link Target": [
+            "Cíl odkazu na vlastní stránku události"
+         ],
+         "Choose whether the custom single event page link opens in the same window or new tab.": [
+            "Vyberte, zda se ve stejném okně nebo na nové kartě otevře odkaz na vlastní stránku události."
+         ],
+         "In The Same Window": [
+            "Ve stejném okně"
+         ],
+         "In A New Tab": [
+            "Na nové kartě"
+         ],
+         "Enable Category Links": [
+            "Povolit odkazy na kategorie"
+         ],
+         "Choose to add links to the categories to link to their own archive pages.": [
+            "Zvolte přidat odkazy do kategorií, které chcete propojit s vlastními archivními stránkami."
+         ],
+         "Category Links Target": [
+            "Cíl odkazů na kategorie"
+         ],
+         "Choose whether the category page links open in the same window or new tab.": [
+            "Vyberte, zda se odkazy na stránku kategorie otevřou ve stejném okně nebo na nové kartě."
+         ],
+         "Choose whether the organizer links open in the same window or new tab.": [
+            "Zvolte, zda se odkazy organizátoru otevřou ve stejném okně nebo na nové kartě."
+         ],
+         "Enable Organizer Links": [
+            "Povolit odkazy organizátora"
+         ],
+         "Choose to add links to the organizers to link to their own archive pages.": [
+            "Zvolte přidat odkazy organizátorům, aby mohli odkazovat na své vlastní archivní stránky."
+         ],
+         "Organizer Links Target": [
+            "Cíl odkazů organizátora"
+         ],
+         "Enable Venue Links": [
+            "Povolit odkazy na místo konání"
+         ],
+         "Choose to add links to the venues to link to their own archive pages.": [
+            "Zvolte, zda chcete odkazovat na vlastní archivní stránky, chcete-li odkazovat na vlastní archivní stránky."
+         ],
+         "Venue Links Target": [
+            "Cíl odkazů na místo konání"
+         ],
+         "Choose whether the venue links open in the same window or new tab.": [
+            "Zvolte, zda se odkazy na místo konání otevřou ve stejném okně nebo na nové kartě."
+         ],
+         "Website Link": [
+            "Webové stránky"
+         ],
+         "Choose an option for displaying the website link.": [
+            "Vyberte možnost zobrazení odkazu na web."
+         ],
+         "Show Default Text": [
+            "Zobrazit výchozí text"
+         ],
+         "Show URL": [
+            "Zobrazit adresu URL"
+         ],
+         "Show Custom Text": [
+            "Zobrazit vlastní text"
+         ],
+         "Custom Website Link Text": [
+            "Vlastní text odkazu na web"
+         ],
+         "Enter custom text for the website link.": [
+            "Zadejte vlastní text odkazu na web."
+         ],
+         "Website Link Target": [
+            "Cíl odkazu na web"
+         ],
+         "Image Aspect Ratio": [
+            "Poměr stran obrazu"
+         ],
+         "Set the aspect ratio of the event featured image.": [
+            "Nastavte poměr stran obrázku události."
+         ],
+         "Square 1:1": [
+            "Čtverec 1:1"
+         ],
+         "Landscape 16:9": [
+            "Krajina 16:9"
+         ],
+         "Landscape 4:3": [
+            "Krajina 4:3"
+         ],
+         "Landscape 3:2": [
+            "Krajina 3:2"
+         ],
+         "Portrait 9:16": [
+            "Portrét 9:16"
+         ],
+         "Portrait 3:4": [
+            "Portrét 3:4"
+         ],
+         "Portrait 2:3": [
+            "Portrét 2:3"
+         ],
+         "Original As Uploaded": [
+            "Original As Uploaded"
+         ],
+         "Tooltip Image Alignment": [
+            "Tooltip Image Alignment"
+         ],
+         "Choose to align the event featured image to the left, center, or right.": [
+            "Zvolte, zda chcete vybraný obrázek události zarovnat doleva, na střed nebo doprava."
+         ],
+         "Calendar Thumbnail Alignment": [
+            "Zarovnání miniatur kalendáře"
+         ],
+         "Image Width": [
+            "Šířka obrázku"
+         ],
+         "Manually set a fixed width for the event featured image.": [
+            "Ručně nastavte pevnou šířku pro vybraný obrázek události."
+         ],
+         "Image Height": [
+            "Výška obrázku"
+         ],
+         "Calendar Thumbnail Width": [
+            "Šířka miniatury kalendáře"
+         ],
+         "Calendar Thumbnail Height": [
+            "Výška miniatury kalendáře"
+         ],
+         "Tag": [
+            "Štítek"
+         ],
+         "Sold Out": [
+            "Vyprodáno"
+         ],
+         "Events Carousel": [
+            "Karusel událostí"
+         ],
+         "Elements": [
+            "Elementy"
+         ],
+         "Carousel Options": [
+            "Možnosti kolotočů"
+         ],
+         "More Info Button": [
+            "Tlačítko Další informace"
+         ],
+         "No Results Message": [
+            "Žádné výsledky"
+         ],
+         "Layout": [
+            "Rozložení"
+         ],
+         "Image": [
+            "Obraz"
+         ],
+         "Carousel": [
+            "Carousel"
+         ],
+         "Image Border": [
+            "Ohraničení obrázku"
+         ],
+         "Navigation Border": [
+            "Navigační ohraničení"
+         ],
+         "Event Border": [
+            "Ohraničení události"
+         ],
+         "Image Box Shadow Settings": [
+            "Nastavení stínu rámečku obrázku"
+         ],
+         "Event Box Shadow Settings": [
+            "Nastavení stínu pole událostí"
+         ],
+         "Add and customize the box shadow for the individual events with all the standard box shadow settings.": [
+            "Přidejte a přizpůsobte stín pole pro jednotlivé události se všemi standardními nastaveními stínů rámečku."
+         ],
+         "Customize and style the event title text with all the standard font and text settings.": [
+            "Přizpůsobte a upravte text názvu události se všemi standardními nastaveními písma a textu."
+         ],
+         "Excerpt": [
+            "Výňatek"
+         ],
+         "Customize and style the event excerpt text with all the standard font and text settings.": [
+            "Přizpůsobte a upravte text výňatku události se všemi standardními nastaveními písma a textu."
+         ],
+         "Sizing": [
+            "Velikost"
+         ],
+         "Enable this feature to customize the appearance of the button": [
+            "Povolit tuto funkci přizpůsobení vzhledu tlačítka"
+         ],
+         "Rows can be aligned to the left, right or center. By default, rows are centered within their parent section.": [
+            "Řádky lze zarovnat doleva, doprava nebo na střed. Ve výchozím nastavení jsou řádky vystředěny v nadřazeném oddílu."
+         ],
+         "Divi Events Calendar": [
+            "Kalendář akcí Divi"
+         ],
+         "Divi Events Calendar ": [
+            "Použít krátký kód kalendáře událostí "
+         ],
+         "shortcode_param": [
+            "shortcode_param"
+         ],
+         "Total number of events to show.": [
+            "Celkový počet událostí, které mají být zobrazy."
+         ],
+         "Dynamic Event Content": [
+            "Obsah dynamických událostí"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display event categories for the current category or page. This will also work on the single event pages and for the Theme Builder search results page!": [
+            "Zvolte zapnutí nebo vypnutí dynamického obsahu modulu, který umožňuje umístit modul do rozložení Divi Theme Builder pro dynamické zobrazení kategorií událostí pro aktuální kategorii nebo stránku. To bude také fungovat na jedné stránce akce a pro téma Builder hledání stránky s výsledky vyhledávání!"
+         ],
+         "Show Featured Image": [
+            "Zobrazit náhledové obrázky"
+         ],
+         "Choose to show or hide the event organizer.": [
+            "Zvolte, zda chcete organizátora události zobrazit nebo skrýt."
+         ],
+         "Choose to show or hide the event category.": [
+            "Zvolte, zda chcete kategorii události zobrazit nebo skrýt."
+         ],
+         "Show More Info Button": [
+            "Tlačítko Zobrazit další informace"
+         ],
+         "Choose to show or hide the event more info button.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt tlačítko s dalšími informacemi o události."
+         ],
+         "Show Prepositions & Dividers": [
+            "Zobrazit předložky a oddělovače"
+         ],
+         "Choose to show or hide the prepositions and dividers in the event details. This setting is best used with the option to stack event details.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt předložky a oddělovače v detailech události. Toto nastavení se nejlépe používá s možností skládat podrobnosti o událostech."
+         ],
+         "Stack Event Details": [
+            "Podrobnosti o události zásobníku"
+         ],
+         "Choose to stack each of the event details on their own lines instead of showing them in the default sentence format.": [
+            "Zvolte, zda chcete jednotlivé podrobnosti události skládat na vlastní řádky, místo aby se z nich zobrazoval ve výchozím formátu věty."
+         ],
+         "Show Labels Or Icons": [
+            "Zobrazit popisky nebo ikony"
+         ],
+         "Events Count": [
+            "Počet událostí"
+         ],
+         "Choose the total number of events to show in the feed. Remember, you can use pagination options as well for the website visitor to load more events.": [
+            "Zvolte celkový počet událostí, které se mají v informačním kanálu zobrazit. Nezapomeňte, že můžete použít možnosti stránkování i pro návštěvníka webu, aby načetl více událostí."
+         ],
+         "Included Categories": [
+            "Zahrnuté kategorie"
+         ],
+         "Choose which event categories you would like to show in the feed.": [
+            "Zvolte, které kategorie událostí chcete v informačním kanálu zobrazit."
+         ],
+         "Excerpt Length": [
+            "Délka úryvku"
+         ],
+         "If you are showing the event excerpt, this setting allows you to set a specific character limit for the text. The WordPress default is 270 characters.": [
+            "Pokud zobrazujete výpis události, toto nastavení umožňuje nastavit pro text určitý limit znaků. Výchozí hodnota wordpressu je 270 znaků."
+         ],
+         "Events Offset Number": [
+            "Číslo posunu událostí"
+         ],
+         "Choose how many events you want to skip in the feed. This is helpful if you want to feature one event at the top in a different module or style, then add a second module and start with the second event by inputting the number 1.": [
+            "Zvolte, kolik událostí chcete ve zdroji přeskočit. To je užitečné, pokud chcete funkci jednu událost v horní části v jiném modulu nebo stylu, pak přidejte druhý modul a začněte s druhou událostí zadáním čísla 1."
+         ],
+         "Only Show Past Events": [
+            "Zobrazit pouze minulé události"
+         ],
+         "Choose to use the module to show an archive of past events instead of upcoming events.": [
+            "Zvolte, zda chcete pomocí modulu zobrazit archiv minulých událostí namísto nadcházejících událostí."
+         ],
+         "Columns": [
+            "Sloupce"
+         ],
+         "Choose the number of columns you want to use to display your events. Note that the number of columns is sometimes dependent on the alignment options chosen.": [
+            "Zvolte počet sloupců, které chcete použít k zobrazení událostí. Všimněte si, že počet sloupců je někdy závislý na zvolených možnostech zarovnání."
+         ],
+         "1 Column": [
+            "1 sloupec"
+         ],
+         "2 Columns": [
+            "2 sloupce"
+         ],
+         "3 Columns": [
+            "3 sloupce"
+         ],
+         "4 Columns": [
+            "4 sloupce"
+         ],
+         "Alignment": [
+            "Zarovnání"
+         ],
+         "Choose the alignment of the event featured image and details. Note that the alignment is sometimes dependent on the number of columns chosen.": [
+            "Zvolte zarovnání vybraného obrázku události a detailů. Všimněte si, že zarovnání je někdy závislá na počtu vybraných sloupců."
+         ],
+         "Image Left, Details Right": [
+            "Obrázek vlevo, Podrobnosti vpravo"
+         ],
+         "Image Top,  Details  Bottom": [
+            "Obrázek nahoře, detaily dole"
+         ],
+         "Image Right, Details Left": [
+            "Obrázek vpravo, detaily vlevo"
+         ],
+         "Event Background Color": [
+            "Barva pozadí události"
+         ],
+         "Set a color for the background of the individual events.": [
+            "Nastavte barvu pozadí jednotlivých událostí."
+         ],
+         "You can pick unique background colors for Events.": [
+            "Pro události můžete vybrat jedinečné barvy pozadí."
+         ],
+         "Icon Color Picker": [
+            "Výběr barvy ikony"
+         ],
+         "Label Color Picker": [
+            "Výběr barvy popisku"
+         ],
+         "Navigation Background Color": [
+            "Barva pozadí hlavního menu"
+         ],
+         "You can pick unique background colors for Event Carousel Arrows.": [
+            "Můžete vybrat jedinečné barvy pozadí pro šipky rotovatele událostí."
+         ],
+         "Event Margin": [
+            "Okraj události"
+         ],
+         "Adjust the spacing around the outside of the individual events.": [
+            "Upravte mezery kolem vnější straně jednotlivých událostí."
+         ],
+         "Event Padding": [
+            "Odsazení události"
+         ],
+         "Adjust the spacing around the inside of the individual events.": [
+            "Upravte mezery kolem vnitřku jednotlivých událostí."
+         ],
+         "More Info Button Text": [
+            "Další informace Tlačítko Text"
+         ],
+         "Enter custom text for the button.": [
+            "Zadejte vlastní text tlačítka."
+         ],
+         "Button Text": [
+            "Text tlačítka"
+         ],
+         "Post button.": [
+            "Tlačítko Zveřejnit."
+         ],
+         "Image Alignment": [
+            "Zarovnání obrázku"
+         ],
+         "Image Margin": [
+            "Okraj obrázku"
+         ],
+         "Adjust the spacing around the outside of the event featured image.": [
+            "Upravte mezery kolem vnější části vybraného obrázku události."
+         ],
+         "Image Padding": [
+            "Odsazení obrázku"
+         ],
+         "Adjust the spacing around the inside of the event featured image.": [
+            "Upravte mezery kolem vnitřku vybraného obrázku události."
+         ],
+         "Align To Bottom": [
+            "Zarovnat dolů"
+         ],
+         "Choose to align the button to the bottom.": [
+            "Zvolte, zda chcete tlačítko zarovnat ke dnu."
+         ],
+         "Show Navigation Arrows": [
+            "Zobrazit navigační šipky"
+         ],
+         "Choose to show or hide the carousel next and previous navigation arrows.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt rotovací další a předchozí navigační šipky."
+         ],
+         "Show Navigation Dots": [
+            "Zobrazit navigační tečky"
+         ],
+         "Choose to show or hide the carousel navigation dots.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt rotační navigační tečky."
+         ],
+         "Mouse Drag": [
+            "Přetažení myší"
+         ],
+         "Enable the ability to drag the carousel slides using a mouse.": [
+            "Povolte možnost přetahovat rotovací snímky pomocí myši."
+         ],
+         "Touch Drag": [
+            "Dotykové tažení"
+         ],
+         "Enable the ability to drag the carousel slides on touch screens.": [
+            "Umožněte možnost přetahovat rotovací snímky na dotykových obrazovkách."
+         ],
+         "Navigation Font size": [
+            "Velikost písma navigace"
+         ],
+         "Manually set the font size for navigation link.": [
+            "Ručně nastavte velikost písma pro navigační odkaz."
+         ],
+         "Navigation Arrow Color": [
+            "Barva navigační šipky"
+         ],
+         "Set a color for the carousel next and previous navigation arrows.": [
+            "Nastavte barvu rotačního a předchozího navigačního šipek."
+         ],
+         "Dot Navigation Color": [
+            "Barva navigační tečky"
+         ],
+         "Set a color for the carousel navigation dots.": [
+            "Nastavte barvu rotovatelových navigačních teček."
+         ],
+         "Active Dot Navigation Color": [
+            "Barva navigace aktivní tečky"
+         ],
+         "Set a color for the carousel navigation active dot.": [
+            "Nastavte barvu aktivní tečky pro rotovatelovou navigaci."
+         ],
+         "Autoplay": [
+            "Automatické přehrání"
+         ],
+         "When enabled, carousel will start rotating automatically without the visitor needing to click the next and previous arrows.": [
+            "Pokud je tato možnost povolena, začne se rotující automaticky otáčet, aniž by návštěvník musel kliknout na další a předchozí šipky."
+         ],
+         "Autoplay Speed": [
+            "Automatická rychlost přehrávání"
+         ],
+         "Set the speed for the carousel automatic rotation in milliseconds. The higher the number the longer the pause between rotations.": [
+            "Nastavte rychlost rotační automatické rotace v milisekundách. Čím vyšší číslo, tím delší je pauza mezi otočeními."
+         ],
+         "Continue Autoplay On Hover": [
+            "Pokračovat v automatickém přehrávání při přechodu na více než vysulých"
+         ],
+         "Choose to contine the carousel rotation even on mouse hover.": [
+            "Zvolte, zda chcete rotaci karuselu kontivit i při najetí myší."
+         ],
+         "Enter custom text to show for the no results message.": [
+            "Zadejte vlastní text, který chcete zobrazit pro zprávu bez výsledků."
+         ],
+         "There are no upcoming events at this time.": [
+            "V tuto chvíli nejsou žádné nadcházející události."
+         ],
+         " by ": [
+            " podle "
+         ],
+         "true": [
+            "pravý"
+         ],
+         "at": [
+            "na"
+         ],
+         "in": [
+            "v"
+         ],
+         "View All %s": [
+            "Zobrazit všechny %s"
+         ],
+         "&laquo; Older Entries": [
+            "« Další"
+         ],
+         "Next Entries &raquo;": [
+            "Novější &raquo;"
+         ],
+         "Free": [
+            "Uvolnit"
+         ],
+         " All Day Event ": [
+            "Celodenní akce"
+         ],
+         "at ": [
+            "na "
+         ],
+         "Events Feed": [
+            "Informační kanál událostí"
+         ],
+         "Callout Box": [
+            "Pole s popisky"
+         ],
+         "Pagination": [
+            "Stránkování"
+         ],
+         "Google Calendar Button": [
+            "Tlačítko Kalendář Google"
+         ],
+         "ICAL Export Button": [
+            "Tlačítko exportu ICAL"
+         ],
+         "Connection": [
+            "Připojení"
+         ],
+         "Callout": [
+            "Callout"
+         ],
+         "Paged Pagination": [
+            "Stránkované stránkování"
+         ],
+         "Numeric Pagination": [
+            "Číselné stránkování"
+         ],
+         "Details ": [
+            "Detaily "
+         ],
+         "Add and customize the border for the event details with all the standard border settings.": [
+            "Přidejte a přizpůsobte ohraničení podrobností události se všemi standardními nastaveními ohraničení."
+         ],
+         "Add and customize the border for the event callout box with all the standard border settings.": [
+            "Přidejte a přizpůsobte ohraničení pro pole s výzvou události se všemi standardními nastaveními ohraničení."
+         ],
+         "Filter Border": [
+            "Ohraničení filtru"
+         ],
+         "Active Filter Border": [
+            "Aktivní ohraničení filtru"
+         ],
+         "Details Box Shadow Settings": [
+            "Nastavení stínu pole podrobností"
+         ],
+         "Add and customize the box shadow for the event details with all the standard box shadow settings.": [
+            "Přidejte a přizpůsobte stín pole pro podrobnosti události se všemi standardními nastaveními stínů pole."
+         ],
+         "Callout Box Shadow Settings": [
+            "Nastavení stínu rámečku s rámečkem výčtu"
+         ],
+         "Add and customize the box shadow for the event callout box with all the standard box shadow settings.": [
+            "Přidejte a přizpůsobte stín pole pro pole s voláním události se všemi standardními nastaveními stínů pole."
+         ],
+         "Filter Box Shadow Settings": [
+            "Nastavení stínů v poli filtru"
+         ],
+         "Filter Dropdown Box Shadow Settings": [
+            "Nastavení stínu rozevíracího seznamu filtru"
+         ],
+         "Active Filter Box Shadow Settings": [
+            "Nastavení stínů aktivního filtru"
+         ],
+         "Callout Date": [
+            "Datum výčtu"
+         ],
+         "Callout Month": [
+            "Měsíc souzvuku"
+         ],
+         "Callout Day Of The Week": [
+            "Den v týdnu s výzvou"
+         ],
+         "Callout Year": [
+            "Rok s výzvou"
+         ],
+         "Callout Time": [
+            "Čas výzvy"
+         ],
+         "Customize and style the event results message text with all the standard font and text settings.": [
+            "Přizpůsobte a upravte styl textu zprávy výsledků události se všemi standardními nastaveními písma a textu."
+         ],
+         "Customize and style the event pagination text with all the standard font and text settings.": [
+            "Přizpůsobte a upravte styl textu stránkování události se všemi standardními nastaveními písma a textu."
+         ],
+         "Label": [
+            "Označení"
+         ],
+         "Customize and style the lable text with all the standard font and text settings.": [
+            "Přizpůsobte a stylujte lable text se všemi standardními nastaveními písma a textu."
+         ],
+         "alignment of era": [
+            "sladění éry"
+         ],
+         "Load More Button Pagination": [
+            "Načíst další Stránkování tlačítka"
+         ],
+         "Connection ID": [
+            "ID připojení"
+         ],
+         "Enter a module connection identification keyword to link the functionality of multiple modules together.": [
+            "Zadejte klíčové slovo pro identifikaci připojení modulu a propojte funkce více modulů dohromady."
+         ],
+         "Related Events": [
+            "Související akce"
+         ],
+         "Events By Category,Tags, Organizer, Venue, Series, Time": [
+            ""
+         ],
+         "Same Tag": [
+            ""
+         ],
+         "Customize which events show in the feed by organizer. All events will show by default unless one or more organizers are selected.": [
+            "Přizpůsobte si, které události se zobrazí ve zdroji podle organizátora. Všechny události se budou ve výchozím nastavení zobrazovat, pokud není vybrán jeden nebo více organizátorů."
+         ],
+         "Date Selection Type": [
+            "Typ výběru data"
+         ],
+         "Choose to show either future or past events in the feed.": [
+            "Zvolte, zda chcete v informačním kanálu zobrazit budoucí nebo minulé události."
+         ],
+         "Date Range": [
+            "Časové období"
+         ],
+         "Relative Date": [
+            "Relativní datum"
+         ],
+         "Date Range Start": [
+            "Začátek časového období"
+         ],
+         "Choose a start date to customize which events show in the feed.": [
+            "Zvolte datum zahájení a přizpůsobte si, které události se budou ve zdroji zobrazovat."
+         ],
+         "Date Range End": [
+            "Konec časového období"
+         ],
+         "Choose a End date to customize which events show in the feed.": [
+            "Zvolte koncové datum a přizpůsobte si, které události se budou ve zdroji zobrazovat."
+         ],
+         "Events Happening By Relative Date": [
+            "Události, které se dějí podle relativního data"
+         ],
+         "Choose to display events based on when the event is happening relative to the current date.": [
+            "Zvolte zobrazení událostí podle toho, kdy se událost odehrává vzhledem k aktuálnímu datu."
+         ],
+         "Today": [
+            "Dnes"
+         ],
+         "This Week": [
+            "Tento týden"
+         ],
+         "This Month": [
+            "Tento měsíc"
+         ],
+         "Choose to turn on or off dynamic content which allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment.": [
+            "Zvolte zapnutí nebo vypnutí dynamického obsahu, který umožňuje umístit modul do rozložení Tvůrce motivů Divi pro dynamické zobrazení událostí na základě přiřazení šablony."
+         ],
+         "Choose to show canceled and postponed events in the feed. A badge will be displayed on the event.": [
+            "Zvolte zobrazení zrušených a odložených událostí ve zdroji. Na události bude zobrazen odznak."
+         ],
+         "Choose to show virtual events in the feed. A badge will be displayed on the event.": [
+            "Zvolte zobrazení virtuálních událostí ve zdroji. Na události bude zobrazen odznak."
+         ],
+         "Choose to show hybrid events in the feed. A badge will be displayed on the event.": [
+            "Zvolte zobrazení hybridních událostí ve zdroji. Na události bude zobrazen odznak."
+         ],
+         "Show Virtual And Hybrid Events": [
+            "Zobrazit virtuální a hybridní události"
+         ],
+         "Choose to show all recurring events in the feed.": [
+            "Zvolte zobrazení všech opakovaných událostí v informačním kanálu."
+         ],
+         "Limit Number Of Recurring Events To Show In Series": [
+            "Omezit počet opakujících se událostí, které se mají zobrazit v sérii"
+         ],
+         "Enter a number to set the maximum limit of events from each recurring events series to show in the feed at one time.": [
+            "Zadejte číslo pro nastavení maximálního limitu událostí z každé série opakujících se událostí, které se mají zobrazit ve zdroji najednou."
+         ],
+         "Future": [
+            "Budoucí"
+         ],
+         "Past": [
+            "Minulé"
+         ],
+         "Both Past & Future": [
+            "Minulost i Budoucnost"
+         ],
+         "Cutoff Point For Ongoing Events": [
+            "Mezní bod pro probíhající události"
+         ],
+         "Choose the point for ongoing events in the feed.": [
+            "Vyberte bod pro probíhající události ve zdroji."
+         ],
+         "Show Ongoing Events Until End Date/Time Is Reached ": [
+            "Zobrazit probíhající události do dosažení koncového data/času "
+         ],
+         "Hide Events If Start Date/Time Is Already Reached": [
+            "Skrýt události, pokud je již dosaženo počáteční datum/čas"
+         ],
+         "First Day Of Event Only": [
+            ""
+         ],
+         "Details Date Format": [
+            "Formát data podrobností"
+         ],
+         "Shorten Multi-Day Dates": [
+            "Zkraťte vícedenní termíny"
+         ],
+         "Choose to only show the month and year of multi-day events once.": [
+            "Vyberte, zda chcete měsíc a rok vícedenních událostí zobrazit pouze jednou."
+         ],
+         "Details Start Date Format": [
+            "Podrobnosti Formát data zahájení"
+         ],
+         "Show End Date": [
+            "Zobrazit datum ukončení"
+         ],
+         "Details Time Format": [
+            "Podrobnosti Formát času"
+         ],
+         "Choose to abbreviate the event time zone.": [
+            "Zvolte zkrácení časového pásma události."
+         ],
+         "Show Location State/Province": [
+            "Zobrazit místo Stát/provincie"
+         ],
+         "Choose to show or hide the event location state/province.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt stát/provincii místa konání události."
+         ],
+         "Choose to show or hide the event location country in the tooltip.": [
+            "V popisku zvolte zobrazení nebo skrytí země umístění události."
+         ],
+         "Excerpt Content": [
+            "Obsah úryvku"
+         ],
+         "Show Description": [
+            "Ukázat popis"
+         ],
+         "Choose which content to show in the except.": [
+            "Vyberte, který obsah se má zobrazit ve výjimce."
+         ],
+         "Show Callout Box": [
+            "Nastavení stínu pole mapy"
+         ],
+         "Choose to show or hide the callout box.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt název události."
+         ],
+         "Show Callout Box Date": [
+            "Zobrazit datum popisku"
+         ],
+         "Choose to show or hide the  callout box date.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt datum pole s výzvou."
+         ],
+         "Callout Box Date Format": [
+            "Formát data pole popisku"
+         ],
+         "Show Callout Box Month": [
+            "Zobrazit měsíc pole s rámečkem pro volání"
+         ],
+         "Choose to show or hide the  callout month.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt celý popis."
+         ],
+         "Callout Box Month Format": [
+            "Formát měsíce callout boxu"
+         ],
+         "Show Callout Box Day of the Week": [
+            "Zobrazit den pole s rámečkem v týdnu"
+         ],
+         "Choose to show or hide the  callout box day of the week.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt den v týdnu."
+         ],
+         "Callout Box Day of the Week Format": [
+            "Callout Box Day of the Week Format"
+         ],
+         "Show Callout Box Year": [
+            "Zobrazit rok pole s rámečkem pro volání"
+         ],
+         "Choose to show or hide the  callout box year.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt rok pole s rámečkem."
+         ],
+         "Callout Box year Format": [
+            "Formát roku callout Box"
+         ],
+         "Show Callout Box Time": [
+            "Zobrazit čas pole popisků"
+         ],
+         "Choose to show or hide the  callout box time.": [
+            "Vyberte, zda chcete zobrazit nebo skrýt čas pole s popiskem."
+         ],
+         "Choose to show the time in the callout box as a range for any events that have a start and end time.": [
+            ""
+         ],
+         "Callout Box Time Format": [
+            "Formát času pole s popisem"
+         ],
+         "Show Google Calendar": [
+            "Zobrazit Kalendář Google"
+         ],
+         "Choose to show or hide the button to add the event to your Google Calendar.": [
+            "Chcete-li událost přidat do Kalendáře Google, zvolte, zda chcete tlačítko zobrazit nebo skrýt."
+         ],
+         "Show Ical Export": [
+            "Zobrazit ical export"
+         ],
+         "Choose to show or hide the button to export the event Apple iCal.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt tlačítko pro export události Apple iCal."
+         ],
+         "Events Order": [
+            "Pořadí událostí"
+         ],
+         "Choose the order of events in the feed.": [
+            "Zvolte pořadí událostí v informačním kanálu."
+         ],
+         "Descending": [
+            "Sestupně"
+         ],
+         "Ascending": [
+            "Vzestupně"
+         ],
+         "Choose to show or hide the featured events in the feed.": [
+            "Zvolte zobrazení nebo skrytí doporučených událostí v informačním kanálu."
+         ],
+         "Past/Future Cutoff": [
+            "Minulost/budoucí limit"
+         ],
+         "Choose the start and end date  of events in the feed.": [
+            "Vyberte datum začátku a konce událostí ve zdroji."
+         ],
+         "Start Date": [
+            "Počáteční datum"
+         ],
+         "End Date": [
+            "Datum ukončení"
+         ],
+         "This is the date the countdown timer is counting down to. Your countdown timer is based on your timezone settings in your <a href=\"%1$s\" target=\"_blank\" title=\"WordPress General Settings\">WordPress General Settings</a>": [
+            "Toto je datum, do kterého odpočítávací měřič odpočítává. Váš odpočítávací časovač je založen na nastavení vašeho časového pásma v <a href=\"%1$s\" target=\"_blank\" title=\"Obecná nastavení WordPress\">Obecná nastavení WordPress</a>"
+         ],
+         "Choose the type of layout you want to use to display your events.": [
+            "Zvolte typ rozložení, které chcete použít k zobrazení událostí."
+         ],
+         "Grid": [
+            "Mřížka"
+         ],
+         "List": [
+            "Seznam"
+         ],
+         "Cover": [
+            "Obal"
+         ],
+         "List Type": [
+            "Typ seznamu"
+         ],
+         "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right.": [
+            "Zvolte, které položky chcete zahrnout do rozložení seznamu. Každá položka vytvoří v rámci každé události samostatný sloupec. Položky se zobrazí v pořadí zleva doprava."
+         ],
+         "Image, Details": [
+            "Obrázek, Podrobnosti"
+         ],
+         "Callout, Image, Details": [
+            "Popisek, obrázek, podrobnosti"
+         ],
+         "Callout, Image, Details, Button": [
+            "Popisek, obrázek, podrobnosti, tlačítko"
+         ],
+         "Details, Image": [
+            "Podrobnosti, Obrázek"
+         ],
+         "Callout, Details, Image": [
+            "Popisek, podrobnosti, obrázek"
+         ],
+         "Callout, Details, Image, Button": [
+            "Popisek, podrobnosti, obrázek, tlačítko"
+         ],
+         "Number of Columns": [
+            "Počet sloupců"
+         ],
+         "Choose the number of columns for the events layout on each device.": [
+            "Zvolte počet sloupců pro rozložení událostí na každém zařízení."
+         ],
+         "Stack Columns On Tablet": [
+            ""
+         ],
+         "Choose to stack the list layout columns on Tablet.": [
+            ""
+         ],
+         "Show Events By Month With Headings": [
+            "Zobrazit události podle měsíce s nadpisy"
+         ],
+         "Choose to group the events by month with headings showing the month and year.": [
+            "Zvolte seskupení událostí podle měsíce s nadpisy zobrazujícími měsíc a rok."
+         ],
+         "Details Background Color": [
+            "Podrobnosti Barva pozadí"
+         ],
+         "Set a color for the background of the event details.": [
+            "Nastavte barvu pozadí podrobností události."
+         ],
+         "Show Image Overlay": [
+            "Zobrazit překrytí obrázku"
+         ],
+         "Choose to show an overlay color over the event featured image.": [
+            "Zvolte zobrazení barvy překrytí nad obrázkem s událostí."
+         ],
+         "Image Overlay Color": [
+            "Barva překrytí obrázku"
+         ],
+         "Set a color for the image overlay.": [
+            "Nastavte barvu překrytí obrazu."
+         ],
+         "Callout Background Color": [
+            "Barva pozadí výčtu"
+         ],
+         "Set a color for the background of the event callout box.": [
+            "Nastavte barvu pozadí pole s výčtem událostí."
+         ],
+         "Details Label Color": [
+            "Barva popisku podrobností"
+         ],
+         "Choose a color for the label text in the event details.": [
+            "Zvolte barvu textu popisku v podrobnostech události."
+         ],
+         "More Info": [
+            "Více informací"
+         ],
+         "If enabled, an overlay color and icon will be displayed when a visitors hovers over the featured image of a post.": [
+            ""
+         ],
+         "Here you can define a custom color for the overlay icon": [
+            ""
+         ],
+         "Overlay Icon": [
+            ""
+         ],
+         "Details Margin": [
+            "Okraj podrobností"
+         ],
+         "Adjust the spacing around the outside of the event details.": [
+            "Upravte mezery kolem vnějšku podrobností události."
+         ],
+         "Numeric Padding": [
+            "Číselná výplň"
+         ],
+         "Adjust the spacing around the inside of the numeric pagination.": [
+            "Upravte mezery kolem vnitřní strany číselného stránkování."
+         ],
+         "Details Padding": [
+            "Podrobnosti Polstrování"
+         ],
+         "Adjust the spacing around the inside of the event details.": [
+            "Upravte mezery kolem vnitřku podrobností události."
+         ],
+         "Callout Margin": [
+            "Okraj výčtu"
+         ],
+         "Adjust the spacing around the outside of the event callout box.": [
+            "Upravte mezery kolem vnější části pole s výzvou události."
+         ],
+         "Callout Padding": [
+            "Odsazení ve souzvuku"
+         ],
+         "Adjust the spacing around the inside of the event callout box.": [
+            "Upravte mezery kolem vnitřku pole s výčtem událostí."
+         ],
+         "Make Fullwidth": [
+            "Vytvořte plnou šířku"
+         ],
+         "Choose to make the more info button fullwidth.": [
+            "Vyberte, zda chcete vytvořit tlačítko více informací na plný úvazek."
+         ],
+         "Equal Height": [
+            "Stejná výška"
+         ],
+         "Choose to a equal heights of events.": [
+            "Zvolte stejnou výšku událostí."
+         ],
+         "Show Pagination": [
+            "Zobrazit stránkování"
+         ],
+         "Choose to use pagination for showing additional events.": [
+            "Zvolte použití stránkování pro zobrazení dalších událostí."
+         ],
+         "Pagination Type": [
+            "Typ stránkování"
+         ],
+         "Paged": [
+            "Stránkovaného"
+         ],
+         "Numeric": [
+            "Číselné"
+         ],
+         "Load More Button": [
+            "Tlačítko “načíst další”"
+         ],
+         "Choose a method of pagination you would like to use to load additional events. You can choose to use a standard Paged pagination or a Load More Button.": [
+            "Zvolte metodu stránkování, kterou chcete použít k načtení dalších událostí. Můžete použít standardní stránkování stránkování stránkování stránkování stránkování nebo tlačítko Načíst více."
+         ],
+         "Number Of Events To Load": [
+            "Počet událostí, které je načíst"
+         ],
+         "Choose the number of events that load each time the load more button is clicked.": [
+            "Zvolte počet událostí, které se načtou při každém klepnutí na tlačítko Načíst více."
+         ],
+         "Load More": [
+            "Načíst více"
+         ],
+         "Upload your desired image, or type in the URL to the image you would like to display.": [
+            ""
+         ],
+         "Load More Text": [
+            "Načíst další text"
+         ],
+         "Google Calendar": [
+            "Google kalendář"
+         ],
+         "google caledar Text": [
+            "google caledar text"
+         ],
+         "Ical Export": [
+            "Ical Export"
+         ],
+         "ICAL Text": [
+            "ICAL Text"
+         ],
+         "Date Time Seprator": [
+            "Čas data Seprator"
+         ],
+         "Time Range Seprator": [
+            "Seprator časového rozsahu"
+         ],
+         "Make Entire Event Clickable": [
+            "Udělejte klikatelné na celou událost"
+         ],
+         "Choose to make the entire event clickable instead of just the title, image, and button": [
+            "Zvolte, aby bylo možné kliknout na celou událost, nikoli pouze na název, obrázek a tlačítko"
+         ],
+         "Choose whether the category links open in the same window or new tab.": [
+            "Zvolte, zda se odkazy na kategorie otevřou ve stejném okně nebo na nové kartě."
+         ],
+         "Choose whether the website link opens in the same window or new tab.": [
+            "Vyberte, zda se odkaz na web otevře ve stejném okně nebo na nové kartě."
+         ],
+         "Pagination Alignment": [
+            "Zarovnání stránkování"
+         ],
+         "Choose to align the pagination to the left, center, or right.": [
+            "Zvolte zarovnání stránkování doleva, na střed nebo doprava."
+         ],
+         "Paged pagination Background Color": [
+            "Stránkované stránkování Barva pozadí"
+         ],
+         "Set a color for the background of the paged pagination.": [
+            "Nastavte barvu pozadí stránkované stránky."
+         ],
+         "Paged Padding": [
+            "Stránkované odsazení"
+         ],
+         "Paged Margin": [
+            "Stránkovaný okraj"
+         ],
+         "First & Last Button Background Color": [
+            "Barva pozadí prvního a posledního tlačítka"
+         ],
+         "Set a color for the background of the first and last pagination buttons.": [
+            "Nastavte barvu pozadí prvního a posledního tlačítka stránkování."
+         ],
+         "First & Last Button Text Color": [
+            "Barva textu prvního a posledního tlačítka"
+         ],
+         "Set a color for the text of the first and last pagination buttons.": [
+            "Nastavte barvu textu prvního a posledního tlačítka stránkování."
+         ],
+         "Page Number Background Color": [
+            "Barva pozadí čísla stránky"
+         ],
+         "Set a color for the background of the pagination page numbers.": [
+            "Nastavte barvu pozadí čísel stránek stránkování."
+         ],
+         "Page Number Text Color": [
+            "Barva textu čísla stránky"
+         ],
+         "Set a color for the text of the pagination page numbers.": [
+            "Set a color for the text of the pagination page numbers."
+         ],
+         "Current Page Number Background Color": [
+            "Barva pozadí aktuálního čísla stránky"
+         ],
+         "Set a color for the background of the pagination current page number.": [
+            "Nastavte barvu pozadí čísla aktuální stránky stránkování."
+         ],
+         "Current Page Number Text Color": [
+            "Barva textu aktuálního čísla stránky"
+         ],
+         "Set a color for the text of the pagination current page number.": [
+            "Nastavte barvu textu čísla aktuální stránky stránkování."
+         ],
+         "Previous Events Link Custom Text": [
+            "Vlastní text odkazu na předchozí události"
+         ],
+         "Enter custom text for the previous events pagination link.": [
+            "Zadejte vlastní text pro odkaz na stránkování předchozích událostí."
+         ],
+         "Next Events Link Custom Text": [
+            "Další události Odkaz Vlastní text"
+         ],
+         "Enter custom text for the next events pagination link.": [
+            "Zadejte vlastní text pro odkaz na stránkování další události."
+         ],
+         "in ": [
+            "v "
+         ],
+         "&laquo; ": [
+            "&quot;"
+         ],
+         "Page": [
+            "Strana"
+         ],
+         "First": [
+            "Za prvé"
+         ],
+         "Last": [
+            "Poslední"
+         ],
+         "Filter": [
+            "Filtr"
+         ],
+         "Add Filter": [
+            "Přidat filtr"
+         ],
+         "Filter Settings": [
+            "Nastavení filtrů"
+         ],
+         "Filter Text": [
+            "Filtrovat text"
+         ],
+         "Here you can choose to add any of the available filters and rearrange them as needed.": [
+            "Zde si můžete vybrat, zda chcete přidat některý z dostupných filtrů a podle potřeby je uspořádat."
+         ],
+         "Search": [
+            "Hledat"
+         ],
+         "Recurring": [
+            "Opakující se"
+         ],
+         "Tag ": [
+            "Značka "
+         ],
+         "Venue ": [
+            "Dějiště "
+         ],
+         "City ": [
+            "Město "
+         ],
+         "Country ": [
+            "Země "
+         ],
+         "State/Province": [
+            "Stát/Kraj"
+         ],
+         "Cost ": [
+            "Náklady "
+         ],
+         "Year ": [
+            "Rok "
+         ],
+         "Day ": [
+            "Den "
+         ],
+         "Status ": [
+            "Postavení "
+         ],
+         "Time ": [
+            "Čas "
+         ],
+         "Date Range ": [
+            "Rozsah kalendářních dat "
+         ],
+         "Order By": [
+            "Seřadit podle"
+         ],
+         "Future/Past": [
+            "Budoucnost/minulost"
+         ],
+         "Enter custom text for the filter name that displays on the frontend.": [
+            "Zadejte vlastní text pro název filtru, který se zobrazí na rozhraní frontend."
+         ],
+         "Show Dropdown Options In Alphabetical Order": [
+            "Zobrazit možnosti rozevíracího seznamu v abecedním pořadí"
+         ],
+         "Choose to show the filter dropdown options in alphabetical order.": [
+            "Zvolte zobrazení možností rozevíracího seznamu filtrů v abecedním pořadí."
+         ],
+         "Selection Method": [
+            "Metoda výběru"
+         ],
+         "Choose to allow filtering by selecting only single items or by selecting multiple items with checkboxes.": [
+            "Filtrování můžete povolit výběrem pouze jednotlivých položek nebo výběrem více položek se zaškrtávacími políčky."
+         ],
+         "Single": [
+            "Svobodný"
+         ],
+         "Multi": [
+            "Multi"
+         ],
+         "Choose to show the filter item as 100% width of the content area. Otherwise, it will show inline.": [
+            "Zvolte zobrazení položky filtru jako 100% šířku oblasti obsahu. V opačném případě se zobrazí vložené."
+         ],
+         "Which Options To Show": [
+            "Které možnosti zobrazit"
+         ],
+         "Relevent Future Data": [
+            "Relevent Budoucí data"
+         ],
+         "Relevent Past Data": [
+            "Releventovat minulá data"
+         ],
+         "Relevent Past/Future Data": [
+            "Relevantní minulá/budoucí data"
+         ],
+         "Show Category Filter Inline": [
+            "Zobrazit vložený filtr kategorií"
+         ],
+         "Choose to show the event category filter options inline horizontally as buttons instead of a dropdown.": [
+            "Zvolte, aby se možnosti filtru kategorií událostí zobrazovaly vodorovně jako tlačítka namísto rozevíracího seznamu."
+         ],
+         "Show Dropdown Icon": [
+            "Zobrazit ikonu rozevírací nabídky"
+         ],
+         "Choose to show a dropdown icon on the filter item.": [
+            "Zvolte zobrazení ikony rozevíracího seznamu na položce filtru."
+         ],
+         "Icon": [
+            "Ikona"
+         ],
+         "Choose an icon to display in event filters.": [
+            "Vyberte ikonu, která se zobrazí ve filtrech událostí."
+         ],
+         "Search Criteria": [
+            "Kritéria vyhledávání"
+         ],
+         "Choose to search keywords by the event title only, or by any keywords in both the event title and event content.": [
+            "Vyberte, zda chcete vyhledávat klíčová slova pouze podle názvu události nebo podle jakýchkoli klíčových slov v názvu události i obsahu události."
+         ],
+         "Title Only": [
+            "Pouze název"
+         ],
+         "Both Title & Content": [
+            "Jak název, tak obsah"
+         ],
+         "Keyword": [
+            "Klíčové slovo"
+         ],
+         "Cost": [
+            "Náklady"
+         ],
+         "Physical": [
+            "fyzický"
+         ],
+         "Virtual": [
+            "Virtuální"
+         ],
+         "Hybrid": [
+            "Hybridní"
+         ],
+         "Upcoming": [
+            "Nadcházející"
+         ],
+         "City": [
+            "Město"
+         ],
+         "Country": [
+            "Země"
+         ],
+         "Day": [
+            "Den"
+         ],
+         "Morning": [
+            "Ráno"
+         ],
+         "Afternoon": [
+            "Odpoledne"
+         ],
+         "Evening": [
+            "Večer"
+         ],
+         "Night": [
+            "Noc"
+         ],
+         "Scheduled": [
+            "Naplánováno"
+         ],
+         "Canceled": [
+            "Zrušeno"
+         ],
+         "Postponed": [
+            "Odloženo"
+         ],
+         "Status": [
+            "Postavení"
+         ],
+         "Events Filter": [
+            "Filtr událostí"
+         ],
+         "Selection": [
+            "Výběr"
+         ],
+         "Filters": [
+            "Filtry"
+         ],
+         "Active Filters": [
+            "Aktivní filtry"
+         ],
+         "Filters Dropdown": [
+            "Rozbalovací přehled filtry"
+         ],
+         "Filters Dropdown Text": [
+            "Filtry rozbalovacího textu"
+         ],
+         "Collapse Filters": [
+            "Filtry sbalení"
+         ],
+         "Reset Button": [
+            "Tlačítko reset"
+         ],
+         "Filters Alignment": [
+            "Zarovnání filtrů"
+         ],
+         "Filters Background Color": [
+            "Filtruje barvu pozadí"
+         ],
+         "Set a color for the background of the individual event filters.": [
+            "Nastavte barvu pro pozadí jednotlivých filtrů událostí."
+         ],
+         "Filters Margin": [
+            "Filtruje okraj"
+         ],
+         "Adjust the spacing around the outside of the event filter.": [
+            "Upravte mezery kolem vnější strany filtru událostí."
+         ],
+         "Filters Padding": [
+            "Odsazení filtrů"
+         ],
+         "Adjust the spacing around the inside of the event filter.": [
+            "Upravte mezery kolem vnitřku filtru událostí."
+         ],
+         "Active Filters Background Color": [
+            "Aktivní filtry barva pozadí"
+         ],
+         "Set a color for the background of the individual active event filters.": [
+            "Nastavte barvu pro pozadí jednotlivých aktivních filtrů událostí."
+         ],
+         "Filters Dropdown Background Color": [
+            "Filtruje rozbalovací barvu pozadí"
+         ],
+         "Set a color for the background of the event filters dropdown.": [
+            "Nastavte barvu pro pozadí rozbalovacího."
+         ],
+         "Active Filters Margin": [
+            "Aktivní filtry Okraj"
+         ],
+         "Adjust the spacing around the outside of the active event filters.": [
+            "Upravte mezery kolem vnější strany aktivních filtrů událostí."
+         ],
+         "Active Filters Padding": [
+            "Odsazení aktivních filtrů"
+         ],
+         "Adjust the spacing around the inside of the active event filters.": [
+            "Upravte mezery kolem vnitřku aktivních filtrů událostí."
+         ],
+         "Filters Dropdown Padding": [
+            "Filtry rozevíracího odsazení"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown.": [
+            "Upravte rozestupy kolem rozbalovacího rozbalovacího nastavení filtrů událostí."
+         ],
+         "Filter Layout": [
+            "Rozložení filtru"
+         ],
+         "Choose the layout orientation of the filters.": [
+            "Zvolte orientaci rozložení filtrů."
+         ],
+         "Horizontal": [
+            "Vodorovně"
+         ],
+         "Filters Dropdown Scrollbar Color": [
+            "Filtruje rozevírací rolovací panel"
+         ],
+         "Set a color for the background of the event filters dropdown scrollbar.": [
+            "Nastavte barvu pro pozadí rozevíracího posuvníku filtry událostí."
+         ],
+         "Filters  Dropdown  Text Background Color": [
+            "Filtry Rozbalovací barva pozadí textu"
+         ],
+         "Set a color for the background of the event filters dropdown text.": [
+            "Nastavte barvu pro pozadí rozbalovacího textu filtrů událostí."
+         ],
+         "Filters Text Dropdown Padding": [
+            "Filtruje odsunutí textu"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown text.": [
+            "Upravte mezery kolem rozbalovacího textu filtrů událostí."
+         ],
+         "Show Option To Collapse Filters": [
+            "Zobrazit možnost sbalit filtry"
+         ],
+         "Choose to show or hide the Collapse Filters.": [
+            "Zvolte zobrazení nebo skrytí filtrů sbalení."
+         ],
+         "Collapse Filters By Default": [
+            "Sbalit filtry ve výchozím nastavení"
+         ],
+         "Set the default open or closed state for the collapse filter option.": [
+            "Nastavte výchozí otevřený nebo uzavřený stav pro možnost filtru sbalení."
+         ],
+         "Collapse Filters Icon Color": [
+            "Sbalit barvu ikony Filtry"
+         ],
+         "Set the color for the filter icon.": [
+            "Nastavte barvu ikony filtru."
+         ],
+         "Collapse Filters Icon Font Size": [
+            "Velikost písma sbalit filtry"
+         ],
+         "Control the size of the icon by increasing or decreasing the font size.": [
+            "Ovládejte velikost ikony zvětšením nebo zmenšením velikosti písma."
+         ],
+         "Customize and style the event filters with all the standard border settings.": [
+            "Přizpůsobte a stylujte filtry událostí pomocí všech standardních nastavení ohraničení."
+         ],
+         "Customize and style the active event filters with all the standard border settings.": [
+            "Přizpůsobte a stylujte filtry aktivních událostí se všemi standardními nastaveními ohraničení."
+         ],
+         "Filters Text": [
+            "Filtry textu"
+         ],
+         "Filters Box Shadow": [
+            "Stín pole Filtry"
+         ],
+         "Customize and style the event filters with all the standard box shadow settings.": [
+            "Přizpůsobte a stylujte filtry událostí pomocí všech standardních nastavení stínů pole."
+         ],
+         "Active Filters Box Shadow": [
+            "Stín pole aktivní filtry"
+         ],
+         "Customize and style the active event filters with all the standard box shadow settings.": [
+            "Přizpůsobte a stylujte filtry aktivních událostí pomocí všech standardních nastavení stínů pole."
+         ],
+         "Filters Dropdown Box Shadow": [
+            "Filtruje stín rozevíracího pole"
+         ],
+         "Customize and style the event filters dropdown with all the standard box shadow settings.": [
+            "Přizpůsobte a stylujte filtry událostí v rozevíracím seznamu se všemi standardními nastaveními stínů pole."
+         ],
+         "Filters Dropdown Text Box Shadow": [
+            "Filtruje stín rozevíracího textového pole"
+         ],
+         "Customize and style the event filters dropdown text with all the standard box shadow settings.": [
+            "Přizpůsobte a stylujte rozbalovací text události se všemi standardními nastaveními stínů pole."
+         ],
+         "Customize and style the event filters dropdown text with all the standard font and text settings.": [
+            "Přizpůsobte a stylujte rozbalovací text událostí se všemi standardními nastaveními písma a textu."
+         ],
+         "Customize and style the event filters label text with all the standard font and text settings.": [
+            "Přizpůsobení a styl události filtruje text popisku se všemi standardními nastaveními písma a textu."
+         ],
+         "Customize and style the active event filters label text with all the standard font and text settings.": [
+            "Přizpůsobte a stylujte aktivní událost filtruje text popisku se všemi standardními nastaveními písma a textu."
+         ],
+         "Customize and style the Placeholder  text with all the standard font and text settings.": [
+            "Přizpůsobte a stylujte zástupný text se všemi standardními nastaveními písma a textu."
+         ],
+         "Filter Search Button": [
+            "Tlačítko Hledat filtr"
+         ],
+         "Enable this feature to customize the appearance of the button.": [
+            "Povolte tuto funkci pro přizpůsobení vzhledu tlačítka."
+         ],
+         "Show Filters": [
+            "Zobrazit filtry"
+         ],
+         "Hide Filters": [
+            "Skrýt filtry"
+         ],
+         " Reset ": [
+            " Resetovat "
+         ],
+         " Today ": [
+            "Dnes"
+         ],
+         " Tomorrow ": [
+            "Zítra"
+         ],
+         " Next 7 Days ": [
+            "Dalších 7 dní"
+         ],
+         " Next 30 Days ": [
+            "Dalších 30 dní"
+         ],
+         " This Month ": [
+            "Tento měsíc"
+         ],
+         " Next Month ": [
+            "Příští měsíc"
+         ],
+         " Custom Range ": [
+            "Vlastní rozsah"
+         ],
+         "Su": [
+            ""
+         ],
+         "Mo": [
+            ""
+         ],
+         "Tu": [
+            ""
+         ],
+         "Th": [
+            ""
+         ],
+         "Fr": [
+            ""
+         ],
+         "Sa": [
+            ""
+         ],
+         "Apply": [
+            ""
+         ],
+         "Events Page": [
+            "Stránka události"
+         ],
+         "Notices": [
+            "Oznámení"
+         ],
+         "Virtual Events": [
+            "Virtuální akce"
+         ],
+         "Google Maps": [
+            "Mapy Google"
+         ],
+         "Add To Calendar Buttons": [
+            "Tlačítka Přidat do kalendáře"
+         ],
+         "Past Event Notice": [
+            "Oznámení o minulé události"
+         ],
+         "Event Status Notice": [
+            "Oznámení o stavu události"
+         ],
+         "Description Text": [
+            "Text popisu"
+         ],
+         "Map": [
+            "Mapa"
+         ],
+         "Add To Calendar Button": [
+            "Tlačítko Přidat do kalendáře"
+         ],
+         "Add To Calendar Links": [
+            "Přidat do odkazů na kalendář"
+         ],
+         "Virtual Event Button": [
+            "Tlačítko virtuální události"
+         ],
+         "Map Border": [
+            "Ohraničení mapy"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box border settings.": [
+            "Přidejte a přizpůsobte stín pole pro mapu umístění události se všemi standardními nastaveními ohraničení rámečku."
+         ],
+         "Pasts Events Notice": [
+            "Oznámení o minulých událostech"
+         ],
+         "Add and customize the border for the past events notice with all the standard border settings.": [
+            "Přidejte a přizpůsobte ohraničení pro oznámení o minulých událostech se všemi standardními nastaveními ohraničení."
+         ],
+         "Add and customize the border for the past events message with all the standard border settings.": [
+            "Přidejte a přizpůsobte ohraničení zprávy o minulých událostech se všemi standardními nastaveními ohraničení."
+         ],
+         "Map Box Shadow Settings": [
+            "Nastavení stínu pole mapy"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box shadow settings.": [
+            "Přidejte a přizpůsobte stín pole pro mapu umístění události se všemi standardními nastaveními stínů rámečku."
+         ],
+         "Past Events Notice Box Shadow Settings": [
+            "Nastavení stínového rámečku s oznámením o minulých událostech"
+         ],
+         "Add and customize the box shadow for the past events notice with all the standard box shadow settings.": [
+            "Přidejte a přizpůsobte stín pole pro oznámení o minulých událostech se všemi standardními nastaveními stínu pole."
+         ],
+         "Unordered List": [
+            ""
+         ],
+         "Blockquote": [
+            ""
+         ],
+         "Past Events Notice": [
+            "Oznámení o minulých událostech"
+         ],
+         "Details Label": [
+            "Popisek podrobností"
+         ],
+         "Add To Calendar Link": [
+            "Přidat do odkazu na kalendář"
+         ],
+         "Zoom Button": [
+            "Tlačítko Zoom"
+         ],
+         "Show Past Event Notice": [
+            "Zobrazit oznámení o minulé události"
+         ],
+         "Choose to show or hide the past event notice. If enabled, the notice will show in this module when the event has passed.": [
+            "Zvolte zobrazení nebo skrytí oznámení o minulé události. Pokud je tato možnost povolena, oznámení se zobrazí v tomto modulu, když událost projde."
+         ],
+         "Show Event Status Notice": [
+            "Zobrazit oznámení o stavu události"
+         ],
+         "Choose to show the event status as a notice if it is canceled or postponed.": [
+            "Zvolte, zda chcete zobrazit stav události jako oznámení, pokud je zrušena nebo odložena."
+         ],
+         "Show Event Status Reason": [
+            "Zobrazit důvod stavu události"
+         ],
+         "Choose to show the reason for the canceled or postponed event.": [
+            "Zvolte, zda chcete zobrazit důvod zrušené nebo odložené události."
+         ],
+         "Show Virtual/Hybrid Event Notice": [
+            "Zobrazit oznámení o virtuální/hybridní události"
+         ],
+         "Choose to show a notice if the event is marked as a virtual and/or hybrid event.": [
+            "Zvolte zobrazení upozornění, pokud je událost označena jako virtuální a/nebo hybridní."
+         ],
+         "Show Event Description": [
+            "Zobrazit popis události"
+         ],
+         "Choose to show or hide the event description. The event description is the text written within the backend text editor of the single event pages using the classic WordPress editor. This Show Event Description setting is intended for simple text descriptions and is not recommended in most cases. Instead, you should use the Divi Post Content module, which is much more suited for showing content from pages build with Gutenberg or the Divi Builder.": [
+            "Zvolte zobrazení nebo skrytí popisu události. Popis události je text napsaný v back-endovém textovém editoru stránek jedné události pomocí klasického Editoru WordPress. Toto nastavení Zobrazit popis události je určeno pro jednoduché textové popisy a ve většině případů se nedoporučuje. Místo toho byste měli použít modul Divi Post Content, který je mnohem vhodnější pro zobrazování obsahu ze stránek postavených s Gutenbergem nebo Divi Builderem."
+         ],
+         "Choose to show or hide the description of the event.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt popis události."
+         ],
+         "Choose to show or hide the event location street address in the tooltip.": [
+            "V popisku zvolte zobrazení nebo skrytí adresy ulice místa události."
+         ],
+         "Choose to show or hide the event location locality in the tooltip.": [
+            "Zvolte zobrazení nebo skrytí lokality umístění události v popisku."
+         ],
+         "Choose to show or hide the event location postal code in the tooltip.": [
+            "Zvolte zobrazení nebo skrytí poštovního směrovacího čísla místa události v popisku."
+         ],
+         "Show Google Map Link": [
+            "Zobrazit odkaz na mapu Google"
+         ],
+         "Choose to show or hide the event location Google Map link.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt odkaz Na Google Map pro umístění události."
+         ],
+         "Show Venue Phone": [
+            "Zobrazit telefon místa konání"
+         ],
+         "Choose to show or hide the event venue phone number.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt telefonní číslo místa konání akce."
+         ],
+         "Show Venue Website": [
+            "Zobrazit web místa konání"
+         ],
+         "Choose to show or hide the event venue Website.": [
+            "Vyberte, zda chcete zobrazit nebo skrýt webovou stránku místa konání akce."
+         ],
+         "Show Organizer Phone": [
+            "Zobrazit telefon organizátora"
+         ],
+         "Choose to show or hide the event organizer phone number.": [
+            "Vyberte, zda chcete zobrazit nebo skrýt telefonní číslo organizátora události."
+         ],
+         "Show Organizer Email": [
+            "Zobrazit e-mail organizátora"
+         ],
+         "Choose to show or hide the event organizer email address.": [
+            "Vyberte, zda chcete zobrazit nebo skrýt e-mailovou adresu organizátora události."
+         ],
+         "Show Organizer Website": [
+            "Zobrazit web organizátora"
+         ],
+         "Choose to show or hide the event organizer website.": [
+            "Vyberte, zda chcete zobrazit nebo skrýt web organizátora události."
+         ],
+         "Show Add To Calendar Button": [
+            "Tlačítko Zobrazit přidat do kalendáře"
+         ],
+         "Choose to show or hide the add to calendar button and links.": [
+            "Zvolte zobrazení nebo skrytí tlačítka přidat do kalendáře a odkazů."
+         ],
+         "Show Google Calendar Link": [
+            "Zobrazit odkaz na kalendář Google"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Google Calendar.": [
+            "Zvolte zobrazení nebo skrytí odkazu pro přidání události do Kalendáře Google návštěvníka."
+         ],
+         "Show Apple Calendar Link": [
+            "Zobrazit odkaz na kalendář Apple"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Apple Calendar.": [
+            "Zvolte zobrazení nebo skrytí odkazu pro přidání události do Kalendáře Apple návštěvníka."
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Outlook calendar.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt odkaz pro přidání události do kalendáře aplikace Outlook návštěvníka."
+         ],
+         "Show Outlook Live Link": [
+            "Zobrazit odkaz Outlook Live"
+         ],
+         "Show Google Map": [
+            "Zobrazit google mapu"
+         ],
+         "Choose to show or hide the event location map. Remember to have an active Google Maps API key entered in the Divi Theme Options.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt mapu umístění události. Nezapomeňte mít aktivní klíč rozhraní API Map Google zadaný v možnostech motivu Divi."
+         ],
+         "Show Zoom Meeting": [
+            "Zobrazit schůzku Zoom"
+         ],
+         "Choose to show or hide the Zoom meeting video.": [
+            "Vyberte, zda chcete zobrazit nebo skrýt video schůzky přiblížení."
+         ],
+         "Show Webex Meeting": [
+            "Zobrazit Webex Meeting"
+         ],
+         "Choose to show or hide the Webex meeting video.": [
+            "Vyberte, zda chcete video schůzky Webex zobrazit nebo skrýt."
+         ],
+         "Show Facebook Live Video": [
+            "Zobrazit živé video na Facebooku"
+         ],
+         "Choose to show or hide the Facebook Live video.": [
+            "Zvolte, zda chcete zobrazit nebo skrýt video Facebook Live."
+         ],
+         "Show YouTube Live Video": [
+            "Zobrazit živé video YouTube"
+         ],
+         "Choose to show or hide the YouTube live video.": [
+            "Vyberte, zda chcete živé video YouTube zobrazit nebo skrýt."
+         ],
+         "All Categories": [
+            "Všechny kategorie"
+         ],
+         "Current Category": [
+            "Aktuální kategorie"
+         ],
+         "Google Maps API Key": [
+            "API klíč pro Google Mapy"
+         ],
+         "Enter your Google Maps API key. Please note that this is not necessary if you are using the default API key provided in The Events Calendar settings.": [
+            "Zadejte klíč google maps api. Upozorňujeme, že to není nutné, pokud používáte výchozí klíč rozhraní API, který je k dispozici v nastavení Kalendáře událostí."
+         ],
+         "Add Custom Api key": [
+            "Přidat vlastní klíč rozhraní Api"
+         ],
+         "Past Events Notice Background Color": [
+            "Barva pozadí oznámení o minulých událostech"
+         ],
+         "Set a color for the background of the past events Notice.": [
+            "Nastavte barvu pozadí oznámení o minulých událostech."
+         ],
+         "Event Status Notice Background Color": [
+            "Barva pozadí oznámení o stavu události"
+         ],
+         "Past Events Message Margin": [
+            "Okraj zprávy Minulých událostí"
+         ],
+         "Adjust the spacing around the outside of the past events message.": [
+            "Upravte mezery kolem vnější části zprávy o minulých událostech."
+         ],
+         "Past Events Message Padding": [
+            "Odsazení zpráv minulých událostí"
+         ],
+         "Adjust the spacing around the inside of the past events message.": [
+            "Upravte mezery kolem vnitřku zprávy o minulých událostech."
+         ],
+         "Event Status Notice Margin": [
+            "Okraj oznámení o stavu události"
+         ],
+         "Event Status Notice Padding": [
+            "Odsazení oznámení o stavu události"
+         ],
+         "Add To Calendar Button Text": [
+            "Přidat do textu tlačítka Kalendáře"
+         ],
+         "Add To Calendar": [
+            "Přidat do kalendáře"
+         ],
+         "Virtual Event Button Text": [
+            "Text tlačítka virtuální události"
+         ],
+         "Watch Now": [
+            "Sledujte nyní"
+         ],
+         "Add To Calendar Text": [
+            "Přidat do textu kalendáře"
+         ],
+         "Google Calendar Link Text": [
+            "Text odkazu na kalendář Google"
+         ],
+         "Apple Calendar Link Text": [
+            "Text odkazu na kalendář Apple"
+         ],
+         "Apple Calendar": [
+            "Kalendář Apple"
+         ],
+         "Outlook Live": [
+            "Outlook Live"
+         ],
+         "Export .ics file": [
+            "Exportujte soubor .ics"
+         ],
+         "Use Grayscale Filter": [
+            "Použít filtr stupňů šedi"
+         ],
+         "Apply a grayscale filter to change the event location map to black and white.": [
+            "Použijte filtr ve stupních šedi a změňte mapu umístění události na černou a bílou."
+         ],
+         "Grayscale Filter Amount (%)": [
+            "Velikost filtru stupňů šedi (%)"
+         ],
+         "Adjust the grayscale filter to change the color saturation of the event location map.": [
+            "Upravte filtr ve stupních šedi, abyste změnili sytost barev mapy umístění události."
+         ],
+         "Enable Organizer Email Address Link": [
+            "Povolit odkaz na e-mailovou adresu organizátora"
+         ],
+         "Choose to add links to the organizer email addresses to link to their mailto URL.": [
+            "Zvolte, zda chcete přidat odkazy na e-mailové adresy organizátora, které budou odkazovat na jejich adresu URL mailto."
+         ],
+         "Organizer Website Link Target": [
+            "Cíl odkazu na web organizátora"
+         ],
+         "Choose whether the organizer website link opens in the same window or a new tab.": [
+            "Zvolte, zda se odkaz na web organizátora otevře ve stejném okně nebo na nové kartě."
+         ],
+         "Venue Website Link Target": [
+            "Cílový odkaz na webové stránky místa konání"
+         ],
+         "Choose whether the venue website link opens in the same window or a new tab.": [
+            "Zvolte, zda se odkaz na webové stránky místa konání otevře ve stejném okně nebo na nové kartě."
+         ],
+         "Choose to add links to the location venue address link.": [
+            "Zvolte, zda chcete přidat odkazy na odkaz na adresu místa konání."
+         ],
+         "Location Address Links Target": [
+            "Umístění Adresa Odkazy Cíl"
+         ],
+         "Choose whether the location venue address link open in the same window or new tab.": [
+            "Zvolte, zda se odkaz na adresu místa konání otevře ve stejném okně nebo na nové kartě."
+         ],
+         "Choose whether the category links open in the same window or a new tab.": [
+            "Zvolte, zda se odkazy na kategorie otevřou ve stejném okně nebo na nové kartě."
+         ],
+         "This event has passed.": [
+            "Tato událost pominula."
+         ],
+         " Hybrid Event": [
+            " Související akce"
+         ],
+         "Organizer Phone": [
+            "Telefon organizátora"
+         ],
+         "Organizer Email": [
+            "E-mail organizátora"
+         ],
+         "Organizer Website": [
+            "Web organizátora"
+         ],
+         "View Organizer Website": [
+            "Zobrazit webovou stránku organizátoru"
+         ],
+         "Venue Google Map Link": [
+            "Odkaz na mapu Google místa"
+         ],
+         "Venue Phone": [
+            "Telefon na místě"
+         ],
+         "Venue Website": [
+            "Web místa konání"
+         ],
+         "View Venue Website": [
+            "Zobrazit webovou stránku místa konání"
+         ],
+         "Events Subscribe": [
+            "Události Přihlásit se k odběru"
+         ],
+         "Event Subscribe Button": [
+            "Tlačítko Přihlásit se k odběru události"
+         ],
+         "Button Link URL": [
+            "URL odkaz tlačítka"
+         ],
+         "Input the destination URL for your button.": [
+            "Zadejte cílovou URL pro své tlačítko."
+         ],
+         "Button Link Target": [
+            "Nastavení odkazu tlačítka"
+         ],
+         "In The New Tab": [
+            "Na kartě Nový"
+         ],
+         "Here you can choose whether or not your link opens in a new window": [
+            "Zde si můžete vybrat, zda se váš odkaz otevře v novém okně"
+         ],
+         "Button": [
+            "Knoflík"
+         ],
+         "Input your desired button text.": [
+            "Zadejte požadovaný text tlačítka."
+         ],
+         "Button Alignment": [
+            "Zarovnání tlačítka"
+         ],
+         "Align your button to the left, right or center of the module.": [
+            "Zarovnejte tlačítko doleva, doprava nebo do středu modulu."
+         ],
+         "Here you can define the alignment of Button": [
+            "Zde můžete definovat zarovnání tlačítka"
+         ],
+         "iCalendar": [
+            "iCalendar"
+         ],
+         " Outlook 365": [
+            "Outlook 365"
+         ],
+         " Outlook Live": [
+            "Outlook Live"
+         ],
+         "Export Outlook .ics file": [
+            "Exportujte soubor .ics aplikace Outlook"
+         ],
+         "Events Ticket": [
+            "Vstupenka na akce"
+         ],
+         "Show Event Tickets": [
+            "Zobrazit vstupenky na akce"
+         ],
+         "Display the event tickets information.": [
+            "Zobrazte informace o vstupenkách na akci."
+         ],
+         "Show Event RSVP": [
+            "Zobrazit RSVP události"
+         ],
+         "Display the event RSVP information.": [
+            "Zobrazte informace o události RSVP."
+         ],
+         "Show User Confirmations": [
+            "Zobrazit potvrzení uživatele"
+         ],
+         "Choose to display a list of events to which a specific user has confirmed attendance.": [
+            "Zvolte, zda chcete zobrazit seznam událostí, na které má konkrétní uživatel potvrzenou účast."
+         ],
+         "Show The Checkout": [
+            "Zobrazit pokladnu"
+         ],
+         "Choose to display the checkout experience.": [
+            "Zvolte, zda chcete zobrazit prostředí pokladny."
+         ],
+         "Show Success Message": [
+            "Zobrazit zprávu o úspěchu"
+         ],
+         "Choose to show the success message after successful checkout.": [
+            "Zvolte, zda chcete zobrazit zprávu o úspěchu po úspěšné platbě."
+         ],
+         "Show Attendees": [
+            "Zobrazit účastníky"
+         ],
+         "Choose to show a list of all confirmed event attendees.": [
+            "Zvolte, zda chcete zobrazit seznam všech potvrzených účastníků události."
+         ],
+         "Show Protected Content": [
+            "Zobrazit chráněný obsah"
+         ],
+         "Choose to show protected content only to registered event attendees.": [
+            "Zvolte, zda chcete chráněný obsah zobrazit pouze registrovaným účastníkům události."
+         ],
+         "Show Attendee Registration": [
+            "Zobrazit registraci účastníků"
+         ],
+         "Choose to show the attendee registration.": [
+            "Zvolte, zda chcete zobrazit registraci účastníka."
+         ],
+         "Easily integrate The Events Calendar plugin into Divi using our custom event modules to display beautiful highly-customizable grids, calendars, lists, and single event pages with incredible options and features for selecting, displaying, and styling events in the Visual Builder.": [
+            ""
+         ],
+         "Pee-Aye Creative": [
+            "Pee-Aye Creative"
+         ],
+         "https://peeayecreative.com": [
+            "https://peeayecreative.com"
+         ]
+      }
+   }
+}

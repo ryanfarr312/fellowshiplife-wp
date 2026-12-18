@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Run WP-CLI against the local site:  ./wp plugin list --url=fellowshiplife.localhost/applewood
+cd "$(dirname "$0")"
+exec docker compose run --rm -T --quiet-pull wpcli wp --url=fellowshiplife.localhost "$@"

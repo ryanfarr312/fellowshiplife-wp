@@ -1,0 +1,133 @@
+body.divi_overlay-singletemplate {
+    background: none !important; display:none; visibility:hidden;
+}
+
+html.et-bfb-html body.divi_overlay-singletemplate {
+	display:block !important; visibility:visible !important;
+}
+
+body.divi_overlay-singletemplate.et-db.et-bfb > .et-fb-root-ancestor {
+	position: relative;
+	margin:0 auto !important;
+	padding:30px 0 75px !important;
+}
+
+body.divi_overlay-singletemplate.et-db.et-bfb > .et-fb-root-ancestor .et-fb-post-content {
+	-webkit-box-shadow: 0px 2px 6px rgba(20,21,70,.1) !important;
+	box-shadow:0px 2px 6px rgba(20,21,70,.1) !important;
+}
+
+/* Overlay close button */
+html.et-bfb-html.et-fb-preview--wireframe body.divi_overlay-singletemplate .overlay-close-container {
+	display:none !important;
+}
+body.divi_overlay-singletemplate .overlay-close-container {
+	position: absolute;
+	z-index: 99999;
+}
+
+body.divi_overlay-singletemplate .overlay-close-container[data-origintype="top_left"] {
+	left:0;
+	top:0;
+}
+
+body.divi_overlay-singletemplate .overlay-close-container[data-origintype="top_center"] {
+	right: auto;
+	left: 50%;
+	top: 0;
+	-moz-transform: translate(-50%, -50%);
+	-webkit-transform: translate(-50%, -50%);
+	-o-transform: translate(-50%, -50%);
+	transform: translate(-50%, 0%);
+}
+
+body.divi_overlay-singletemplate .overlay-close-container[data-origintype="top_right"] {
+	left:auto;
+	right:0;
+	top:0;
+}
+
+body.divi_overlay-singletemplate .overlay-close-container[data-origintype="bottom_left"] {
+	left:0;
+	top:auto;
+	bottom:0;
+}
+
+body.divi_overlay-singletemplate .overlay-close-container[data-origintype="bottom_center"] {
+	right: auto;
+	left: 50%;
+	top: auto;
+	bottom:0;
+	-moz-transform: translate(-50%, -50%);
+	-webkit-transform: translate(-50%, -50%);
+	-o-transform: translate(-50%, -50%);
+	transform: translate(-50%, 0%);
+}
+
+body.divi_overlay-singletemplate .overlay-close-container[data-origintype="bottom_right"] {
+	left:auto;
+	right:0;
+	top:auto;
+	bottom:0;
+}
+
+body.divi_overlay-singletemplate .overlay-close {
+    width: auto;
+    height: auto;
+    display: flex;
+    left: 0;
+    top: 0;
+	position: relative;
+    border: none;
+    outline: none;
+    min-height: 15px;
+	min-width:15px;
+    color: #333;
+    background-color: transparent;
+    padding: 3px;
+    -moz-border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -khtml-border-radius: 50%;
+    border-radius: 50%;
+    font-size: 30px;
+    --dov-svg-size: 30px;
+    background-color: #FFF;
+    position: relative;
+    border: none;
+    outline: none;
+    z-index: 99999;
+}
+
+body.divi_overlay-singletemplate .overlay-close {
+	
+}
+
+html body.divi_overlay-singletemplate .overlay-close span.custom_btn {
+	margin: 0 auto;
+	display: flex;
+	align-items: center;
+}
+
+html body.divi_overlay-singletemplate .overlay-close span svg {
+	padding: 5px !important;
+	width: var(--dov-svg-size);
+	height: var(--dov-svg-size);
+}
+
+html body.divi_overlay-singletemplate .overlay-close:hover {
+	opacity: .8;
+}
+
+html body.divi_overlay-singletemplate .overlay-customclose-btn span {
+	position:relative;
+	top:-2px;
+}
+
+html.et-fb-preview--wireframe body.divi_overlay-singletemplate.et-db.et-bfb > .et-fb-root-ancestor .et-fb-post-content {
+	top:0 !important;
+	left:0 !important;
+}
+
+.et-fb-post-content {
+    position: relative;
+}

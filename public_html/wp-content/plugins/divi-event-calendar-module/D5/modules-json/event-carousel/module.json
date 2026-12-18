@@ -1,0 +1,2939 @@
+{
+  "name": "decm/event-carousel",
+  "d4Shortcode": "diec_event_carousel",
+  "title": "Events Carousel",
+  "titles": "Events Carousel",
+  "folder": "divi-events-calendar",
+  "moduleOrderClassName": "event_carousel",
+  "category": "module",
+  "moduleIcon": "decm/event-carousel",
+  "attributes": {
+    "module": {
+      "type": "object",
+      "selector": "{{selector}}",
+      "default": {
+        "meta": {
+          "adminLabel": {
+            "desktop": {
+              "value": "Events Carousel"
+            }
+          }
+        }
+      },
+      "defaultPrintedStyle": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": ""
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "bodyFont": {
+          "selector": "{{selector}} .carousal_module__post-item-content"
+        }
+      },
+      "settings": {
+        "meta": {
+          "adminLabel": {}
+        },
+        "advanced": {
+          "link": {},
+          "text": {},
+          "htmlAttributes": {}
+        },
+        "decoration": {
+          "background": {},
+          "bodyFont": {},
+          "sizing": {},
+          "spacing": {},
+          "border": {},
+          "boxShadow": {},
+          "filters": {},
+          "transform": {},
+          "animation": {},
+          "overflow": {},
+          "disabledOn": {},
+          "transition": {},
+          "position": {},
+          "zIndex": {},
+          "scroll": {},
+          "sticky": {}
+        }
+      }
+    },
+    "mouse_drag": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "touch_drag": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "included_categories": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "use_current_loop": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "event_selection": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "all_event"
+          }
+        }
+      }
+    },
+    "included_event_ids": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "related_event_checkbox": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "categories": {
+      "type": "array",
+      "groupType": "group-item",
+      "item": {
+        "groupSlug": "mainContent",
+        "priority": 10,
+        "render": true,
+        "label": "Categories",
+        "description": "Filter events by categories.",
+        "features": {
+          "sticky": false,
+          "responsive": false,
+          "hover": false,
+          "preset": "content"
+        },
+        "component": {
+          "name": "divi/checkboxes",
+          "type": "field"
+        }
+      },
+      "innerContent": {
+        "value": [
+          "title"
+        ]
+      }
+    },
+    "tags": {
+      "type": "array",
+      "groupType": "group-item",
+      "item": {
+        "groupSlug": "mainContent",
+        "priority": 10,
+        "render": true,
+        "label": "Tags",
+        "description": "Filter events by tags.",
+        "features": {
+          "sticky": false,
+          "responsive": false,
+          "hover": false,
+          "preset": "content"
+        },
+        "component": {
+          "name": "divi/checkboxes",
+          "type": "field"
+        }
+      },
+      "innerContent": {
+        "value": [
+          "title"
+        ]
+      }
+    },
+    "organizers": {
+      "type": "array",
+      "groupType": "group-item",
+      "item": {
+        "groupSlug": "mainContent",
+        "priority": 10,
+        "render": true,
+        "label": "Organizers",
+        "description": "Filter events by organizers.",
+        "features": {
+          "sticky": false,
+          "responsive": false,
+          "hover": false,
+          "preset": "content"
+        },
+        "component": {
+          "name": "divi/checkboxes",
+          "type": "field"
+        }
+      },
+      "innerContent": {
+        "value": [
+          "title"
+        ]
+      }
+    },
+    "venues": {
+      "type": "array",
+      "groupType": "group-item",
+      "item": {
+        "groupSlug": "mainContent",
+        "priority": 10,
+        "render": true,
+        "label": "Venues",
+        "description": "Filter events by venues.",
+        "features": {
+          "sticky": false,
+          "responsive": false,
+          "hover": false,
+          "preset": "content"
+        },
+        "component": {
+          "name": "divi/checkboxes",
+          "type": "field"
+        }
+      },
+      "innerContent": {
+        "value": [
+          "title"
+        ]
+      }
+    },
+    "instructors": {
+      "type": "array",
+      "groupType": "group-item",
+      "item": {
+        "groupSlug": "mainContent",
+        "priority": 10,
+        "render": true,
+        "label": "Instructors",
+        "description": "Filter events by instructors.",
+        "features": {
+          "sticky": false,
+          "responsive": false,
+          "hover": false,
+          "preset": "content"
+        },
+        "component": {
+          "name": "divi/checkboxes",
+          "type": "field"
+        }
+      },
+      "innerContent": {
+        "value": [
+          "title"
+        ]
+      }
+    },
+    "series": {
+      "type": "array",
+      "groupType": "group-item",
+      "item": {
+        "groupSlug": "mainContent",
+        "priority": 10,
+        "render": true,
+        "label": "Series",
+        "description": "Filter events by series.",
+        "features": {
+          "sticky": false,
+          "responsive": false,
+          "hover": false,
+          "preset": "content"
+        },
+        "component": {
+          "name": "divi/checkboxes",
+          "type": "field"
+        }
+      },
+      "innerContent": {
+        "value": [
+          "title"
+        ]
+      }
+    },
+    "date_selection_type": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "none"
+          }
+        }
+      }
+    },
+    "startdatepicker": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "enddatepicker": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "show_arrows": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "show_website": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "show_additional_fields": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_cdn_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_control": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "show_feature_image": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "show_callout_box": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_callout_box_date": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "show_callout_month_range": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_callout_day_of_week_range": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_callout_box_date_range": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_callout_year_range": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_callout_time_range": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_callout_box_month": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "callout_day_of_the_week": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_callout_box_year": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_callout_box_starttime": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_callout_box_date_format": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "d"
+          }
+        }
+      }
+    },
+    "callout_month_format": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "F"
+          }
+        }
+      }
+    },
+    "callout_week_format": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "D"
+          }
+        }
+      }
+    },
+    "callout_year_format": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Y"
+          }
+        }
+      }
+    },
+    "callout_time_format": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "g:i a"
+          }
+        }
+      }
+    },
+    "show_name": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "show_title": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "show_detail": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "show_past": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "future_events"
+          }
+        }
+      }
+    },
+    "show_postponed_canceled_event": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_virtual_events": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_hybrid_event": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_recurring_event": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "limit_recurring_count": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "6"
+          }
+        }
+      }
+    },
+    "cutoff_ongoing_events": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "cut_end_date_reached"
+          }
+        }
+      }
+    },
+    "event_order": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Ascending"
+          }
+        }
+      }
+    },
+    "show_timezone": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_more_info_btn_text": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "More Info"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_more_info_btn_text"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "button_align": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          },
+          "tablet": {
+            "value": ""
+          },
+          "phone": {
+            "value": ""
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "button_align"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "result_message": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "There are no upcoming events at this time."
+          }
+        }
+      }
+    },
+    "show_location": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_price": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "show_data_one_line": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_excerpt": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "excerpt_content": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "show_excerpt"
+          }
+        }
+      }
+    },
+    "excerpt_length": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "270"
+          }
+        }
+      }
+    },
+    "Autoplay": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "autoplay_speed": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "5000"
+          }
+        }
+      }
+    },
+    "autoplay_hoverpause": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "stack_event_d": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "show_label_icon": {
+      "type": "object",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2"
+                }
+              }
+            }
+          }
+        },
+        "innerContent": {
+          "desktop": {
+            "value": "none"
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "event_calendar_module__title"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "event_ofset_number": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "0"
+          }
+        }
+      }
+    },
+    "events_count": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "5"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "events_count"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "layout": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "list"
+          }
+        }
+      }
+    },
+    "layout_type": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "image_detail"
+          }
+        }
+      }
+    },
+    "month_with_heading": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "list_columns": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "1"
+          },
+          "tablet": {
+            "value": "1"
+          },
+          "phone": {
+            "value": "1"
+          }
+        }
+      }
+    },
+    "list_callout_column_width": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "2"
+          },
+          "tablet": {
+            "value": "2"
+          },
+          "phone": {
+            "value": "2"
+          }
+        }
+      }
+    },
+    "list_image_column_width": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "4"
+          },
+          "tablet": {
+            "value": "4"
+          },
+          "phone": {
+            "value": "4"
+          }
+        }
+      }
+    },
+    "list_details_column_width": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "8"
+          },
+          "tablet": {
+            "value": "8"
+          },
+          "phone": {
+            "value": "8"
+          }
+        }
+      }
+    },
+    "list_button_column_width": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "2"
+          },
+          "tablet": {
+            "value": "2"
+          },
+          "phone": {
+            "value": "2"
+          }
+        }
+      }
+    },
+    "show_image_overlay": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "ImageOverlayColor": {
+      "type": "object",
+      "selector": "{{selector}} .cover_overlayop",
+      "tagName": "div",
+      "attributes": {
+        "class": ""
+      },
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "rgba(0,0,0,0.5)"
+              }
+            }
+          }
+        }
+      },
+      "inlineEditor": "richText",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "background": {
+          "important": true
+        }
+      }
+    },
+    "columns": {
+      "type": "object",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h2"
+                }
+              }
+            }
+          }
+        },
+        "innerContent": {
+          "desktop": {
+            "value": "3"
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "event_calendar_module__title"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "alignment": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "leftimage_rightdetail"
+          }
+        }
+      }
+    },
+    "DetailsLinkColor": {
+      "type": "object",
+      "selector": "{{selector}} span.ecs-venue a, {{selector}} span.ecs-organizer a, {{selector}} span.ecs-weburl a, {{selector}} p.ecs-weburl a, {{selector}} span.ecs-tags a, {{selector}} span.ecs-categories a, {{selector}} span.ecs-ticket a, {{selector}} span.ecs-rsvp a, {{selector}} .price_link_ticket, {{selector}} .show_rsvp_feed_custom, {{selector}} .event__additional_field_value a",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {}
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "navigationFontSize": {
+      "type": "object",
+      "selector": "{{selector}} .owl-prev:before, {{selector}} .owl-next:before",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "70px"
+          }
+        }
+      },
+      "styleProps": {}
+    },
+    "NavigationBackgoundColor": {
+      "type": "object",
+      "selector": "{{selector}} .owl-prev:before, {{selector}} .owl-next:before",
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": ""
+              }
+            },
+            "tablet": {
+              "value": {
+                "color": ""
+              }
+            },
+            "phone": {
+              "value": {
+                "color": ""
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true
+        }
+      }
+    },
+    "NavigationArrowColor": {
+      "type": "object",
+      "selector": "{{selector}} .owl-prev:before,{{selector}} .owl-next:before",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": ""
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "detailsLabelsText": {
+      "type": "object",
+      "selector": "{{selector}} .decm-show-detail-center .ecs-detail-label",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3",
+                  "weight": "700"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} .ecs-event-list .decm-show-detail-center .ecs-detail-label, {{selector}} .cover-container .decm-show-detail-center .ecs-detail-label, {{selector}} .decm-show-detail-center .ecs-detail-label"
+            },
+            "tablet": {
+              "value": "{{selector}} .ecs-event-list .decm-show-detail-center .ecs-detail-label, {{selector}} .cover-container .decm-show-detail-center .ecs-detail-label, {{selector}} .decm-show-detail-center .ecs-detail-label"
+            },
+            "phone": {
+              "value": "{{selector}} .ecs-event-list .decm-show-detail-center .ecs-detail-label, {{selector}} .cover-container .decm-show-detail-center .ecs-detail-label, {{selector}} .decm-show-detail-center .ecs-detail-label"
+            }
+          }
+        }
+      }
+    },
+    "DetailsIconColor": {
+      "type": "object",
+      "selector": "{{selector}} .categories-ecs-icon:before,{{selector}} .eventTime-ecs-icon:before,{{selector}} .eventDate-ecs-icon:before,{{selector}} .weburl-ecs-icon:before,{{selector}} .price-ecs-icon:before,{{selector}} .event-location-ecs-icon:before,{{selector}} .venue-ecs-icon:before,{{selector}} .organizer-ecs-icon:before,{{selector}} .tags-ecs-icon:before,{{selector}} .event-ticket-decm-icon:before,{{selector}} .event-rsvp-decm-icon:before,{{selector}} .event-additional-field-decm-icon:before,{{selector}} .event__additional_field::before,{{selector}} .decm-additional-field-custom-icon",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3",
+                  "color": "#326BFF"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "color": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "DetailsIconSize": {
+      "type": "object",
+      "selector": "{{selector}} .categories-ecs-icon:before,{{selector}} .eventTime-ecs-icon:before,{{selector}} .eventDate-ecs-icon:before,{{selector}} .weburl-ecs-icon:before,{{selector}} .price-ecs-icon:before,{{selector}} .event-location-ecs-icon:before,{{selector}} .venue-ecs-icon:before,{{selector}} .organizer-ecs-icon:before,{{selector}} .tags-ecs-icon:before,{{selector}} .event-ticket-decm-icon:before,{{selector}} .event-rsvp-decm-icon:before,{{selector}} .event-additional-field-decm-icon:before,{{selector}} .event__additional_field::before,{{selector}} .decm-additional-field-custom-icon",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "14px"
+          }
+        }
+      },
+      "styleProps": {}
+    },
+    "navigationBorder": {
+      "type": "object",
+      "selector": "{{selector}} .owl-prev:before, {{selector}} .owl-next:before",
+      "styleProps": {
+        "border": {
+          "important": true
+        },
+        "boxShadow": {
+          "important": true
+        }
+      },
+      "settings": {
+        "decoration": {
+          "border": {},
+          "boxShadow": {}
+        }
+      }
+    },
+    "NoResultsMessageText": {
+      "type": "object",
+      "selector": "{{selector}} .events-results-message",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "EventTitle": {
+      "type": "object",
+      "selector": "{{selector}} .entry-title, {{selector}} .entry-title a",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "priority": 12,
+            "component": {
+              "props": {
+                "groupLabel": "Title Text",
+                "fieldLabel": "Title"
+              }
+            }
+          }
+        }
+      }
+    },
+    "imageStyle": {
+      "type": "object",
+      "selector": "{{selector}} .image-column img, {{selector}} .tribe-events-event-image img, {{selector}} .feature-image img, {{selector}} .ecs-event-list .act-post img.wp-post-image",
+      "tagName": "img",
+      "default": {
+        "decoration": {
+          "font": {}
+        }
+      },
+      "settings": {
+        "decoration": {
+          "border": {},
+          "boxShadow": {},
+          "filters": {},
+          "sizing": {}
+        }
+      }
+    },
+    "detailStyle": {
+      "type": "object",
+      "selector": "{{selector}} .decm-show-detail-center",
+      "tagName": "div",
+      "attributes": {
+        "class": ""
+      },
+      "default": {
+        "decoration": {
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": "",
+                "padding": ""
+              }
+            }
+          },
+          "important": {
+            "boxShadow": {
+              "boxShadow": {
+                "desktop": {
+                  "value": {
+                    "boxShadow": ""
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "inlineEditor": "richText",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "bodyFont": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} .decm-show-detail-center"
+            },
+            "tablet": {
+              "value": "{{selector}} .decm-show-detail-center"
+            },
+            "phone": {
+              "value": "{{selector}} .decm-show-detail-center"
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "spacing": {},
+          "border": {},
+          "boxShadow": {},
+          "background": {}
+        }
+      }
+    },
+    "ImageWidth": {
+      "type": "object",
+      "selector": "{{selector}} .tribe-events-event-image img, {{selector}} .feature-image img, {{selector}} .image-column img, {{selector}} .ecs-event-list .act-post .wp-post-image",
+      "tagName": "img",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "100%"
+          }
+        }
+      },
+      "styleProps": {}
+    },
+    "DetailsText": {
+      "type": "object",
+      "selector": "{{selector}} span.duration,{{selector}} span.ecs-eventDate,{{selector}} span.ecs-eventTime,{{selector}} span.ecs-duration,{{selector}} span.ecs-event-time,{{selector}} span.ecs-venue,{{selector}} span.location,{{selector}} span.ecs-organizer,{{selector}} span.ecs-price,{{selector}} span.ecs-weburl,{{selector}} p.ecs-weburl,{{selector}} span.ecs-tags,{{selector}} span.ecs-categories,{{selector}} span.ecs-ticket,{{selector}} span.ecs-rsvp,{{selector}} span.ecs-location,{{selector}} span.event__additional_field,{{selector}} span.event__additional_field_value,{{selector}} p.event__additional_field_value",
+      "default": {
+        "decoration": {
+          "font": {}
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "priority": 14,
+            "component": {
+              "props": {
+                "groupLabel": "Details Text",
+                "fieldLabel": "Details"
+              }
+            }
+          }
+        }
+      }
+    },
+    "ExcerptText": {
+      "type": "object",
+      "selector": "{{selector}} p.ecs-excerpt",
+      "default": {
+        "decoration": {
+          "font": {}
+        }
+      },
+      "settings": {
+        "decoration": {
+          "font": {
+            "priority": 16,
+            "component": {
+              "props": {
+                "groupLabel": "Excerpt Text",
+                "fieldLabel": "Excerpt"
+              }
+            }
+          }
+        }
+      }
+    },
+    "DotBackgroundColor": {
+      "type": "object",
+      "selector": "{{selector}} .owl-carousel .owl-dots .owl-dot",
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": ""
+              }
+            },
+            "tablet": {
+              "value": {
+                "color": ""
+              }
+            },
+            "phone": {
+              "value": {
+                "color": ""
+              }
+            }
+          },
+          "spacing": {}
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true
+        }
+      }
+    },
+    "ActiveDotColor": {
+      "type": "object",
+      "selector": "{{selector}} .owl-carousel .owl-dots .owl-dot.active",
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": ""
+              }
+            },
+            "tablet": {
+              "value": {
+                "color": ""
+              }
+            },
+            "phone": {
+              "value": {
+                "color": ""
+              }
+            }
+          },
+          "spacing": {}
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true
+        }
+      }
+    },
+    "ArrowBackgoundColor": {
+      "type": "object",
+      "selector": "{{selector}} .owl-prev:before, {{selector}} .owl-next:before",
+      "default": {
+        "decoration": {
+          "font": {}
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "elementType": "image",
+      "styleProps": {
+        "sizing": {
+          "selector": "{{selector}} img.wp-post-image",
+          "important": true
+        }
+      }
+    },
+    "show_more_info_btn": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_more_info_btn"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "MoreInfoButton": {
+      "type": "object",
+      "elementType": "button",
+      "selector": "{{selector}} .act-view-more",
+      "default": {
+        "decoration": {
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": {
+                  "top": "15px",
+                  "right": "auto",
+                  "bottom": "15px",
+                  "left": "auto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "spacing": {
+          "important": true
+        },
+        "background": {
+          "important": true
+        },
+        "border": {
+          "important": true
+        },
+        "font": {
+          "important": true
+        },
+        "button": {
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "text-align": "{{selector}} p.ecs-showdetail"
+              }
+            },
+            "tablet": {
+              "value": {
+                "text-align": "{{selector}} p.ecs-showdetail"
+              }
+            },
+            "phone": {
+              "value": {
+                "text-align": "{{selector}} p.ecs-showdetail"
+              }
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "sizing": {},
+          "button": {
+            "groupType": "group-item",
+            "item": {
+              "groupSlug": "MoreInfoButton",
+              "priority": 10,
+              "render": true,
+              "component": {
+                "type": "group",
+                "name": "divi/button",
+                "props": {
+                  "grouped": false,
+                  "fieldLabel": "Button",
+                  "attrName": "MoreInfoButton",
+                  "fields": {
+                    "fontGroup": {
+                      "component": {
+                        "props": {
+                          "fields": {
+                            "lineHeight": {
+                              "render": false
+                            },
+                            "textAlign": {
+                              "render": true
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "borderGroup": {
+                      "component": {
+                        "props": {
+                          "fields": {
+                            "styles": {
+                              "render": false
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "buttonIconGroup": {
+                      "component": {
+                        "props": {
+                          "fields": {
+                            "settings": {
+                              "features": {
+                                "hover": false
+                              }
+                            },
+                            "placement": {
+                              "features": {
+                                "hover": false
+                              }
+                            },
+                            "onHover": {
+                              "features": {
+                                "hover": false
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "eventStyleCarousel": {
+      "type": "object",
+      "selector": "{{selector}} .act-post",
+      "tagName": "div",
+      "attributes": {
+        "class": "act-post"
+      },
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": ""
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": "",
+                "padding": ""
+              }
+            }
+          },
+          "important": {
+            "boxShadow": {
+              "boxShadow": {
+                "desktop": {
+                  "value": {
+                    "boxShadow": ""
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "inlineEditor": "richText",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "spacing": {
+          "important": true,
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} .act-post"
+            },
+            "tablet": {
+              "value": "{{selector}} .act-post"
+            },
+            "phone": {
+              "value": "{{selector}} .act-post"
+            }
+          },
+          "propertySelectors": {
+            "desktop": {
+              "value": {
+                "padding": "{{selector}} .event-container .main-layout-container"
+              }
+            },
+            "tablet": {
+              "value": {
+                "padding": "{{selector}} .event-container .main-layout-container"
+              }
+            },
+            "phone": {
+              "value": {
+                "padding": "{{selector}} .event-container .main-layout-container"
+              }
+            }
+          }
+        },
+        "background": {
+          "important": true
+        },
+        "bodyFont": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} .act-post"
+            },
+            "tablet": {
+              "value": "{{selector}} .act-post"
+            },
+            "phone": {
+              "value": "{{selector}} .act-post"
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "background": {},
+          "spacing": {},
+          "border": {},
+          "boxShadow": {},
+          "filters": {}
+        }
+      }
+    },
+    "calloutstyle": {
+      "type": "object",
+      "selector": "{{selector}} .callout_box, {{selector}} .callout-box-cover, {{selector}} .callout-box-list, {{selector}} .callout-box-grid, {{selector}} .callout-box-list-on-Image",
+      "tagName": "div",
+      "attributes": {
+        "class": "callout_box"
+      },
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": "#ffffff"
+              }
+            }
+          },
+          "spacing": {
+            "desktop": {
+              "value": {
+                "margin": {
+                  "sync": "off",
+                  "top": "",
+                  "right": "",
+                  "bottom": "10px",
+                  "left": ""
+                },
+                "padding": {
+                  "sync": "on",
+                  "top": "10px",
+                  "right": "10px",
+                  "bottom": "10px",
+                  "left": "10px"
+                }
+              }
+            }
+          }
+        }
+      },
+      "inlineEditor": "richText",
+      "childrenSanitizer": "et_core_esc_previously",
+      "styleProps": {
+        "spacing": {
+          "important": true
+        },
+        "bodyFont": {
+          "selectors": {
+            "desktop": {
+              "value": "{{selector}} .callout_box, {{selector}} .callout-box-cover, {{selector}} .callout-box-list, {{selector}} .callout-box-grid, {{selector}} .callout-box-list-on-Image"
+            },
+            "tablet": {
+              "value": "{{selector}} .callout_box, {{selector}} .callout-box-cover, {{selector}} .callout-box-list, {{selector}} .callout-box-grid, {{selector}} .callout-box-list-on-Image"
+            },
+            "phone": {
+              "value": "{{selector}} .callout_box, {{selector}} .callout-box-cover, {{selector}} .callout-box-list, {{selector}} .callout-box-grid, {{selector}} .callout-box-list-on-Image"
+            }
+          }
+        }
+      },
+      "settings": {
+        "decoration": {
+          "background": {},
+          "spacing": {},
+          "border": {},
+          "boxShadow": {}
+        }
+      }
+    },
+    "calloutAlignment": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "left"
+          }
+        }
+      }
+    },
+    "CalloutDateText": {
+      "type": "object",
+      "selector": "{{selector}} .callout_box .event-day, {{selector}} .callout-box-cover .event-day, {{selector}} .callout-box-list .event-day, {{selector}} .callout-box-grid .event-day, {{selector}} .callout-box-list-on-Image .event-day",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3",
+                  "size": "26px",
+                  "weight": "700",
+                  "color": "#0048ff"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "CalloutMonthText": {
+      "type": "object",
+      "selector": "{{selector}} .callout_box .event-month, {{selector}} .callout-box-cover .event-month, {{selector}} .callout-box-list .event-month, {{selector}} .callout-box-grid .event-month, {{selector}} .callout-box-list-on-Image .event-month",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3",
+                  "size": "14px",
+                  "weight": "700",
+                  "color": "#000000"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "CalloutDayOfTheWeekText": {
+      "type": "object",
+      "selector": "{{selector}} .callout_box .event-day-of-week, {{selector}} .callout-box-cover .event-day-of-week, {{selector}} .callout-box-list .event-day-of-week, {{selector}} .callout-box-grid .event-day-of-week, {{selector}} .callout-box-list-on-Image .event-day-of-week",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3",
+                  "size": "14px",
+                  "weight": "700",
+                  "color": "#000000"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "CalloutYearText": {
+      "type": "object",
+      "selector": "{{selector}} .callout_box .event-year, {{selector}} .callout-box-cover .event-year, {{selector}} .callout-box-list .event-year, {{selector}} .callout-box-grid .event-year, {{selector}} .callout-box-list-on-Image .event-year",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3",
+                  "size": "14px",
+                  "weight": "700",
+                  "color": "#000000"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "CalloutTimeText": {
+      "type": "object",
+      "selector": "{{selector}} .callout_box .event-time, {{selector}} .callout-box-cover .event-time, {{selector}} .callout-box-list .event-time, {{selector}} .callout-box-grid .event-time, {{selector}} .callout-box-list-on-Image .event-time",
+      "default": {
+        "decoration": {
+          "font": {
+            "font": {
+              "desktop": {
+                "value": {
+                  "headingLevel": "h3",
+                  "size": "14px",
+                  "weight": "700",
+                  "color": "#000000"
+                }
+              }
+            }
+          }
+        }
+      },
+      "styleProps": {
+        "font": {
+          "important": true
+        }
+      }
+    },
+    "navigationStyleCarousel": {
+      "type": "object",
+      "selector": "{{selector}} .owl-prev:before, {{selector}} .owl-next:before",
+      "default": {
+        "decoration": {
+          "background": {
+            "desktop": {
+              "value": {
+                "color": ""
+              }
+            },
+            "tablet": {
+              "value": {
+                "color": ""
+              }
+            },
+            "phone": {
+              "value": {
+                "color": ""
+              }
+            }
+          },
+          "spacing": {}
+        }
+      },
+      "styleProps": {
+        "background": {
+          "important": true
+        }
+      }
+    },
+    "show_date_details": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_date"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "date_detail_label": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Date"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "date_detail_label"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "date_details_format": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "F d, Y"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "date_details_format"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_end_date_details": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_end_date_details"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_time_details": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_time_details"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_end_time_details": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_end_time_details"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "details_time_label": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Time"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "details_time_label"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "details_time_format": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "g:i a"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "details_time_format"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_venue_details": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_venue_details"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "venue_detail_label": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Venue"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "venue_detail_label"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "location_detail_label": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Location"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "location_detail_label"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_organizer_details": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_organizer_details"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "organizer_detail_label": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Organizer"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "organizer_detail_label"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "price_detail_label": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Price"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "price_detail_label"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_price_ticket": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_price_ticket"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "price_ticket_label": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Ticket"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "price_ticket_label"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "Show_purchase_now": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "Show_purchase_now"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_place_left_tickets": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_place_left_tickets"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_rsvp": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_rsvp"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "rsvp_label": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "RSVP"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "rsvp_label"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_respond_now": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_respond_now"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_place_left_rsvp": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_place_left_rsvp"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_cat": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_cat"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "cat_label": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Category"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "cat_label"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "hide_coma_cat": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "hide_coma_cat"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_tags": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_tags"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "tags_label": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Tags"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "tags_label"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "hide_coma_tag": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "hide_coma_tag"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "website_label": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "Website"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "website_label"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_preposition_dividr": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_preposition_dividr"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "stack_lable_icon": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "stack_lable_icon"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_colon_lable": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_colon_lable"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "location_street_address": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "location_street_address"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "location_street_comma": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "location_street_comma"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "location_locality": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "location_locality"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "location_locality_comma": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "location_locality_comma"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_location_state": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_location_state"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_location_state_comma": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_location_state_comma"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "location_postal_code": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "location_postal_code"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "location_postal_code_comma": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "location_postal_code_comma"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "location_country": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "location_country"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "location_country_comma": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "location_country_comma"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "show_postal_code_before_locality": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      },
+      "tagName": "h2",
+      "attributes": {
+        "class": "show_postal_code_before_locality"
+      },
+      "inlineEditor": "plainText",
+      "elementType": "heading",
+      "childrenSanitizer": "et_core_esc_previously"
+    },
+    "disable_image_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "disable_button_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "disable_title_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "custom_event_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "View Events Website"
+          }
+        }
+      }
+    },
+    "custom_web_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "View Events Website"
+          }
+        }
+      }
+    },
+    "entire_event_clickable": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "enable_cat_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "enable_tag_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "on"
+          }
+        }
+      }
+    },
+    "enable_org_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "enable_venue_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "off"
+          }
+        }
+      }
+    },
+    "single_event_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "default"
+          }
+        }
+      }
+    },
+    "custome_single_event_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "in_same_window"
+          }
+        }
+      }
+    },
+    "category_link_target": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "in_same_window"
+          }
+        }
+      }
+    },
+    "tag_link_target": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "in_same_window"
+          }
+        }
+      }
+    },
+    "org_link_target": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "in_same_window"
+          }
+        }
+      }
+    },
+    "venue_link_target": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "in_same_window"
+          }
+        }
+      }
+    },
+    "website_link": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "default_text"
+          }
+        }
+      }
+    },
+    "website_link_target": {
+      "type": "object",
+      "default": {
+        "innerContent": {
+          "desktop": {
+            "value": "in_same_window"
+          }
+        }
+      }
+    }
+  },
+  "customCssFields": {
+    "contentContainer": {
+      "subName": "contentContainer",
+      "selectorSuffix": " .divi_events_calendar_module__inner"
+    },
+    "eventStyleCarousel": {
+      "subName": "eventStyleCarousel",
+      "selectorSuffix": " .act-post"
+    },
+    "calloutstyle": {
+      "subName": "calloutstyle",
+      "selectorSuffix": " .callout_box, .callout-box-cover, .callout-box-list, .callout-box-grid, .callout-box-list-on-Image"
+    }
+  },
+  "settings": {}
+}

@@ -1,0 +1,4434 @@
+{
+   "domain": "decm-divi-event-calendar-module",
+   "locale_data": {
+      "decm-divi-event-calendar-module": {
+         "1": [
+            "1"
+         ],
+         "2": [
+            "2"
+         ],
+         "3": [
+            "3"
+         ],
+         "4": [
+            "4"
+         ],
+         "5": [
+            "5"
+         ],
+         "6": [
+            "6"
+         ],
+         "7": [
+            "7"
+         ],
+         "8": [
+            "8"
+         ],
+         "9": [
+            "9"
+         ],
+         "10": [
+            "10"
+         ],
+         "2023": [
+            "2023"
+         ],
+         "2024": [
+            "2024"
+         ],
+         "2025": [
+            "2025"
+         ],
+         "2026": [
+            "2026"
+         ],
+         "2027": [
+            "2027"
+         ],
+         "2028": [
+            "2028"
+         ],
+         "2029": [
+            "2029"
+         ],
+         "2030": [
+            "2030"
+         ],
+         "2031": [
+            "2031"
+         ],
+         "2032": [
+            "2032"
+         ],
+         "2033": [
+            "2033"
+         ],
+         "": {
+            "domain": "decm-divi-event-calendar-module",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "fi_FI"
+         },
+         "Divi Events Calendar requires The Events Calendar to be installed and active. You can download ": [
+            "Divi-tapahtumakalenteri vaatii, että The Events Calendar on asennettu ja käytössä. Voit ladata sen "
+         ],
+         "The Events Calendar": [
+            "The Events Calendar"
+         ],
+         " here": [
+            " täältä"
+         ],
+         "Time": [
+            "Aika"
+         ],
+         "Date": [
+            "Päivämäärä"
+         ],
+         "Venue": [
+            "Tapahtumapaikka"
+         ],
+         "Tags": [
+            "Avainsanat"
+         ],
+         "Category": [
+            "Kategoria"
+         ],
+         "Website": [
+            "Verkkosivusto"
+         ],
+         "Price": [
+            "Hinta"
+         ],
+         "Ticket": [
+            "Lippu"
+         ],
+         "RSVP": [
+            "Ilmoittautuminen"
+         ],
+         "Organizer": [
+            "Järjestäjä"
+         ],
+         "Location": [
+            "Sijainti"
+         ],
+         "Event Series": [
+            "Tapahtumasarja"
+         ],
+         "Virtual Event": [
+            "Virtuaalitapahtuma"
+         ],
+         "Hybrid Event": [
+            "Hybriditapahtuma"
+         ],
+         "View Events Website": [
+            "Näytä tapahtuman verkkosivusto"
+         ],
+         "All Day Event": [
+            "Koko päivän tapahtuma"
+         ],
+         "all-day": [
+            "koko päivä"
+         ],
+         "postponed": [
+            "siirretty"
+         ],
+         "canceled": [
+            "peruttu"
+         ],
+         "- Sold Out": [
+            "– Loppuunmyyty"
+         ],
+         "Unlimited": [
+            "Rajaton"
+         ],
+         "Places Left": [
+            "Paikkoja jäljellä"
+         ],
+         "Place Left": [
+            "Paikka jäljellä"
+         ],
+         "Purchase Now": [
+            "Osta nyt"
+         ],
+         "Currently Full": [
+            "Täynnä"
+         ],
+         "Respond Now": [
+            "Vastaa nyt"
+         ],
+         "Events Calendar": [
+            "Tapahtumakalenteri"
+         ],
+         "Events": [
+            "Tapahtumat"
+         ],
+         "Add and customize the border for the upcoming events with all the standard border settings.": [
+            "Lisää ja mukauta tulevien tapahtumien reuna tavallisilla reuna-asetuksilla."
+         ],
+         "Navigation Buttons": [
+            "Navigointipainikkeet"
+         ],
+         "Add and customize the border for the calendar month navigation with all the standard border settings.": [
+            "Lisää ja mukauta kalenterin kuukausinavigoinnin reuna tavallisilla reuna-asetuksilla."
+         ],
+         "View Buttons": [
+            "Näkymäpainikkeet"
+         ],
+         "Tooltip": [
+            "Työkaluvihje"
+         ],
+         "Details Image": [
+            "Tietojen kuva"
+         ],
+         "Add and customize the border for the Details image with all the standard border settings.": [
+            "Lisää ja mukauta tietojen kuvan reuna tavallisilla reuna-asetuksilla."
+         ],
+         "Calendar Thumbnail": [
+            "Kalenterin pikkukuva"
+         ],
+         "Heading": [
+            "Otsikko"
+         ],
+         "Customize and style the calendar Heading text with all the standard font and text settings.": [
+            "Mukauta kalenterin otsikkoteksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "View Button": [
+            "Näkymäpainike"
+         ],
+         "Choose to show or hide the event time zone.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman aikavyöhyke."
+         ],
+         "Navigation Button": [
+            "Navigointipainike"
+         ],
+         "Days of the Week": [
+            "Viikonpäivät"
+         ],
+         "Customize and style the days of the week text with all the standard font and text settings.": [
+            "Mukauta viikonpäivien teksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Calendar Days": [
+            "Kalenteripäivät"
+         ],
+         "Customize and style the days on the calendar number text with all the standard font and text settings.": [
+            "Mukauta kalenteripäivien numeroteksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Customize and style the upcoming events text with all the standard font and text settings.": [
+            "Mukauta tulevien tapahtumien teksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Details Title": [
+            "Tietojen otsikko"
+         ],
+         "Customize and style the Details title text with all the standard font and text settings.": [
+            "Mukauta tietojen otsikkoteksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Details": [
+            "Tiedot"
+         ],
+         "Details Excerpt": [
+            "Tietojen ote"
+         ],
+         "Details Labels": [
+            "Tietojen nimiöt"
+         ],
+         "Navigation Button Box Shadow Settings": [
+            "Navigointipainikkeen varjoasetukset"
+         ],
+         "Add and customize the box shadow for the event featured image with all the standard box shadow settings.": [
+            "Lisää ja mukauta tapahtuman artikkelikuvan varjo tavallisilla varjoasetuksilla."
+         ],
+         "View Buttons Box Shadow Settings": [
+            "Näkymäpainikkeiden varjoasetukset"
+         ],
+         "Content": [
+            "Sisältö"
+         ],
+         "Views": [
+            "Näkymät"
+         ],
+         "Links": [
+            "Linkit"
+         ],
+         "Heading Text": [
+            "Otsikon teksti"
+         ],
+         "Thumbnails In Calendar Days": [
+            "Pikkukuvat kalenteripäivissä"
+         ],
+         "Details Labels Text": [
+            "Tietojen nimiöteksti"
+         ],
+         "Details Title Text": [
+            "Tietojen otsikkoteksti"
+         ],
+         "Details Text": [
+            "Tietojen teksti"
+         ],
+         "Details Excerpt Text": [
+            "Tietojen oteteksti"
+         ],
+         "Admin Label": [
+            "Ylläpidon nimiö"
+         ],
+         "Dynamic Events": [
+            "Dynaamiset tapahtumat"
+         ],
+         "No": [
+            "Ei"
+         ],
+         "Yes": [
+            "Kyllä"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display events for the current category or page.": [
+            "Valitse, otetaanko moduulin dynaaminen sisältö käyttöön. Sen avulla moduulin voi sijoittaa Divi Theme Builder -asetteluun, jotta se näyttää nykyisen kategorian tai sivun tapahtumat."
+         ],
+         "Default View": [
+            "Oletusnäkymä"
+         ],
+         "Choose which view is set by default.": [
+            "Valitse, mikä näkymä on oletuksena."
+         ],
+         "Month View": [
+            "Kuukausinäkymä"
+         ],
+         "Week View": [
+            "Viikkonäkymä"
+         ],
+         "Days View": [
+            "Päivänäkymä"
+         ],
+         "List View": [
+            "Listanäkymä"
+         ],
+         "List View Range": [
+            "Listanäkymän aikaväli"
+         ],
+         "Choose the default time range per page for showing events in the list view.": [
+            "Valitse listanäkymän oletusaikaväli sivua kohden."
+         ],
+         "Week": [
+            "Viikko"
+         ],
+         "Month": [
+            "Kuukausi"
+         ],
+         "Year": [
+            "Vuosi"
+         ],
+         "Show Thumbnails In Calendar": [
+            "Näytä pikkukuvat kalenterissa"
+         ],
+         "Choose to show or hide the event image thumbnails in the month view of the calendar.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumakuvien pikkukuvat kalenterin kuukausinäkymässä."
+         ],
+         "Show Month View Button": [
+            "Näytä kuukausinäkymän painike"
+         ],
+         "Choose to show or hide the button that toggles the month view.": [
+            "Valitse, näytetäänkö vai piilotetaanko painike, jolla vaihdetaan kuukausinäkymään."
+         ],
+         "Show Week View Button": [
+            "Näytä viikkonäkymän painike"
+         ],
+         "Choose to show or hide the button that toggles the week view.": [
+            "Valitse, näytetäänkö vai piilotetaanko painike, jolla vaihdetaan viikkonäkymään."
+         ],
+         "Show Day View Button": [
+            "Näytä päivänäkymän painike"
+         ],
+         "Choose to show or hide the button that toggles the day view.": [
+            "Valitse, näytetäänkö vai piilotetaanko painike, jolla vaihdetaan päivänäkymään."
+         ],
+         "Show List View Button": [
+            "Näytä listanäkymän painike"
+         ],
+         "Choose to show or hide the button that toggles the list view.": [
+            "Valitse, näytetäänkö vai piilotetaanko painike, jolla vaihdetaan listanäkymään."
+         ],
+         "Same Day Event Order": [
+            "Saman päivän tapahtumien järjestys"
+         ],
+         "Choose the criteria for showing the order of events in a single day grid from top to bottom. ": [
+            "Valitse, millä perusteella saman päivän tapahtumat järjestetään ylhäältä alas. "
+         ],
+         "Start Time": [
+            "Alkamisaika"
+         ],
+         "Duration": [
+            "Kesto"
+         ],
+         "All Day": [
+            "Koko päivä"
+         ],
+         "Title": [
+            "Otsikko"
+         ],
+         "Time Format": [
+            "Ajan muoto"
+         ],
+         "By default, the module will use the the same time format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP time format here.": [
+            "Oletuksena moduuli käyttää samaa ajan muotoa kuin WordPressin asetuksissa (Asetukset > Yleiset). Voit ohittaa sen kirjoittamalla tähän PHP-ajan muodon."
+         ],
+         "Show Event Time": [
+            "Näytä tapahtuman aika"
+         ],
+         "Choose to show or hide the upcoming event time above the title.": [
+            "Valitse, näytetäänkö vai piilotetaanko tulevan tapahtuman aika otsikon yläpuolella."
+         ],
+         "Show End Time": [
+            "Näytä päättymisaika"
+         ],
+         "Choose to show or hide the event end time.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman päättymisaika."
+         ],
+         "Show Time Zone On Calendar": [
+            "Näytä aikavyöhyke kalenterissa"
+         ],
+         "Hide Time For All Day Events": [
+            "Piilota aika koko päivän tapahtumilta"
+         ],
+         "Choose to hide the time for all day events.": [
+            "Valitse, piilotetaanko aika koko päivän tapahtumilta."
+         ],
+         "Hide Time For Multi-Day Events": [
+            "Piilota aika monipäiväisiltä tapahtumilta"
+         ],
+         "Choose to hide the time for events that span more than one day.": [
+            "Valitse, piilotetaanko aika tapahtumilta, jotka kestävät useamman päivän."
+         ],
+         "Show Event Venue": [
+            "Näytä tapahtumapaikka"
+         ],
+         "Choose to show the event venue name below the event title.": [
+            "Valitse, näytetäänkö tapahtumapaikan nimi tapahtuman otsikon alla."
+         ],
+         "Limit Event Title Length": [
+            "Rajoita tapahtuman otsikon pituutta"
+         ],
+         "Choose to limit the length of the event title that shows in the calendar days.": [
+            "Valitse, rajoitetaanko kalenteripäivissä näkyvän tapahtuman otsikon pituutta."
+         ],
+         "Event Title Length": [
+            "Tapahtuman otsikon pituus"
+         ],
+         "Set the number of characters for the event title length.": [
+            "Aseta tapahtuman otsikon merkkimäärä."
+         ],
+         "Hide Events From Previous And Next Months In Current Month View": [
+            "Piilota edellisen ja seuraavan kuukauden tapahtumat nykyisestä kuukausinäkymästä"
+         ],
+         "Choose to hide any events from the previous month and next month from appearing in the current month view.": [
+            "Valitse, piilotetaanko edellisen ja seuraavan kuukauden tapahtumat nykyisestä kuukausinäkymästä."
+         ],
+         "Use Locally Hosted Files (GDPR)": [
+            "Käytä paikallisia tiedostoja (GDPR)"
+         ],
+         "A content delivery network (CDN) is hosting some files required for this module to function in an effort to provide the best performance as possible. However, due to GDPR laws you may be required to use locally hosted files instead. In this case, you can enable this setting to disable the CDN and activate the locally hosted code in the plugin instead.": [
+            "Sisällönjakeluverkko (CDN) jakelee osan tämän moduulin tarvitsemista tiedostoista suorituskyvyn vuoksi. GDPR-säädökset voivat kuitenkin edellyttää paikallisesti ylläpidettyjä tiedostoja. Tällä asetuksella voit poistaa CDN:n käytöstä ja käyttää lisäosan paikallisia tiedostoja."
+         ],
+         "Show Tooltip": [
+            "Näytä työkaluvihje"
+         ],
+         "Choose to show or hide the entire tooltip.": [
+            "Valitse, näytetäänkö vai piilotetaanko koko työkaluvihje."
+         ],
+         "Show Image": [
+            "Näytä kuva"
+         ],
+         "Choose to show or hide the event featured image.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman artikkelikuva."
+         ],
+         "Show Title": [
+            "Näytä otsikko"
+         ],
+         "Choose to show or hide the event title.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman otsikko."
+         ],
+         "Show Series Name": [
+            "Näytä sarjan nimi"
+         ],
+         "Choose to show or hide the event series name.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumasarjan nimi."
+         ],
+         "Series Label": [
+            "Sarjan nimiö"
+         ],
+         "Enter custom text for the series name label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä sarjan nimen nimiö."
+         ],
+         "Show Date": [
+            "Näytä päivämäärä"
+         ],
+         "Choose to show or hide the event date.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman päivämäärä."
+         ],
+         "Date Label": [
+            "Päivämäärän nimiö"
+         ],
+         "Enter custom text for the date label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä päivämäärän nimiö."
+         ],
+         "Date Format": [
+            "Päivämäärän muoto"
+         ],
+         "By default, the module will use the the same date format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP date format here.": [
+            "Oletuksena moduuli käyttää samaa päivämäärän muotoa kuin WordPressin asetuksissa (Asetukset > Yleiset). Voit ohittaa sen kirjoittamalla tähän PHP-päivämäärän muodon."
+         ],
+         "Show Time": [
+            "Näytä aika"
+         ],
+         "Choose to show or hide the event time.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman aika."
+         ],
+         "Time Label": [
+            "Ajan nimiö"
+         ],
+         "Enter custom text for the time label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä ajan nimiö."
+         ],
+         "Show Time Zone": [
+            "Näytä aikavyöhyke"
+         ],
+         "Show Time Zone Abbrivation": [
+            "Näytä aikavyöhykkeen lyhenne"
+         ],
+         "Show Venue": [
+            "Näytä tapahtumapaikka"
+         ],
+         "Choose to show or hide the event venue.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikka."
+         ],
+         "Venue Label": [
+            "Tapahtumapaikan nimiö"
+         ],
+         "Enter custom text for the venue label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä tapahtumapaikan nimiö."
+         ],
+         "Show Location": [
+            "Näytä sijainti"
+         ],
+         "Choose to show or hide the event location.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman sijainti."
+         ],
+         "Location Label": [
+            "Sijainnin nimiö"
+         ],
+         "Enter custom text for the location label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä sijainnin nimiö."
+         ],
+         "Show Location Street Address": [
+            "Näytä katuosoite"
+         ],
+         "Choose to show or hide the event location street address.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan katuosoite."
+         ],
+         "Show Comma After Location Street Address": [
+            "Näytä pilkku katuosoitteen jälkeen"
+         ],
+         "Choose to show or hide the comma after the location street address.": [
+            "Valitse, näytetäänkö vai piilotetaanko pilkku katuosoitteen jälkeen."
+         ],
+         "Show Location Locality": [
+            "Näytä paikkakunta"
+         ],
+         "Choose to show or hide the event location locality.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan paikkakunta."
+         ],
+         "Show Comma After Location Locality": [
+            "Näytä pilkku paikkakunnan jälkeen"
+         ],
+         "Choose to show or hide the comma after the location locality.": [
+            "Valitse, näytetäänkö vai piilotetaanko pilkku paikkakunnan jälkeen."
+         ],
+         "Show Location State": [
+            "Näytä osavaltio"
+         ],
+         "Choose to show or hide the event location State.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan osavaltio."
+         ],
+         "Show Comma After Location State/Province": [
+            "Näytä pilkku osavaltion tai maakunnan jälkeen"
+         ],
+         "Choose to show or hide the comma after the location state/province.": [
+            "Valitse, näytetäänkö vai piilotetaanko pilkku osavaltion tai maakunnan jälkeen."
+         ],
+         "Show Location Postal Code": [
+            "Näytä postinumero"
+         ],
+         "Choose to show or hide the event location postal code.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan postinumero."
+         ],
+         "Show Comma After Location Postal Code": [
+            "Näytä pilkku postinumeron jälkeen"
+         ],
+         "Choose to show or hide the comma after the location postal code.": [
+            "Valitse, näytetäänkö vai piilotetaanko pilkku postinumeron jälkeen."
+         ],
+         "Show Location Country": [
+            "Näytä maa"
+         ],
+         "Choose to show or hide the event location country.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan maa."
+         ],
+         "Show Comma After Location Country": [
+            "Näytä pilkku maan jälkeen"
+         ],
+         "Choose to show or hide the comma after the location country.": [
+            "Valitse, näytetäänkö vai piilotetaanko pilkku maan jälkeen."
+         ],
+         "Show Postal Code Before Locality": [
+            "Näytä postinumero ennen paikkakuntaa"
+         ],
+         "Choose to change the order of the location items to move the postal code in front of the locality.": [
+            "Valitse, siirretäänkö postinumero paikkakunnan eteen."
+         ],
+         "Show Organizer": [
+            "Näytä järjestäjä"
+         ],
+         "Choose to show or hide the event Organizer.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman järjestäjä."
+         ],
+         "Organizer Label": [
+            "Järjestäjän nimiö"
+         ],
+         "Enter custom text for the organizer label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä järjestäjän nimiö."
+         ],
+         "Show Price": [
+            "Näytä hinta"
+         ],
+         "Choose to show or hide the event price.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman hinta."
+         ],
+         "Price Label": [
+            "Hinnan nimiö"
+         ],
+         "Enter custom text for the price label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä hinnan nimiö."
+         ],
+         "Show Ticket": [
+            "Näytä lippu"
+         ],
+         "Ticket Label": [
+            "Lipun nimiö"
+         ],
+         "Show Purchase Now Link": [
+            "Näytä Osta nyt -linkki"
+         ],
+         "Choose to show or hide the text and link to purchase tickets.": [
+            "Valitse, näytetäänkö vai piilotetaanko lipunoston teksti ja linkki."
+         ],
+         "Show Places Left": [
+            "Näytä jäljellä olevat paikat"
+         ],
+         "Choose to show or hide the number of tickets left.": [
+            "Valitse, näytetäänkö vai piilotetaanko jäljellä olevien lippujen määrä."
+         ],
+         "Show RSVP": [
+            "Näytä ilmoittautuminen"
+         ],
+         "Choose to show the event RSVP link to the single event page if the event has a RSVP associated with it.": [
+            "Valitse, näytetäänkö ilmoittautumislinkki yksittäiselle tapahtumasivulle, jos tapahtumaan voi ilmoittautua."
+         ],
+         "RSVP Label": [
+            "Ilmoittautumisen nimiö"
+         ],
+         "Enter custom text for the rsvp label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä ilmoittautumisen nimiö."
+         ],
+         "Show Respond Now Link": [
+            "Näytä Vastaa nyt -linkki"
+         ],
+         "Choose to show or hide the text and link to respond to the RSVP.": [
+            "Valitse, näytetäänkö vai piilotetaanko ilmoittautumisen teksti ja linkki."
+         ],
+         "Choose to show or hide the number of RSVP places left.": [
+            "Valitse, näytetäänkö vai piilotetaanko jäljellä olevien ilmoittautumispaikkojen määrä."
+         ],
+         "Show Category": [
+            "Näytä kategoria"
+         ],
+         "Choose to show or hide the event excerpt.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman ote."
+         ],
+         "Category Label": [
+            "Kategorian nimiö"
+         ],
+         "Enter custom text for the category label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä kategorian nimiö."
+         ],
+         "Hide Comma After Categories": [
+            "Piilota pilkku kategorioiden jälkeen"
+         ],
+         "Choose to hide the comma that shows after each category when more than one category is added.": [
+            "Valitse, piilotetaanko pilkku, joka näytetään jokaisen kategorian jälkeen, kun kategorioita on useita."
+         ],
+         "Show Tags": [
+            "Näytä avainsanat"
+         ],
+         "Choose to show or hide the event tags.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman avainsanat."
+         ],
+         "Tags Label": [
+            "Avainsanojen nimiö"
+         ],
+         "Enter custom text for the tags label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä avainsanojen nimiö."
+         ],
+         "Hide Comma After Tags": [
+            "Piilota pilkku avainsanojen jälkeen"
+         ],
+         "Choose to hide the comma that shows after each tag when more than one tag is added.": [
+            "Valitse, piilotetaanko pilkku, joka näytetään jokaisen avainsanan jälkeen, kun avainsanoja on useita."
+         ],
+         "Show Website": [
+            "Näytä verkkosivusto"
+         ],
+         "Choose to show or hide the event website URL.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman verkkosivuston osoite."
+         ],
+         "Website Label": [
+            "Verkkosivuston nimiö"
+         ],
+         "Enter custom text for the website label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä verkkosivuston nimiö."
+         ],
+         "Show Excerpt": [
+            "Näytä ote"
+         ],
+         "Show Labels/Icons": [
+            "Näytä nimiöt/kuvakkeet"
+         ],
+         "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details.": [
+            "Valitse, lisätäänkö nimiö tai kuvake jokaisen tapahtumatiedon eteen. Asetus toimii parhaiten, kun tapahtuman tiedot on pinottu."
+         ],
+         "None": [
+            "Ei mitään"
+         ],
+         "Labels": [
+            "Nimiöt"
+         ],
+         "Icons": [
+            "Kuvakkeet"
+         ],
+         "Labels And Icons": [
+            "Nimiöt ja kuvakkeet"
+         ],
+         "Stack Labels/Icons": [
+            "Pinoa nimiöt/kuvakkeet"
+         ],
+         "Choose to stack each of the labels/icons on their own lines above the event detail instead of on the left.": [
+            "Valitse, pinotaanko nimiöt ja kuvakkeet omille riveilleen tapahtumatiedon yläpuolelle vasemman reunan sijaan."
+         ],
+         "Show Colon After Labels": [
+            "Näytä kaksoispiste nimiöiden jälkeen"
+         ],
+         "Choose to show a colon after the labels text.": [
+            "Valitse, näytetäänkö kaksoispiste nimiötekstin jälkeen."
+         ],
+         "Event Selection": [
+            "Tapahtumien valinta"
+         ],
+         "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the feed. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range.": [
+            "Kaikki tapahtumat on oletus, joka näyttää kaikki tapahtumat. Dynaamiset tapahtumat sijoittaa moduulin Divi Theme Builder -asetteluun, jotta tapahtumat vaihtuvat mallipohjan mukaan. Liittyvät tapahtumat piilottaa yksittäisellä tapahtumasivulla nykyisen tapahtuman ja näyttää siihen liittyvät tapahtumat. Nostetut tapahtumat näyttää vain nostetut tapahtumat. Mukautettu tapahtumavalinta antaa valita tapahtumat valintaruuduilla kategorian, järjestäjän, tapahtumapaikan ja aikavälin mukaan."
+         ],
+         "All Events": [
+            "Kaikki tapahtumat"
+         ],
+         "Featured Events": [
+            "Nostetut tapahtumat"
+         ],
+         "Custom Events Selection": [
+            "Mukautettu tapahtumavalinta"
+         ],
+         "Categories": [
+            "Kategoriat"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more categories are selected.": [
+            "Valitse, mitkä tapahtumat näytetään syötteessä kategorian mukaan. Oletuksena näytetään kaikki tapahtumat, ellei yhtä tai useampaa kategoriaa ole valittu."
+         ],
+         "Organizers": [
+            "Järjestäjät"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more organizer are selected.": [
+            "Valitse, mitkä tapahtumat näytetään syötteessä järjestäjän mukaan. Oletuksena näytetään kaikki tapahtumat, ellei yhtä tai useampaa järjestäjää ole valittu."
+         ],
+         "Venues": [
+            "Tapahtumapaikat"
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more veneues are selected.": [
+            "Valitse, mitkä tapahtumat näytetään syötteessä tapahtumapaikan mukaan. Oletuksena näytetään kaikki tapahtumat, ellei yhtä tai useampaa tapahtumapaikkaa ole valittu."
+         ],
+         "Series": [
+            "Sarja"
+         ],
+         "Customize which events show in the feed by venue. All events will show by default unless one or more venues are selected.": [
+            "Valitse, mitkä tapahtumat näytetään syötteessä tapahtumapaikan mukaan. Oletuksena näytetään kaikki tapahtumat, ellei yhtä tai useampaa tapahtumapaikkaa ole valittu."
+         ],
+         "Number Of Events Per Day": [
+            "Tapahtumia päivässä"
+         ],
+         "Default": [
+            "Oletus"
+         ],
+         "Set the maximum number of events that show each day in the month calendar view.": [
+            "Aseta, kuinka monta tapahtumaa näytetään enintään kunakin päivänä kuukausinäkymässä."
+         ],
+         "Limit Loading Of Past/Future Events": [
+            "Rajoita menneiden ja tulevien tapahtumien latausta"
+         ],
+         "Choose to limit how far in the past and future events should load in the calendar.": [
+            "Valitse, kuinka kauas menneisyyteen ja tulevaisuuteen tapahtumia ladataan kalenterissa."
+         ],
+         "Hide Past Events": [
+            "Piilota menneet tapahtumat"
+         ],
+         "Choose to hide past events from showing in the calendar.": [
+            "Valitse, piilotetaanko menneet tapahtumat kalenterista."
+         ],
+         "Number Of Past Months To Load": [
+            "Ladattavien menneiden kuukausien määrä"
+         ],
+         "Enter a number of months to set the limit on how far in the past events should load and show in the calendar.": [
+            "Kirjoita kuukausien määrä, joka rajaa, kuinka kaukaa menneisyydestä tapahtumia ladataan ja näytetään kalenterissa."
+         ],
+         "Number Of Future Months To Load": [
+            "Ladattavien tulevien kuukausien määrä"
+         ],
+         "Enter a number of months to set the limit on how far in the future events should load and show in the calendar.": [
+            "Kirjoita kuukausien määrä, joka rajaa, kuinka kaukaa tulevaisuudesta tapahtumia ladataan ja näytetään kalenterissa."
+         ],
+         "Limit Navigation Range": [
+            "Rajoita navigointialuetta"
+         ],
+         "Choose to prevent the user from navigating or viewing months beyond the selected number of past or future months limit.": [
+            "Valitse, estetäänkö kävijää selaamasta kuukausia, jotka ovat valitun menneiden tai tulevien kuukausien rajan ulkopuolella."
+         ],
+         "Disable Navigation": [
+            "Poista navigointi käytöstä"
+         ],
+         "Hide Months Beyond Range": [
+            "Piilota alueen ulkopuoliset kuukaudet"
+         ],
+         "Only Show Featured Events": [
+            "Näytä vain nostetut tapahtumat"
+         ],
+         "Choose to only show featured events in the calendar.": [
+            "Valitse, näytetäänkö kalenterissa vain nostetut tapahtumat."
+         ],
+         "Day of the Week Name": [
+            "Viikonpäivän nimi"
+         ],
+         "Choose whether the days of the week should be abbreviated to show the full name.": [
+            "Valitse, näytetäänkö viikonpäivät lyhennettyinä vai koko nimellä."
+         ],
+         "Abbreviated": [
+            "Lyhennetty"
+         ],
+         "Full Name": [
+            "Koko nimi"
+         ],
+         "Days of Week Background Color": [
+            "Viikonpäivien taustaväri"
+         ],
+         "Add a background color to the days of the week.": [
+            "Lisää taustaväri viikonpäiville."
+         ],
+         "Calendars Days Background Color": [
+            "Kalenteripäivien taustaväri"
+         ],
+         "Add a background color to the days on the calendar.": [
+            "Lisää taustaväri kalenterin päiville."
+         ],
+         "Current Calendar Day Background Color": [
+            "Nykyisen kalenteripäivän taustaväri"
+         ],
+         "Set the background color for the current day on the calendar.": [
+            "Aseta nykyisen kalenteripäivän taustaväri."
+         ],
+         "Current Calendar Day Text Color": [
+            "Nykyisen kalenteripäivän tekstin väri"
+         ],
+         "Set the text color for the current day on the calendar.": [
+            "Aseta nykyisen kalenteripäivän tekstin väri."
+         ],
+         "Past Calendar Days Background Color": [
+            "Menneiden kalenteripäivien taustaväri"
+         ],
+         "Set the background color for the past days on the calendar.": [
+            "Aseta menneiden kalenteripäivien taustaväri."
+         ],
+         "Past Calendar Days Text Color": [
+            "Menneiden kalenteripäivien tekstin väri"
+         ],
+         "Set the text color for the past days on the calendar.": [
+            "Aseta menneiden kalenteripäivien tekstin väri."
+         ],
+         "Other Month Days Text Opacity": [
+            "Muiden kuukausien päivien tekstin peittävyys"
+         ],
+         "Set the text opacity for the other month days on the calendar.": [
+            "Aseta muiden kuukausien päivien tekstin peittävyys kalenterissa."
+         ],
+         "Events Background Color": [
+            "Tapahtumien taustaväri"
+         ],
+         "Set the background color for the upcoming events.": [
+            "Aseta tulevien tapahtumien taustaväri."
+         ],
+         "Navigation Button Background Color": [
+            "Navigointipainikkeen taustaväri"
+         ],
+         "Set the background color for the calendar navigation.": [
+            "Aseta kalenterin navigoinnin taustaväri."
+         ],
+         "Navigation Button Text Color": [
+            "Navigointipainikkeen tekstin väri"
+         ],
+         "Set the text color for the calendar navigation.": [
+            "Aseta kalenterin navigoinnin tekstin väri."
+         ],
+         "View Buttons Background Color": [
+            "Näkymäpainikkeiden taustaväri"
+         ],
+         "Set the background color for the view buttons.": [
+            "Aseta näkymäpainikkeiden taustaväri."
+         ],
+         "View Buttons Text Color": [
+            "Näkymäpainikkeiden tekstin väri"
+         ],
+         "Set the text color for the view buttons.": [
+            "Aseta näkymäpainikkeiden tekstin väri."
+         ],
+         "Current View Button Background Color": [
+            "Nykyisen näkymäpainikkeen taustaväri"
+         ],
+         "Set the background color for the current view button.": [
+            "Aseta nykyisen näkymäpainikkeen taustaväri."
+         ],
+         "Current View Button Text Color": [
+            "Nykyisen näkymäpainikkeen tekstin väri"
+         ],
+         "Set the text color for the current view button.": [
+            "Aseta nykyisen näkymäpainikkeen tekstin väri."
+         ],
+         "Background Color": [
+            "Taustaväri"
+         ],
+         "Set the background color for the calendar Details.": [
+            "Aseta kalenterin tietojen taustaväri."
+         ],
+         "Details Link Color": [
+            "Tietojen linkin väri"
+         ],
+         "Choose a color for the link text in the event details.": [
+            "Valitse tapahtuman tietojen linkkitekstin väri."
+         ],
+         "Details Icon Color": [
+            "Tietojen kuvakkeen väri"
+         ],
+         "Choose a color for the icons in the event details.": [
+            "Valitse tapahtuman tietojen kuvakkeiden väri."
+         ],
+         "Details Icon Size": [
+            "Tietojen kuvakkeen koko"
+         ],
+         "Adjust the size of the details icons.": [
+            "Säädä tietojen kuvakkeiden kokoa."
+         ],
+         "Events Margin": [
+            "Tapahtumien ulkomarginaali"
+         ],
+         "Adjust the spacing around the outside of the upcoming events.": [
+            "Säädä tulevien tapahtumien ulkoväliä."
+         ],
+         "Events Padding": [
+            "Tapahtumien sisävara"
+         ],
+         "Adjust the spacing around the inside of the upcoming events.": [
+            "Säädä tulevien tapahtumien sisävaraa."
+         ],
+         "Days of the Week Padding": [
+            "Viikonpäivien sisävara"
+         ],
+         "Adjust the spacing around the inside of the days of the week": [
+            "Säädä viikonpäivien sisävaraa"
+         ],
+         "Calendar Days Padding": [
+            "Kalenteripäivien sisävara"
+         ],
+         "Adjust the spacing around the inside of the days of the week.": [
+            "Säädä viikonpäivien sisävaraa."
+         ],
+         "Navigation Buttons Margin": [
+            "Navigointipainikkeiden ulkomarginaali"
+         ],
+         "Adjust the spacing around the outside of the navigation buttons.": [
+            "Säädä navigointipainikkeiden ulkoväliä."
+         ],
+         "Navigation Buttons Padding": [
+            "Navigointipainikkeiden sisävara"
+         ],
+         "Adjust the spacing around the inside of the navigation buttons.": [
+            "Säädä navigointipainikkeiden sisävaraa."
+         ],
+         "View Buttons Margin": [
+            "Näkymäpainikkeiden ulkomarginaali"
+         ],
+         "Adjust the spacing around the outside of the View buttons.": [
+            "Säädä näkymäpainikkeiden ulkoväliä."
+         ],
+         "View Buttons Padding": [
+            "Näkymäpainikkeiden sisävara"
+         ],
+         "Adjust the spacing around the inside of the View buttons.": [
+            "Säädä näkymäpainikkeiden sisävaraa."
+         ],
+         "Calendar Days Border Width": [
+            "Kalenteripäivien reunaviivan leveys"
+         ],
+         "Set the border width for the days on the calendar.": [
+            "Aseta kalenteripäivien reunaviivan leveys."
+         ],
+         "Calendar Days Border Color": [
+            "Kalenteripäivien reunaviivan väri"
+         ],
+         "Choose a border color for the days on the calendar.": [
+            "Valitse kalenteripäivien reunaviivan väri."
+         ],
+         "Days of Week Border Width": [
+            "Viikonpäivien reunaviivan leveys"
+         ],
+         "Set the border width for the days of the week.": [
+            "Aseta viikonpäivien reunaviivan leveys."
+         ],
+         "Days of Week Border Color": [
+            "Viikonpäivien reunaviivan väri"
+         ],
+         "Choose a border color for the days of the week.": [
+            "Valitse viikonpäivien reunaviivan väri."
+         ],
+         "Disable Days Of The Week": [
+            "Poista viikonpäiviä käytöstä"
+         ],
+         "Sunday": [
+            "sunnuntai"
+         ],
+         "Monday": [
+            "maanantai"
+         ],
+         "Tuesday": [
+            "tiistai"
+         ],
+         "Wednesday": [
+            "keskiviikko"
+         ],
+         "Thursday": [
+            "torstai"
+         ],
+         "Friday": [
+            "perjantai"
+         ],
+         "Saturday": [
+            "lauantai"
+         ],
+         "Choose which days of the week to show or hide in the calendar. All days show by default. Selecting a day will disable it from showing in the calendar.": [
+            "Valitse, mitkä viikonpäivät näytetään tai piilotetaan kalenterissa. Oletuksena näytetään kaikki päivät. Valittu päivä piilotetaan kalenterista."
+         ],
+         "Week Starts On": [
+            "Viikko alkaa"
+         ],
+         "Choose which day of the week should be the first day in the calendar view.": [
+            "Valitse, mikä viikonpäivä on kalenterinäkymän ensimmäinen päivä."
+         ],
+         "Hide Time Range In Week and Day Views": [
+            "Piilota aikaväli viikko- ja päivänäkymissä"
+         ],
+         "Choose to hide the hour intervals in the Week and Day views by time range.": [
+            "Valitse, piilotetaanko tunnit viikko- ja päivänäkymissä aikavälin mukaan."
+         ],
+         "Start Time For Hidden Time Range": [
+            "Piilotetun aikavälin alkamisaika"
+         ],
+         "Enter the start time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            "Kirjoita alkamisaika, josta alkaen tunnit piilotetaan viikko- ja päivänäkymässä. Ajassa on oltava AM tai PM. HUOM. Tämä piilottaa kaikki kyseiset tunnit viikko- ja päivänäkymissä riippumatta siitä, onko niissä tapahtumia."
+         ],
+         "End Time For Hidden Time Range": [
+            "Piilotetun aikavälin päättymisaika"
+         ],
+         "Enter the end time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            "Kirjoita päättymisaika, johon asti tunnit piilotetaan viikko- ja päivänäkymässä. Ajassa on oltava AM tai PM. HUOM. Tämä piilottaa kaikki kyseiset tunnit viikko- ja päivänäkymissä riippumatta siitä, onko niissä tapahtumia."
+         ],
+         "Show Specific Month By Default": [
+            "Näytä tietty kuukausi oletuksena"
+         ],
+         "Choose a specific month as the first month a visitor will see in the calendar when they view the page. If you only want to show this specific month without viewing others, you can disable the navigation buttons.": [
+            "Valitse kuukausi, jonka kävijä näkee ensimmäisenä kalenterissa. Jos haluat näyttää vain tämän kuukauden, poista navigointipainikkeet käytöstä."
+         ],
+         "Choose Month": [
+            "Valitse kuukausi"
+         ],
+         "January": [
+            "tammikuu"
+         ],
+         "February": [
+            "helmikuu"
+         ],
+         "March": [
+            "maaliskuu"
+         ],
+         "April": [
+            "huhtikuu"
+         ],
+         "May": [
+            "toukokuu"
+         ],
+         "June": [
+            "kesäkuu"
+         ],
+         "July": [
+            "heinäkuu"
+         ],
+         "August": [
+            "elokuu"
+         ],
+         "September": [
+            "syyskuu"
+         ],
+         "October": [
+            "lokakuu"
+         ],
+         "November": [
+            "marraskuu"
+         ],
+         "December": [
+            "joulukuu"
+         ],
+         "Choose which specific month you want to show.": [
+            "Valitse, mikä kuukausi näytetään."
+         ],
+         "Choose Year": [
+            "Valitse vuosi"
+         ],
+         "Choose which specific year you want to show.": [
+            "Valitse, mikä vuosi näytetään."
+         ],
+         "Show Canceled And Postponed Events": [
+            "Näytä perutut ja siirretyt tapahtumat"
+         ],
+         "Choose to show canceled and postponed events in the calendar. A badge will be displayed on the event.": [
+            "Valitse, näytetäänkö perutut ja siirretyt tapahtumat kalenterissa. Tapahtumaan tulee merkki."
+         ],
+         "Show Virtual Events": [
+            "Näytä virtuaalitapahtumat"
+         ],
+         "Choose to show virtual events in the calendar. A badge will be displayed on the event.": [
+            "Valitse, näytetäänkö virtuaalitapahtumat kalenterissa. Tapahtumaan tulee merkki."
+         ],
+         "Show Hybrid Events": [
+            "Näytä hybriditapahtumat"
+         ],
+         "Choose to show hybrid events in the calendar. A badge will be displayed on the event.": [
+            "Valitse, näytetäänkö hybriditapahtumat kalenterissa. Tapahtumaan tulee merkki."
+         ],
+         "Show Recurring Events": [
+            "Näytä toistuvat tapahtumat"
+         ],
+         "Choose to show all recurring events in the calendar. ": [
+            "Valitse, näytetäänkö kaikki toistuvat tapahtumat kalenterissa. "
+         ],
+         "Show Details Below Calendar On Phone": [
+            "Näytä tiedot kalenterin alla puhelimessa"
+         ],
+         "Choose to show the event details below the calendar on Phone sizes instead of in the tooltip.": [
+            "Valitse, näytetäänkö tapahtuman tiedot kalenterin alla puhelinleveydellä työkaluvihjeen sijaan."
+         ],
+         "Single Event Page Links": [
+            "Yksittäisen tapahtuman sivun linkit"
+         ],
+         "Choose to disable or replace the links to the single event page.": [
+            "Valitse, poistetaanko vai korvataanko linkit yksittäiselle tapahtumasivulle."
+         ],
+         "Disable Links": [
+            "Poista linkit käytöstä"
+         ],
+         "Replace With Custom Link": [
+            "Korvaa mukautetulla linkillä"
+         ],
+         "Redirect To Website Link": [
+            "Ohjaa verkkosivuston linkkiin"
+         ],
+         "Disable Event Calendar Title Link": [
+            "Poista kalenterin otsikkolinkki käytöstä"
+         ],
+         "Choose to disable the event calendar title from linking to the single event page.": [
+            "Valitse, poistetaanko kalenterin otsikon linkki yksittäiselle tapahtumasivulle."
+         ],
+         "Disable Event Title Link": [
+            "Poista tapahtuman otsikkolinkki käytöstä"
+         ],
+         "Choose to disable the event title from linking to the single event page.": [
+            "Valitse, poistetaanko tapahtuman otsikon linkki yksittäiselle tapahtumasivulle."
+         ],
+         "Disable Event Image Link": [
+            "Poista tapahtuman kuvalinkki käytöstä"
+         ],
+         "Choose to disable the event featured image from linking to the single event page.": [
+            "Valitse, poistetaanko tapahtuman artikkelikuvan linkki yksittäiselle tapahtumasivulle."
+         ],
+         "Disable Event Button Link": [
+            "Poista tapahtuman painikelinkki käytöstä"
+         ],
+         "Choose to disable the event more info button from linking to the single event pages.": [
+            "Valitse, poistetaanko lisätietoja-painikkeen linkki yksittäisille tapahtumasivuille."
+         ],
+         "Custom Single Event Page Link URL": [
+            "Mukautettu yksittäisen tapahtuman sivun URL"
+         ],
+         "Enter a custom URL to use instead of the default single event page link.": [
+            "Kirjoita mukautettu URL-osoite, jota käytetään yksittäisen tapahtumasivun oletuslinkin sijaan."
+         ],
+         "Custom Single Event Page Link Target": [
+            "Mukautetun yksittäisen tapahtuman sivun linkin kohde"
+         ],
+         "Choose whether the custom single event page link opens in the same window or new tab.": [
+            "Valitse, avautuuko mukautettu yksittäisen tapahtuman linkki samaan ikkunaan vai uuteen välilehteen."
+         ],
+         "In The Same Window": [
+            "Samassa ikkunassa"
+         ],
+         "In A New Tab": [
+            "Uudessa välilehdessä"
+         ],
+         "Enable Category Links": [
+            "Ota käyttöön kategorialinkit"
+         ],
+         "Choose to add links to the categories to link to their own archive pages.": [
+            "Valitse, lisätäänkö kategorioihin linkit niiden arkistosivuille."
+         ],
+         "Category Links Target": [
+            "Kategorialinkkien kohde"
+         ],
+         "Choose whether the category page links open in the same window or new tab.": [
+            "Valitse, avautuvatko kategoriasivujen linkit samaan ikkunaan vai uuteen välilehteen."
+         ],
+         "Enable Tag Links": [
+            "Ota käyttöön avainsanalinkit"
+         ],
+         "Choose to add links to the tags to link to their own archive pages.": [
+            "Valitse, lisätäänkö avainsanoihin linkit niiden arkistosivuille."
+         ],
+         "Tag Links Target": [
+            "Avainsanalinkkien kohde"
+         ],
+         "Choose whether the tag links open in the same window or new tab.": [
+            "Valitse, avautuvatko avainsanalinkit samaan ikkunaan vai uuteen välilehteen."
+         ],
+         "Enable Series Links": [
+            "Ota käyttöön sarjalinkit"
+         ],
+         "Choose to add links to the series names to link to their own archive pages": [
+            "Valitse, lisätäänkö sarjojen nimiin linkit niiden arkistosivuille"
+         ],
+         "Series Links Target": [
+            "Sarjalinkkien kohde"
+         ],
+         "Choose whether the organizer links open in the same window or new tab.": [
+            "Valitse, avautuvatko järjestäjälinkit samaan ikkunaan vai uuteen välilehteen."
+         ],
+         "Enable Organizer Links": [
+            "Ota käyttöön järjestäjälinkit"
+         ],
+         "Choose to add links to the organizers to link to their own archive pages.": [
+            "Valitse, lisätäänkö järjestäjiin linkit niiden arkistosivuille."
+         ],
+         "Organizer Links Target": [
+            "Järjestäjälinkkien kohde"
+         ],
+         "Enable Venue Links": [
+            "Ota käyttöön tapahtumapaikkalinkit"
+         ],
+         "Choose to add links to the venues to link to their own archive pages.": [
+            "Valitse, lisätäänkö tapahtumapaikkoihin linkit niiden arkistosivuille."
+         ],
+         "Venue Links Target": [
+            "Tapahtumapaikkalinkkien kohde"
+         ],
+         "Choose whether the venue links open in the same window or new tab.": [
+            "Valitse, avautuvatko tapahtumapaikkalinkit samaan ikkunaan vai uuteen välilehteen."
+         ],
+         "Website Link": [
+            "Verkkosivuston linkki"
+         ],
+         "Choose an option for displaying the website link.": [
+            "Valitse, miten verkkosivuston linkki näytetään."
+         ],
+         "Show Default Text": [
+            "Näytä oletusteksti"
+         ],
+         "Show URL": [
+            "Näytä URL-osoite"
+         ],
+         "Show Custom Text": [
+            "Näytä mukautettu teksti"
+         ],
+         "Custom Website Link Text": [
+            "Mukautettu verkkosivustolinkin teksti"
+         ],
+         "Enter custom text for the website link.": [
+            "Kirjoita verkkosivustolinkin teksti."
+         ],
+         "Website Link Target": [
+            "Verkkosivustolinkin kohde"
+         ],
+         "Image Aspect Ratio": [
+            "Kuvan kuvasuhde"
+         ],
+         "Set the aspect ratio of the event featured image.": [
+            "Aseta tapahtuman artikkelikuvan kuvasuhde."
+         ],
+         "Square 1:1": [
+            "Neliö 1:1"
+         ],
+         "Landscape 16:9": [
+            "Vaaka 16:9"
+         ],
+         "Landscape 4:3": [
+            "Vaaka 4:3"
+         ],
+         "Landscape 3:2": [
+            "Vaaka 3:2"
+         ],
+         "Portrait 9:16": [
+            "Pysty 9:16"
+         ],
+         "Portrait 3:4": [
+            "Pysty 3:4"
+         ],
+         "Portrait 2:3": [
+            "Pysty 2:3"
+         ],
+         "Original As Uploaded": [
+            "Alkuperäinen latauksen mukaan"
+         ],
+         "Tooltip Image Alignment": [
+            "Työkaluvihjeen kuvan tasaus"
+         ],
+         "Choose to align the event featured image to the left, center, or right.": [
+            "Valitse, tasataanko tapahtuman artikkelikuva vasemmalle, keskelle vai oikealle."
+         ],
+         "Calendar Thumbnail Alignment": [
+            "Kalenterin pikkukuvan tasaus"
+         ],
+         "Image Width": [
+            "Kuvan leveys"
+         ],
+         "Manually set a fixed width for the event featured image.": [
+            "Aseta tapahtuman artikkelikuvalle kiinteä leveys."
+         ],
+         "Image Height": [
+            "Kuvan korkeus"
+         ],
+         "Calendar Thumbnail Width": [
+            "Kalenterin pikkukuvan leveys"
+         ],
+         "Calendar Thumbnail Height": [
+            "Kalenterin pikkukuvan korkeus"
+         ],
+         "Tooltip Width": [
+            "Työkaluvihjeen leveys"
+         ],
+         "Set the width of the tooltip.": [
+            "Aseta työkaluvihjeen leveys."
+         ],
+         "Tag": [
+            "Avainsana"
+         ],
+         "Sold Out": [
+            "Loppuunmyyty"
+         ],
+         "Events Carousel": [
+            "Tapahtumakarusselli"
+         ],
+         "Elements": [
+            "Elementit"
+         ],
+         "Carousel Options": [
+            "Karusellin asetukset"
+         ],
+         "More Info Button": [
+            "Lisätietoja-painike"
+         ],
+         "No Results Message": [
+            "Ei tuloksia -viesti"
+         ],
+         "Layout": [
+            "Asettelu"
+         ],
+         "Image": [
+            "Kuva"
+         ],
+         "Carousel": [
+            "Karuselli"
+         ],
+         "Image Border": [
+            "Kuvan reuna"
+         ],
+         "Navigation Border": [
+            "Navigoinnin reuna"
+         ],
+         "Event Border": [
+            "Tapahtuman reuna"
+         ],
+         "Image Box Shadow Settings": [
+            "Kuvan varjoasetukset"
+         ],
+         "Event Box Shadow Settings": [
+            "Tapahtuman varjoasetukset"
+         ],
+         "Add and customize the box shadow for the individual events with all the standard box shadow settings.": [
+            "Lisää ja mukauta yksittäisten tapahtumien varjo tavallisilla varjoasetuksilla."
+         ],
+         "Customize and style the event title text with all the standard font and text settings.": [
+            "Mukauta tapahtuman otsikkoteksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Excerpt": [
+            "Ote"
+         ],
+         "Customize and style the event excerpt text with all the standard font and text settings.": [
+            "Mukauta tapahtuman oteteksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Sizing": [
+            "Koko"
+         ],
+         "Enable this feature to customize the appearance of the button": [
+            "Ota tämä käyttöön, jos haluat mukauttaa painikkeen ulkoasua"
+         ],
+         "Rows can be aligned to the left, right or center. By default, rows are centered within their parent section.": [
+            "Rivit voi tasata vasemmalle, oikealle tai keskelle. Oletuksena rivit on keskitetty osioon."
+         ],
+         "Divi Events Calendar": [
+            "Divi-tapahtumakalenteri"
+         ],
+         "Divi Events Calendar ": [
+            "Divi-tapahtumakalenteri "
+         ],
+         "shortcode_param": [
+            "shortcode_param"
+         ],
+         "Total number of events to show.": [
+            "Näytettävien tapahtumien kokonaismäärä."
+         ],
+         "Dynamic Event Content": [
+            "Dynaaminen tapahtumasisältö"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display event categories for the current category or page. This will also work on the single event pages and for the Theme Builder search results page!": [
+            "Valitse, otetaanko moduulin dynaaminen sisältö käyttöön. Sen avulla moduulin voi sijoittaa Divi Theme Builder -asetteluun, jotta se näyttää nykyisen kategorian tai sivun tapahtumakategoriat. Tämä toimii myös yksittäisillä tapahtumasivuilla ja Theme Builderin hakutulossivulla."
+         ],
+         "Show Featured Image": [
+            "Näytä artikkelikuva"
+         ],
+         "Choose to show or hide the event organizer.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman järjestäjä."
+         ],
+         "Choose to show or hide the event category.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman kategoria."
+         ],
+         "Show More Info Button": [
+            "Näytä lisätietoja-painike"
+         ],
+         "Choose to show or hide the event more info button.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman lisätietoja-painike."
+         ],
+         "Show Prepositions & Dividers": [
+            "Näytä prepositiot ja erottimet"
+         ],
+         "Choose to show or hide the prepositions and dividers in the event details. This setting is best used with the option to stack event details.": [
+            "Valitse, näytetäänkö vai piilotetaanko prepositiot ja erottimet tapahtuman tiedoissa. Asetus toimii parhaiten, kun tapahtuman tiedot on pinottu."
+         ],
+         "Stack Event Details": [
+            "Pinoa tapahtuman tiedot"
+         ],
+         "Choose to stack each of the event details on their own lines instead of showing them in the default sentence format.": [
+            "Valitse, pinotaanko tapahtuman tiedot omille riveilleen virkemuodon sijaan."
+         ],
+         "Show Labels Or Icons": [
+            "Näytä nimiöt tai kuvakkeet"
+         ],
+         "Events Count": [
+            "Tapahtumien määrä"
+         ],
+         "Choose the total number of events to show in the feed. Remember, you can use pagination options as well for the website visitor to load more events.": [
+            "Valitse, kuinka monta tapahtumaa syötteessä näytetään. Kävijä voi ladata lisää tapahtumia myös sivutuksella."
+         ],
+         "Included Categories": [
+            "Mukaan otettavat kategoriat"
+         ],
+         "Choose which event categories you would like to show in the feed.": [
+            "Valitse, mitkä tapahtumakategoriat näytetään syötteessä."
+         ],
+         "Excerpt Length": [
+            "Otteen pituus"
+         ],
+         "If you are showing the event excerpt, this setting allows you to set a specific character limit for the text. The WordPress default is 270 characters.": [
+            "Jos näytät tapahtuman otteen, tällä asetuksella voit rajoittaa tekstin merkkimäärän. WordPressin oletus on 270 merkkiä."
+         ],
+         "Events Offset Number": [
+            "Ohitettavien tapahtumien määrä"
+         ],
+         "Choose how many events you want to skip in the feed. This is helpful if you want to feature one event at the top in a different module or style, then add a second module and start with the second event by inputting the number 1.": [
+            "Valitse, kuinka monta tapahtumaa ohitetaan syötteen alusta. Tästä on hyötyä, jos nostat yhden tapahtuman erillisellä moduulilla ja haluat toisen moduulin alkavan toisesta tapahtumasta kirjoittamalla luvun 1."
+         ],
+         "Only Show Past Events": [
+            "Näytä vain menneet tapahtumat"
+         ],
+         "Choose to use the module to show an archive of past events instead of upcoming events.": [
+            "Valitse, näytetäänkö moduulilla menneiden tapahtumien arkisto tulevien tapahtumien sijaan."
+         ],
+         "Columns": [
+            "Sarakkeet"
+         ],
+         "Choose the number of columns you want to use to display your events. Note that the number of columns is sometimes dependent on the alignment options chosen.": [
+            "Valitse, monellako sarakkeella tapahtumat näytetään. Sarakkeiden määrä riippuu joskus valitusta tasauksesta."
+         ],
+         "1 Column": [
+            "1 sarake"
+         ],
+         "2 Columns": [
+            "2 saraketta"
+         ],
+         "3 Columns": [
+            "3 saraketta"
+         ],
+         "4 Columns": [
+            "4 saraketta"
+         ],
+         "Alignment": [
+            "Tasaus"
+         ],
+         "Choose the alignment of the event featured image and details. Note that the alignment is sometimes dependent on the number of columns chosen.": [
+            "Valitse tapahtuman artikkelikuvan ja tietojen tasaus. Tasaus riippuu joskus valittujen sarakkeiden määrästä."
+         ],
+         "Image Left, Details Right": [
+            "Kuva vasemmalla, tiedot oikealla"
+         ],
+         "Image Top,  Details  Bottom": [
+            "Kuva ylhäällä, tiedot alhaalla"
+         ],
+         "Image Right, Details Left": [
+            "Kuva oikealla, tiedot vasemmalla"
+         ],
+         "Event Background Color": [
+            "Tapahtuman taustaväri"
+         ],
+         "Set a color for the background of the individual events.": [
+            "Aseta yksittäisten tapahtumien taustaväri."
+         ],
+         "You can pick unique background colors for Events.": [
+            "Voit valita tapahtumille omat taustavärit."
+         ],
+         "Icon Color Picker": [
+            "Kuvakkeen värivalitsin"
+         ],
+         "Label Color Picker": [
+            "Nimiön värivalitsin"
+         ],
+         "Navigation Background Color": [
+            "Navigoinnin taustaväri"
+         ],
+         "You can pick unique background colors for Event Carousel Arrows.": [
+            "Voit valita karusellin nuolille omat taustavärit."
+         ],
+         "Event Margin": [
+            "Tapahtuman ulkomarginaali"
+         ],
+         "Adjust the spacing around the outside of the individual events.": [
+            "Säädä yksittäisten tapahtumien ulkoväliä."
+         ],
+         "Event Padding": [
+            "Tapahtuman sisävara"
+         ],
+         "Adjust the spacing around the inside of the individual events.": [
+            "Säädä yksittäisten tapahtumien sisävaraa."
+         ],
+         "More Info Button Text": [
+            "Lisätietoja-painikkeen teksti"
+         ],
+         "Enter custom text for the button.": [
+            "Kirjoita painikkeen teksti."
+         ],
+         "Button Text": [
+            "Painikkeen teksti"
+         ],
+         "Post button.": [
+            "Painike."
+         ],
+         "Image Alignment": [
+            "Kuvan tasaus"
+         ],
+         "Image Margin": [
+            "Kuvan ulkomarginaali"
+         ],
+         "Adjust the spacing around the outside of the event featured image.": [
+            "Säädä tapahtuman artikkelikuvan ulkoväliä."
+         ],
+         "Image Padding": [
+            "Kuvan sisävara"
+         ],
+         "Adjust the spacing around the inside of the event featured image.": [
+            "Säädä tapahtuman artikkelikuvan sisävaraa."
+         ],
+         "Align To Bottom": [
+            "Tasaa alas"
+         ],
+         "Choose to align the button to the bottom.": [
+            "Valitse, tasataanko painike alas."
+         ],
+         "Show Navigation Arrows": [
+            "Näytä navigointinuolet"
+         ],
+         "Choose to show or hide the carousel next and previous navigation arrows.": [
+            "Valitse, näytetäänkö vai piilotetaanko karusellin seuraava- ja edellinen-nuolet."
+         ],
+         "Show Navigation Dots": [
+            "Näytä navigointipisteet"
+         ],
+         "Choose to show or hide the carousel navigation dots.": [
+            "Valitse, näytetäänkö vai piilotetaanko karusellin navigointipisteet."
+         ],
+         "Mouse Drag": [
+            "Vetäminen hiirellä"
+         ],
+         "Enable the ability to drag the carousel slides using a mouse.": [
+            "Ota käyttöön karusellin diojen vetäminen hiirellä."
+         ],
+         "Touch Drag": [
+            "Vetäminen kosketuksella"
+         ],
+         "Enable the ability to drag the carousel slides on touch screens.": [
+            "Ota käyttöön karusellin diojen vetäminen kosketusnäytöillä."
+         ],
+         "Navigation Font size": [
+            "Navigoinnin fonttikoko"
+         ],
+         "Manually set the font size for navigation link.": [
+            "Aseta navigointilinkin fonttikoko."
+         ],
+         "Navigation Arrow Color": [
+            "Navigointinuolen väri"
+         ],
+         "Set a color for the carousel next and previous navigation arrows.": [
+            "Aseta karusellin seuraava- ja edellinen-nuolten väri."
+         ],
+         "Dot Navigation Color": [
+            "Pistenavigoinnin väri"
+         ],
+         "Set a color for the carousel navigation dots.": [
+            "Aseta karusellin navigointipisteiden väri."
+         ],
+         "Active Dot Navigation Color": [
+            "Aktiivisen pistenavigoinnin väri"
+         ],
+         "Set a color for the carousel navigation active dot.": [
+            "Aseta karusellin aktiivisen navigointipisteen väri."
+         ],
+         "Autoplay": [
+            "Automaattinen toisto"
+         ],
+         "When enabled, carousel will start rotating automatically without the visitor needing to click the next and previous arrows.": [
+            "Kun käytössä, karuselli vaihtaa dioja automaattisesti ilman, että kävijän tarvitsee napsauttaa nuolia."
+         ],
+         "Autoplay Speed": [
+            "Automaattisen toiston nopeus"
+         ],
+         "Set the speed for the carousel automatic rotation in milliseconds. The higher the number the longer the pause between rotations.": [
+            "Aseta karusellin automaattisen vaihdon nopeus millisekunteina. Suurempi luku pidentää taukoa vaihtojen välillä."
+         ],
+         "Continue Autoplay On Hover": [
+            "Jatka automaattista toistoa osoitettaessa"
+         ],
+         "Choose to contine the carousel rotation even on mouse hover.": [
+            "Valitse, jatkuuko karusellin vaihto myös hiiren osoittaessa."
+         ],
+         "Enter custom text to show for the no results message.": [
+            "Kirjoita teksti, joka näytetään, kun tapahtumia ei ole."
+         ],
+         "There are no upcoming events at this time.": [
+            "Ei tulevia tapahtumia tällä hetkellä."
+         ],
+         " by ": [
+            " – "
+         ],
+         "true": [
+            "tosi"
+         ],
+         "at": [
+            "klo"
+         ],
+         "in": [
+            "paikassa"
+         ],
+         "View All %s": [
+            "Näytä kaikki %s"
+         ],
+         "&laquo; Older Entries": [
+            "&laquo; Aiemmat tapahtumat"
+         ],
+         "Next Entries &raquo;": [
+            "Seuraavat tapahtumat &raquo;"
+         ],
+         "Free": [
+            "Maksuton"
+         ],
+         " All Day Event ": [
+            " Koko päivän tapahtuma "
+         ],
+         "at ": [
+            "klo "
+         ],
+         "Events Feed": [
+            "Tapahtumasyöte"
+         ],
+         "Callout Box": [
+            "Korostuslaatikko"
+         ],
+         "Pagination": [
+            "Sivutus"
+         ],
+         "Google Calendar Button": [
+            "Google-kalenteri-painike"
+         ],
+         "ICAL Export Button": [
+            "iCal-vientipainike"
+         ],
+         "Connection": [
+            "Yhteys"
+         ],
+         "Callout": [
+            "Korostus"
+         ],
+         "Month Separator": [
+            "Kuukausierotin"
+         ],
+         "Paged Pagination": [
+            "Sivutettu sivutus"
+         ],
+         "Numeric Pagination": [
+            "Numeerinen sivutus"
+         ],
+         "Details ": [
+            "Tiedot "
+         ],
+         "Add and customize the border for the event details with all the standard border settings.": [
+            "Lisää ja mukauta tapahtuman tietojen reuna tavallisilla reuna-asetuksilla."
+         ],
+         "Add and customize the border for the event callout box with all the standard border settings.": [
+            "Lisää ja mukauta tapahtuman korostuslaatikon reuna tavallisilla reuna-asetuksilla."
+         ],
+         "Filter Border": [
+            "Suodattimen reuna"
+         ],
+         "Active Filter Border": [
+            "Aktiivisen suodattimen reuna"
+         ],
+         "Details Box Shadow Settings": [
+            "Tietojen varjoasetukset"
+         ],
+         "Add and customize the box shadow for the event details with all the standard box shadow settings.": [
+            "Lisää ja mukauta tapahtuman tietojen varjo tavallisilla varjoasetuksilla."
+         ],
+         "Callout Box Shadow Settings": [
+            "Korostuslaatikon varjoasetukset"
+         ],
+         "Add and customize the box shadow for the event callout box with all the standard box shadow settings.": [
+            "Lisää ja mukauta tapahtuman korostuslaatikon varjo tavallisilla varjoasetuksilla."
+         ],
+         "Filter Box Shadow Settings": [
+            "Suodattimen varjoasetukset"
+         ],
+         "Filter Dropdown Box Shadow Settings": [
+            "Suodattimen pudotusvalikon varjoasetukset"
+         ],
+         "Active Filter Box Shadow Settings": [
+            "Aktiivisen suodattimen varjoasetukset"
+         ],
+         "Callout Date": [
+            "Korostuksen päivämäärä"
+         ],
+         "Callout Month": [
+            "Korostuksen kuukausi"
+         ],
+         "Callout Day Of The Week": [
+            "Korostuksen viikonpäivä"
+         ],
+         "Callout Year": [
+            "Korostuksen vuosi"
+         ],
+         "Callout Time": [
+            "Korostuksen aika"
+         ],
+         "Customize and style the event results message text with all the standard font and text settings.": [
+            "Mukauta tapahtumien tulosviestin teksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Customize and style the event pagination text with all the standard font and text settings.": [
+            "Mukauta tapahtumien sivutusteksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Label": [
+            "Nimiö"
+         ],
+         "Customize and style the lable text with all the standard font and text settings.": [
+            "Mukauta nimiöteksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "alignment of era": [
+            "aikakauden tasaus"
+         ],
+         "Load More Button Pagination": [
+            "Lataa lisää -painikkeen sivutus"
+         ],
+         "Connection ID": [
+            "Yhteyden tunnus"
+         ],
+         "Enter a module connection identification keyword to link the functionality of multiple modules together.": [
+            "Kirjoita yhteyden tunnus, jolla usean moduulin toiminta yhdistetään."
+         ],
+         "Events Type": [
+            "Tapahtumatyyppi"
+         ],
+         "Dynamic Events For Series": [
+            "Dynaamiset tapahtumat sarjalle"
+         ],
+         "Related Events": [
+            "Liittyvät tapahtumat"
+         ],
+         "Events By Category,Tags, Organizer, Venue, Series, Time": [
+            "Tapahtumat kategorian, avainsanojen, järjestäjän, tapahtumapaikan, sarjan ja ajan mukaan"
+         ],
+         "Related Event Criteria": [
+            "Liittyvän tapahtuman ehdot"
+         ],
+         "Same Category": [
+            "Sama kategoria"
+         ],
+         "Same Tag": [
+            "Sama avainsana"
+         ],
+         "Same Venue": [
+            "Sama tapahtumapaikka"
+         ],
+         "Same Organizer": [
+            "Sama järjestäjä"
+         ],
+         "Same Series": [
+            "Sama sarja"
+         ],
+         "Choose the criteria used to define which events are related to the current event.": [
+            "Valitse ehdot, joilla määritetään nykyiseen tapahtumaan liittyvät tapahtumat."
+         ],
+         "Customize which events show in the feed by tag. All events will show by default unless one or more categories are selected.": [
+            "Valitse, mitkä tapahtumat näytetään syötteessä avainsanan mukaan. Oletuksena näytetään kaikki tapahtumat, ellei suodatinta ole valittu."
+         ],
+         "Customize which events show in the feed by organizer. All events will show by default unless one or more organizers are selected.": [
+            "Valitse, mitkä tapahtumat näytetään syötteessä järjestäjän mukaan. Oletuksena näytetään kaikki tapahtumat, ellei yhtä tai useampaa järjestäjää ole valittu."
+         ],
+         "Date Selection Type": [
+            "Päivämäärävalinnan tyyppi"
+         ],
+         "Choose to show either future or past events in the feed.": [
+            "Valitse, näytetäänkö syötteessä tulevia vai menneitä tapahtumia."
+         ],
+         "Date Range": [
+            "Aikaväli"
+         ],
+         "Relative Date": [
+            "Suhteellinen päivä"
+         ],
+         "Date Range Start": [
+            "Aikavälin alku"
+         ],
+         "Choose a start date to customize which events show in the feed.": [
+            "Valitse alkamispäivä, jonka mukaan syötteen tapahtumat rajataan."
+         ],
+         "Date Range End": [
+            "Aikavälin loppu"
+         ],
+         "Choose a End date to customize which events show in the feed.": [
+            "Valitse päättymispäivä, jonka mukaan syötteen tapahtumat rajataan."
+         ],
+         "Events Happening By Relative Date": [
+            "Tapahtumat suhteellisen päivämäärän mukaan"
+         ],
+         "Choose to display events based on when the event is happening relative to the current date.": [
+            "Valitse, näytetäänkö tapahtumat sen mukaan, milloin ne ovat suhteessa tähän päivään."
+         ],
+         "Today": [
+            "Tänään"
+         ],
+         "This Week": [
+            "Tämä viikko"
+         ],
+         "This Month": [
+            "Tämä kuukausi"
+         ],
+         "Choose to turn on or off dynamic content which allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment.": [
+            "Valitse, otetaanko dynaaminen sisältö käyttöön. Sen avulla moduulin voi sijoittaa Divi Theme Builder -asetteluun, jotta tapahtumat vaihtuvat mallipohjan mukaan."
+         ],
+         "Choose to show canceled and postponed events in the feed. A badge will be displayed on the event.": [
+            "Valitse, näytetäänkö perutut ja siirretyt tapahtumat syötteessä. Tapahtumaan tulee merkki."
+         ],
+         "Choose to show virtual events in the feed. A badge will be displayed on the event.": [
+            "Valitse, näytetäänkö virtuaalitapahtumat syötteessä. Tapahtumaan tulee merkki."
+         ],
+         "Choose to show hybrid events in the feed. A badge will be displayed on the event.": [
+            "Valitse, näytetäänkö hybriditapahtumat syötteessä. Tapahtumaan tulee merkki."
+         ],
+         "Show Virtual And Hybrid Events": [
+            "Näytä virtuaali- ja hybriditapahtumat"
+         ],
+         "Choose to show all recurring events in the feed.": [
+            "Valitse, näytetäänkö kaikki toistuvat tapahtumat syötteessä."
+         ],
+         "Limit Number Of Recurring Events To Show In Series": [
+            "Sarjassa näytettävien toistuvien tapahtumien enimmäismäärä"
+         ],
+         "Enter a number to set the maximum limit of events from each recurring events series to show in the feed at one time.": [
+            "Kirjoita luku, joka rajaa, kuinka monta tapahtumaa kustakin toistuvasta sarjasta näytetään syötteessä kerralla."
+         ],
+         "Events Past/Future Status": [
+            "Tapahtumien mennyt/tuleva tila"
+         ],
+         "Future": [
+            "Tulevat"
+         ],
+         "Past": [
+            "Menneet"
+         ],
+         "Both Past & Future": [
+            "Sekä menneet että tulevat"
+         ],
+         "Cutoff Point For Ongoing Events": [
+            "Käynnissä olevien tapahtumien katkaisukohta"
+         ],
+         "Choose the point for ongoing events in the feed.": [
+            "Valitse, miten käynnissä olevat tapahtumat käsitellään syötteessä."
+         ],
+         "Show Ongoing Events Until End Date/Time Is Reached ": [
+            "Näytä käynnissä olevat tapahtumat, kunnes päättymispäivä ja -aika on saavutettu "
+         ],
+         "Hide Events If Start Date/Time Is Already Reached": [
+            "Piilota tapahtumat, jos alkamispäivä ja -aika on jo saavutettu"
+         ],
+         "Cutoff Point For Multi-Day Events": [
+            "Monipäiväisten tapahtumien katkaisukohta"
+         ],
+         "Choose how long you want multi-day events to display in the feed.": [
+            "Valitse, kuinka kauan monipäiväiset tapahtumat näkyvät syötteessä."
+         ],
+         "Entire Event Duration": [
+            "Koko tapahtuman kesto"
+         ],
+         "First Day Of Event Only": [
+            "Vain tapahtuman ensimmäinen päivä"
+         ],
+         "Details Date Format": [
+            "Tietojen päivämäärän muoto"
+         ],
+         "Shorten Multi-Day Dates": [
+            "Lyhennä monipäiväiset päivämäärät"
+         ],
+         "Choose to only show the month and year of multi-day events once.": [
+            "Valitse, näytetäänkö monipäiväisten tapahtumien kuukausi ja vuosi vain kerran."
+         ],
+         "Details Start Date Format": [
+            "Tietojen alkamispäivän muoto"
+         ],
+         "Show End Date": [
+            "Näytä päättymispäivä"
+         ],
+         "Choose to show or hide the event end date.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman päättymispäivä."
+         ],
+         "Details Time Format": [
+            "Tietojen ajan muoto"
+         ],
+         "Choose to abbreviate the event time zone.": [
+            "Valitse, lyhennetäänkö tapahtuman aikavyöhyke."
+         ],
+         "Show Location State/Province": [
+            "Näytä osavaltio/maakunta"
+         ],
+         "Choose to show or hide the event location state/province.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan osavaltio tai maakunta."
+         ],
+         "Choose to show or hide the event location country in the tooltip.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan maa työkaluvihjeessä."
+         ],
+         "Choose to show or hide the event ticket.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman lippu."
+         ],
+         "Enter custom text for the ticket label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä lipun nimiö."
+         ],
+         "Choose to show or hide the event RSVP.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman ilmoittautuminen."
+         ],
+         "Enter custom text for the RSVP label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä ilmoittautumisen nimiö."
+         ],
+         "Excerpt Content": [
+            "Otteen sisältö"
+         ],
+         "Show Description": [
+            "Näytä kuvaus"
+         ],
+         "Choose which content to show in the except.": [
+            "Valitse, mikä sisältö näytetään otteessa."
+         ],
+         "Show Callout Box": [
+            "Näytä korostuslaatikko"
+         ],
+         "Choose to show or hide the callout box.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko."
+         ],
+         "Show Callout Box Date": [
+            "Näytä korostuslaatikon päivämäärä"
+         ],
+         "Choose to show or hide the  callout box date.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikon päivämäärä."
+         ],
+         "Show Callout Box Date As Range": [
+            "Näytä korostuslaatikon päivämäärä aikavälinä"
+         ],
+         "Choose to show the date in the callout box as a date range for any events that are more than one day.": [
+            "Valitse, näytetäänkö korostuslaatikon päivämäärä aikavälinä, jos tapahtuma kestää useamman päivän."
+         ],
+         "Callout Box Date Format": [
+            "Korostuslaatikon päivämäärän muoto"
+         ],
+         "Show Callout Box Month": [
+            "Näytä korostuslaatikon kuukausi"
+         ],
+         "Choose to show or hide the  callout month.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikon kuukausi."
+         ],
+         "Show Callout Box Month As Range": [
+            "Näytä korostuslaatikon kuukausi aikavälinä"
+         ],
+         "Choose to show the months in the callout box as a range for any events that are in more than one month.": [
+            "Valitse, näytetäänkö korostuslaatikon kuukaudet aikavälinä, jos tapahtuma ulottuu usealle kuukaudelle."
+         ],
+         "Callout Box Month Format": [
+            "Korostuslaatikon kuukauden muoto"
+         ],
+         "Show Callout Box Day of the Week": [
+            "Näytä korostuslaatikon viikonpäivä"
+         ],
+         "Choose to show or hide the  callout box day of the week.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikon viikonpäivä."
+         ],
+         "Show Callout Box Day Of The Week As Range": [
+            "Näytä korostuslaatikon viikonpäivä aikavälinä"
+         ],
+         "Choose to show the day of the week in the callout box as a range for any events that are in more than one day of the week.": [
+            "Valitse, näytetäänkö korostuslaatikon viikonpäivät aikavälinä, jos tapahtuma ulottuu usealle viikonpäivälle."
+         ],
+         "Callout Box Day of the Week Format": [
+            "Korostuslaatikon viikonpäivän muoto"
+         ],
+         "Show Callout Box Year": [
+            "Näytä korostuslaatikon vuosi"
+         ],
+         "Choose to show or hide the  callout box year.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikon vuosi."
+         ],
+         "Show Callout Box Year As Range": [
+            "Näytä korostuslaatikon vuosi aikavälinä"
+         ],
+         "Choose to show the year in the callout box as a range for any events that are in more than one year.": [
+            "Valitse, näytetäänkö korostuslaatikon vuodet aikavälinä, jos tapahtuma ulottuu usealle vuodelle."
+         ],
+         "Callout Box year Format": [
+            "Korostuslaatikon vuoden muoto"
+         ],
+         "Show Callout Box Time": [
+            "Näytä korostuslaatikon aika"
+         ],
+         "Choose to show or hide the  callout box time.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikon aika."
+         ],
+         "Show Callout Box Time As Range": [
+            "Näytä korostuslaatikon aika aikavälinä"
+         ],
+         "Choose to show the time in the callout box as a range for any events that have a start and end time.": [
+            "Valitse, näytetäänkö korostuslaatikon aika aikavälinä, jos tapahtumalla on alku- ja päättymisaika."
+         ],
+         "Callout Box Time Format": [
+            "Korostuslaatikon ajan muoto"
+         ],
+         "Show Google Calendar": [
+            "Näytä Google-kalenteri"
+         ],
+         "Choose to show or hide the button to add the event to your Google Calendar.": [
+            "Valitse, näytetäänkö vai piilotetaanko painike, jolla tapahtuma lisätään Google-kalenteriin."
+         ],
+         "Show Ical Export": [
+            "Näytä iCal-vienti"
+         ],
+         "Choose to show or hide the button to export the event Apple iCal.": [
+            "Valitse, näytetäänkö vai piilotetaanko painike, jolla tapahtuma viedään Applen iCaliin."
+         ],
+         "Events Order": [
+            "Tapahtumien järjestys"
+         ],
+         "Choose the order of events in the feed.": [
+            "Valitse tapahtumien järjestys syötteessä."
+         ],
+         "Descending": [
+            "Laskeva"
+         ],
+         "Ascending": [
+            "Nouseva"
+         ],
+         "Choose to show or hide the featured events in the feed.": [
+            "Valitse, näytetäänkö vai piilotetaanko nostetut tapahtumat syötteessä."
+         ],
+         "Past/Future Cutoff": [
+            "Menneiden ja tulevien raja"
+         ],
+         "Choose the start and end date  of events in the feed.": [
+            "Valitse syötteen tapahtumien alku- ja päättymispäivä."
+         ],
+         "Start Date": [
+            "Alkamispäivä"
+         ],
+         "End Date": [
+            "Päättymispäivä"
+         ],
+         "This is the date the countdown timer is counting down to. Your countdown timer is based on your timezone settings in your <a href=\"%1$s\" target=\"_blank\" title=\"WordPress General Settings\">WordPress General Settings</a>": [
+            "Tämä on päivä, johon lähtölaskenta laskee. Lähtölaskenta käyttää aikavyöhykettä, joka on asetettu <a href=\"%1$s\" target=\"_blank\" title=\"WordPressin yleiset asetukset\">WordPressin yleisissä asetuksissa</a>"
+         ],
+         "Choose the type of layout you want to use to display your events.": [
+            "Valitse asettelu, jolla tapahtumat näytetään."
+         ],
+         "Grid": [
+            "Ruudukko"
+         ],
+         "List": [
+            "Lista"
+         ],
+         "Cover": [
+            "Kansi"
+         ],
+         "List Type": [
+            "Listan tyyppi"
+         ],
+         "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right.": [
+            "Valitse, mitkä osat sisällytetään lista-asetteluun. Jokainen osa on oma sarake tapahtuman sisällä. Osat näytetään vasemmalta oikealle."
+         ],
+         "Image, Details": [
+            "Kuva, tiedot"
+         ],
+         "Callout On Image, Details": [
+            "Korostus kuvan päällä, tiedot"
+         ],
+         "Callout, Image, Details": [
+            "Korostus, kuva, tiedot"
+         ],
+         "Callout, Image, Details, Button": [
+            "Korostus, kuva, tiedot, painike"
+         ],
+         "Callout On Image, Details, Button": [
+            "Korostus kuvan päällä, tiedot, painike"
+         ],
+         "Details, Image": [
+            "Tiedot, kuva"
+         ],
+         "Callout, Details, Image": [
+            "Korostus, tiedot, kuva"
+         ],
+         "Callout, Details, Image, Button": [
+            "Korostus, tiedot, kuva, painike"
+         ],
+         "Number of Columns": [
+            "Sarakkeiden määrä"
+         ],
+         "Choose the number of columns for the events layout on each device.": [
+            "Valitse sarakkeiden määrä tapahtuma-asettelulle kullakin laitteella."
+         ],
+         "Stack Columns On Tablet": [
+            "Pinoa sarakkeet tabletissa"
+         ],
+         "Choose to stack the list layout columns on Tablet.": [
+            "Valitse, pinotaanko lista-asettelun sarakkeet tabletissa."
+         ],
+         "Show Events By Month With Headings": [
+            "Näytä tapahtumat kuukausittain otsikoilla"
+         ],
+         "Choose to group the events by month with headings showing the month and year.": [
+            "Valitse, ryhmitelläänkö tapahtumat kuukausittain otsikoilla, joissa näkyy kuukausi ja vuosi."
+         ],
+         "Month Separator Background Color": [
+            "Kuukausierottimen taustaväri"
+         ],
+         "Set a color for the background of the month separator.": [
+            "Aseta kuukausierottimen taustaväri."
+         ],
+         "Details Background Color": [
+            "Tietojen taustaväri"
+         ],
+         "Set a color for the background of the event details.": [
+            "Aseta tapahtuman tietojen taustaväri."
+         ],
+         "Show Image Overlay": [
+            "Näytä kuvan peite"
+         ],
+         "Choose to show an overlay color over the event featured image.": [
+            "Valitse, näytetäänkö peiteväri tapahtuman artikkelikuvan päällä."
+         ],
+         "Image Overlay Color": [
+            "Kuvan peitteen väri"
+         ],
+         "Set a color for the image overlay.": [
+            "Aseta kuvan peitteen väri."
+         ],
+         "Callout Background Color": [
+            "Korostuksen taustaväri"
+         ],
+         "Set a color for the background of the event callout box.": [
+            "Aseta tapahtuman korostuslaatikon taustaväri."
+         ],
+         "Details Label Color": [
+            "Tietojen nimiön väri"
+         ],
+         "Choose a color for the label text in the event details.": [
+            "Valitse tapahtuman tietojen nimiötekstin väri."
+         ],
+         "More Info": [
+            "Lisätietoja"
+         ],
+         "Featured Image Overlay": [
+            "Artikkelikuvan peite"
+         ],
+         "If enabled, an overlay color and icon will be displayed when a visitors hovers over the featured image of a post.": [
+            "Jos käytössä, peiteväri ja kuvake näytetään, kun kävijä osoittaa artikkelin artikkelikuvaa."
+         ],
+         "Overlay Icon Color": [
+            "Peitteen kuvakkeen väri"
+         ],
+         "Here you can define a custom color for the overlay icon": [
+            "Tässä voit määrittää peitteen kuvakkeelle oman värin"
+         ],
+         "Overlay Background Color": [
+            "Peitteen taustaväri"
+         ],
+         "Here you can define a custom color for the overlay": [
+            "Tässä voit määrittää peitteelle oman värin"
+         ],
+         "Overlay Icon": [
+            "Peitteen kuvake"
+         ],
+         "Here you can define a custom icon for the overlay": [
+            "Tässä voit määrittää peitteelle oman kuvakkeen"
+         ],
+         "Month Separator Margin": [
+            "Kuukausierottimen ulkomarginaali"
+         ],
+         "Month Separator Padding": [
+            "Kuukausierottimen sisävara"
+         ],
+         "Details Margin": [
+            "Tietojen ulkomarginaali"
+         ],
+         "Adjust the spacing around the outside of the event details.": [
+            "Säädä tapahtuman tietojen ulkoväliä."
+         ],
+         "Numeric Padding": [
+            "Numeerisen sivutuksen sisävara"
+         ],
+         "Adjust the spacing around the inside of the numeric pagination.": [
+            "Säädä numeerisen sivutuksen sisävaraa."
+         ],
+         "Details Padding": [
+            "Tietojen sisävara"
+         ],
+         "Adjust the spacing around the inside of the event details.": [
+            "Säädä tapahtuman tietojen sisävaraa."
+         ],
+         "Callout Margin": [
+            "Korostuksen ulkomarginaali"
+         ],
+         "Adjust the spacing around the outside of the event callout box.": [
+            "Säädä tapahtuman korostuslaatikon ulkoväliä."
+         ],
+         "Callout Padding": [
+            "Korostuksen sisävara"
+         ],
+         "Adjust the spacing around the inside of the event callout box.": [
+            "Säädä tapahtuman korostuslaatikon sisävaraa."
+         ],
+         "Make Fullwidth": [
+            "Tee täyslevyiseksi"
+         ],
+         "Choose to make the more info button fullwidth.": [
+            "Valitse, tehdäänkö lisätietoja-painikkeesta täysleveä."
+         ],
+         "Equal Height": [
+            "Yhtä korkeat"
+         ],
+         "Choose to a equal heights of events.": [
+            "Valitse, tasataanko tapahtumien korkeudet."
+         ],
+         "Show Pagination": [
+            "Näytä sivutus"
+         ],
+         "Choose to use pagination for showing additional events.": [
+            "Valitse, käytetäänkö sivutusta lisätapahtumien näyttämiseen."
+         ],
+         "Pagination Type": [
+            "Sivutuksen tyyppi"
+         ],
+         "Paged": [
+            "Sivutettu"
+         ],
+         "Numeric": [
+            "Numeerinen"
+         ],
+         "Load More Button": [
+            "Lataa lisää -painike"
+         ],
+         "Choose a method of pagination you would like to use to load additional events. You can choose to use a standard Paged pagination or a Load More Button.": [
+            "Valitse, miten lisätapahtumat ladataan. Voit käyttää tavallista sivutusta tai Lataa lisää -painiketta."
+         ],
+         "Number Of Events To Load": [
+            "Ladattavien tapahtumien määrä"
+         ],
+         "Choose the number of events that load each time the load more button is clicked.": [
+            "Valitse, kuinka monta tapahtumaa ladataan kullakin Lataa lisää -painikkeen napsautuksella."
+         ],
+         "Load More": [
+            "Lataa lisää"
+         ],
+         "Choose an Image": [
+            "Valitse kuva"
+         ],
+         "Set As Image": [
+            "Aseta kuvaksi"
+         ],
+         "Upload your desired image, or type in the URL to the image you would like to display.": [
+            "Lataa haluamasi kuva tai kirjoita näytettävän kuvan URL-osoite."
+         ],
+         "Load More Text": [
+            "Lataa lisää -teksti"
+         ],
+         "Google Calendar": [
+            "Google-kalenteri"
+         ],
+         "google caledar Text": [
+            "Google-kalenterin teksti"
+         ],
+         "Ical Export": [
+            "iCal-vienti"
+         ],
+         "ICAL Text": [
+            "iCal-teksti"
+         ],
+         "Date Time Seprator": [
+            "Päivämäärän ja ajan erotin"
+         ],
+         "Time Range Seprator": [
+            "Aikavälin erotin"
+         ],
+         "Make Entire Event Clickable": [
+            "Tee koko tapahtumasta napsautettava"
+         ],
+         "Choose to make the entire event clickable instead of just the title, image, and button": [
+            "Valitse, tehdäänkö koko tapahtumasta napsautettava pelkän otsikon, kuvan ja painikkeen sijaan"
+         ],
+         "Choose whether the category links open in the same window or new tab.": [
+            "Valitse, avautuvatko kategorialinkit samaan ikkunaan vai uuteen välilehteen."
+         ],
+         "Choose whether the website link opens in the same window or new tab.": [
+            "Valitse, avautuuko verkkosivuston linkki samaan ikkunaan vai uuteen välilehteen."
+         ],
+         "Pagination Alignment": [
+            "Sivutuksen tasaus"
+         ],
+         "Choose to align the pagination to the left, center, or right.": [
+            "Valitse, tasataanko sivutus vasemmalle, keskelle vai oikealle."
+         ],
+         "Paged pagination Background Color": [
+            "Sivutetun sivutuksen taustaväri"
+         ],
+         "Set a color for the background of the paged pagination.": [
+            "Aseta sivutetun sivutuksen taustaväri."
+         ],
+         "Paged Padding": [
+            "Sivutetun sivutuksen sisävara"
+         ],
+         "Paged Margin": [
+            "Sivutetun sivutuksen ulkomarginaali"
+         ],
+         "First & Last Button Background Color": [
+            "Ensimmäisen ja viimeisen painikkeen taustaväri"
+         ],
+         "Set a color for the background of the first and last pagination buttons.": [
+            "Aseta ensimmäisen ja viimeisen sivutuspainikkeen taustaväri."
+         ],
+         "First & Last Button Text Color": [
+            "Ensimmäisen ja viimeisen painikkeen tekstin väri"
+         ],
+         "Set a color for the text of the first and last pagination buttons.": [
+            "Aseta ensimmäisen ja viimeisen sivutuspainikkeen tekstin väri."
+         ],
+         "Page Number Background Color": [
+            "Sivunumeron taustaväri"
+         ],
+         "Set a color for the background of the pagination page numbers.": [
+            "Aseta sivutusnumeroiden taustaväri."
+         ],
+         "Page Number Text Color": [
+            "Sivunumeron tekstin väri"
+         ],
+         "Set a color for the text of the pagination page numbers.": [
+            "Aseta sivutusnumeroiden tekstin väri."
+         ],
+         "Current Page Number Background Color": [
+            "Nykyisen sivunumeron taustaväri"
+         ],
+         "Set a color for the background of the pagination current page number.": [
+            "Aseta nykyisen sivunumeron taustaväri."
+         ],
+         "Current Page Number Text Color": [
+            "Nykyisen sivunumeron tekstin väri"
+         ],
+         "Set a color for the text of the pagination current page number.": [
+            "Aseta nykyisen sivunumeron tekstin väri."
+         ],
+         "Previous Events Link Custom Text": [
+            "Aiempien tapahtumien linkin teksti"
+         ],
+         "Enter custom text for the previous events pagination link.": [
+            "Kirjoita aiempien tapahtumien sivutuslinkin teksti."
+         ],
+         "Next Events Link Custom Text": [
+            "Seuraavien tapahtumien linkin teksti"
+         ],
+         "Enter custom text for the next events pagination link.": [
+            "Kirjoita seuraavien tapahtumien sivutuslinkin teksti."
+         ],
+         "in ": [
+            "paikassa "
+         ],
+         "&laquo; ": [
+            "&laquo; "
+         ],
+         "Page": [
+            "Sivu"
+         ],
+         "First": [
+            "Ensimmäinen"
+         ],
+         "Last": [
+            "Viimeinen"
+         ],
+         "Filter": [
+            "Suodatin"
+         ],
+         "Add Filter": [
+            "Lisää suodatin"
+         ],
+         "Filter Settings": [
+            "Suodatinasetukset"
+         ],
+         "Filter Text": [
+            "Suodattimen teksti"
+         ],
+         "Here you can choose to add any of the available filters and rearrange them as needed.": [
+            "Tässä voit lisätä haluamasi suodattimet ja järjestää ne uudelleen."
+         ],
+         "Search": [
+            "Haku"
+         ],
+         "Recurring": [
+            "Toistuva"
+         ],
+         "Tag ": [
+            "Avainsana "
+         ],
+         "Venue ": [
+            "Tapahtumapaikka "
+         ],
+         "City ": [
+            "Kaupunki "
+         ],
+         "Country ": [
+            "Maa "
+         ],
+         "State/Province": [
+            "Osavaltio/maakunta"
+         ],
+         "Format ": [
+            "Muoto "
+         ],
+         "Cost ": [
+            "Hinta "
+         ],
+         "Year ": [
+            "Vuosi "
+         ],
+         "Day ": [
+            "Päivä "
+         ],
+         "Status ": [
+            "Tila "
+         ],
+         "Time ": [
+            "Aika "
+         ],
+         "Date Range ": [
+            "Aikaväli "
+         ],
+         "Order By": [
+            "Järjestä"
+         ],
+         "Future/Past": [
+            "Tulevat/menneet"
+         ],
+         "Enter custom text for the filter name that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä suodattimen nimi."
+         ],
+         "Show Dropdown Options In Alphabetical Order": [
+            "Näytä pudotusvalikon vaihtoehdot aakkosjärjestyksessä"
+         ],
+         "Choose to show the filter dropdown options in alphabetical order.": [
+            "Valitse, näytetäänkö suodattimen pudotusvalikon vaihtoehdot aakkosjärjestyksessä."
+         ],
+         "Selection Method": [
+            "Valintatapa"
+         ],
+         "Choose to allow filtering by selecting only single items or by selecting multiple items with checkboxes.": [
+            "Valitse, saako suodattaa vain yhden vaihtoehdon vai useita valintaruuduilla."
+         ],
+         "Single": [
+            "Yksittäinen"
+         ],
+         "Multi": [
+            "Useita"
+         ],
+         "Choose to show the filter item as 100% width of the content area. Otherwise, it will show inline.": [
+            "Valitse, näytetäänkö suodatin sisältöalueen täytenä leveytenä. Muuten se näytetään rivissä."
+         ],
+         "Which Options To Show": [
+            "Mitkä valinnat näytetään"
+         ],
+         "Relevent Future Data": [
+            "Asiaankuuluvat tulevat tiedot"
+         ],
+         "Relevent Past Data": [
+            "Asiaankuuluvat menneet tiedot"
+         ],
+         "Relevent Past/Future Data": [
+            "Asiaankuuluvat menneet ja tulevat tiedot"
+         ],
+         "Show Category Filter Inline": [
+            "Näytä kategoriasuodatin rivissä"
+         ],
+         "Choose to show the event category filter options inline horizontally as buttons instead of a dropdown.": [
+            "Valitse, näytetäänkö tapahtumakategorioiden suodatin vaakasuorina painikkeina pudotusvalikon sijaan."
+         ],
+         "Show Dropdown Icon": [
+            "Näytä pudotusvalikon kuvake"
+         ],
+         "Choose to show a dropdown icon on the filter item.": [
+            "Valitse, näytetäänkö pudotusvalikon kuvake suodattimessa."
+         ],
+         "Icon": [
+            "Kuvake"
+         ],
+         "Choose an icon to display in event filters.": [
+            "Valitse kuvake, joka näytetään tapahtumasuodattimissa."
+         ],
+         "Search Criteria": [
+            "Hakuehdot"
+         ],
+         "Choose to search keywords by the event title only, or by any keywords in both the event title and event content.": [
+            "Valitse, haetaanko vain tapahtuman otsikosta vai sekä otsikosta että sisällöstä."
+         ],
+         "Title Only": [
+            "Vain otsikko"
+         ],
+         "Both Title & Content": [
+            "Sekä otsikko että sisältö"
+         ],
+         "Keyword": [
+            "Hakusana"
+         ],
+         "Cost": [
+            "Hinta"
+         ],
+         "Format": [
+            "Muoto"
+         ],
+         "Physical": [
+            "Läsnä"
+         ],
+         "Virtual": [
+            "Virtuaalinen"
+         ],
+         "Hybrid": [
+            "Hybridi"
+         ],
+         "Upcoming": [
+            "Tulevat"
+         ],
+         "City": [
+            "Kaupunki"
+         ],
+         "Country": [
+            "Maa"
+         ],
+         "Day": [
+            "Päivä"
+         ],
+         "Morning": [
+            "Aamu"
+         ],
+         "Afternoon": [
+            "Iltapäivä"
+         ],
+         "Evening": [
+            "Ilta"
+         ],
+         "Night": [
+            "Yö"
+         ],
+         "Scheduled": [
+            "Aikataulutettu"
+         ],
+         "Canceled": [
+            "Peruttu"
+         ],
+         "Postponed": [
+            "Siirretty"
+         ],
+         "Status": [
+            "Tila"
+         ],
+         "Events Filter": [
+            "Tapahtumasuodatin"
+         ],
+         "Selection": [
+            "Valinta"
+         ],
+         "Filters": [
+            "Suodattimet"
+         ],
+         "Active Filters": [
+            "Aktiiviset suodattimet"
+         ],
+         "Filters Dropdown": [
+            "Suodattimien pudotusvalikko"
+         ],
+         "Filters Dropdown Text": [
+            "Suodattimien pudotusvalikon teksti"
+         ],
+         "Collapse Filters": [
+            "Tiivistä suodattimet"
+         ],
+         "Reset Button": [
+            "Nollauspainike"
+         ],
+         "Filters Alignment": [
+            "Suodattimien tasaus"
+         ],
+         "Choose to align the event filters to the left, center, or right.": [
+            "Valitse, tasataanko tapahtumasuodattimet vasemmalle, keskelle vai oikealle."
+         ],
+         "Filters Background Color": [
+            "Suodattimien taustaväri"
+         ],
+         "Set a color for the background of the individual event filters.": [
+            "Aseta yksittäisten tapahtumasuodattimien taustaväri."
+         ],
+         "Filters Margin": [
+            "Suodattimien ulkomarginaali"
+         ],
+         "Adjust the spacing around the outside of the event filter.": [
+            "Säädä tapahtumasuodattimen ulkoväliä."
+         ],
+         "Filters Padding": [
+            "Suodattimien sisävara"
+         ],
+         "Adjust the spacing around the inside of the event filter.": [
+            "Säädä tapahtumasuodattimen sisävaraa."
+         ],
+         "Active Filters Background Color": [
+            "Aktiivisten suodattimien taustaväri"
+         ],
+         "Set a color for the background of the individual active event filters.": [
+            "Aseta yksittäisten aktiivisten tapahtumasuodattimien taustaväri."
+         ],
+         "Filters Dropdown Background Color": [
+            "Suodattimien pudotusvalikon taustaväri"
+         ],
+         "Set a color for the background of the event filters dropdown.": [
+            "Aseta tapahtumasuodattimien pudotusvalikon taustaväri."
+         ],
+         "Active Filters Margin": [
+            "Aktiivisten suodattimien ulkomarginaali"
+         ],
+         "Adjust the spacing around the outside of the active event filters.": [
+            "Säädä aktiivisten tapahtumasuodattimien ulkoväliä."
+         ],
+         "Active Filters Padding": [
+            "Aktiivisten suodattimien sisävara"
+         ],
+         "Adjust the spacing around the inside of the active event filters.": [
+            "Säädä aktiivisten tapahtumasuodattimien sisävaraa."
+         ],
+         "Filters Dropdown Padding": [
+            "Suodattimien pudotusvalikon sisävara"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown.": [
+            "Säädä tapahtumasuodattimien pudotusvalikon sisävaraa."
+         ],
+         "Filter Layout": [
+            "Suodattimen asettelu"
+         ],
+         "Choose the layout orientation of the filters.": [
+            "Valitse suodattimien suunta."
+         ],
+         "Horizontal": [
+            "Vaakasuunta"
+         ],
+         "Filters Dropdown Scrollbar Color": [
+            "Suodattimien pudotusvalikon vierityspalkin väri"
+         ],
+         "Set a color for the background of the event filters dropdown scrollbar.": [
+            "Aseta tapahtumasuodattimien pudotusvalikon vierityspalkin väri."
+         ],
+         "Filters  Dropdown  Text Background Color": [
+            "Suodattimien pudotusvalikon tekstin taustaväri"
+         ],
+         "Set a color for the background of the event filters dropdown text.": [
+            "Aseta tapahtumasuodattimien pudotusvalikon tekstin taustaväri."
+         ],
+         "Filters Text Dropdown Padding": [
+            "Suodattimien pudotusvalikon tekstin sisävara"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown text.": [
+            "Säädä tapahtumasuodattimien pudotusvalikon tekstin sisävaraa."
+         ],
+         "Show Option To Collapse Filters": [
+            "Näytä mahdollisuus tiivistää suodattimet"
+         ],
+         "Choose to show or hide the Collapse Filters.": [
+            "Valitse, näytetäänkö vai piilotetaanko suodattimien tiivistys."
+         ],
+         "Collapse Filters By Default": [
+            "Tiivistä suodattimet oletuksena"
+         ],
+         "Set the default open or closed state for the collapse filter option.": [
+            "Aseta, ovatko suodattimet oletuksena auki vai kiinni."
+         ],
+         "Collapse Filters Icon Color": [
+            "Suodattimien tiivistyskuvakkeen väri"
+         ],
+         "Set the color for the filter icon.": [
+            "Aseta suodatinkuvakkeen väri."
+         ],
+         "Collapse Filters Icon Font Size": [
+            "Suodattimien tiivistyskuvakkeen fonttikoko"
+         ],
+         "Control the size of the icon by increasing or decreasing the font size.": [
+            "Säädä kuvakkeen kokoa suurentamalla tai pienentämällä fonttikokoa."
+         ],
+         "Customize and style the event filters with all the standard border settings.": [
+            "Mukauta tapahtumasuodattimien reuna tavallisilla reuna-asetuksilla."
+         ],
+         "Customize and style the active event filters with all the standard border settings.": [
+            "Mukauta aktiivisten tapahtumasuodattimien reuna tavallisilla reuna-asetuksilla."
+         ],
+         "Filters Text": [
+            "Suodattimien teksti"
+         ],
+         "Filters Box Shadow": [
+            "Suodattimien varjo"
+         ],
+         "Customize and style the event filters with all the standard box shadow settings.": [
+            "Mukauta tapahtumasuodattimien varjo tavallisilla varjoasetuksilla."
+         ],
+         "Active Filters Box Shadow": [
+            "Aktiivisten suodattimien varjo"
+         ],
+         "Customize and style the active event filters with all the standard box shadow settings.": [
+            "Mukauta aktiivisten tapahtumasuodattimien varjo tavallisilla varjoasetuksilla."
+         ],
+         "Filters Dropdown Box Shadow": [
+            "Suodattimien pudotusvalikon varjo"
+         ],
+         "Customize and style the event filters dropdown with all the standard box shadow settings.": [
+            "Mukauta tapahtumasuodattimien pudotusvalikon varjo tavallisilla varjoasetuksilla."
+         ],
+         "Filters Dropdown Text Box Shadow": [
+            "Suodattimien pudotusvalikon tekstin varjo"
+         ],
+         "Customize and style the event filters dropdown text with all the standard box shadow settings.": [
+            "Mukauta tapahtumasuodattimien pudotusvalikon tekstin varjo tavallisilla varjoasetuksilla."
+         ],
+         "Customize and style the event filters dropdown text with all the standard font and text settings.": [
+            "Mukauta tapahtumasuodattimien pudotusvalikon teksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Customize and style the event filters label text with all the standard font and text settings.": [
+            "Mukauta tapahtumasuodattimien nimiöteksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Customize and style the active event filters label text with all the standard font and text settings.": [
+            "Mukauta aktiivisten tapahtumasuodattimien nimiöteksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Customize and style the Placeholder  text with all the standard font and text settings.": [
+            "Mukauta paikkamerkkiteksti tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Filter Search Button": [
+            "Suodattimen hakupainike"
+         ],
+         "Enable this feature to customize the appearance of the button.": [
+            "Ota tämä käyttöön, jos haluat mukauttaa painikkeen ulkoasua."
+         ],
+         "Show Filters": [
+            "Näytä suodattimet"
+         ],
+         "Hide Filters": [
+            "Piilota suodattimet"
+         ],
+         " Reset ": [
+            " Nollaa "
+         ],
+         " Today ": [
+            " Tänään "
+         ],
+         " Tomorrow ": [
+            " Huomenna "
+         ],
+         " Next 7 Days ": [
+            " Seuraavat 7 päivää "
+         ],
+         " Next 30 Days ": [
+            " Seuraavat 30 päivää "
+         ],
+         " This Month ": [
+            " Tämä kuukausi "
+         ],
+         " Next Month ": [
+            " Ensi kuukausi "
+         ],
+         " Custom Range ": [
+            " Mukautettu aikaväli "
+         ],
+         "Su": [
+            "su"
+         ],
+         "Mo": [
+            "ma"
+         ],
+         "Tu": [
+            "ti"
+         ],
+         "We": [
+            "ke"
+         ],
+         "Th": [
+            "to"
+         ],
+         "Fr": [
+            "pe"
+         ],
+         "Sa": [
+            "la"
+         ],
+         "Cancel": [
+            "Peruuta"
+         ],
+         "Apply": [
+            "Käytä"
+         ],
+         "Events Page": [
+            "Tapahtumasivu"
+         ],
+         "Notices": [
+            "Ilmoitukset"
+         ],
+         "Virtual Events": [
+            "Virtuaalitapahtumat"
+         ],
+         "Google Maps": [
+            "Google-kartat"
+         ],
+         "Add To Calendar Buttons": [
+            "Lisää kalenteriin -painikkeet"
+         ],
+         "Past Event Notice": [
+            "Mennyt tapahtuma -ilmoitus"
+         ],
+         "Event Status Notice": [
+            "Tapahtuman tilailmoitus"
+         ],
+         "Organizer Featured Image": [
+            "Järjestäjän artikkelikuva"
+         ],
+         "Venue Featured Image": [
+            "Tapahtumapaikan artikkelikuva"
+         ],
+         "Description Heading Text": [
+            "Kuvauksen otsikkoteksti"
+         ],
+         "Description Text": [
+            "Kuvausteksti"
+         ],
+         "Map": [
+            "Kartta"
+         ],
+         "Add To Calendar Button": [
+            "Lisää kalenteriin -painike"
+         ],
+         "Add To Calendar Links": [
+            "Lisää kalenteriin -linkit"
+         ],
+         "Virtual Event Button": [
+            "Virtuaalitapahtuman painike"
+         ],
+         "Map Border": [
+            "Kartan reuna"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box border settings.": [
+            "Lisää ja mukauta tapahtumapaikan kartan reuna tavallisilla reuna-asetuksilla."
+         ],
+         "Pasts Events Notice": [
+            "Menneiden tapahtumien ilmoitus"
+         ],
+         "Add and customize the border for the past events notice with all the standard border settings.": [
+            "Lisää ja mukauta menneiden tapahtumien ilmoituksen reuna tavallisilla reuna-asetuksilla."
+         ],
+         "Add and customize the border for the past events message with all the standard border settings.": [
+            "Lisää ja mukauta menneiden tapahtumien viestin reuna tavallisilla reuna-asetuksilla."
+         ],
+         "Map Box Shadow Settings": [
+            "Kartan varjoasetukset"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box shadow settings.": [
+            "Lisää ja mukauta tapahtumapaikan kartan varjo tavallisilla varjoasetuksilla."
+         ],
+         "Past Events Notice Box Shadow Settings": [
+            "Menneiden tapahtumien ilmoituksen varjoasetukset"
+         ],
+         "Add and customize the box shadow for the past events notice with all the standard box shadow settings.": [
+            "Lisää ja mukauta menneiden tapahtumien ilmoituksen varjo tavallisilla varjoasetuksilla."
+         ],
+         "Add and customize the box shadow for the organizer featured image with all the standard box shadow settings.": [
+            "Lisää ja mukauta järjestäjän artikkelikuvan varjo tavallisilla varjoasetuksilla."
+         ],
+         "Add and customize the box shadow for the venue featured image with all the standard box shadow settings.": [
+            "Lisää ja mukauta tapahtumapaikan artikkelikuvan varjo tavallisilla varjoasetuksilla."
+         ],
+         "Unordered List": [
+            "Luettelo"
+         ],
+         "Ordered List": [
+            "Numeroitu luettelo"
+         ],
+         "Blockquote": [
+            "Lainaus"
+         ],
+         "Heading 2": [
+            "Otsikko 2"
+         ],
+         "Heading 3": [
+            "Otsikko 3"
+         ],
+         "Heading 4": [
+            "Otsikko 4"
+         ],
+         "Heading 5": [
+            "Otsikko 5"
+         ],
+         "Heading 6": [
+            "Otsikko 6"
+         ],
+         "Past Events Notice": [
+            "Menneiden tapahtumien ilmoitus"
+         ],
+         "Details Label": [
+            "Tietojen nimiö"
+         ],
+         "Add To Calendar Link": [
+            "Lisää kalenteriin -linkki"
+         ],
+         "Zoom Button": [
+            "Zoom-painike"
+         ],
+         "Show Past Event Notice": [
+            "Näytä menneen tapahtuman ilmoitus"
+         ],
+         "Choose to show or hide the past event notice. If enabled, the notice will show in this module when the event has passed.": [
+            "Valitse, näytetäänkö vai piilotetaanko menneen tapahtuman ilmoitus. Jos käytössä, ilmoitus näytetään tässä moduulissa, kun tapahtuma on päättynyt."
+         ],
+         "Show Event Status Notice": [
+            "Näytä tapahtuman tilailmoitus"
+         ],
+         "Choose to show the event status as a notice if it is canceled or postponed.": [
+            "Valitse, näytetäänkö tapahtuman tila ilmoituksena, jos tapahtuma on peruttu tai siirretty."
+         ],
+         "Show Event Status Reason": [
+            "Näytä tapahtuman tilan syy"
+         ],
+         "Choose to show the reason for the canceled or postponed event.": [
+            "Valitse, näytetäänkö perutun tai siirretyn tapahtuman syy."
+         ],
+         "Show Label": [
+            "Näytä nimiö"
+         ],
+         "Choose to show or hide the event series label.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumasarjan nimiö."
+         ],
+         "Show Icon": [
+            "Näytä kuvake"
+         ],
+         "Choose to show or hide the event series icon.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumasarjan kuvake."
+         ],
+         "Show Virtual/Hybrid Event Notice": [
+            "Näytä virtuaali-/hybriditapahtuman ilmoitus"
+         ],
+         "Choose to show a notice if the event is marked as a virtual and/or hybrid event.": [
+            "Valitse, näytetäänkö ilmoitus, jos tapahtuma on merkitty virtuaali- tai hybriditapahtumaksi."
+         ],
+         "Show Event Description": [
+            "Näytä tapahtuman kuvaus"
+         ],
+         "Choose to show or hide the event description. The event description is the text written within the backend text editor of the single event pages using the classic WordPress editor. This Show Event Description setting is intended for simple text descriptions and is not recommended in most cases. Instead, you should use the Divi Post Content module, which is much more suited for showing content from pages build with Gutenberg or the Divi Builder.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman kuvaus. Kuvaus on teksti, joka on kirjoitettu yksittäisen tapahtuman klassisella WordPress-editorilla. Tämä asetus on tarkoitettu lyhyille tekstikuvauksille, eikä sitä suositella useimmissa tapauksissa. Käytä sen sijaan Divin Post Content -moduulia, joka sopii paremmin Gutenbergilla tai Divi Builderilla tehtyjen sivujen sisältöön."
+         ],
+         "Choose to show or hide the description of the event.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman kuvaus."
+         ],
+         "Choose to show or hide the event location street address in the tooltip.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan katuosoite työkaluvihjeessä."
+         ],
+         "Choose to show or hide the event location locality in the tooltip.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan paikkakunta työkaluvihjeessä."
+         ],
+         "Choose to show or hide the event location postal code in the tooltip.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan postinumero työkaluvihjeessä."
+         ],
+         "Show Google Map Link": [
+            "Näytä Google-karttalinkki"
+         ],
+         "Choose to show or hide the event location Google Map link.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan Google-karttalinkki."
+         ],
+         "Venue Google Map Link Label": [
+            "Tapahtumapaikan Google-karttalinkin nimiö"
+         ],
+         "Enter custom text for the venue google map link label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä tapahtumapaikan Google-karttalinkin nimiö."
+         ],
+         "Show Venue Featured image": [
+            "Näytä tapahtumapaikan artikkelikuva"
+         ],
+         "Choose to show or hide the venue featured image.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan artikkelikuva."
+         ],
+         "Show Venue Phone": [
+            "Näytä tapahtumapaikan puhelin"
+         ],
+         "Choose to show or hide the event venue phone number.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan puhelinnumero."
+         ],
+         "Venue Phone Label": [
+            "Tapahtumapaikan puhelimen nimiö"
+         ],
+         "Enter custom text for the venue phone label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä tapahtumapaikan puhelimen nimiö."
+         ],
+         "Show Venue Website": [
+            "Näytä tapahtumapaikan verkkosivusto"
+         ],
+         "Choose to show or hide the event venue Website.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan verkkosivusto."
+         ],
+         "Venue Website Label": [
+            "Tapahtumapaikan verkkosivuston nimiö"
+         ],
+         "Enter custom text for the venue website label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä tapahtumapaikan verkkosivuston nimiö."
+         ],
+         "Show Organizer Featured image": [
+            "Näytä järjestäjän artikkelikuva"
+         ],
+         "Choose to show or hide the organizer featured image.": [
+            "Valitse, näytetäänkö vai piilotetaanko järjestäjän artikkelikuva."
+         ],
+         "Show Organizer Phone": [
+            "Näytä järjestäjän puhelin"
+         ],
+         "Choose to show or hide the event organizer phone number.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman järjestäjän puhelinnumero."
+         ],
+         "Organizer Phone Label": [
+            "Järjestäjän puhelimen nimiö"
+         ],
+         "Enter custom text for the organizer phone label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä järjestäjän puhelimen nimiö."
+         ],
+         "Show Organizer Email": [
+            "Näytä järjestäjän sähköposti"
+         ],
+         "Choose to show or hide the event organizer email address.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman järjestäjän sähköpostiosoite."
+         ],
+         "Organizer Email Label": [
+            "Järjestäjän sähköpostin nimiö"
+         ],
+         "Enter custom text for the organizer email label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä järjestäjän sähköpostin nimiö."
+         ],
+         "Show Organizer Website": [
+            "Näytä järjestäjän verkkosivusto"
+         ],
+         "Choose to show or hide the event organizer website.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman järjestäjän verkkosivusto."
+         ],
+         "Organizer Website Label": [
+            "Järjestäjän verkkosivuston nimiö"
+         ],
+         "Enter custom text for the organizer website label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä järjestäjän verkkosivuston nimiö."
+         ],
+         "Show Add To Calendar Button": [
+            "Näytä Lisää kalenteriin -painike"
+         ],
+         "Choose to show or hide the add to calendar button and links.": [
+            "Valitse, näytetäänkö vai piilotetaanko Lisää kalenteriin -painike ja linkit."
+         ],
+         "Show Google Calendar Link": [
+            "Näytä Google-kalenterilinkki"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Google Calendar.": [
+            "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma lisätään kävijän Google-kalenteriin."
+         ],
+         "Show Apple Calendar Link": [
+            "Näytä Apple-kalenterilinkki"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Apple Calendar.": [
+            "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma lisätään kävijän Apple-kalenteriin."
+         ],
+         "Show Outlook 360 Link": [
+            "Näytä Outlook 365 -linkki"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Outlook calendar.": [
+            "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma lisätään kävijän Outlook-kalenteriin."
+         ],
+         "Show Outlook Live Link": [
+            "Näytä Outlook Live -linkki"
+         ],
+         "Show Export .ics Link": [
+            "Näytä .ics-vientilinkki"
+         ],
+         "Choose to show or hide the link for adding the event to the the export .ics calendar.": [
+            "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma viedään .ics-tiedostona."
+         ],
+         "Show Google Map": [
+            "Näytä Google-kartta"
+         ],
+         "Choose to show or hide the event location map. Remember to have an active Google Maps API key entered in the Divi Theme Options.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtumapaikan kartta. Muista lisätä toimiva Google Maps API -avain Divin teema-asetuksiin."
+         ],
+         "Show Zoom Meeting": [
+            "Näytä Zoom-kokous"
+         ],
+         "Choose to show or hide the Zoom meeting video.": [
+            "Valitse, näytetäänkö vai piilotetaanko Zoom-kokouksen video."
+         ],
+         "Show Webex Meeting": [
+            "Näytä Webex-kokous"
+         ],
+         "Choose to show or hide the Webex meeting video.": [
+            "Valitse, näytetäänkö vai piilotetaanko Webex-kokouksen video."
+         ],
+         "Show Facebook Live Video": [
+            "Näytä Facebook Live -video"
+         ],
+         "Choose to show or hide the Facebook Live video.": [
+            "Valitse, näytetäänkö vai piilotetaanko Facebook Live -video."
+         ],
+         "Show YouTube Live Video": [
+            "Näytä YouTube Live -video"
+         ],
+         "Choose to show or hide the YouTube live video.": [
+            "Valitse, näytetäänkö vai piilotetaanko YouTube Live -video."
+         ],
+         "All Categories": [
+            "Kaikki kategoriat"
+         ],
+         "Current Category": [
+            "Nykyinen kategoria"
+         ],
+         "Google Maps API Key": [
+            "Google Maps API -avain"
+         ],
+         "Enter your Google Maps API key. Please note that this is not necessary if you are using the default API key provided in The Events Calendar settings.": [
+            "Kirjoita Google Maps API -avaimesi. Tätä ei tarvita, jos käytät The Events Calendarin asetuksissa olevaa oletusavainta."
+         ],
+         "Add Custom Api key": [
+            "Lisää mukautettu API-avain"
+         ],
+         "Past Events Notice Background Color": [
+            "Menneiden tapahtumien ilmoituksen taustaväri"
+         ],
+         "Set a color for the background of the past events Notice.": [
+            "Aseta menneiden tapahtumien ilmoituksen taustaväri."
+         ],
+         "Event Status Notice Background Color": [
+            "Tapahtuman tilailmoituksen taustaväri"
+         ],
+         "Past Events Message Margin": [
+            "Menneiden tapahtumien viestin ulkomarginaali"
+         ],
+         "Adjust the spacing around the outside of the past events message.": [
+            "Säädä menneiden tapahtumien viestin ulkoväliä."
+         ],
+         "Past Events Message Padding": [
+            "Menneiden tapahtumien viestin sisävara"
+         ],
+         "Adjust the spacing around the inside of the past events message.": [
+            "Säädä menneiden tapahtumien viestin sisävaraa."
+         ],
+         "Event Status Notice Margin": [
+            "Tapahtuman tilailmoituksen ulkomarginaali"
+         ],
+         "Event Status Notice Padding": [
+            "Tapahtuman tilailmoituksen sisävara"
+         ],
+         "Add To Calendar Button Text": [
+            "Lisää kalenteriin -painikkeen teksti"
+         ],
+         "Add To Calendar": [
+            "Lisää kalenteriin"
+         ],
+         "Virtual Event Button Text": [
+            "Virtuaalitapahtuman painikkeen teksti"
+         ],
+         "Watch Now": [
+            "Katso nyt"
+         ],
+         "Add To Calendar Text": [
+            "Lisää kalenteriin -teksti"
+         ],
+         "Google Calendar Link Text": [
+            "Google-kalenterilinkin teksti"
+         ],
+         "Apple Calendar Link Text": [
+            "Apple-kalenterilinkin teksti"
+         ],
+         "Apple Calendar": [
+            "Apple-kalenteri"
+         ],
+         "Outlook 360 Calendar Link Text": [
+            "Outlook 365 -kalenterilinkin teksti"
+         ],
+         "Outlook 360": [
+            "Outlook 365"
+         ],
+         "Outlook Live Calendar Link Text": [
+            "Outlook Live -kalenterilinkin teksti"
+         ],
+         "Outlook Live": [
+            "Outlook Live"
+         ],
+         "Export .ics file Text": [
+            "Vie .ics-tiedosto -teksti"
+         ],
+         "Export .ics file": [
+            "Vie .ics-tiedosto"
+         ],
+         "Use Grayscale Filter": [
+            "Käytä harmaasävysuodatinta"
+         ],
+         "Apply a grayscale filter to change the event location map to black and white.": [
+            "Käytä harmaasävysuodatinta, jotta tapahtumapaikan kartta muuttuu mustavalkoiseksi."
+         ],
+         "Grayscale Filter Amount (%)": [
+            "Harmaasävysuodatuksen määrä (%)"
+         ],
+         "Adjust the grayscale filter to change the color saturation of the event location map.": [
+            "Säädä harmaasävysuodatinta, joka muuttaa tapahtumapaikan kartan värikylläisyyttä."
+         ],
+         "Map Width": [
+            "Kartan leveys"
+         ],
+         "Adjust the width of the event map.": [
+            "Säädä tapahtumakartan leveyttä."
+         ],
+         "Map Height": [
+            "Kartan korkeus"
+         ],
+         "Adjust the height of the event map.": [
+            "Säädä tapahtumakartan korkeutta."
+         ],
+         "Enable Organizer Email Address Link": [
+            "Ota käyttöön järjestäjän sähköpostilinkki"
+         ],
+         "Choose to add links to the organizer email addresses to link to their mailto URL.": [
+            "Valitse, lisätäänkö järjestäjän sähköpostiosoitteisiin mailto-linkit."
+         ],
+         "Enable Organizer Website Link": [
+            "Ota käyttöön järjestäjän verkkosivustolinkki"
+         ],
+         "Choose to add a link to the organizer website.": [
+            "Valitse, lisätäänkö linkki järjestäjän verkkosivustoon."
+         ],
+         "Organizer Website Link Target": [
+            "Järjestäjän verkkosivustolinkin kohde"
+         ],
+         "Choose whether the organizer website link opens in the same window or a new tab.": [
+            "Valitse, avautuuko järjestäjän verkkosivustolinkki samaan ikkunaan vai uuteen välilehteen."
+         ],
+         "Enable Venue Website Link": [
+            "Ota käyttöön tapahtumapaikan verkkosivustolinkki"
+         ],
+         "Choose to add a link to the venue website.": [
+            "Valitse, lisätäänkö linkki tapahtumapaikan verkkosivustoon."
+         ],
+         "Venue Website Link Target": [
+            "Tapahtumapaikan verkkosivustolinkin kohde"
+         ],
+         "Choose whether the venue website link opens in the same window or a new tab.": [
+            "Valitse, avautuuko tapahtumapaikan verkkosivustolinkki samaan ikkunaan vai uuteen välilehteen."
+         ],
+         "Enable Location Address Link": [
+            "Ota käyttöön sijainnin osoitelinkki"
+         ],
+         "Choose to add links to the location venue address link.": [
+            "Valitse, lisätäänkö linkki tapahtumapaikan osoitteeseen."
+         ],
+         "Location Address Links Target": [
+            "Sijainnin osoitelinkkien kohde"
+         ],
+         "Choose whether the location venue address link open in the same window or new tab.": [
+            "Valitse, avautuuko tapahtumapaikan osoitelinkki samaan ikkunaan vai uuteen välilehteen."
+         ],
+         "Choose whether the category links open in the same window or a new tab.": [
+            "Valitse, avautuvatko kategorialinkit samaan ikkunaan vai uuteen välilehteen."
+         ],
+         "This event has passed.": [
+            "Tämä tapahtuma on päättynyt."
+         ],
+         " Hybrid Event": [
+            " Hybriditapahtuma"
+         ],
+         "Organizer Phone": [
+            "Järjestäjän puhelin"
+         ],
+         "Organizer Email": [
+            "Järjestäjän sähköposti"
+         ],
+         "Organizer Website": [
+            "Järjestäjän verkkosivusto"
+         ],
+         "View Organizer Website": [
+            "Näytä järjestäjän verkkosivusto"
+         ],
+         "Venue Google Map Link": [
+            "Tapahtumapaikan Google-karttalinkki"
+         ],
+         "Venue Phone": [
+            "Tapahtumapaikan puhelin"
+         ],
+         "Venue Website": [
+            "Tapahtumapaikan verkkosivusto"
+         ],
+         "View Venue Website": [
+            "Näytä tapahtumapaikan verkkosivusto"
+         ],
+         "Events Subscribe": [
+            "Tapahtuman tilaus"
+         ],
+         "Event Subscribe Button": [
+            "Tapahtuman tilauspainike"
+         ],
+         "Button Link URL": [
+            "Painikkeen linkin URL"
+         ],
+         "Input the destination URL for your button.": [
+            "Kirjoita painikkeen kohdeosoite."
+         ],
+         "Button Link Target": [
+            "Painikkeen linkin kohde"
+         ],
+         "In The New Tab": [
+            "Uudessa välilehdessä"
+         ],
+         "Here you can choose whether or not your link opens in a new window": [
+            "Tässä voit valita, avautuuko linkki uuteen ikkunaan"
+         ],
+         "Button": [
+            "Painike"
+         ],
+         "Input your desired button text.": [
+            "Kirjoita haluamasi painikkeen teksti."
+         ],
+         "Button Alignment": [
+            "Painikkeen tasaus"
+         ],
+         "Align your button to the left, right or center of the module.": [
+            "Tasaa painike moduulin vasempaan reunaan, oikeaan reunaan tai keskelle."
+         ],
+         "Here you can define the alignment of Button": [
+            "Tässä voit määrittää painikkeen tasauksen"
+         ],
+         "Subscribe To Calendar": [
+            "Tilaa kalenteri"
+         ],
+         "iCalendar": [
+            "iCalendar"
+         ],
+         " Outlook 365": [
+            " Outlook 365"
+         ],
+         " Outlook Live": [
+            " Outlook Live"
+         ],
+         "Export Outlook .ics file": [
+            "Vie Outlookin .ics-tiedosto"
+         ],
+         "Events Ticket": [
+            "Tapahtuman liput"
+         ],
+         "Show Event Tickets": [
+            "Näytä tapahtuman liput"
+         ],
+         "Display the event tickets information.": [
+            "Näytä tapahtuman lippujen tiedot."
+         ],
+         "Show Event RSVP": [
+            "Näytä tapahtuman ilmoittautuminen"
+         ],
+         "Display the event RSVP information.": [
+            "Näytä tapahtuman ilmoittautumistiedot."
+         ],
+         "Show User Confirmations": [
+            "Näytä käyttäjän vahvistukset"
+         ],
+         "Choose to display a list of events to which a specific user has confirmed attendance.": [
+            "Valitse, näytetäänkö luettelo tapahtumista, joihin tietty käyttäjä on vahvistanut osallistumisensa."
+         ],
+         "Show The Checkout": [
+            "Näytä kassa"
+         ],
+         "Choose to display the checkout experience.": [
+            "Valitse, näytetäänkö kassa."
+         ],
+         "Show Success Message": [
+            "Näytä onnistumisviesti"
+         ],
+         "Choose to show the success message after successful checkout.": [
+            "Valitse, näytetäänkö onnistumisviesti onnistuneen kassan jälkeen."
+         ],
+         "Show Attendees": [
+            "Näytä osallistujat"
+         ],
+         "Choose to show a list of all confirmed event attendees.": [
+            "Valitse, näytetäänkö luettelo kaikista vahvistetuista osallistujista."
+         ],
+         "Show Protected Content": [
+            "Näytä suojattu sisältö"
+         ],
+         "Choose to show protected content only to registered event attendees.": [
+            "Valitse, näytetäänkö suojattu sisältö vain rekisteröityneille osallistujille."
+         ],
+         "Show Attendee Registration": [
+            "Näytä osallistujarekisteröinti"
+         ],
+         "Choose to show the attendee registration.": [
+            "Valitse, näytetäänkö osallistujarekisteröinti."
+         ],
+         "Easily integrate The Events Calendar plugin into Divi using our custom event modules to display beautiful highly-customizable grids, calendars, lists, and single event pages with incredible options and features for selecting, displaying, and styling events in the Visual Builder.": [
+            "Yhdistä The Events Calendar -lisäosa Diviin omilla tapahtumamoduuleilla. Niillä voit näyttää muokattavia ruudukoita, kalentereita, listoja ja yksittäisiä tapahtumasivuja sekä valita, esittää ja tyylitellä tapahtumia Visual Builderissa."
+         ],
+         "Pee-Aye Creative": [
+            "Pee-Aye Creative"
+         ],
+         "https://peeayecreative.com": [
+            "https://peeayecreative.com"
+         ],
+         "Custom text for the More Info button in Event Feed module": [
+            "Lisätietoja-painikkeen mukautettu teksti tapahtumasyötemoduulissa"
+         ],
+         "Enter custom text for the More Info button:": [
+            "Kirjoita mukautettu teksti: lisätietoja-painike:."
+         ],
+         "This text will be used for the More Info button in the Event Feed module. If left empty, the module setting will be used.": [
+            "Tätä tekstiä käytetään tapahtumasyötemoduulin Lisätietoja-painikkeessa. Jos kenttä jätetään tyhjäksi, käytetään moduulin asetusta."
+         ],
+         "View More": [
+            "Näytä lisää"
+         ],
+         "Invalid request.": [
+            "Virheellinen pyyntö."
+         ],
+         "Full Size": [
+            "Täysi koko"
+         ],
+         "auto": [
+            "auto"
+         ],
+         "Visit Website": [
+            "Käy verkkosivustolla"
+         ],
+         "You must be logged in to access this endpoint.": [
+            "Sinun täytyy olla kirjautuneena käyttääksesi tätä."
+         ],
+         "Sorry, you are not allowed to access this resource.": [
+            "Sinulla ei ole oikeutta tähän sisältöön."
+         ],
+         "Events carousel %d": [
+            "Tapahtumat karuselli %d"
+         ],
+         "View event: %s": [
+            "Näytä tapahtuma: %s"
+         ],
+         " @ ": [
+            " klo "
+         ],
+         "Previous": [
+            "Edellinen"
+         ],
+         "Next": [
+            "Seuraava"
+         ],
+         "Instructor": [
+            "Kouluttaja"
+         ],
+         "View event": [
+            "Näytä tapahtuma"
+         ],
+         "of": [
+            "/"
+         ],
+         "Clear filter": [
+            "Tyhjennä suodatin"
+         ],
+         "Selected event price range": [
+            "Valittu tapahtuman hintaväli"
+         ],
+         "Outlook 365": [
+            "Outlook 365"
+         ],
+         "Content Container": [
+            "Sisältöalue"
+         ],
+         "State": [
+            "Osavaltio"
+         ],
+         "Search Field Placeholder": [
+            "Hakutkentän paikkamerkki"
+         ],
+         "Enter custom placeholder text for the keyword search input field.": [
+            "Kirjoita hakukentän paikkamerkkiteksti."
+         ],
+         "Search Button Text": [
+            "Hakupainikkeen teksti"
+         ],
+         "Enter custom text for the search button. Leave empty to use the default “Search”.": [
+            "Kirjoita hakupainikkeen teksti. Jätä tyhjäksi, jos haluat käyttää oletusta ”Haku”."
+         ],
+         "Description Match Logic": [
+            "Kuvauksen osumaehto"
+         ],
+         "When searching title and content, choose whether a keyword match in the event description is optional (OR) or required (AND). AND mode only returns events where the term appears in both the post fields and the event description meta field.": [
+            "Kun haetaan otsikosta ja sisällöstä, valitse onko osuma tapahtuman kuvauksessa valinnainen (TAI) vai pakollinen (JA). JA-tila palauttaa vain tapahtumat, joissa sana esiintyy sekä artikkelin kentissä että tapahtuman kuvauksen metakentässä."
+         ],
+         "Match Any Field (OR)": [
+            "Mikä tahansa kenttä (TAI)"
+         ],
+         "Require Description Meta (AND)": [
+            "Vaadi kuvauksen metakenttä (JA)"
+         ],
+         "off": [
+            "Pois"
+         ],
+         "on": [
+            "Päällä"
+         ],
+         "Calendar": [
+            "Kalenteri"
+         ],
+         "Selected Date Color": [
+            "Valitun päivän väri"
+         ],
+         "Set the background color for the selected start and end dates.": [
+            "Aseta valitun alku- ja päättymispäivän taustaväri."
+         ],
+         "Selected Date Range Color": [
+            "Valitun aikavälin väri"
+         ],
+         "Set the background color for days between the selected start and end dates.": [
+            "Aseta taustaväri päiville, jotka ovat valitun alku- ja päättymispäivän välissä."
+         ],
+         "Calendar Background Color": [
+            "Kalenterin taustaväri"
+         ],
+         "Set the background color for the date range calendar panes.": [
+            "Aseta aikavälikalenterin ruutujen taustaväri."
+         ],
+         "Past & Future Dates Background Color": [
+            "Menneiden ja tulevien päivien taustaväri"
+         ],
+         "Set the background color for dates from the previous and next months shown in the calendar.": [
+            "Aseta taustaväri edellisen ja seuraavan kuukauden päiville, jotka näkyvät kalenterissa."
+         ],
+         "Past & Future Dates Text Color": [
+            "Menneiden ja tulevien päivien tekstin väri"
+         ],
+         "Set the text color for dates from the previous and next months shown in the calendar.": [
+            "Aseta tekstin väri edellisen ja seuraavan kuukauden päiville, jotka näkyvät kalenterissa."
+         ],
+         "Left Navigation Color": [
+            "Vasen navigointi väri"
+         ],
+         "Set the color for the previous-month navigation arrow.": [
+            "Aseta edellisen kuukauden navigointinuolen väri."
+         ],
+         "Right Navigation Color": [
+            "Oikea navigointi väri"
+         ],
+         "Set the color for the next-month navigation arrow.": [
+            "Aseta seuraavan kuukauden navigointinuolen väri."
+         ],
+         "Cancel Button": [
+            "Peruuta-painike"
+         ],
+         "Apply Button": [
+            "Käytä-painike"
+         ],
+         "eventStyle": [
+            "Tapahtuman tyyli"
+         ],
+         "calloutstyle": [
+            "Korostuksen tyyli"
+         ],
+         "Loading events": [
+            "Tapahtumia ladataan"
+         ],
+         "Filter events by categories.": [
+            "Suodatin tapahtumat by kategoriat."
+         ],
+         "Filter events by organizers.": [
+            "Suodatin tapahtumat by järjestäjät."
+         ],
+         "Filter events by venues.": [
+            "Suodatin tapahtumat by tapahtumapaikat."
+         ],
+         "Filter events by Series.": [
+            "Suodatin tapahtumat by sarja."
+         ],
+         "Caption": [
+            "Kuvateksti"
+         ],
+         "Description": [
+            "Kuvaus"
+         ],
+         "Choose whether an event stays visible until it ends, or is hidden as soon as it has started.": [
+            "Valitse, pysyykö tapahtuma näkyvissä päättymiseensä asti vai piilotetaanko se heti alkamisen jälkeen."
+         ],
+         "Show Ongoing Events Until End Date/Time Is Reached": [
+            "Näytä käynnissä olevat tapahtumat, kunnes päättymispäivä ja -aika on saavutettu"
+         ],
+         "Show Time Zone Abbreviation": [
+            "Näytä aikavyöhykkeen lyhenne"
+         ],
+         "Enter custom text for the date Format that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä teksti: päivämäärä muoto."
+         ],
+         "Choose whether the website links open in the same window or new tab.": [
+            "Valitse, avautuvatko verkkosivustolinkit samaan ikkunaan vai uuteen välilehteen."
+         ],
+         "Calendar Days Text Color Picker": [
+            "Kalenteripäivien tekstin värivalitsin"
+         ],
+         "Calendars Days": [
+            "Kalenteripäivät"
+         ],
+         "Current Calendar Day": [
+            "Nykyinen kalenteri päivä"
+         ],
+         "Past Calendar Days": [
+            "Menneet kalenteripäivät"
+         ],
+         "Width of the featured image on calendar-day events. Default is 100% so the image fills the event bar. Switch the unit to px for a fixed pixel width.": [
+            "Artikkelikuvan leveys kalenteripäivän tapahtumissa. Oletus on 100 %, jolloin kuva täyttää tapahtumapalkin. Vaihda yksiköksi px, jos haluat kiinteän pikselileveyden."
+         ],
+         "Optional height for the calendar-day featured image. Leave unset to keep the image proportional to its width.": [
+            "Valinnainen korkeus kalenteripäivän artikkelikuvalle. Jätä tyhjäksi, jos haluat kuvan pysyvän leveyteensä suhteutettuna."
+         ],
+         "Calendar Thumbnails": [
+            "Kalenterin pikkukuvat"
+         ],
+         "Current View Button": [
+            "Nykyinen näkymäpainike"
+         ],
+         "Manually set a fixed height for the event featured image.": [
+            "Aseta tapahtuman artikkelikuvalle kiinteä korkeus."
+         ],
+         "Text": [
+            "Teksti"
+         ],
+         " Details Excerpt Text": [
+            " Tietojen oteteksti"
+         ],
+         "Event Card": [
+            "Tapahtumakortti"
+         ],
+         "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the carousel. Specific Events lets you enter event post IDs separated by commas. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range.": [
+            "Kaikki tapahtumat on oletus, joka näyttää kaikki tapahtumat. Dynaamiset tapahtumat sijoittaa moduulin Divi Theme Builder -asetteluun, jotta tapahtumat vaihtuvat mallipohjan mukaan. Liittyvät tapahtumat piilottaa yksittäisellä tapahtumasivulla nykyisen tapahtuman ja näyttää siihen liittyvät tapahtumat. Nostetut tapahtumat näyttää vain nostetut tapahtumat karusellissa. Tietyt tapahtumat antaa kirjoittaa tapahtumien tunnukset pilkuilla erotettuna. Mukautettu tapahtumavalinta antaa valita tapahtumat valintaruuduilla kategorian, järjestäjän, tapahtumapaikan ja aikavälin mukaan."
+         ],
+         "Specific Events": [
+            "Tietyt tapahtumat"
+         ],
+         "Event IDs": [
+            "Tapahtuma IDs"
+         ],
+         "Enter event post IDs separated by commas (e.g. 123, 456, 789). Only published events are shown, in the order listed.": [
+            "Kirjoita tapahtumien tunnukset pilkuilla erotettuna (esim. 123, 456, 789). Vain julkaistut tapahtumat näytetään, luetellussa järjestyksessä."
+         ],
+         "Instructors": [
+            "Kouluttajat"
+         ],
+         "Filter events by instructors.": [
+            "Suodatin tapahtumat by kouluttajat."
+         ],
+         "Filter events by tags.": [
+            "Suodata tapahtumat avainsanojen mukaan."
+         ],
+         "Filter events by series.": [
+            "Suodatin tapahtumat by sarja."
+         ],
+         "Choose how to limit events by date.": [
+            "Valitse, miten tapahtumia rajataan päivämäärän mukaan."
+         ],
+         "Choose a start date to customize which events show in the carousel.": [
+            "Valitse alkamispäivä, jonka mukaan karusellin tapahtumat rajataan."
+         ],
+         "Choose an end date to customize which events show in the carousel.": [
+            "Valitse päättymispäivä, jonka mukaan karusellin tapahtumat rajataan."
+         ],
+         "Same Instructor": [
+            "Sama kouluttaja"
+         ],
+         "Show Feature Image": [
+            "Näytä artikkelikuva"
+         ],
+         "Layout Type": [
+            "Asettelun tyyppi"
+         ],
+         "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right.": [
+            "Valitse, mitkä osat sisällytetään lista-asetteluun. Jokainen osa on oma sarake tapahtuman sisällä. Osat näytetään vasemmalta oikealle."
+         ],
+         "Callout Column Width": [
+            "Korostussarakkeen leveys"
+         ],
+         "Adjust the width of the callout column using a 12-column grid (1–12).": [
+            "Säädä korostussarakkeen leveyttä 12 sarakkeen ruudukossa (1–12)."
+         ],
+         "Image Column Width": [
+            "Kuva sarake leveys"
+         ],
+         "Adjust the width of the image column using a 12-column grid (1–12).": [
+            "Säädä kuvasarakkeen leveyttä 12 sarakkeen ruudukossa (1–12)."
+         ],
+         "Details Column Width": [
+            "Tiedot sarake leveys"
+         ],
+         "Adjust the width of the details column using a 12-column grid (1–12).": [
+            "Säädä tietosarakkeen leveyttä 12 sarakkeen ruudukossa (1–12)."
+         ],
+         "Button Column Width": [
+            "Painikesarakkeen leveys"
+         ],
+         "Adjust the width of the button column using a 12-column grid (1–12).": [
+            "Säädä painikesarakkeen leveyttä 12 sarakkeen ruudukossa (1–12)."
+         ],
+         "Choose the number of columns for the list layout on each device.": [
+            "Valitse lista-asettelun sarakkeiden määrä kullakin laitteella."
+         ],
+         "Choose to show or hide the location street address.": [
+            "Valitse, näytetäänkö vai piilotetaanko sijainti katuosoite."
+         ],
+         "Choose to show or hide the comma after the street address.": [
+            "Valitse, näytetäänkö vai piilotetaanko pilkku katuosoitteen jälkeen."
+         ],
+         "Choose to show or hide the location locality.": [
+            "Valitse, näytetäänkö vai piilotetaanko sijainti paikkakunta."
+         ],
+         "Choose to show or hide the comma after the locality.": [
+            "Valitse, näytetäänkö vai piilotetaanko pilkku paikkakunnan jälkeen."
+         ],
+         "Choose to show or hide the location state/province.": [
+            "Valitse, näytetäänkö vai piilotetaanko sijainti osavaltio/maakunta."
+         ],
+         "Choose to show or hide the comma after the state/province.": [
+            "Valitse, näytetäänkö vai piilotetaanko pilkku osavaltion tai maakunnan jälkeen."
+         ],
+         "Choose to show or hide the location postal code.": [
+            "Valitse, näytetäänkö vai piilotetaanko sijainti postinumero."
+         ],
+         "Choose to show or hide the comma after the postal code.": [
+            "Valitse, näytetäänkö vai piilotetaanko pilkku postinumeron jälkeen."
+         ],
+         "Choose to show or hide the location country.": [
+            "Valitse, näytetäänkö vai piilotetaanko sijainti maa."
+         ],
+         "Choose to show or hide the comma after the country.": [
+            "Valitse, näytetäänkö vai piilotetaanko pilkku maan jälkeen."
+         ],
+         "Choose whether to show the postal code before the locality.": [
+            "Valitse, näytetäänkö postinumero ennen paikkakuntaa."
+         ],
+         "Choose to show or hide the number of rsvp left.": [
+            "Valitse, näytetäänkö vai piilotetaanko jäljellä olevien ilmoittautumispaikkojen määrä."
+         ],
+         "Choose which content to show in the excerpt.": [
+            "Valitse, sisältö to näytä in ote."
+         ],
+         "Choose to show or hide the callout box date.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko päivämäärä."
+         ],
+         "Choose to show the date in the callout box as a date range for multi-day events.": [
+            "Valitse, näytetäänkö korostuslaatikon päivämäärä aikavälinä monipäiväisissä tapahtumissa."
+         ],
+         "Override the default date format for the callout box date.": [
+            "Ohita korostuslaatikon päivämäärän oletusmuoto."
+         ],
+         "Choose to show or hide the callout box month.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko kuukausi."
+         ],
+         "Choose to show the months in the callout box as a range for multi-month events.": [
+            "Valitse, näytetäänkö korostuslaatikon kuukaudet aikavälinä, jos tapahtuma ulottuu usealle kuukaudelle."
+         ],
+         "Override the default date format for the callout box month.": [
+            "Ohita korostuslaatikon kuukauden oletusmuoto."
+         ],
+         "Choose to show or hide the callout box day of the week.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko viikonpäivä."
+         ],
+         "Callout Day Of The Week As Range": [
+            "Korostuksen viikonpäivä aikavälinä"
+         ],
+         "Choose to show the day of the week in the callout box as a range for multi-day events.": [
+            "Valitse, näytetäänkö korostuslaatikon viikonpäivät aikavälinä monipäiväisissä tapahtumissa."
+         ],
+         "Override the default date format for the callout box day of the week.": [
+            "Ohita korostuslaatikon viikonpäivän oletusmuoto."
+         ],
+         "Choose to show or hide the callout box year.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko vuosi."
+         ],
+         "Choose to show the year in the callout box as a range for multi-year events.": [
+            "Valitse, näytetäänkö korostuslaatikon vuodet aikavälinä, jos tapahtuma ulottuu usealle vuodelle."
+         ],
+         "Callout Box Year Format": [
+            "Korostuslaatikon vuoden muoto"
+         ],
+         "Override the default date format for the callout box year.": [
+            "Ohita korostuslaatikon vuoden oletusmuoto."
+         ],
+         "Choose to show or hide the callout box time.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko aika."
+         ],
+         "Choose to show the time in the callout box as a range for events with different start and end times.": [
+            "Valitse, näytetäänkö korostuslaatikon aika aikavälinä, jos alku- ja päättymisaika eroavat."
+         ],
+         "Override the default time format for the callout box time.": [
+            "Ohita korostuslaatikon ajan oletusmuoto."
+         ],
+         "Choose to align the button to the bottom of the event card.": [
+            "Valitse, tasataanko painike tapahtumakortin alareunaan."
+         ],
+         "Choose to disable the event title from linking to the single event page., image, and button": [
+            "Valitse, poistetaanko tapahtuman otsikon, kuvan ja painikkeen linkki yksittäiselle tapahtumasivulle."
+         ],
+         "Custom Website Link Custom Text": [
+            "Mukautettu verkkosivusto linkki mukautettu teksti"
+         ],
+         "Enter custom text for website link.": [
+            "Kirjoita verkkosivustolinkin teksti."
+         ],
+         "Carousel Navigation Controls": [
+            "Karusellin navigointisäätimet"
+         ],
+         "Navigation": [
+            "Navigointi"
+         ],
+         "Navigation Font Size": [
+            "Navigoinnin fonttikoko"
+         ],
+         "Set font size for navigation arrows.": [
+            "Aseta navigointinuolten fonttikoko."
+         ],
+         "Dot Navigation": [
+            "Pistenavigointi"
+         ],
+         "Active Dot Navigation": [
+            "Aktiivinen pistenavigointi"
+         ],
+         "Navigation Arrows": [
+            "Navigointinuolet"
+         ],
+         "Event": [
+            "Tapahtuma"
+         ],
+         "Adjust the width of the event featured image. Use 100% to fill the card width (recommended for 1-column layouts).": [
+            "Säädä tapahtuman artikkelikuvan leveyttä. Käytä arvoa 100 %, jos haluat kuvan täyttävän kortin leveyden (suositus yhden sarakkeen asetteluissa)."
+         ],
+         "Here you can choose the image alignment.": [
+            "Tässä voit valita kuvan tasauksen."
+         ],
+         "Title Text": [
+            "Otsikko teksti"
+         ],
+         "Container": [
+            "Säiliö"
+         ],
+         "Excerpt Text": [
+            "Ote teksti"
+         ],
+         "Callout Alignment": [
+            "Korostuksen tasaus"
+         ],
+         "Choose the horizontal alignment of the callout box.": [
+            "Valitse vaakasuuntainen tasaus korostuslaatikko."
+         ],
+         "Callout Date Text": [
+            "Korostuksen päivämääräteksti"
+         ],
+         "Callout Month Text": [
+            "Korostuksen kuukausiteksti"
+         ],
+         "Callout Day Of The Week Text": [
+            "Korostuksen viikonpäiväteksti"
+         ],
+         "Callout Year Text": [
+            "Korostuksen vuositeksti"
+         ],
+         "Callout Time Text": [
+            "Korostuksen aikateksti"
+         ],
+         "No Results Message Text": [
+            "Ei tuloksia -viestin teksti"
+         ],
+         "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the feed. Specific Events lets you enter event post IDs separated by commas. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range.": [
+            "Kaikki tapahtumat on oletus, joka näyttää kaikki tapahtumat. Dynaamiset tapahtumat sijoittaa moduulin Divi Theme Builder -asetteluun, jotta tapahtumat vaihtuvat mallipohjan mukaan. Liittyvät tapahtumat piilottaa yksittäisellä tapahtumasivulla nykyisen tapahtuman ja näyttää siihen liittyvät tapahtumat. Nostetut tapahtumat näyttää vain nostetut tapahtumat syötteessä. Tietyt tapahtumat antaa kirjoittaa tapahtumien tunnukset pilkuilla erotettuna. Mukautettu tapahtumavalinta antaa valita tapahtumat valintaruuduilla kategorian, järjestäjän, tapahtumapaikan ja aikavälin mukaan."
+         ],
+         "Show Month Separator": [
+            "Näytä kuukausierotin"
+         ],
+         "Choose to show month separators between events from different months in list layout.": [
+            "Valitse, näytetäänkö kuukausierottimet lista-asettelussa eri kuukausien tapahtumien välissä."
+         ],
+         "Choose to show or hide the callout box date as range.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko päivämäärä as alue."
+         ],
+         "Callout box Date Format": [
+            "Korostuslaatikon päivämäärän muoto"
+         ],
+         "Choose to show or hide the callout box Time.": [
+            "Valitse, näytetäänkö vai piilotetaanko korostuslaatikko aika."
+         ],
+         "Choose to show the time in the callout box as a range for any events that are in more than one time.": [
+            "Valitse, näytetäänkö korostuslaatikon aika aikavälinä, jos tapahtumalla on useita aikoja."
+         ],
+         "Make Callout Fullwidth": [
+            "Tee korostuksesta täysleveä"
+         ],
+         "Stretch the callout box to the full width of its container in grid, list, and cover layouts.": [
+            "Venytä korostuslaatikko säiliönsä koko leveydelle ruudukko-, lista- ja kansiasetteluissa."
+         ],
+         "Show Event Instructors": [
+            "Näytä tapahtuma kouluttajat"
+         ],
+         "Choose to show or hide event instructors in the feed details.": [
+            "Valitse, näytetäänkö vai piilotetaanko tapahtuman kouluttajat syötteen tiedoissa."
+         ],
+         "Instructor Label": [
+            "Kouluttaja nimiö"
+         ],
+         "Enter custom text for the instructor label that displays on the frontend.": [
+            "Kirjoita sivustolla näkyvä teksti: kouluttaja nimiö."
+         ],
+         "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details. Labels and icons also apply to Events Calendar Pro Additional Fields when an event has them.": [
+            "Valitse, lisätäänkö nimiö tai kuvake jokaisen tapahtumatiedon eteen. Asetus toimii parhaiten, kun tapahtuman tiedot on pinottu. Nimiöt ja kuvakkeet koskevat myös Events Calendar Pron lisäkenttiä, jos tapahtumalla on niitä."
+         ],
+         "Description Length": [
+            "Kuvauksen pituus"
+         ],
+         "If you are showing the event description, this setting allows you to set a specific character limit for the text. The WordPress default is 270 characters.": [
+            "Jos näytät tapahtuman kuvauksen, tällä asetuksella voit rajoittaa tekstin merkkimäärän. WordPressin oletus on 270 merkkiä."
+         ],
+         "Event Buttons": [
+            "Tapahtuma painikkeet"
+         ],
+         "Choose to make the More Info button fullwidth.": [
+            "Valitse, tehdäänkö Lisätietoja-painikkeesta täysleveä."
+         ],
+         "Show Website Button": [
+            "Näytä verkkosivusto painike"
+         ],
+         "Display a button linking to the event website URL. Only appears when the event has a website URL.": [
+            "Näytä painike, joka vie tapahtuman verkkosivustolle. Näkyy vain, jos tapahtumalla on verkkosivuston osoite."
+         ],
+         "Website Button Text": [
+            "Verkkosivusto painike teksti"
+         ],
+         "Enter custom text for the website button.": [
+            "Kirjoita mukautettu teksti: verkkosivusto painike."
+         ],
+         "Website Button Make Fullwidth": [
+            "Tee verkkosivustopainikkeesta täysleveä"
+         ],
+         "Choose to make the Website button fullwidth.": [
+            "Valitse, tehdäänkö verkkosivustopainikkeesta täysleveä."
+         ],
+         "Website Button Align To Bottom": [
+            "Tasaa verkkosivustopainike alas"
+         ],
+         "Choose to align the website button to the bottom.": [
+            "Valitse, tasataanko verkkosivustopainike alas."
+         ],
+         "Choose to use pagination for showing additional events..": [
+            "Valitse, käytetäänkö sivutusta lisätapahtumien näyttämiseen."
+         ],
+         "Feature Image Overlay": [
+            "Artikkelikuvan peite"
+         ],
+         "Enable an overlay on the feature image.": [
+            "Ota peite käyttöön artikkelikuvassa."
+         ],
+         "Set the color of the overlay icon.": [
+            "Aseta peitteen kuvakkeen väri."
+         ],
+         "Set the background color for the overlay.": [
+            "Aseta taustaväri: peite."
+         ],
+         "Choose an icon for the overlay.": [
+            "Valitse peitteen kuvake."
+         ],
+         "Image Size": [
+            "Kuvan koko"
+         ],
+         "Choose which registered WordPress image size to load for event featured images. Smaller sizes improve feed performance; Image Width still controls display size.": [
+            "Valitse, mitä rekisteröityä WordPress-kuvakokoa ladataan tapahtuman artikkelikuville. Pienemmät koot nopeuttavat syötettä. Kuvan leveys määrittää yhä näyttökoon."
+         ],
+         "Month Separator Line Color": [
+            "Kuukausierottimen viivan väri"
+         ],
+         "Choose a color for the horizontal line next to the month separator heading.": [
+            "Valitse kuukausierottimen otsikon vieressä olevan vaakaviivan väri."
+         ],
+         "Month Separator Text": [
+            "Kuukausierotin teksti"
+         ],
+         "Detail Item Spacing": [
+            "Tietorivien väli"
+         ],
+         "Adjust the vertical spacing between stacked event detail items (Date, Time, Venue, etc.).": [
+            "Säädä pinottujen tapahtumatietojen (päivämäärä, aika, tapahtumapaikka jne.) pystysuuntaista väliä."
+         ],
+         "No Result Message Text": [
+            "Ei tuloksia -viestin teksti"
+         ],
+         "Website Button": [
+            "Verkkosivusto painike"
+         ],
+         "Previous Button Alignment": [
+            "Edellinen-painikkeen tasaus"
+         ],
+         "Align the previous events link. When both buttons share the same alignment, they group together on that side.": [
+            "Tasaa aiempien tapahtumien linkki. Jos molemmilla painikkeilla on sama tasaus, ne ryhmittyvät samalle puolelle."
+         ],
+         "Next Button Alignment": [
+            "Seuraava-painikkeen tasaus"
+         ],
+         "Align the next events link. When both buttons share the same alignment, they group together on that side.": [
+            "Tasaa seuraavien tapahtumien linkki. Jos molemmilla painikkeilla on sama tasaus, ne ryhmittyvät samalle puolelle."
+         ],
+         "Paged Pagination Text": [
+            "Sivutetun sivutuksen teksti"
+         ],
+         "Pagination Background Color": [
+            "Sivutus taustaväri"
+         ],
+         "Set a background color for the previous and next pagination links.": [
+            "Aseta edellisen ja seuraavan sivutuslinkin taustaväri."
+         ],
+         "Previous Button Icon": [
+            "Edellinen-painikkeen kuvake"
+         ],
+         "Choose an icon to display on the previous events link.": [
+            "Valitse kuvake aiempien tapahtumien linkkiin."
+         ],
+         "Next Button Icon": [
+            "Seuraava-painikkeen kuvake"
+         ],
+         "Choose an icon to display on the next events link.": [
+            "Valitse kuvake seuraavien tapahtumien linkkiin."
+         ],
+         "Only Show Icon On Hover For Pagination": [
+            "Näytä sivutuksen kuvake vain osoitettaessa"
+         ],
+         "When enabled, pagination icons are hidden until the link is hovered.": [
+            "Kun käytössä, sivutuksen kuvakkeet piilotetaan, kunnes linkkiä osoitetaan."
+         ],
+         "Numeric Pagination Text": [
+            "Numeerisen sivutuksen teksti"
+         ],
+         "First Button Text": [
+            "Ensimmäinen-painikkeen teksti"
+         ],
+         "Customize the text shown on the first pagination button.": [
+            "Mukauta ensimmäisen sivutuspainikkeen teksti."
+         ],
+         "Last Button Text": [
+            "Viimeinen-painikkeen teksti"
+         ],
+         "Customize the text shown on the last pagination button.": [
+            "Mukauta viimeisen sivutuspainikkeen teksti."
+         ],
+         "First Button Icon": [
+            "Ensimmäinen-painikkeen kuvake"
+         ],
+         "Choose an icon to display on the first pagination button.": [
+            "Valitse kuvake ensimmäiseen sivutuspainikkeeseen."
+         ],
+         "Last Button Icon": [
+            "Viimeinen-painikkeen kuvake"
+         ],
+         "Choose an icon to display on the last pagination button.": [
+            "Valitse kuvake viimeiseen sivutuspainikkeeseen."
+         ],
+         "First Button Background Color": [
+            "Ensimmäinen-painikkeen taustaväri"
+         ],
+         "Set a color for the background of the first pagination button.": [
+            "Aseta ensimmäisen sivutuspainikkeen taustaväri."
+         ],
+         "First Button Text Color": [
+            "Ensimmäinen-painikkeen tekstin väri"
+         ],
+         "Set a color for the text of the first pagination button.": [
+            "Aseta ensimmäisen sivutuspainikkeen tekstin väri."
+         ],
+         "Last Button Background Color": [
+            "Viimeinen-painikkeen taustaväri"
+         ],
+         "Set a color for the background of the last pagination button.": [
+            "Aseta viimeisen sivutuspainikkeen taustaväri."
+         ],
+         "Last Button Text Color": [
+            "Viimeinen-painikkeen tekstin väri"
+         ],
+         "Set a color for the text of the last pagination button.": [
+            "Aseta viimeisen sivutuspainikkeen tekstin väri."
+         ],
+         "Reset": [
+            "Nollaa"
+         ],
+         "Add New Filter": [
+            "Lisää uusi suodatin"
+         ],
+         "Filter Logic": [
+            "Suodatinlogiikka"
+         ],
+         "Multiple Filter Logic": [
+            "Usean suodattimen logiikka"
+         ],
+         "Choose how results are narrowed when visitors apply more than one filter. AND shows events matching every active filter. OR shows events matching any active filter.": [
+            "Valitse, miten tuloksia rajataan, kun kävijä käyttää useaa suodatinta. JA näyttää tapahtumat, jotka täyttävät kaikki aktiiviset suodattimet. TAI näyttää tapahtumat, jotka täyttävät minkä tahansa aktiivisen suodattimen."
+         ],
+         "Match All Filters (AND)": [
+            "Kaikki suodattimet (JA)"
+         ],
+         "Match Any Filter (OR)": [
+            "Mikä tahansa suodatin (TAI)"
+         ],
+         "Filter Dropdown Text": [
+            "Suodatin pudotusvalikko teksti"
+         ],
+         "Collapse Filters Text": [
+            "Suodattimien tiivistyksen teksti"
+         ],
+         "Event Description": [
+            "Tapahtuman kuvaus"
+         ],
+         "Event Details": [
+            "Tapahtuman tiedot"
+         ],
+         "Past Event Notice Text": [
+            "Menneen tapahtuman ilmoitusteksti"
+         ],
+         "Enter custom text for the past event notice message.": [
+            "Kirjoita menneen tapahtuman ilmoituksen teksti."
+         ],
+         "Canceled Event Notice Text": [
+            "Perutun tapahtuman ilmoitusteksti"
+         ],
+         "Enter custom text for the canceled event notice message.": [
+            "Kirjoita perutun tapahtuman ilmoituksen teksti."
+         ],
+         "Postponed Event Notice Text": [
+            "Siirretyn tapahtuman ilmoitusteksti"
+         ],
+         "Enter custom text for the postponed event notice message.": [
+            "Kirjoita siirretyn tapahtuman ilmoituksen teksti."
+         ],
+         "Virtual Event Notice Text": [
+            "Virtuaalitapahtuman ilmoitusteksti"
+         ],
+         "Enter custom text for the virtual event notice message.": [
+            "Kirjoita virtuaalitapahtuman ilmoituksen teksti."
+         ],
+         "Hybrid Event Notice Text": [
+            "Hybriditapahtuman ilmoitusteksti"
+         ],
+         "Enter custom text for the hybrid event notice message.": [
+            "Kirjoita hybriditapahtuman ilmoituksen teksti."
+         ],
+         "Show Google Meet": [
+            "Näytä Google Meet"
+         ],
+         "Choose to show or hide the Google Meet meeting link.": [
+            "Valitse, näytetäänkö vai piilotetaanko Google Meet -kokouksen linkki."
+         ],
+         "Show Microsoft Teams": [
+            "Näytä Microsoft Teams"
+         ],
+         "Choose to show or hide the Microsoft Teams meeting link.": [
+            "Valitse, näytetäänkö vai piilotetaanko Microsoft Teams -kokouksen linkki."
+         ],
+         "Choose to show or hide the YouTube Live video.": [
+            "Valitse, näytetäänkö vai piilotetaanko YouTube Live -video."
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor Google Calendar.": [
+            "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma lisätään kävijän Google-kalenteriin."
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor Apple Calendar.": [
+            "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma lisätään kävijän Apple-kalenteriin."
+         ],
+         "Show Outlook 365 Link": [
+            "Näytä Outlook 365 linkki"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor Outlook calendar.": [
+            "Valitse, näytetäänkö vai piilotetaanko linkki, jolla tapahtuma lisätään kävijän Outlook-kalenteriin."
+         ],
+         "Outlook 365 Calendar Link Text": [
+            "Outlook 365 kalenteri linkki teksti"
+         ],
+         "Details Link": [
+            "Tiedot linkki"
+         ],
+         "Adjust the size of the details icons. Leave empty to inherit the details text size. Divi variables and fluid units are supported.": [
+            "Säädä tietojen kuvakkeiden kokoa. Jätä tyhjäksi, jos haluat käyttää tietojen tekstikokoa. Divi-muuttujat ja joustavat yksiköt ovat tuettuja."
+         ],
+         "Details Icon": [
+            "Tiedot kuvake"
+         ],
+         "Add To Calendar Button Links": [
+            "Lisää kalenteriin -painikkeen linkit"
+         ],
+         "Ticket Container": [
+            "Lippualue"
+         ],
+         "Ticket Title": [
+            "Lippu otsikko"
+         ],
+         "Ticket Description": [
+            "Lippu kuvaus"
+         ],
+         "Ticket Price": [
+            "Lippu hinta"
+         ],
+         "Ticket Availability": [
+            "Lippujen saatavuus"
+         ],
+         "Quantity Controls": [
+            "Määräsäätimet"
+         ],
+         "Quantity Text": [
+            "Määrän teksti"
+         ],
+         "Total Text": [
+            "Summan teksti"
+         ],
+         "Get Tickets Button": [
+            "Hanki liput -painike"
+         ],
+         "RSVP Container": [
+            "Ilmoittautumisalue"
+         ],
+         "RSVP Title": [
+            "RSVP otsikko"
+         ],
+         "RSVP Text": [
+            "RSVP teksti"
+         ],
+         "RSVP Button": [
+            "RSVP painike"
+         ],
+         "Checkout Container": [
+            "Kassan säiliö"
+         ],
+         "Checkout Title": [
+            "Kassan otsikko"
+         ],
+         "Checkout Text": [
+            "Kassan teksti"
+         ],
+         "Checkout Links": [
+            "Kassan linkit"
+         ],
+         "Checkout Fields": [
+            "Kassan kentät"
+         ],
+         "Checkout Button": [
+            "Kassapainike"
+         ],
+         "Success Message Container": [
+            "Onnistumisviestin alue"
+         ],
+         "Success Message Title": [
+            "Onnistumisviestin otsikko"
+         ],
+         "Success Message Text": [
+            "Onnistumisviestin teksti"
+         ],
+         "Success Message Links": [
+            "Onnistumisviestin linkit"
+         ],
+         "Ticket Notices": [
+            "Lippuilmoitukset"
+         ],
+         "Confirmation List": [
+            "Vahvistusluettelo"
+         ],
+         "Confirmation Text": [
+            "Vahvistusteksti"
+         ],
+         "Confirmation Links": [
+            "Vahvistuslinkit"
+         ],
+         "Additional Fields": [
+            "Lisäkentät"
+         ],
+         "Show Additional Fields": [
+            "Näytä lisäkentät"
+         ],
+         "Choose to show or hide Events Calendar Pro additional fields on this module.": [
+            "Valitse, näytetäänkö vai piilotetaanko Events Calendar Pron lisäkentät tässä moduulissa."
+         ],
+         "Loading additional fields…": [
+            "Lisäkenttiä ladataan…"
+         ],
+         "Could not load additional field settings. Save the page and reload the Visual Builder, or check that you are logged in as an editor.": [
+            "Lisäkenttien asetuksia ei voitu ladata. Tallenna sivu ja lataa Visual Builder uudelleen, tai tarkista, että olet kirjautunut muokkaajana."
+         ],
+         "No additional fields were found. Create them in Events → Settings → Additional Fields (requires Events Calendar Pro).": [
+            "Lisäkenttiä ei löytynyt. Luo ne kohdassa Tapahtumat → Asetukset → Lisäkentät (vaatii Events Calendar Pron)."
+         ],
+         "Customize the label and icon for each Events Calendar Pro additional field. Leave the label empty to use the default from Events → Settings → Additional Fields.": [
+            "Mukauta jokaisen Events Calendar Pron lisäkentän nimiö ja kuvake. Jätä nimiö tyhjäksi, jos haluat käyttää oletusta kohdasta Tapahtumat → Asetukset → Lisäkentät."
+         ],
+         "%s Label": [
+            "%s-nimiö"
+         ],
+         "Override the label shown for this additional field on the frontend.": [
+            "Ohita tämän lisäkentän sivustolla näkyvä nimiö."
+         ],
+         "%s Icon": [
+            "%s-kuvake"
+         ],
+         "Choose a custom icon for this additional field. Uses the default additional-field icon when empty and Show Labels/Icons includes icons.": [
+            "Valitse tälle lisäkentälle oma kuvake. Jos kenttä on tyhjä ja nimiöt tai kuvakkeet ovat käytössä, käytetään lisäkentän oletuskuvaketta."
+         ],
+         "Enter a custom label for the module to show in the Divi Builder.": [
+            "Kirjoita moduulille oma nimiö, joka näkyy Divi Builderissa."
+         ],
+         "Customize and style the event details text with all the standard font and text settings.": [
+            "Mukauta teksti (tapahtuman tiedot) tavallisilla fontti- ja tekstiasetuksilla."
+         ],
+         "Image Top Center, Details Bottom": [
+            "Kuva ylä keskellä, tiedot ala"
+         ],
+         "Like blog posts": [
+            "Kuten blogiartikkelit"
+         ],
+         "Accordion": [
+            "Haitari"
+         ],
+         "Accordions": [
+            "Haitarit"
+         ],
+         "Related Events By Series": [
+            "Liittyvät tapahtumat sarjan mukaan"
+         ],
+         "Events By Category,Tags,Venunes,Organizer": [
+            "Tapahtumat kategorian, avainsanojen, tapahtumapaikan ja järjestäjän mukaan"
+         ],
+         "Now": [
+            "Nyt"
+         ],
+         "Right": [
+            "Oikea"
+         ],
+         "Spacing": [
+            "Välistys"
+         ],
+         "Background": [
+            "Tausta"
+         ],
+         "Input your desired heading here.": [
+            "Kirjoita haluamasi otsikko tähän."
+         ],
+         "Filters Dropdown Margin": [
+            "Suodattimet pudotusvalikko ulkomarginaali"
+         ],
+         "Adjust the spacing around the outside of the event filters dropdown.": [
+            "Säädä ulkoväliä: tapahtuma suodattimet pudotusvalikko."
+         ],
+         "Vertical": [
+            "Pystysuuntainen"
+         ],
+         "Single & Multiple Select": [
+            "Yksi- ja monivalinta"
+         ],
+         "Choose to Filter Single & Multi  in the  event feed.": [
+            "Valitse, suodatetaanko tapahtumasyötteessä yksi vai useita vaihtoehtoja."
+         ],
+         "Multiple": [
+            "Useita"
+         ],
+         "Choose which options to show in the filter. Please make sure to match the future or past setting in the Events Feed module. ": [
+            "Valitse, mitkä vaihtoehdot näytetään suodattimessa. Varmista, että valinta vastaa tapahtumasyötemoduulin tulevien tai menneiden asetusta. "
+         ],
+         "Search to only title": [
+            "Hae vain otsikosta"
+         ],
+         "Search to title and content": [
+            "Hae otsikosta ja sisällöstä"
+         ],
+         "Virtual/Hybrid Event Notice": [
+            "Virtuaali-/hybriditapahtuman ilmoitus"
+         ],
+         "View Event Website": [
+            "Näytä tapahtuman verkkosivusto"
+         ]
+      }
+   }
+}

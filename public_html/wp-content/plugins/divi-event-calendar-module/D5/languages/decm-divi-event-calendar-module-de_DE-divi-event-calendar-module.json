@@ -1,0 +1,372 @@
+{
+   "domain": "decm-divi-event-calendar-module",
+   "locale_data": {
+      "decm-divi-event-calendar-module": {
+         "": {
+            "domain": "decm-divi-event-calendar-module",
+            "plural_forms": "nplurals=2; plural=n != 1;",
+            "lang": "de_DE"
+         },
+         " Custom Range ": [
+            ""
+         ],
+         " Next 30 Days ": [
+            ""
+         ],
+         " Next 7 Days ": [
+            ""
+         ],
+         " Next Month ": [
+            ""
+         ],
+         " Reset ": [
+            ""
+         ],
+         " This Month ": [
+            ""
+         ],
+         " Today ": [
+            ""
+         ],
+         " Tomorrow ": [
+            ""
+         ],
+         "- Sold Out": [
+            ""
+         ],
+         "@": [
+            ""
+         ],
+         "Afternoon": [
+            ""
+         ],
+         "All Day": [
+            ""
+         ],
+         "All Day Event": [
+            ""
+         ],
+         "all-day": [
+            ""
+         ],
+         "Apply": [
+            ""
+         ],
+         "April": [
+            ""
+         ],
+         "Ascending": [
+            ""
+         ],
+         "at": [
+            ""
+         ],
+         "August": [
+            ""
+         ],
+         "by": [
+            ""
+         ],
+         "Cancel": [
+            ""
+         ],
+         "Canceled": [
+            ""
+         ],
+         "canceled": [
+            ""
+         ],
+         "Category": [
+            ""
+         ],
+         "City": [
+            ""
+         ],
+         "Cost": [
+            ""
+         ],
+         "Country": [
+            ""
+         ],
+         "Currently Full": [
+            ""
+         ],
+         "Date": [
+            ""
+         ],
+         "Date Range": [
+            ""
+         ],
+         "Day": [
+            ""
+         ],
+         "December": [
+            ""
+         ],
+         "Descending": [
+            ""
+         ],
+         "Divi Events Calendar": [
+            ""
+         ],
+         "Easily integrate The Events Calendar plugin into Divi using our custom event modules to display beautiful highly-customizable grids, calendars, lists, and single event pages with incredible options and features for selecting, displaying, and styling events in the Visual Builder.": [
+            ""
+         ],
+         "Evening": [
+            ""
+         ],
+         "Event Series": [
+            ""
+         ],
+         "Export .ics file": [
+            ""
+         ],
+         "Export Outlook .ics file": [
+            ""
+         ],
+         "February": [
+            ""
+         ],
+         "First": [
+            ""
+         ],
+         "Format": [
+            ""
+         ],
+         "Fr": [
+            ""
+         ],
+         "Free": [
+            ""
+         ],
+         "Friday": [
+            ""
+         ],
+         "Future/Past": [
+            ""
+         ],
+         "Google Calendar": [
+            ""
+         ],
+         "Hide Filters": [
+            ""
+         ],
+         "https://peeayecreative.com": [
+            ""
+         ],
+         "Hybrid": [
+            ""
+         ],
+         "Hybrid Event": [
+            ""
+         ],
+         "iCalendar": [
+            ""
+         ],
+         "in": [
+            ""
+         ],
+         "January": [
+            ""
+         ],
+         "July": [
+            ""
+         ],
+         "June": [
+            ""
+         ],
+         "Last": [
+            ""
+         ],
+         "Location": [
+            ""
+         ],
+         "location": [
+            ""
+         ],
+         "March": [
+            ""
+         ],
+         "May": [
+            ""
+         ],
+         "Mo": [
+            ""
+         ],
+         "Monday": [
+            ""
+         ],
+         "Month": [
+            ""
+         ],
+         "More Info": [
+            ""
+         ],
+         "Morning": [
+            ""
+         ],
+         "Night": [
+            ""
+         ],
+         "No": [
+            ""
+         ],
+         "November": [
+            ""
+         ],
+         "October": [
+            ""
+         ],
+         "of": [
+            ""
+         ],
+         "Order By": [
+            ""
+         ],
+         "Organizer": [
+            ""
+         ],
+         "Outlook 365": [
+            ""
+         ],
+         "Outlook Live": [
+            ""
+         ],
+         "Page": [
+            ""
+         ],
+         "Past": [
+            ""
+         ],
+         "Pee-Aye Creative": [
+            ""
+         ],
+         "Physical": [
+            ""
+         ],
+         "Place Left": [
+            ""
+         ],
+         "Places Left": [
+            ""
+         ],
+         "Postponed": [
+            ""
+         ],
+         "postponed": [
+            ""
+         ],
+         "Price": [
+            ""
+         ],
+         "Purchase Now": [
+            ""
+         ],
+         "Recurring": [
+            ""
+         ],
+         "Respond Now": [
+            ""
+         ],
+         "RSVP": [
+            ""
+         ],
+         "Sa": [
+            ""
+         ],
+         "Saturday": [
+            ""
+         ],
+         "Scheduled": [
+            ""
+         ],
+         "September": [
+            ""
+         ],
+         "Show Filters": [
+            ""
+         ],
+         "Sold Out": [
+            ""
+         ],
+         "State/Province": [
+            ""
+         ],
+         "Status": [
+            ""
+         ],
+         "Su": [
+            ""
+         ],
+         "Subscribe To Calendar": [
+            ""
+         ],
+         "Sunday": [
+            ""
+         ],
+         "Tag": [
+            ""
+         ],
+         "Tags": [
+            ""
+         ],
+         "Th": [
+            ""
+         ],
+         "Thursday": [
+            ""
+         ],
+         "Ticket": [
+            ""
+         ],
+         "Time": [
+            ""
+         ],
+         "Tu": [
+            ""
+         ],
+         "Tuesday": [
+            ""
+         ],
+         "Unlimited": [
+            ""
+         ],
+         "Upcoming": [
+            ""
+         ],
+         "Venue": [
+            ""
+         ],
+         "View Events Website": [
+            ""
+         ],
+         "View Organizer Website": [
+            ""
+         ],
+         "View Venue Website": [
+            ""
+         ],
+         "Virtual": [
+            ""
+         ],
+         "Virtual Event": [
+            ""
+         ],
+         "We": [
+            ""
+         ],
+         "Website": [
+            ""
+         ],
+         "Wednesday": [
+            ""
+         ],
+         "Year": [
+            ""
+         ],
+         "Yes": [
+            ""
+         ]
+      }
+   }
+}

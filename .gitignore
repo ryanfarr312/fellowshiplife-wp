@@ -1,0 +1,31 @@
+# Allow-list: ignore everything, then add back only what the repo manages.
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/DEPLOY.md
+!/docker-compose.yml
+!/config/
+!/tools/
+!/snippets/
+!/wp
+!/db
+!/local-safety.sh
+
+# WordPress: only themes, plugins and must-use plugins.
+# Core is managed by Rocket.net; uploads and the database never go in git.
+!/public_html/
+/public_html/*
+!/public_html/wp-content/
+/public_html/wp-content/*
+!/public_html/wp-content/themes/
+!/public_html/wp-content/plugins/
+!/public_html/wp-content/mu-plugins/
+
+# Never commit
+.env
+*.sql
+*.sql.gz
+*.log
+.DS_Store
+Thumbs.db

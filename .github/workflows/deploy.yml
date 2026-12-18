@@ -1,0 +1,107 @@
+name: Deploy to Rocket.net
+
+# Pushing to main deploys themes, plugins and must-use plugins.
+# "Run workflow" on the Actions tab can also run it by hand, or as a preview that changes nothing.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "public_html/wp-content/themes/**"
+      - "public_html/wp-content/plugins/**"
+      - "public_html/wp-content/mu-plugins/**"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+    inputs:
+      preview_only:
+        description: "Preview only: list what would change, deploy nothing"
+        type: boolean
+        default: true
+
+# Never run two deploys at once.
+concurrency:
+  group: deploy-rocket
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 30
+    env:
+      SRC: public_html/wp-content/
+      DEST: public_html/wp-content/
+      PREVIEW: ${{ github.event_name == 'workflow_dispatch' && inputs.preview_only }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check PHP syntax of our own code
+        run: |
+          find public_html/wp-content/mu-plugins public_html/wp-content/themes/Divi_Child \
+            -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
+
+      - name: Set up SSH
+        env:
+          SSH_KEY: ${{ secrets.ROCKET_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.ROCKET_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          {
+            echo "Host rocket"
+            echo "  HostName ${{ secrets.ROCKET_HOST }}"
+            echo "  User ${{ secrets.ROCKET_USER }}"
+            echo "  IdentityFile ~/.ssh/deploy_key"
+            echo "  IdentitiesOnly yes"
+            echo "  StrictHostKeyChecking yes"
+            echo "  ServerAliveInterval 30"
+          } > ~/.ssh/config
+
+      # Only themes/, plugins/ and mu-plugins/ are synced. Everything else in wp-content
+      # (uploads, caches, Rocket.net's own CDN plugin) is excluded, and rsync never
+      # deletes excluded files on the server.
+      - name: Build the file list
+        run: |
+          cat > /tmp/rsync-filter <<'EOF'
+          P /mu-plugins/cdn-cache-management.php
+          P /mu-plugins/cdn-cache-management/
+          - .DS_Store
+          - Thumbs.db
+          + /themes/***
+          + /plugins/***
+          + /mu-plugins/***
+          - *
+          EOF
+
+      - name: Preview changes
+        run: |
+          rsync -rlcz --delete --dry-run --itemize-changes --chmod=D755,F644 \
+            --filter='merge /tmp/rsync-filter' "$SRC" "rocket:$DEST" | tee /tmp/changes.txt
+          echo "### Files that would change: $(grep -c . /tmp/changes.txt || true)" >> "$GITHUB_STEP_SUMMARY"
+          { echo '```'; head -200 /tmp/changes.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Deploy
+        if: env.PREVIEW != 'true'
+        run: |
+          rsync -rlcz --delete --chmod=D755,F644 \
+            --filter='merge /tmp/rsync-filter' "$SRC" "rocket:$DEST"
+
+      - name: Clear caches
+        if: env.PREVIEW != 'true'
+        run: |
+          ssh rocket 'cd ~/public_html \
+            && rm -rf wp-content/et-cache/* \
+            && wp cache flush --skip-plugins --skip-themes \
+            && wp cdn purge --skip-plugins --skip-themes'
+
+      - name: Check the sites still load
+        if: env.PREVIEW != 'true'
+        run: |
+          base=$(ssh rocket 'cd ~/public_html && wp option get home --skip-plugins --skip-themes')
+          fail=0
+          for p in "" applewood/ fellowship-village/ friends-village/ pines-village/ riverwalk-village/ harrogate-village/; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -A 'Mozilla/5.0 deploy-check' "$base/$p")
+            echo "$base/$p -> $code"
+            [ "$code" = "200" ] || fail=1
+          done
+          exit $fail

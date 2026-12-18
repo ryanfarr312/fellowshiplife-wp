@@ -1,0 +1,256 @@
+/**
+ * PAC AI Library window.
+ *
+ * Everything below borrows Divi's own builder variables (--app-color, --gray,
+ * --dark-gray, --light-gray, --feather-gray, --app-background), which Divi defines
+ * in its root.css with separate light and dark values. Using them means this window
+ * follows the builder's own theme instead of carrying its own palette. The badge and
+ * button sizes match Divi's AI Agent panel.
+ */
+
+/* ── 1. Panel shell ─────────────────────────────────────────── */
+.pac-ai-library {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+    color: var(--dark-gray);
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* ── 2. Tabs, filters and search ────────────────────────────── */
+.pac-ai-library .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.pac-ai-library .tab {
+    padding: 6px 2px;
+    border: 0;
+    border-bottom: 2px solid rgba(0, 0, 0, 0);
+    background: none;
+    color: var(--gray);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pac-ai-library .tab.is-active {
+    border-bottom-color: var(--app-color);
+    color: var(--app-color);
+}
+
+.pac-ai-library .toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.pac-ai-library .search {
+    width: 100%;
+    padding: 7px 9px;
+    border: 1px solid var(--light-gray);
+    border-radius: 3px;
+    background: var(--app-background);
+    color: var(--dark-gray);
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.pac-ai-library .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.pac-ai-library .filter {
+    padding: 4px 10px;
+    border: 1px solid var(--light-gray);
+    border-radius: 3px;
+    background: rgba(0, 0, 0, 0);
+    color: var(--gray);
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pac-ai-library .filter.is-active {
+    border-color: var(--app-color);
+    background: var(--app-color);
+    color: #fff;
+}
+
+.pac-ai-library .filter.is-refresh {
+    margin-left: auto;
+}
+
+.pac-ai-library .tab:focus-visible,
+.pac-ai-library .filter:focus-visible,
+.pac-ai-library .action:focus-visible,
+.pac-ai-library .search:focus-visible {
+    outline: 2px solid var(--app-color);
+    outline-offset: 1px;
+}
+
+/* ── 3. Messages ────────────────────────────────────────────── */
+.pac-ai-library .notice {
+    margin: 0;
+    padding: 7px 9px;
+    border-radius: 3px;
+    background: var(--feather-gray);
+    color: var(--dark-gray);
+    font-size: 11px;
+}
+
+/* The same tints Divi uses on its own AI Agent tool badges. */
+.pac-ai-library .notice.is-success {
+    background: rgba(0, 177, 65, .1);
+    color: #00af40;
+}
+
+.pac-ai-library .notice.is-warning {
+    background: rgba(255, 166, 0, .1);
+    color: #ed9a00;
+}
+
+.pac-ai-library .notice.is-error {
+    background: rgba(220, 38, 38, .1);
+    color: #dc2626;
+}
+
+.pac-ai-library .empty {
+    margin: 0;
+    padding: 12px 0;
+    color: var(--gray);
+    text-align: center;
+}
+
+/* ── 4. Resource list ───────────────────────────────────────── */
+.pac-ai-library .list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.pac-ai-library .item {
+    padding: 10px;
+    border: 1px solid var(--light-gray);
+    border-radius: 5px;
+    background: var(--app-background);
+}
+
+.pac-ai-library .item-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+}
+
+/* Divi's own badge: 11px, 600 weight, 3px radius, capitalised. */
+.pac-ai-library .badge {
+    padding: 3px 8px;
+    border-radius: 3px;
+    background: var(--feather-gray);
+    color: var(--gray);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-transform: capitalize;
+}
+
+.pac-ai-library .badge.is-installed {
+    background: rgba(0, 177, 65, .1);
+    color: #00af40;
+}
+
+.pac-ai-library .badge.is-update {
+    background: rgba(255, 166, 0, .1);
+    color: #ed9a00;
+}
+
+.pac-ai-library .title {
+    margin: 0;
+    /* WordPress admin styles give every h1-h6 a 10px bottom padding, which pushes the
+       title off-centre next to its badges. */
+    padding-bottom: 0 !important;
+    color: var(--dark-gray);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.pac-ai-library .meta {
+    margin: 0 0 6px;
+    color: var(--gray);
+    font-size: 11px;
+}
+
+.pac-ai-library .excerpt {
+    margin: 0 0 6px;
+    color: var(--dark-gray);
+}
+
+.pac-ai-library .body {
+    margin: 0 0 8px;
+    /* Long rule bodies would otherwise make every card as tall as the panel. */
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    color: var(--gray);
+    white-space: pre-line;
+}
+
+/* ── 5. Actions ─────────────────────────────────────────────── */
+.pac-ai-library .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+/* Sized and coloured like Divi's own .et-vb-button--primary. */
+.pac-ai-library .action {
+    height: 28px;
+    padding: 0 12px;
+    border: 1px solid var(--app-color);
+    border-radius: 3px;
+    background: var(--app-color);
+    color: #fff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 26px;
+    cursor: pointer;
+}
+
+.pac-ai-library .action[disabled] {
+    opacity: 0.6;
+    cursor: default;
+}
+
+/* Divi's secondary button: grey with a border the same colour, so the outline only
+   appears on hover. */
+.pac-ai-library .action.is-run {
+    border-color: var(--feather-gray);
+    background: var(--feather-gray);
+    color: var(--dark-gray);
+}
+
+.pac-ai-library .action.is-run:hover {
+    border-color: var(--light-gray);
+}
+
+.pac-ai-library .action.is-uninstall {
+    border-color: #dc2626;
+    background: #dc2626;
+    color: #fff;
+}

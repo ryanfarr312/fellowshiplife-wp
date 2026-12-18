@@ -1,0 +1,66 @@
+{
+  "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+  "advanced": {
+    "admin_label": "module.meta.adminLabel",
+    "animation": "module.decoration.animation",
+    "background": "module.decoration.background",
+    "borders": {
+      "default": "module.decoration.border"
+    },
+    "box_shadow": {
+      "default": "module.decoration.boxShadow"
+    },
+    "disabled_on": "module.decoration.disabledOn",
+    "display_conditions": "module.decoration.conditions",
+    "filters": {
+      "default": "module.decoration.filters"
+    },
+    "fonts": {
+      "body": "module.decoration.bodyFont"
+    },
+    "margin_padding": "module.decoration.spacing",
+    "module": "module.advanced.htmlAttributes",
+    "overflow": "module.decoration.overflow",
+    "position_fields": "module.decoration.position",
+    "scroll": "module.decoration.scroll",
+    "sticky": "module.decoration.sticky",
+    "text": "module.advanced.text",
+    "transform": "module.decoration.transform",
+    "transition": "module.decoration.transition",
+    "z_index": "module.decoration.zIndex",
+    "interactions": "module.decoration.interactions"
+  },
+  "css": {
+    "after": "css.*.after",
+    "free_form": "css.*.freeForm",
+    "before": "css.*.before",
+    "main_element": "css.*.mainElement"
+  },
+  "module": {
+    "module_css_class": "module.advanced.htmlAttributes.class",
+    "use_shortcode": "use_shortcode.innerContent.*",
+    "shortcode_param": "shortcode_param.innerContent.*",
+    "show_event_tickets": "show_event_tickets.innerContent.*",
+    "show_event_rsvp": "show_event_rsvp.innerContent.*",
+    "show_event_confirmations": "show_event_confirmations.innerContent.*",
+    "show_event_checkout": "show_event_checkout.innerContent.*",
+    "show_success_message": "show_success_message.innerContent.*",
+    "show_attendees": "show_attendees.innerContent.*",
+    "show_protected_content": "show_protected_content.innerContent.*",
+    "show_attendee_registration": "show_attendee_registration.innerContent.*",
+    "module_text_color": "module.decoration.bodyFont.font.*.color",
+    "module_text_align": "module.decoration.bodyFont.font.*.textAlign",
+    "module_font": "module.decoration.bodyFont.font.*",
+    "module_font_size": "module.decoration.bodyFont.font.*.size",
+    "module_letter_spacing": "module.decoration.bodyFont.font.*.letterSpacing",
+    "module_text_shadow_style": "module.decoration.bodyFont.font.*.textShadow.style",
+    "module_text_shadow_color": "module.decoration.bodyFont.font.*.textShadowColor",
+    "text_color": "module.decoration.bodyFont.font.*.color",
+    "text_orientation": "module.decoration.bodyFont.font.*.textAlign",
+    "text_shadow": "module.decoration.bodyFont.font.*.textShadow",
+    "text_shadow_color": "module.decoration.bodyFont.font.*.textShadowColor",
+    "text_shadow_horizontal_length": "module.decoration.bodyFont.font.*.textShadowOffsetX",
+    "text_shadow_vertical_length": "module.decoration.bodyFont.font.*.textShadowOffsetY",
+    "text_shadow_blur_strength": "module.decoration.bodyFont.font.*.textShadowBlur"
+  }
+}

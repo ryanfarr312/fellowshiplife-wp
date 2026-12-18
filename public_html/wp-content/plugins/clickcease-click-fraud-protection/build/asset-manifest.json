@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/static/css/main.fee78881.css",
+    "main.js": "/static/js/main.abb237be.js",
+    "index.html": "/index.html",
+    "main.fee78881.css.map": "/static/css/main.fee78881.css.map",
+    "main.abb237be.js.map": "/static/js/main.abb237be.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fee78881.css",
+    "static/js/main.abb237be.js"
+  ]
+}

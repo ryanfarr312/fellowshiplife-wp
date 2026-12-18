@@ -1,0 +1,2286 @@
+{
+   "domain": "decm-divi-event-calendar-module",
+   "locale_data": {
+      "decm-divi-event-calendar-module": {
+         "1": [
+            ""
+         ],
+         "2": [
+            ""
+         ],
+         "3": [
+            ""
+         ],
+         "4": [
+            ""
+         ],
+         "5": [
+            ""
+         ],
+         "6": [
+            ""
+         ],
+         "7": [
+            ""
+         ],
+         "8": [
+            ""
+         ],
+         "9": [
+            ""
+         ],
+         "10": [
+            ""
+         ],
+         "2023": [
+            ""
+         ],
+         "2024": [
+            ""
+         ],
+         "2025": [
+            ""
+         ],
+         "2026": [
+            ""
+         ],
+         "2027": [
+            ""
+         ],
+         "2028": [
+            ""
+         ],
+         "2029": [
+            ""
+         ],
+         "2030": [
+            ""
+         ],
+         "2031": [
+            ""
+         ],
+         "2032": [
+            ""
+         ],
+         "2033": [
+            ""
+         ],
+         "": {
+            "domain": "decm-divi-event-calendar-module",
+            "plural_forms": "nplurals=2; plural=(n != 1);",
+            "lang": "ur_PK"
+         },
+         "Divi Events Calendar requires The Events Calendar to be installed and active. You can download ": [
+            "داوا کے واقعات کیلنڈر کو ایونٹ کیلنڈر انسٹال اور فعال ہونے کی ضرورت ہے. آپ ڈاؤن لوڈ کرسکتے ہیں "
+         ],
+         "Time": [
+            "وقت"
+         ],
+         "Date": [
+            "تاریخ"
+         ],
+         "Venue": [
+            "مقام فون نمایش کریں"
+         ],
+         "Tags": [
+            ""
+         ],
+         "Category": [
+            "موضوع"
+         ],
+         "Website": [
+            "ویب سائٹ"
+         ],
+         "Price": [
+            "قیمت"
+         ],
+         "RSVP": [
+            ""
+         ],
+         "Organizer": [
+            "منتظم"
+         ],
+         "Location": [
+            "مقام"
+         ],
+         "Virtual Event": [
+            ""
+         ],
+         "All Day Event": [
+            "تمام دن کی تقریب"
+         ],
+         "all-day": [
+            "سارا دن"
+         ],
+         "postponed": [
+            ""
+         ],
+         "canceled": [
+            ""
+         ],
+         "- Sold Out": [
+            ""
+         ],
+         "Unlimited": [
+            ""
+         ],
+         "Places Left": [
+            ""
+         ],
+         "Place Left": [
+            ""
+         ],
+         "Currently Full": [
+            ""
+         ],
+         "Respond Now": [
+            ""
+         ],
+         "Events Calendar": [
+            "تقریبات کیلنڈر"
+         ],
+         "Events": [
+            "تقریبات"
+         ],
+         "Add and customize the border for the upcoming events with all the standard border settings.": [
+            "تمام معیاری سرحدی ترتیبات کے ساتھ آنے والے واقعات کے لئے سرحد شامل کریں اور اپنی مرضی کے مطابق بنائیں."
+         ],
+         "Navigation Buttons": [
+            "نیوی گیشن بٹن"
+         ],
+         "Add and customize the border for the calendar month navigation with all the standard border settings.": [
+            "تمام معیاری سرحدی ترتیبات کے ساتھ کیلنڈر مہینے نیویگیشن کے لئے سرحد شامل کریں اور اپنی مرضی کے مطابق بنائیں."
+         ],
+         "View Buttons": [
+            "بٹن دیکھیں"
+         ],
+         "Tooltip": [
+            "تھہراتے"
+         ],
+         "Heading": [
+            "سرخی"
+         ],
+         "Customize and style the calendar Heading text with all the standard font and text settings.": [
+            "تمام معیاری فانٹ اور متن سیٹنگوں کے ساتھ کیلنڈر سرخی متن کی تخصیص اور طرز بنائیں۔"
+         ],
+         "Choose to show or hide the event time zone.": [
+            "ایونٹ ٹائم زون کو دکھانے یا چھپانے کا انتخاب کریں."
+         ],
+         "Days of the Week": [
+            "ہفتہ کے دن"
+         ],
+         "Customize and style the days of the week text with all the standard font and text settings.": [
+            "تمام معیاری فونٹ اور متن کی ترتیبات کے ساتھ ہفتے کے متن کے دنوں کو حسب ضرورت اور سٹائل کریں."
+         ],
+         "Calendar Days": [
+            "کیلنڈر ایام"
+         ],
+         "Customize and style the days on the calendar number text with all the standard font and text settings.": [
+            "تمام معیاری فونٹ اور متن کی ترتیبات کے ساتھ کیلنڈر نمبر متن پر دن کو حسب ضرورت اور سٹائل کریں."
+         ],
+         "Customize and style the upcoming events text with all the standard font and text settings.": [
+            "تمام معیاری فونٹ اور متن کی ترتیبات کے ساتھ آنے والے واقعات متن کو اپنی مرضی کے مطابق بنائیں اور سٹائل کریں."
+         ],
+         "Details": [
+            "تفصیلات دیکھیں"
+         ],
+         "Details Labels": [
+            "تفصیلات لیبل"
+         ],
+         "Navigation Button Box Shadow Settings": [
+            "نیوی گیشن بٹن خانہ سایہ سیٹنگیں"
+         ],
+         "Add and customize the box shadow for the event featured image with all the standard box shadow settings.": [
+            "تقریب کے لئے باکس سایہ شامل کریں اور اپنی مرضی کے مطابق بنائیں تمام معیاری باکس سایہ کی ترتیبات کے ساتھ تصویر."
+         ],
+         "View Buttons Box Shadow Settings": [
+            "بٹن خانہ سایہ سیٹنگیں دیکھیں"
+         ],
+         "Content": [
+            "مشمولات"
+         ],
+         "Views": [
+            "ناظرین"
+         ],
+         "Links": [
+            "روابط"
+         ],
+         "Heading Text": [
+            "سرخی متن"
+         ],
+         "Details Labels Text": [
+            "تفصیلات لیبل متن"
+         ],
+         "Details Text": [
+            "تفاصیل متن"
+         ],
+         "Dynamic Events": [
+            "متحرک واقعات"
+         ],
+         "No": [
+            "نہیں"
+         ],
+         "Yes": [
+            "ہاں"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display events for the current category or page.": [
+            "ماڈیول کے لیے متحرک مواد کو آن یا آف کرنے کا انتخاب کریں، جو آپ کو موجودہ زمرہ یا صفحے کے لیے واقعات کو متحرک طور پر دکھانے کے لیے ڈیوی تھیم بلڈر لے آؤٹ میں ماڈیول رکھنے کی اجازت دیتا ہے۔"
+         ],
+         "Default View": [
+            "طے شدہ منظر"
+         ],
+         "Choose which view is set by default.": [
+            "انتخاب کریں کہ کون سا منظر طے شدہ طور پر سیٹ کیا گیا ہے۔"
+         ],
+         "Month View": [
+            "ماہ منظر"
+         ],
+         "Week View": [
+            "ہفتہ منظر"
+         ],
+         "Days View": [
+            "ایام منظر"
+         ],
+         "List View": [
+            "فہرست منظر"
+         ],
+         "Month": [
+            "مہینہ"
+         ],
+         "Show Month View Button": [
+            "ماہ منظر بٹن نمایش کریں"
+         ],
+         "Choose to show or hide the button that toggles the month view.": [
+            "وہ بٹن دکھانے یا چھپانے کا انتخاب کریں جو مہینے کے منظر کو ٹوگل کرتا ہے۔"
+         ],
+         "Show Week View Button": [
+            "ہفتہ منظر بٹن نمایش کریں"
+         ],
+         "Choose to show or hide the button that toggles the week view.": [
+            "ہفتے کے منظر کو ٹوگل کرنے والے بٹن کو دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show Day View Button": [
+            "دن منظر بٹن نمایش کریں"
+         ],
+         "Choose to show or hide the button that toggles the day view.": [
+            "دن کے نظارے کو ٹوگل کرنے والے بٹن کو دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show List View Button": [
+            "فہرست منظر بٹن نمایش کریں"
+         ],
+         "Choose to show or hide the button that toggles the list view.": [
+            "فہرست منظر کو ٹوگل کرنے والے بٹن کو دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Same Day Event Order": [
+            "اسی دن تقریب کا حکم"
+         ],
+         "Choose the criteria for showing the order of events in a single day grid from top to bottom. ": [
+            "اوپر سے نیچے تک ایک ہی دن کے گرڈ میں واقعات کی ترتیب دکھانے کے معیار کا انتخاب کریں۔ "
+         ],
+         "Start Time": [
+            "وقت شروع کریں"
+         ],
+         "Duration": [
+            "دورانیہ"
+         ],
+         "All Day": [
+            "سارا دن"
+         ],
+         "Title": [
+            "عنوان"
+         ],
+         "Time Format": [
+            "وقت کی شکل"
+         ],
+         "By default, the module will use the the same time format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP time format here.": [
+            "ڈیفالٹ کی طرف سے ، ماڈیول وہی وقت کی شکل استعمال کرے گا جو آپ نے ورڈپریس ترتیبات میں مقرر کیا ہے > جنرل. تاہم ، اگر آپ ان کو مسترد کرنا چاہتے ہیں تو ، آپ یہاں مناسب PHP وقت کی شکل میں ان پٹ کرسکتے ہیں."
+         ],
+         "Choose to show or hide the upcoming event time above the title.": [
+            "عنوان سے اوپر آنے والے ایونٹ کے وقت کو دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show End Time": [
+            "اختتامی وقت دکھائیں"
+         ],
+         "Choose to show or hide the event end time.": [
+            "تقریب کے اختتامی وقت کو دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Hide Time For Multi-Day Events": [
+            ""
+         ],
+         "Hide Events From Previous And Next Months In Current Month View": [
+            ""
+         ],
+         "Choose to hide any events from the previous month and next month from appearing in the current month view.": [
+            ""
+         ],
+         "Use Locally Hosted Files (GDPR)": [
+            ""
+         ],
+         "A content delivery network (CDN) is hosting some files required for this module to function in an effort to provide the best performance as possible. However, due to GDPR laws you may be required to use locally hosted files instead. In this case, you can enable this setting to disable the CDN and activate the locally hosted code in the plugin instead.": [
+            ""
+         ],
+         "Show Tooltip": [
+            "تھہراتے نمایش کریں"
+         ],
+         "Choose to show or hide the entire tooltip.": [
+            "پورے تھہراتے کو دکھانے یا چھپانے کا انتخاب کریں ۔"
+         ],
+         "Choose to show or hide the event featured image.": [
+            "واقعہ نمایاں تصویر دکھانے یا چھپانے کے لئے منتخب کریں."
+         ],
+         "Show Title": [
+            "عنوان نمایش کریں"
+         ],
+         "Choose to show or hide the event title.": [
+            "وقوعہ عنوان دکھانے یا چھپانے کا انتخاب کریں ۔"
+         ],
+         "Show Date": [
+            "تاریخ نمایش کریں"
+         ],
+         "Choose to show or hide the event date.": [
+            "وقوعہ کی تاریخ دکھانے یا چھپانے کا انتخاب کریں ۔"
+         ],
+         "Date Format": [
+            "تاریخ کی شکل"
+         ],
+         "By default, the module will use the the same date format that you have set in WordPress Settings>General. However, if you would like to override those, you can input the appropriate PHP date format here.": [
+            "ڈیفالٹ کی طرف سے ، ماڈیول وہی تاریخ کی شکل استعمال کرے گا جو آپ نے ورڈپریس ترتیبات میں مقرر کیا ہے > جنرل. تاہم ، اگر آپ ان کو مسترد کرنا چاہتے ہیں تو ، آپ یہاں مناسب PHP کی تاریخ کی شکل میں ان پٹ کرسکتے ہیں."
+         ],
+         "Show Time": [
+            "وقت دکھائیں"
+         ],
+         "Choose to show or hide the event time.": [
+            "وقوعہ کا وقت دکھانے یا چھپانے کا انتخاب کریں ۔"
+         ],
+         "Show Time Zone": [
+            "منطقہ وقت نمایش کریں"
+         ],
+         "Show Venue": [
+            "مقام نمایش کریں"
+         ],
+         "Choose to show or hide the event venue.": [
+            "ایونٹ پنڈال کو دکھانے یا چھپانے کے لئے منتخب کریں."
+         ],
+         "Show Location": [
+            "محل وقوع نمایش کریں"
+         ],
+         "Choose to show or hide the event location.": [
+            "وقوعہ محل وقوع دکھانے یا چھپانے کا انتخاب کریں ۔"
+         ],
+         "Show Location Street Address": [
+            "محل وقوع اسٹریٹ پتہ نمایش کریں"
+         ],
+         "Choose to show or hide the event location street address.": [
+            "واقعہ محل وقوع سڑک پتہ دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show Location Locality": [
+            "محل وقوع محل نمایش کریں"
+         ],
+         "Choose to show or hide the event location locality.": [
+            "محل وقوع محل وقوع دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show Location Postal Code": [
+            "محل وقوع ڈاک ضابطہ نمایش کریں"
+         ],
+         "Choose to show or hide the event location postal code.": [
+            "واقعہ محل وقوع پوسٹل کوڈ دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show Location Country": [
+            "محل وقوع ملک نمایش کریں"
+         ],
+         "Choose to show or hide the event location country.": [
+            "واقعہ محل وقوع ملک دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show Organizer": [
+            "تنظیم کار نمایش کریں"
+         ],
+         "Show Price": [
+            "قیمت دکھائیں"
+         ],
+         "Choose to show or hide the event price.": [
+            "وقوعہ کی قیمت دکھانے یا چھپانے کا انتخاب کریں ۔"
+         ],
+         "Show Category": [
+            "زمرہ نمایش کریں"
+         ],
+         "Choose to show or hide the event excerpt.": [
+            "ایونٹ اقتباس کو دکھانے یا چھپانے کے لئے منتخب کریں."
+         ],
+         "Hide Comma After Categories": [
+            ""
+         ],
+         "Choose to hide the comma that shows after each category when more than one category is added.": [
+            ""
+         ],
+         "Choose to show or hide the event tags.": [
+            "واقعہ ٹیگ دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Hide Comma After Tags": [
+            ""
+         ],
+         "Choose to hide the comma that shows after each tag when more than one tag is added.": [
+            ""
+         ],
+         "Show Website": [
+            "ویب سائٹ نمایش کریں"
+         ],
+         "Choose to show or hide the event website URL.": [
+            "وقوعہ ویب سائٹ URL دکھانے یا چھپانے کا انتخاب کریں ۔"
+         ],
+         "Show Excerpt": [
+            "اقتباس نمایش کریں"
+         ],
+         "Show Labels/Icons": [
+            "لیبل/شبیہ نمایش کریں"
+         ],
+         "Choose to add labels or icons before each event item. This setting is best used with the option to stack event details.": [
+            "ہر وقوعہ شے سے قبل لیبل یا شبیہیں اضافہ کرنے کا انتخاب کریں ۔ یہ ترتیب ایونٹ کی تفصیلات اسٹیک کرنے کے لئے اختیار کے ساتھ بہترین استعمال کیا جاتا ہے."
+         ],
+         "None": [
+            "کوئی نہیں"
+         ],
+         "Labels": [
+            "لیبل"
+         ],
+         "Icons": [
+            "شبیہیں"
+         ],
+         "Labels And Icons": [
+            "لیبل اور شبیہ"
+         ],
+         "Stack Labels/Icons": [
+            "لیبل/شبیہاس اسٹیک کریں"
+         ],
+         "Choose to stack each of the labels/icons on their own lines above the event detail instead of on the left.": [
+            "ہر لیبل/ آئیکون کو بائیں کی بجائے تقریب کی تفصیل کے اوپر ان کی اپنی لائنوں پر اسٹیک کرنے کا انتخاب کریں۔"
+         ],
+         "Show Colon After Labels": [
+            ""
+         ],
+         "All Events is the default setting to display all events. Dynamic Events allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment. Related Events is used on the single event pages to hide the current event and show other events related to the current event. Featured Events shows only featured events in the feed. Custom Events Selection gives you full control to use checkmarks to select events based on specific criteria like category, organizer, venue, and date range.": [
+            ""
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more categories are selected.": [
+            ""
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more organizer are selected.": [
+            ""
+         ],
+         "Customize which events show in the feed by category. All events will show by default unless one or more veneues are selected.": [
+            ""
+         ],
+         "Customize which events show in the feed by venue. All events will show by default unless one or more venues are selected.": [
+            ""
+         ],
+         "Default": [
+            "طے شدہ"
+         ],
+         "Limit Loading Of Past/Future Events": [
+            ""
+         ],
+         "Number Of Past Months To Load": [
+            "لوڈ کرنے کے لئے پچھلے مہینوں کی تعداد"
+         ],
+         "Enter a number of months to set the limit on how far in the past events should load and show in the calendar.": [
+            "ماضی کے واقعات میں کتنی دور لوڈ ہونا چاہئے اور کیلنڈر میں دکھانا چاہئے اس کی حد مقرر کرنے کے لئے کئی مہینے داخل کریں۔"
+         ],
+         "Number Of Future Months To Load": [
+            "لوڈ کرنے کے لئے مستقبل کے مہینوں کی تعداد"
+         ],
+         "Enter a number of months to set the limit on how far in the future events should load and show in the calendar.": [
+            "مستقبل کے واقعات میں کتنی دور لوڈ ہونا چاہئے اور کیلنڈر میں دکھانا چاہئے اس کی حد مقرر کرنے کے لئے کئی ماہ داخل کریں۔"
+         ],
+         "Choose to prevent the user from navigating or viewing months beyond the selected number of past or future months limit.": [
+            ""
+         ],
+         "Hide Months Beyond Range": [
+            ""
+         ],
+         "Only Show Featured Events": [
+            "صرف فیچرڈ واقعات دکھائیں"
+         ],
+         "Choose to only show featured events in the calendar.": [
+            "کیلنڈر میں صرف نمایاں واقعات دکھانے کا انتخاب کریں۔"
+         ],
+         "Day of the Week Name": [
+            "ہفتہ کا دن نام"
+         ],
+         "Choose whether the days of the week should be abbreviated to show the full name.": [
+            "انتخاب کریں کہ آیا پورا نام دکھانے کے لئے ہفتے کے دنوں کو مخفف کیا جانا چاہئے۔"
+         ],
+         "Abbreviated": [
+            "مخفف"
+         ],
+         "Full Name": [
+            "پورا نام"
+         ],
+         "Days of Week Background Color": [
+            "ہفتے کے پس منظر کے رنگ کے دن"
+         ],
+         "Add a background color to the days of the week.": [
+            "ہفتے کے دنوں میں پس منظر کا رنگ شامل کریں."
+         ],
+         "Calendars Days Background Color": [
+            "کیلنڈر کے دن پس منظر کا رنگ"
+         ],
+         "Add a background color to the days on the calendar.": [
+            "کیلنڈر پر دنوں میں پس منظر کا رنگ شامل کریں."
+         ],
+         "Current Calendar Day Background Color": [
+            "حالیہ کیلنڈر دن پس منظر رنگ"
+         ],
+         "Set the background color for the current day on the calendar.": [
+            "کیلنڈر پر حالیہ دن کے لیے پس منظری رنگ سیٹ کریں ۔"
+         ],
+         "Current Calendar Day Text Color": [
+            "حالیہ کیلنڈر دن متن رنگ"
+         ],
+         "Set the text color for the current day on the calendar.": [
+            "کیلنڈر پر موجودہ دن کے لیے متن رنگ سیٹ کریں۔"
+         ],
+         "Past Calendar Days Background Color": [
+            "گزشتہ کیلنڈر دن پس منظر رنگ"
+         ],
+         "Set the background color for the past days on the calendar.": [
+            "کیلنڈر پر پچھلے دنوں کے پس منظر کا رنگ سیٹ کریں۔"
+         ],
+         "Past Calendar Days Text Color": [
+            "گزشتہ کیلنڈر ایام متن رنگ"
+         ],
+         "Set the text color for the past days on the calendar.": [
+            "کیلنڈر پر پچھلے دنوں کے لئے متن رنگ سیٹ کریں۔"
+         ],
+         "Other Month Days Text Opacity": [
+            ""
+         ],
+         "Events Background Color": [
+            "واقعات پس منظر رنگ"
+         ],
+         "Set the background color for the upcoming events.": [
+            "آئندہ وقوعات کے لیے پس منظری رنگ سیٹ کریں ۔"
+         ],
+         "Navigation Button Background Color": [
+            "نیوی گیشن بٹن پس منظر رنگ"
+         ],
+         "Set the background color for the calendar navigation.": [
+            "کیلنڈر نیوی گیشن کے لیے پس منظر کا رنگ سیٹ کریں۔"
+         ],
+         "Navigation Button Text Color": [
+            "نیوی گیشن بٹن متن رنگ"
+         ],
+         "Set the text color for the calendar navigation.": [
+            "کیلنڈر نیوی گیشن کے لیے متن رنگ سیٹ کریں۔"
+         ],
+         "View Buttons Background Color": [
+            "بٹن پس منظر رنگ دیکھیں"
+         ],
+         "Set the background color for the view buttons.": [
+            "منظر بٹن کے لیے پس منظر رنگ سیٹ کریں۔"
+         ],
+         "View Buttons Text Color": [
+            "بٹن متن رنگ منظر کریں"
+         ],
+         "Set the text color for the view buttons.": [
+            "منظر بٹن کے لیے متن رنگ سیٹ کریں۔"
+         ],
+         "Current View Button Background Color": [
+            "حالیہ منظر بٹن پس منظر رنگ"
+         ],
+         "Set the background color for the current view button.": [
+            "حالیہ منظر بٹن کے لیے پس منظر رنگ سیٹ کریں۔"
+         ],
+         "Current View Button Text Color": [
+            "حالیہ منظر بٹن متن رنگ"
+         ],
+         "Set the text color for the current view button.": [
+            "حالیہ منظر بٹن کے لیے متن رنگ سیٹ کریں۔"
+         ],
+         "Details Link Color": [
+            "تفصیلات ربط رنگ"
+         ],
+         "Choose a color for the link text in the event details.": [
+            "وقوعہ کی تفصیلات میں ربط متن کے لیے رنگ کا انتخاب کریں ۔"
+         ],
+         "Details Icon Color": [
+            "تفصیلات شبیہ رنگ"
+         ],
+         "Choose a color for the icons in the event details.": [
+            "واقعہ کی تفصیلات میں شبیہوں کے لیے رنگ کا انتخاب کریں۔"
+         ],
+         "Events Margin": [
+            "واقعات حاشیہ"
+         ],
+         "Adjust the spacing around the outside of the upcoming events.": [
+            "آنے والے واقعات کے باہر کے ارد گرد وقفہ کاری کو ایڈجسٹ کریں."
+         ],
+         "Events Padding": [
+            "واقعات پیڈنگ"
+         ],
+         "Adjust the spacing around the inside of the upcoming events.": [
+            "آنے والے واقعات کے اندر کے ارد گرد وقفہ کاری کو ایڈجسٹ کریں."
+         ],
+         "Calendar Days Border Width": [
+            "کیلنڈر ایام بارڈر چوڑائی"
+         ],
+         "Set the border width for the days on the calendar.": [
+            "کیلنڈر پر دنوں کے لئے سرحد کی چوڑائی مقرر کریں."
+         ],
+         "Calendar Days Border Color": [
+            "کیلنڈر ایام بارڈر رنگ"
+         ],
+         "Choose a border color for the days on the calendar.": [
+            "کیلنڈر پر دنوں کے لیے بارڈر رنگ انتخاب کریں ۔"
+         ],
+         "Days of Week Border Width": [
+            "ہفتہ کی سرحد کی چوڑائی کے دن"
+         ],
+         "Set the border width for the days of the week.": [
+            "ہفتے کے دنوں کے لئے بارڈر کی چوڑائی مقرر کریں."
+         ],
+         "Days of Week Border Color": [
+            "ہفتے کے سرحدی رنگ کے دن"
+         ],
+         "Choose a border color for the days of the week.": [
+            "ہفتہ کے دنوں کے لئے ایک بارڈر رنگ منتخب کریں ۔"
+         ],
+         "Sunday": [
+            "اتوار"
+         ],
+         "Monday": [
+            "پیر"
+         ],
+         "Tuesday": [
+            "منگل"
+         ],
+         "Wednesday": [
+            "بدھ"
+         ],
+         "Thursday": [
+            "جمعرات"
+         ],
+         "Friday": [
+            "جمعہ"
+         ],
+         "Saturday": [
+            "ہفتہ"
+         ],
+         "Choose which days of the week to show or hide in the calendar. All days show by default. Selecting a day will disable it from showing in the calendar.": [
+            ""
+         ],
+         "Hide Time Range In Week and Day Views": [
+            ""
+         ],
+         "Choose to hide the hour intervals in the Week and Day views by time range.": [
+            ""
+         ],
+         "Start Time For Hidden Time Range": [
+            ""
+         ],
+         "Enter the start time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            ""
+         ],
+         "End Time For Hidden Time Range": [
+            ""
+         ],
+         "Enter the end time to hide hour intervals in the Week and Day view. The time must include AM or PM units. NOTE: This will hide all hour intervals in the Week and Day views, regardless if any events are within those times or not.": [
+            ""
+         ],
+         "Show Specific Month By Default": [
+            ""
+         ],
+         "Choose a specific month as the first month a visitor will see in the calendar when they view the page. If you only want to show this specific month without viewing others, you can disable the navigation buttons.": [
+            ""
+         ],
+         "January": [
+            "جنوری"
+         ],
+         "February": [
+            "فروری"
+         ],
+         "March": [
+            "مارت"
+         ],
+         "April": [
+            "اپریل"
+         ],
+         "June": [
+            "جون"
+         ],
+         "July": [
+            "جولائی"
+         ],
+         "August": [
+            "اگست"
+         ],
+         "September": [
+            "ستمبر"
+         ],
+         "October": [
+            "اکتوبر"
+         ],
+         "November": [
+            "نومبر"
+         ],
+         "December": [
+            "دسمبر"
+         ],
+         "Choose which specific year you want to show.": [
+            ""
+         ],
+         "Show Canceled And Postponed Events": [
+            ""
+         ],
+         "Choose to show canceled and postponed events in the calendar. A badge will be displayed on the event.": [
+            ""
+         ],
+         "Show Recurring Events": [
+            "مکرر واقعات نمایش کریں"
+         ],
+         "Choose to show all recurring events in the calendar. ": [
+            "کیلنڈر میں تمام مکرر واقعات دکھانے کا انتخاب کریں۔ "
+         ],
+         "Single Event Page Links": [
+            "واحد واقعہ صفحہ روابط"
+         ],
+         "Choose to disable or replace the links to the single event page.": [
+            "واحد واقعہ صفحہ کے روابط نااہل یا تبدیل کرنے کا انتخاب کریں۔"
+         ],
+         "Disable Links": [
+            "روابط نااہل بنائیں"
+         ],
+         "Replace With Custom Link": [
+            "مخصوص ربط سے بدلیں"
+         ],
+         "Redirect To Website Link": [
+            "ویب سائٹ لنک پر پھر ہدایت کریں"
+         ],
+         "Disable Event Calendar Title Link": [
+            "واقعہ کیلنڈر عنوان ربط نااہل کریں"
+         ],
+         "Choose to disable the event calendar title from linking to the single event page.": [
+            "واحد واقعہ صفحہ سے ربط کرنے سے واقعہ کیلنڈر عنوان غیر فعال کرنے کا انتخاب کریں۔"
+         ],
+         "Disable Event Title Link": [
+            "واقعہ عنوان ربط نااہل کریں"
+         ],
+         "Choose to disable the event title from linking to the single event page.": [
+            "واحد واقعہ صفحہ سے جوڑنے سے واقعہ عنوان غیر فعال کرنے کا انتخاب کریں۔"
+         ],
+         "Disable Event Image Link": [
+            "واقعہ تصویر ربط غیر فعال کریں"
+         ],
+         "Choose to disable the event featured image from linking to the single event page.": [
+            "واحد واقعہ صفحہ سے مربوط ہونے سے پیش کردہ تصویر کو غیر فعال کرنے کا انتخاب کریں۔"
+         ],
+         "Disable Event Button Link": [
+            "واقعہ بٹن ربط غیر فعال کریں"
+         ],
+         "Choose to disable the event more info button from linking to the single event pages.": [
+            "واحد واقعہ صفحات سے لنک کرنے سے واقعہ کو مزید معلومات بٹن غیر فعال کرنے کا انتخاب کریں۔"
+         ],
+         "Custom Single Event Page Link URL": [
+            "مخصوص واحد واقعہ صفحہ ربط یو آر ایل"
+         ],
+         "Enter a custom URL to use instead of the default single event page link.": [
+            "طے شدہ واحد واقعہ صفحہ ربط کی بجائے استعمال کرنے کے لیے مخصوص یو آر ایل داخل کریں۔"
+         ],
+         "Custom Single Event Page Link Target": [
+            "مخصوص واحد واقعہ صفحہ ربط ہدف"
+         ],
+         "Choose whether the custom single event page link opens in the same window or new tab.": [
+            "انتخاب کریں کہ آیا مخصوص واحد واقعہ صفحہ ربط اسی دریچہ یا نئے جدول میں کھلتا ہے۔"
+         ],
+         "In The Same Window": [
+            "اسی دریچہ میں"
+         ],
+         "In A New Tab": [
+            "ایک نئے جدول میں"
+         ],
+         "Enable Category Links": [
+            "زمرہ روابط اہل بنائیں"
+         ],
+         "Choose to add links to the categories to link to their own archive pages.": [
+            "اپنے آرکائیو صفحات سے لنک کرنے کے لیے زمروں میں لنکس شامل کرنے کا انتخاب کریں۔"
+         ],
+         "Category Links Target": [
+            "زمرہ روابط ہدف"
+         ],
+         "Choose whether the category page links open in the same window or new tab.": [
+            "انتخاب کریں کہ زمرہ صفحہ ایک ہی دریچہ یا نئے جدول میں کھلتا ہے یا نہیں۔"
+         ],
+         "Enable Organizer Links": [
+            "منتظم روابط اہل بنائیں"
+         ],
+         "Choose to add links to the organizers to link to their own archive pages.": [
+            "منتظمین کے اپنے آرکائیو صفحات سے لنک کرنے کے لیے لنکس شامل کرنے کا انتخاب کریں۔"
+         ],
+         "Enable Venue Links": [
+            "مقام روابط اہل بنائیں"
+         ],
+         "Choose to add links to the venues to link to their own archive pages.": [
+            "اپنے آرکائیو صفحات سے لنک کرنے کے لیے مقامات کے لنکس شامل کرنے کا انتخاب کریں۔"
+         ],
+         "Website Link": [
+            "ویب سائٹ لنک"
+         ],
+         "Choose an option for displaying the website link.": [
+            "ویب سائٹ لنک دکھانے کے لیے اختیار کا انتخاب کریں۔"
+         ],
+         "Show Default Text": [
+            "طے شدہ متن نمایش کریں"
+         ],
+         "Show URL": [
+            "URL دکھائیں"
+         ],
+         "Show Custom Text": [
+            "مخصوص متن نمایش کریں"
+         ],
+         "Custom Website Link Text": [
+            "مخصوص ویب سائٹ لنک متن"
+         ],
+         "Enter custom text for the website link.": [
+            "ویب سائٹ لنک کے لیے مخصوص متن درج کریں۔"
+         ],
+         "Website Link Target": [
+            "ویب سائٹ لنک ہدف"
+         ],
+         "Square 1:1": [
+            ""
+         ],
+         "Landscape 16:9": [
+            ""
+         ],
+         "Landscape 4:3": [
+            ""
+         ],
+         "Landscape 3:2": [
+            ""
+         ],
+         "Portrait 9:16": [
+            ""
+         ],
+         "Portrait 3:4": [
+            ""
+         ],
+         "Portrait 2:3": [
+            ""
+         ],
+         "Original As Uploaded": [
+            ""
+         ],
+         "Choose to align the event featured image to the left, center, or right.": [
+            "ایونٹ کو بائیں ، مرکز ، یا دائیں طرف نمایاں تصویر کو سیدھا کرنے کا انتخاب کریں."
+         ],
+         "Calendar Thumbnail Alignment": [
+            ""
+         ],
+         "Image Width": [
+            "نقش چوڑائی"
+         ],
+         "Manually set a fixed width for the event featured image.": [
+            "واقعہ کی نمایاں تصویر کے لئے دستی طور پر ایک مقررہ چوڑائی مقرر کریں."
+         ],
+         "Calendar Thumbnail Height": [
+            ""
+         ],
+         "Sold Out": [
+            ""
+         ],
+         "Events Carousel": [
+            "تقریبات کارسیل"
+         ],
+         "Elements": [
+            "عناصر"
+         ],
+         "Carousel Options": [
+            "کارسیل کے اختیارات"
+         ],
+         "More Info Button": [
+            "مزید معلومات بٹن"
+         ],
+         "No Results Message": [
+            "کوئی نتائج پیغام نہیں"
+         ],
+         "Layout": [
+            "لے‌آؤٹ"
+         ],
+         "Image": [
+            "تصویر"
+         ],
+         "Carousel": [
+            "کارسیل"
+         ],
+         "Image Border": [
+            "تصویری بارڈر"
+         ],
+         "Navigation Border": [
+            "سمت شناسی بارڈر"
+         ],
+         "Event Border": [
+            "وقوعہ بارڈر"
+         ],
+         "Image Box Shadow Settings": [
+            "نقش خانہ سایہ سیٹنگیں"
+         ],
+         "Event Box Shadow Settings": [
+            "وقوعہ خانہ سایہ سیٹنگیں"
+         ],
+         "Add and customize the box shadow for the individual events with all the standard box shadow settings.": [
+            "تمام معیاری باکس سایہ کی ترتیبات کے ساتھ انفرادی واقعات کے لئے باکس شیڈو شامل کریں اور اپنی مرضی کے مطابق بنائیں."
+         ],
+         "Customize and style the event title text with all the standard font and text settings.": [
+            "تمام معیاری فونٹ اور متن کی ترتیبات کے ساتھ ایونٹ کا عنوان متن کو اپنی مرضی کے مطابق بنائیں اور سٹائل کریں."
+         ],
+         "Excerpt": [
+            "اقتباس"
+         ],
+         "Customize and style the event excerpt text with all the standard font and text settings.": [
+            "تمام معیاری فونٹ اور متن کی ترتیبات کے ساتھ ایونٹ اقتباس متن کو اپنی مرضی کے مطابق بنائیں اور سٹائل کریں."
+         ],
+         "Sizing": [
+            "سائز"
+         ],
+         "Enable this feature to customize the appearance of the button": [
+            "بٹن کی ظاہری شکل کو اپنی مرضی کے مطابق کرنے کے لئے اس خصوصیت کو فعال کریں"
+         ],
+         "Rows can be aligned to the left, right or center. By default, rows are centered within their parent section.": [
+            "قطاروں کو بائیں ، دائیں یا مرکز میں منسلک کیا جا سکتا ہے. ڈیفالٹ کے طور پر ، قطاروں کو ان کے والدین کے سیکشن میں مرکوز کیا جاتا ہے."
+         ],
+         "Divi Events Calendar": [
+            "داوا واقعات کیلنڈر"
+         ],
+         "Divi Events Calendar ": [
+            "وقوعہ کیلنڈر مختصر ضابطہ استعمال کریں "
+         ],
+         "shortcode_param": [
+            "shortcode_param"
+         ],
+         "Total number of events to show.": [
+            "دکھانے کے لئے واقعات کی کل تعداد."
+         ],
+         "Dynamic Event Content": [
+            "متحرک واقعہ مواد"
+         ],
+         "Choose to turn on or off dynamic content for the module, which allows you to place the module in a Divi Theme Builder layout to dynamically display event categories for the current category or page. This will also work on the single event pages and for the Theme Builder search results page!": [
+            "ماڈیول کے لئے متحرک مواد کو چالو یا بند کرنے کا انتخاب کریں ، جو آپ کو موجودہ زمرہ یا صفحہ کے لئے متحرک طور پر ظاہر ہونے والے ایونٹ کے زمرے میں داوا مرکزی خیال ، موضوع بلڈر ترتیب میں ماڈیول رکھنے کی اجازت دیتا ہے. یہ واحد ایونٹ کے صفحات پر اور مرکزی خیال ، موضوع بلڈر تلاش کے نتائج کے صفحے پر بھی کام کرے گا!"
+         ],
+         "Show Featured Image": [
+            "نمایاں نقش نمایش کریں"
+         ],
+         "Choose to show or hide the event organizer.": [
+            "وقوعہ تنظیم کار دکھانے یا چھپانے کا انتخاب کریں ۔"
+         ],
+         "Choose to show or hide the event category.": [
+            "وقوعہ زمرہ دکھانے یا چھپانے کا انتخاب کریں ۔"
+         ],
+         "Show More Info Button": [
+            "مزید معلومات دکھائیں بٹن"
+         ],
+         "Choose to show or hide the event more info button.": [
+            "ایونٹ مزید معلومات کے بٹن کو دکھانے یا چھپانے کے لئے منتخب کریں."
+         ],
+         "Show Prepositions & Dividers": [
+            "Prepositions & تقسیم دکھائیں"
+         ],
+         "Choose to show or hide the prepositions and dividers in the event details. This setting is best used with the option to stack event details.": [
+            "ایونٹ کی تفصیلات میں حروف جار اور تقسیم کو دکھانے یا چھپانے کا انتخاب کریں. یہ ترتیب ایونٹ کی تفصیلات اسٹیک کرنے کے لئے اختیار کے ساتھ بہترین استعمال کیا جاتا ہے."
+         ],
+         "Stack Event Details": [
+            "اسٹیک ایونٹ کی تفصیلات"
+         ],
+         "Choose to stack each of the event details on their own lines instead of showing them in the default sentence format.": [
+            "پہلے سے طے شدہ سزا کی شکل میں دکھانے کے بجائے ان کے اپنے لائنوں پر ایونٹ کی تفصیلات میں سے ہر ایک کو اسٹیک کرنے کا انتخاب کریں."
+         ],
+         "Show Labels Or Icons": [
+            "لیبل یا شبیہیں نمایش کریں"
+         ],
+         "Events Count": [
+            "واقعات شمار"
+         ],
+         "Choose the total number of events to show in the feed. Remember, you can use pagination options as well for the website visitor to load more events.": [
+            "فیڈ میں دکھانے کے لئے واقعات کی کل تعداد کا انتخاب کریں. یاد رکھیں, آپ صفحہ اختیارات بھی استعمال کر سکتے ہیں ویب سائٹ کے وزیٹر کے لئے مزید واقعات لوڈ کرنے کے لئے."
+         ],
+         "Included Categories": [
+            "زمرے شامل"
+         ],
+         "Choose which event categories you would like to show in the feed.": [
+            "منتخب کریں کہ آپ فیڈ میں کون سا واقعہ زمرے دکھانا چاہتے ہیں."
+         ],
+         "Excerpt Length": [
+            "اقتباس کی لمبائی"
+         ],
+         "If you are showing the event excerpt, this setting allows you to set a specific character limit for the text. The WordPress default is 270 characters.": [
+            "اگر آپ ایونٹ اقتباس دکھا رہے ہیں تو ، یہ ترتیب آپ کو متن کے لئے مخصوص کردار کی حد مقرر کرنے کی اجازت دیتا ہے. ورڈپریس ڈیفالٹ 270 حروف ہے."
+         ],
+         "Events Offset Number": [
+            "وقوعات آفسٹ نمبر"
+         ],
+         "Choose how many events you want to skip in the feed. This is helpful if you want to feature one event at the top in a different module or style, then add a second module and start with the second event by inputting the number 1.": [
+            "منتخب کریں کہ آپ فیڈ میں کتنے واقعات کو چھوڑنا چاہتے ہیں. اگر آپ ایک مختلف ماڈیول یا سٹائل میں سب سے اوپر ایک ایونٹ کو نمایاں کرنا چاہتے ہیں تو یہ مددگار ثابت ہوتا ہے ، پھر ایک دوسرا ماڈیول شامل کریں اور نمبر 1 کو inputting کرکے دوسرا ایونٹ کے ساتھ شروع کریں."
+         ],
+         "Only Show Past Events": [
+            "صرف ماضی کے واقعات دکھائیں"
+         ],
+         "Choose to use the module to show an archive of past events instead of upcoming events.": [
+            "آئندہ واقعات کے بجائے ماضی کے واقعات کا آرکائیو دکھانے کے لئے ماڈیول کو استعمال کرنے کا انتخاب کریں."
+         ],
+         "Columns": [
+            "کالم"
+         ],
+         "Choose the number of columns you want to use to display your events. Note that the number of columns is sometimes dependent on the alignment options chosen.": [
+            "اپنے وقوعات کو دکھانے کے لیے اس کالم کی تعداد منتخب کریں جو آپ استعمال کرنا چاہتے ہیں ۔ نوٹ کریں کہ کالموں کی تعداد کبھی منتخب سیدھ اختیارات پر منحصر ہے ۔"
+         ],
+         "1 Column": [
+            "ایک کالم"
+         ],
+         "2 Columns": [
+            "دو کالم"
+         ],
+         "3 Columns": [
+            "تین کالم"
+         ],
+         "4 Columns": [
+            "چار کالم"
+         ],
+         "Alignment": [
+            "سیدھ"
+         ],
+         "Choose the alignment of the event featured image and details. Note that the alignment is sometimes dependent on the number of columns chosen.": [
+            "ایونٹ کی سیدھ کا انتخاب کریں نمایاں تصویر اور تفصیلات. نوٹ کریں کہ کبھی کبھار کالموں کی تعداد پر انحصار کیا جاتا ہے ۔"
+         ],
+         "Image Left, Details Right": [
+            "تصویر بائیں ، تفصیلات دائیں"
+         ],
+         "Image Top,  Details  Bottom": [
+            "تصویر اوپر ، تفصیلات نیچے"
+         ],
+         "Image Right, Details Left": [
+            "تصویر صحیح ، تفصیلات بائیں"
+         ],
+         "Event Background Color": [
+            "وقوعہ پس منظری رنگ"
+         ],
+         "Set a color for the background of the individual events.": [
+            "انفرادی واقعات کے پس منظر کے لئے ایک رنگ مقرر کریں."
+         ],
+         "You can pick unique background colors for Events.": [
+            "آپ واقعات کے لئے منفرد پس منظر کے رنگ اٹھا سکتے ہیں."
+         ],
+         "Icon Color Picker": [
+            "شبیہ رنگ چنندہ"
+         ],
+         "Label Color Picker": [
+            "لیبل رنگ چنندہ"
+         ],
+         "Navigation Background Color": [
+            "گشت پس منظری رنگ"
+         ],
+         "You can pick unique background colors for Event Carousel Arrows.": [
+            "آپ ایونٹ کارسیل تیر کے لئے منفرد پس منظر کے رنگ اٹھا سکتے ہیں."
+         ],
+         "Event Margin": [
+            "وقوعہ حاشیہ"
+         ],
+         "Adjust the spacing around the outside of the individual events.": [
+            "انفرادی واقعات کے باہر کے ارد گرد وقفہ کاری کو ایڈجسٹ کریں."
+         ],
+         "Event Padding": [
+            "واقعہ پادانگ"
+         ],
+         "Adjust the spacing around the inside of the individual events.": [
+            "انفرادی واقعات کے اندر کے ارد گرد وقفہ کاری کو ایڈجسٹ کریں."
+         ],
+         "More Info Button Text": [
+            "مزید معلومات بٹن متن"
+         ],
+         "Enter custom text for the button.": [
+            "بٹن کے لیے مخصوص متن داخل کریں ۔"
+         ],
+         "Button Text": [
+            "بٹن متن"
+         ],
+         "Post button.": [
+            "پوسٹ بٹن."
+         ],
+         "Image Alignment": [
+            "نقش سیدھ"
+         ],
+         "Image Margin": [
+            "نقش حاشیہ"
+         ],
+         "Adjust the spacing around the outside of the event featured image.": [
+            "ایونٹ کے باہر کے ارد گرد وقفہ کاری کی تصویر کو ایڈجسٹ کریں."
+         ],
+         "Image Padding": [
+            "تصویری پادانگ"
+         ],
+         "Adjust the spacing around the inside of the event featured image.": [
+            "ایونٹ کے اندر کے ارد گرد وقفہ کاری کی تصویر کی خصوصیات کو ایڈجسٹ کریں."
+         ],
+         "Align To Bottom": [
+            "پایان پر سیدھ کریں"
+         ],
+         "Choose to align the button to the bottom.": [
+            "نیچے دیئے گئے بٹن کو سیدھا کرنے کا انتخاب کریں ۔"
+         ],
+         "Show Navigation Arrows": [
+            "گشت تیر نمایش کریں"
+         ],
+         "Choose to show or hide the carousel next and previous navigation arrows.": [
+            "اگلے اور پچھلے نیویگیشن تیر کارسیل کو دکھانے یا چھپانے کے لئے منتخب کریں."
+         ],
+         "Show Navigation Dots": [
+            "گشت نقاط نمایش کریں"
+         ],
+         "Choose to show or hide the carousel navigation dots.": [
+            "کارسیل نیویگیشن نقطوں کو دکھانے یا چھپانے کے لئے منتخب کریں."
+         ],
+         "Mouse Drag": [
+            "ماؤس گھسیٹیں"
+         ],
+         "Enable the ability to drag the carousel slides using a mouse.": [
+            "ماؤس کا استعمال کرتے ہوئے کارسیل سلائڈز کو گھسیٹنے کی صلاحیت کو فعال کریں."
+         ],
+         "Touch Drag": [
+            "ٹچ ڈریگ"
+         ],
+         "Enable the ability to drag the carousel slides on touch screens.": [
+            "ٹچ اسکرینز پر کارسیل سلائڈز کو گھسیٹنے کی صلاحیت کو فعال کریں."
+         ],
+         "Navigation Font size": [
+            "گشت فانٹ سائز"
+         ],
+         "Manually set the font size for navigation link.": [
+            "گشت ربط کے لیے دستی فانٹ سائز سیٹ کریں ۔"
+         ],
+         "Navigation Arrow Color": [
+            "گشت تیر رنگ"
+         ],
+         "Set a color for the carousel next and previous navigation arrows.": [
+            "کارسیل کے لئے ایک رنگ مقرر کریں اگلے اور پچھلا نیویگیشن تیر."
+         ],
+         "Dot Navigation Color": [
+            "نقطہ نیویگیشن رنگ"
+         ],
+         "Set a color for the carousel navigation dots.": [
+            "کارسیل نیویگیشن نقاط کے لئے ایک رنگ مقرر کریں."
+         ],
+         "Active Dot Navigation Color": [
+            "فعال نقطہ نیویگیشن رنگ"
+         ],
+         "Set a color for the carousel navigation active dot.": [
+            "کارسیل نیویگیشن فعال ڈاٹ کے لئے ایک رنگ مقرر کریں."
+         ],
+         "Autoplay": [
+            "آٹوپلے"
+         ],
+         "When enabled, carousel will start rotating automatically without the visitor needing to click the next and previous arrows.": [
+            "فعال ہونے پر ، کارسیل کو اگلے اور پچھلے تیر پر کلک کرنے کی ضرورت کے بغیر خود کار طریقے سے گھومنے شروع ہو جائے گا."
+         ],
+         "Autoplay Speed": [
+            "آٹوپلے رفتار"
+         ],
+         "Set the speed for the carousel automatic rotation in milliseconds. The higher the number the longer the pause between rotations.": [
+            "ملیس سیکنڈ میں کارسیل خود کار طریقے سے گردش کے لئے رفتار مقرر کریں. زیادہ سے زیادہ تعداد روٹیٹانس کے درمیان توقف ہے."
+         ],
+         "Continue Autoplay On Hover": [
+            "ہوور پر آٹوپلے جاری رکھیں"
+         ],
+         "Choose to contine the carousel rotation even on mouse hover.": [
+            "ماؤس ہوور پر بھی کارسیل گردش کرنے کا انتخاب کریں."
+         ],
+         "Enter custom text to show for the no results message.": [
+            "کوئی نتیجہ پیغام دکھانے کے لیے مخصوص متن داخل کریں۔"
+         ],
+         "There are no upcoming events at this time.": [
+            ""
+         ],
+         " by ": [
+            " کی طرف سے "
+         ],
+         "true": [
+            "true"
+         ],
+         "at": [
+            "پر"
+         ],
+         "in": [
+            "میں"
+         ],
+         "View All %s": [
+            "تمام %s دیکھیں"
+         ],
+         "&laquo; Older Entries": [
+            "«پرانے اندراجات"
+         ],
+         "Next Entries &raquo;": [
+            "اگلا اندراج»"
+         ],
+         "Free": [
+            ""
+         ],
+         "Events Feed": [
+            "تقریبات فیڈ"
+         ],
+         "Callout Box": [
+            "کال آؤٹ باکس دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Pagination": [
+            "پیگنیشن"
+         ],
+         "Google Calendar Button": [
+            "گوگل کیلنڈر بٹن"
+         ],
+         "ICAL Export Button": [
+            "برآمد بٹن"
+         ],
+         "Connection": [
+            "سلسلہ"
+         ],
+         "Callout": [
+            "کال آؤٹ"
+         ],
+         "Details ": [
+            "تفصیلات دیکھیں"
+         ],
+         "Add and customize the border for the event details with all the standard border settings.": [
+            "تمام معیاری سرحدی ترتیبات کے ساتھ تقریب کی تفصیلات کے لئے سرحد شامل کریں اور اپنی مرضی کے مطابق کریں۔"
+         ],
+         "Add and customize the border for the event callout box with all the standard border settings.": [
+            "تمام معیاری سرحدی ترتیبات کے ساتھ ایونٹ کال آؤٹ باکس کے لئے سرحد شامل کریں اور اپنی مرضی کے مطابق بنائیں۔"
+         ],
+         "Filter Border": [
+            "فلٹر بارڈر"
+         ],
+         "Active Filter Border": [
+            "فعال فلٹر بارڈر"
+         ],
+         "Details Box Shadow Settings": [
+            "تفصیلات خانہ سایہ سیٹنگیں"
+         ],
+         "Add and customize the box shadow for the event details with all the standard box shadow settings.": [
+            "تمام معیاری باکس شیڈو سیٹنگوں کے ساتھ تقریب کی تفصیلات کے لئے باکس شیڈو شامل کریں اور اپنی مرضی کے مطابق بنائیں۔"
+         ],
+         "Callout Box Shadow Settings": [
+            "کال آؤٹ باکس سایہ سیٹنگیں"
+         ],
+         "Add and customize the box shadow for the event callout box with all the standard box shadow settings.": [
+            "تمام معیاری باکس شیڈو سیٹنگوں کے ساتھ ایونٹ کال آؤٹ باکس کے لئے باکس شیڈو شامل کریں اور اپنی مرضی کے مطابق بنائیں۔"
+         ],
+         "Filter Box Shadow Settings": [
+            "فلٹر باکس سایہ سیٹنگیں"
+         ],
+         "Filter Dropdown Box Shadow Settings": [
+            "فلٹر ڈراپ ڈاؤن باکس سایہ سیٹنگیں"
+         ],
+         "Active Filter Box Shadow Settings": [
+            "فعال فلٹر خانہ سایہ سیٹنگیں"
+         ],
+         "Callout Date": [
+            "کال آؤٹ تاریخ"
+         ],
+         "Callout Month": [
+            "کال آؤٹ مہینہ"
+         ],
+         "Callout Day Of The Week": [
+            "ہفتے کا کال آؤٹ دن"
+         ],
+         "Callout Year": [
+            "کال آؤٹ سال"
+         ],
+         "Customize and style the event results message text with all the standard font and text settings.": [
+            "تمام معیاری فانٹ اور متن سیٹنگوں کے ساتھ واقعہ کے نتائج پیغام متن کو تخصیص اور طرز بنائیں۔"
+         ],
+         "Customize and style the event pagination text with all the standard font and text settings.": [
+            "تمام معیاری فانٹ اور متن سیٹنگوں کے ساتھ واقعہ پیگنیشن متن کو اپنی مرضی کے مطابق اور طرز بنائیں۔"
+         ],
+         "Label": [
+            "لیبل"
+         ],
+         "Customize and style the lable text with all the standard font and text settings.": [
+            "تمام معیاری فانٹ اور متن سیٹنگوں کے ساتھ قابل متن کو اپنی مرضی کے مطابق اور طرز بنائیں۔"
+         ],
+         "alignment of era": [
+            "دور کی سیدھ"
+         ],
+         "Connection ID": [
+            "کنکشن شناختی کار"
+         ],
+         "Enter a module connection identification keyword to link the functionality of multiple modules together.": [
+            "متعدد ماڈیولز کی فعالیت کو ایک ساتھ جوڑنے کے لئے ماڈیول کنکشن شناختی کلیدی لفظ درج کریں۔"
+         ],
+         "Events By Category,Tags, Organizer, Venue, Series, Time": [
+            ""
+         ],
+         "Same Tag": [
+            ""
+         ],
+         "Same Series": [
+            ""
+         ],
+         "Choose the criteria used to define which events are related to the current event.": [
+            ""
+         ],
+         "Customize which events show in the feed by tag. All events will show by default unless one or more categories are selected.": [
+            ""
+         ],
+         "Customize which events show in the feed by organizer. All events will show by default unless one or more organizers are selected.": [
+            ""
+         ],
+         "Choose to show either future or past events in the feed.": [
+            "فیڈ میں مستقبل یا ماضی کے واقعات دکھانے کا انتخاب کریں۔"
+         ],
+         "Relative Date": [
+            ""
+         ],
+         "Events Happening By Relative Date": [
+            ""
+         ],
+         "Choose to display events based on when the event is happening relative to the current date.": [
+            ""
+         ],
+         "Today": [
+            ""
+         ],
+         "This Week": [
+            ""
+         ],
+         "Choose to turn on or off dynamic content which allows you to place the module in a Divi Theme Builder layout to dynamically display events based on the template assignment.": [
+            "متحرک مواد کو آن یا آف کرنے کا انتخاب کریں جو آپ کو سانچے کی تفویض کی بنیاد پر واقعات کو متحرک طور پر دکھانے کے لئے ڈیوی تھیم بلڈر لے آؤٹ میں ماڈیول رکھنے کی اجازت دیتا ہے۔"
+         ],
+         "Choose to show canceled and postponed events in the feed. A badge will be displayed on the event.": [
+            ""
+         ],
+         "Show Virtual And Hybrid Events": [
+            ""
+         ],
+         "Choose to show all recurring events in the feed.": [
+            "فیڈ میں تمام مکرر واقعات دکھانے کا انتخاب کریں۔"
+         ],
+         "Limit Number Of Recurring Events To Show In Series": [
+            ""
+         ],
+         "Future": [
+            "مستقبل"
+         ],
+         "Past": [
+            "ماضی"
+         ],
+         "Both Past & Future": [
+            ""
+         ],
+         "Cutoff Point For Ongoing Events": [
+            ""
+         ],
+         "Show Ongoing Events Until End Date/Time Is Reached ": [
+            ""
+         ],
+         "Hide Events If Start Date/Time Is Already Reached": [
+            ""
+         ],
+         "Cutoff Point For Multi-Day Events": [
+            ""
+         ],
+         "First Day Of Event Only": [
+            ""
+         ],
+         "Details Date Format": [
+            "تفصیلات تاریخ وضع"
+         ],
+         "Details Time Format": [
+            "تفصیلات وقت وضع"
+         ],
+         "Choose to show or hide the event location country in the tooltip.": [
+            "ٹول ٹپ میں واقعہ محل وقوع ملک دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show Callout Box": [
+            "کال آؤٹ باکس نمایش کریں"
+         ],
+         "Choose to show or hide the callout box.": [
+            "کال آؤٹ باکس دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show Callout Box Date": [
+            "کال آؤٹ باکس تاریخ دکھائیں"
+         ],
+         "Choose to show or hide the  callout box date.": [
+            "کال آؤٹ باکس کی تاریخ دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Choose to show the date in the callout box as a date range for any events that are more than one day.": [
+            ""
+         ],
+         "Callout Box Date Format": [
+            "کال آؤٹ خانہ تاریخ وضع"
+         ],
+         "Show Callout Box Month": [
+            "کال آؤٹ باکس مہینہ دکھائیں"
+         ],
+         "Choose to show or hide the  callout month.": [
+            "کال آؤٹ مہینہ دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Choose to show the months in the callout box as a range for any events that are in more than one month.": [
+            ""
+         ],
+         "Callout Box Month Format": [
+            "کال آؤٹ باکس مہینہ وضع"
+         ],
+         "Show Callout Box Day of the Week": [
+            "ہفتے کا کال آؤٹ باکس ڈے دکھائیں"
+         ],
+         "Choose to show or hide the  callout box day of the week.": [
+            "ہفتے کے کال آؤٹ باکس دن کو دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Choose to show the day of the week in the callout box as a range for any events that are in more than one day of the week.": [
+            ""
+         ],
+         "Callout Box Day of the Week Format": [
+            "ہفتے کے فارمیٹ کا کال آؤٹ باکس ڈے"
+         ],
+         "Show Callout Box Year": [
+            "کال آؤٹ باکس سال دکھائیں"
+         ],
+         "Choose to show or hide the  callout box year.": [
+            "کال آؤٹ باکس سال دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Callout Box year Format": [
+            "کال آؤٹ باکس سال وضع"
+         ],
+         "Choose to show the time in the callout box as a range for any events that have a start and end time.": [
+            ""
+         ],
+         "Show Google Calendar": [
+            "Google کیلنڈر دکھائیں"
+         ],
+         "Choose to show or hide the button to add the event to your Google Calendar.": [
+            "اپنے Google کیلنڈر میں ایونٹ شامل کرنے کیلئے بٹن کو دکھانے یا چھپانے کا انتخاب کریں ۔"
+         ],
+         "Show Ical Export": [
+            "برقی برآمد نمایش کریں"
+         ],
+         "Choose to show or hide the button to export the event Apple iCal.": [
+            "ایونٹ ایپل کو برآمد کرنے کے لئے بٹن کو دکھانے یا چھپانے کا انتخاب کریں."
+         ],
+         "Events Order": [
+            "واقعات کا حکم"
+         ],
+         "Choose the order of events in the feed.": [
+            "فیڈ میں واقعات کی ترتیب کا انتخاب کریں۔"
+         ],
+         "Descending": [
+            "نزولی"
+         ],
+         "Ascending": [
+            "صعودی"
+         ],
+         "Choose to show or hide the featured events in the feed.": [
+            "فیڈ میں نمایاں واقعات دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Past/Future Cutoff": [
+            ""
+         ],
+         "This is the date the countdown timer is counting down to. Your countdown timer is based on your timezone settings in your <a href=\"%1$s\" target=\"_blank\" title=\"WordPress General Settings\">WordPress General Settings</a>": [
+            ""
+         ],
+         "Choose the type of layout you want to use to display your events.": [
+            "اپنے واقعات دکھانے کے لیے آپ کس قسم کا لے آؤٹ استعمال کرنا چاہتے ہیں اس کا انتخاب کریں۔"
+         ],
+         "Grid": [
+            "گرڈ"
+         ],
+         "List": [
+            "فہرست"
+         ],
+         "Cover": [
+            "احاطہ"
+         ],
+         "List Type": [
+            "فہرست قسم"
+         ],
+         "Choose which items to include in your list layout. Each item creates a separate column within each event. The items show in order from left to right.": [
+            "انتخاب کریں کہ کون سی اشیاء آپ کی فہرست لے آؤٹ میں شامل کریں۔ ہر شے ہر واقعہ کے اندر ایک الگ کالم بناتا ہے۔ اشیاء بائیں سے دائیں ترتیب سے ظاہر ہوتی ہیں۔"
+         ],
+         "Image, Details": [
+            "تصویر، تفصیلات"
+         ],
+         "Callout, Image, Details": [
+            "کال آؤٹ، تصویر، تفصیلات"
+         ],
+         "Callout, Image, Details, Button": [
+            "کال آؤٹ، تصویر، تفصیلات، بٹن"
+         ],
+         "Details, Image": [
+            "تفصیلات، تصویر"
+         ],
+         "Callout, Details, Image": [
+            "کال آؤٹ، تفصیلات، تصویر"
+         ],
+         "Callout, Details, Image, Button": [
+            "کال آؤٹ، تفصیلات، تصویر، بٹن"
+         ],
+         "Number of Columns": [
+            "کالموں کی تعداد"
+         ],
+         "Choose the number of columns for the events layout on each device.": [
+            "ہر آلہ پر واقعات لے آؤٹ کے لیے کالموں کی تعداد کا انتخاب کریں۔"
+         ],
+         "Stack Columns On Tablet": [
+            ""
+         ],
+         "Choose to stack the list layout columns on Tablet.": [
+            ""
+         ],
+         "Show Events By Month With Headings": [
+            ""
+         ],
+         "Details Background Color": [
+            "تفصیلات پس منظر رنگ"
+         ],
+         "Set a color for the background of the event details.": [
+            "تقریب کی تفصیلات کے پس منظر کے لیے ایک رنگ سیٹ کریں۔"
+         ],
+         "Show Image Overlay": [
+            "تصویر اوورلے دکھائیں"
+         ],
+         "Choose to show an overlay color over the event featured image.": [
+            "فیچرڈ تصویر کے مقابلے میں اوورلے رنگ دکھانے کا انتخاب کریں۔"
+         ],
+         "Image Overlay Color": [
+            "تصویر اوورلے رنگ"
+         ],
+         "Set a color for the image overlay.": [
+            "تصویر کے اوورلے کے لیے ایک رنگ سیٹ کریں۔"
+         ],
+         "Callout Background Color": [
+            "کال آؤٹ پس منظر رنگ"
+         ],
+         "Set a color for the background of the event callout box.": [
+            "ایونٹ کال آؤٹ باکس کے پس منظر کے لیے ایک رنگ سیٹ کریں۔"
+         ],
+         "Details Label Color": [
+            "تفصیلات لیبل رنگ"
+         ],
+         "Choose a color for the label text in the event details.": [
+            "واقعہ کی تفصیلات میں لیبل متن کے لیے رنگ کا انتخاب کریں۔"
+         ],
+         "If enabled, an overlay color and icon will be displayed when a visitors hovers over the featured image of a post.": [
+            ""
+         ],
+         "Here you can define a custom color for the overlay icon": [
+            ""
+         ],
+         "Here you can define a custom color for the overlay": [
+            ""
+         ],
+         "Overlay Icon": [
+            ""
+         ],
+         "Here you can define a custom icon for the overlay": [
+            ""
+         ],
+         "Month Separator Margin": [
+            ""
+         ],
+         "Details Margin": [
+            "تفصیلات حاشیہ"
+         ],
+         "Adjust the spacing around the outside of the event details.": [
+            "تقریب کی تفصیلات کے باہر کے ارد گرد فاصلے کو ایڈجسٹ کریں۔"
+         ],
+         "Details Padding": [
+            "تفصیلات پیڈنگ"
+         ],
+         "Adjust the spacing around the inside of the event details.": [
+            "تقریب کی تفصیلات کے اندر کے ارد گرد فاصلے کو ایڈجسٹ کریں۔"
+         ],
+         "Callout Margin": [
+            "کال آؤٹ حاشیہ"
+         ],
+         "Adjust the spacing around the outside of the event callout box.": [
+            "ایونٹ کال آؤٹ باکس کے باہر کے ارد گرد فاصلے کو ایڈجسٹ کریں۔"
+         ],
+         "Callout Padding": [
+            "کال آؤٹ پیڈنگ"
+         ],
+         "Adjust the spacing around the inside of the event callout box.": [
+            "ایونٹ کال آؤٹ باکس کے اندر کے ارد گرد فاصلے کو ایڈجسٹ کریں۔"
+         ],
+         "Make Fullwidth": [
+            "مکمل چوڑائی بنائیں"
+         ],
+         "Choose to make the more info button fullwidth.": [
+            "زیادہ معلومات بٹن کو مکمل چوڑائی بنانے کا انتخاب کریں۔"
+         ],
+         "Equal Height": [
+            "مساوی اونچائی"
+         ],
+         "Choose to a equal heights of events.": [
+            "واقعات کی مساوی بلندیوں کا انتخاب کریں۔"
+         ],
+         "Show Pagination": [
+            "صفحہ نمایش کریں"
+         ],
+         "Choose to use pagination for showing additional events.": [
+            "اضافی وقوعات کو دکھانے کے لیے صفحہ استعمال کرنے کا انتخاب کریں ۔"
+         ],
+         "Pagination Type": [
+            "صفحہ کی قسم"
+         ],
+         "Paged": [
+            "صفحہ شدہ"
+         ],
+         "Numeric": [
+            "عددی"
+         ],
+         "Load More Button": [
+            "مزید بٹن لوڈ"
+         ],
+         "Choose a method of pagination you would like to use to load additional events. You can choose to use a standard Paged pagination or a Load More Button.": [
+            "صفحہ کے ایک طریقہ کا انتخاب کریں جو آپ اضافی واقعات کو لوڈ کرنے کے لئے استعمال کرنا چاہتے ہیں. آپ ایک معیاری Paged یا لوڈ مزید بٹن استعمال کرنے کا انتخاب کر سکتے ہیں ۔"
+         ],
+         "Number Of Events To Load": [
+            "لوڈ کرنے کے لئے واقعات کی تعداد"
+         ],
+         "Choose the number of events that load each time the load more button is clicked.": [
+            "ان واقعات کی تعداد کا انتخاب کریں جو ہر بار لوڈ ہونے پر زیادہ بٹن کلک کرتے ہیں۔"
+         ],
+         "Load More": [
+            "مزید لوڈ کریں"
+         ],
+         "Upload your desired image, or type in the URL to the image you would like to display.": [
+            ""
+         ],
+         "Load More Text": [
+            "مزید متن لوڈ"
+         ],
+         "Google Calendar": [
+            "گوگل کیلنڈر"
+         ],
+         "google caledar Text": [
+            "گوگل caledar متن"
+         ],
+         "Ical Export": [
+            "برآمد"
+         ],
+         "ICAL Text": [
+            "متن"
+         ],
+         "Date Time Seprator": [
+            "تاریخ وقت سیپرٹر"
+         ],
+         "Time Range Seprator": [
+            "ٹائم رینج سیپرٹر"
+         ],
+         "Make Entire Event Clickable": [
+            ""
+         ],
+         "Choose to make the entire event clickable instead of just the title, image, and button": [
+            ""
+         ],
+         "Choose whether the website link opens in the same window or new tab.": [
+            "انتخاب کریں کہ ویب سائٹ لنک ایک ہی ونڈو میں کھلتا ہے یا نیا ٹیب۔"
+         ],
+         "Previous Events Link Custom Text": [
+            ""
+         ],
+         "&laquo; ": [
+            ""
+         ],
+         "Page": [
+            "صفحہ"
+         ],
+         "Filter": [
+            "فلٹر"
+         ],
+         "Add Filter": [
+            "فلٹر اضافہ کریں"
+         ],
+         "Filter Settings": [
+            "سیٹنگیں فلٹر کریں"
+         ],
+         "Filter Text": [
+            "متن فلٹر کریں"
+         ],
+         "Here you can choose to add any of the available filters and rearrange them as needed.": [
+            "یہاں آپ دستیاب فلٹرز میں سے کسی کو شامل کرنے اور ضرورت کے مطابق انہیں دوبارہ ترتیب دینے کا انتخاب کرسکتے ہیں۔"
+         ],
+         "Search": [
+            "تلاش"
+         ],
+         "Tag ": [
+            "ٹیگ "
+         ],
+         "Venue ": [
+            "مقام "
+         ],
+         "City ": [
+            "شہر "
+         ],
+         "Country ": [
+            "ملک "
+         ],
+         "State/Province": [
+            "ریاست/صوبہ"
+         ],
+         "Cost ": [
+            "قیمت "
+         ],
+         "Year ": [
+            "سال "
+         ],
+         "Day ": [
+            "دن "
+         ],
+         "Time ": [
+            "وقت "
+         ],
+         "Date Range ": [
+            "حد تاریخ "
+         ],
+         "Order By": [
+            "ترتیب بمطابق"
+         ],
+         "Show Dropdown Options In Alphabetical Order": [
+            ""
+         ],
+         "Selection Method": [
+            "انتخاب کا طریقہ"
+         ],
+         "Choose to allow filtering by selecting only single items or by selecting multiple items with checkboxes.": [
+            "صرف واحد اشیاء منتخب کرکے یا چیک باکس کے ساتھ متعدد اشیاء منتخب کرکے فلٹرنگ کی اجازت دینے کا انتخاب کریں۔"
+         ],
+         "Single": [
+            "تنہا"
+         ],
+         "Multi": [
+            "ملٹی"
+         ],
+         "Which Options To Show": [
+            ""
+         ],
+         "Relevent Future Data": [
+            ""
+         ],
+         "Relevent Past Data": [
+            ""
+         ],
+         "Relevent Past/Future Data": [
+            ""
+         ],
+         "Choose to show the event category filter options inline horizontally as buttons instead of a dropdown.": [
+            ""
+         ],
+         "Show Dropdown Icon": [
+            ""
+         ],
+         "Search Criteria": [
+            ""
+         ],
+         "Choose to search keywords by the event title only, or by any keywords in both the event title and event content.": [
+            ""
+         ],
+         "Both Title & Content": [
+            ""
+         ],
+         "Keyword": [
+            "کیی ورڈ"
+         ],
+         "Physical": [
+            ""
+         ],
+         "Upcoming": [
+            ""
+         ],
+         "City": [
+            "شہر"
+         ],
+         "Country": [
+            "ملک"
+         ],
+         "Day": [
+            "دن"
+         ],
+         "Scheduled": [
+            ""
+         ],
+         "Canceled": [
+            ""
+         ],
+         "Postponed": [
+            ""
+         ],
+         "Events Filter": [
+            "واقعات فلٹر"
+         ],
+         "Selection": [
+            "انتخاب"
+         ],
+         "Filters": [
+            "فلٹر"
+         ],
+         "Active Filters": [
+            "فعال فلٹر"
+         ],
+         "Filters Dropdown": [
+            "فلٹر ڈراپ ڈاؤن"
+         ],
+         "Filters Dropdown Text": [
+            "فلٹر ڈراپ ڈاؤن متن"
+         ],
+         "Collapse Filters": [
+            "فلٹر گرائیں"
+         ],
+         "Filters Background Color": [
+            "فلٹر پس منظر رنگ"
+         ],
+         "Set a color for the background of the individual event filters.": [
+            "انفرادی واقعہ فلٹرز کے پس منظر کے لیے ایک رنگ سیٹ کریں۔"
+         ],
+         "Filters Margin": [
+            "فلٹر حاشیہ"
+         ],
+         "Adjust the spacing around the outside of the event filter.": [
+            "ایونٹ فلٹر کے باہر کے ارد گرد فاصلے کو ایڈجسٹ کریں۔"
+         ],
+         "Filters Padding": [
+            "پیڈنگ فلٹر"
+         ],
+         "Adjust the spacing around the inside of the event filter.": [
+            "ایونٹ فلٹر کے اندر کے ارد گرد فاصلے کو ایڈجسٹ کریں۔"
+         ],
+         "Active Filters Background Color": [
+            "فعال فلٹر پس منظر رنگ"
+         ],
+         "Set a color for the background of the individual active event filters.": [
+            "انفرادی فعال واقعہ فلٹرز کے پس منظر کے لیے ایک رنگ سیٹ کریں۔"
+         ],
+         "Filters Dropdown Background Color": [
+            "فلٹر ڈراپ ڈاؤن بیک گراؤنڈ رنگ"
+         ],
+         "Set a color for the background of the event filters dropdown.": [
+            "ایونٹ فلٹرز ڈراپ ڈاؤن کے پس منظر کے لیے ایک رنگ سیٹ کریں۔"
+         ],
+         "Active Filters Margin": [
+            "فعال فلٹر حاشیہ"
+         ],
+         "Adjust the spacing around the outside of the active event filters.": [
+            "فعال واقعہ فلٹرز کے باہر کے ارد گرد وقفہ کو ایڈجسٹ کریں۔"
+         ],
+         "Active Filters Padding": [
+            "فعال فلٹر پیڈنگ"
+         ],
+         "Adjust the spacing around the inside of the active event filters.": [
+            "فعال واقعہ فلٹرز کے اندر کے ارد گرد وقفہ کو ایڈجسٹ کریں۔"
+         ],
+         "Filters Dropdown Padding": [
+            "فلٹر ڈراپ ڈاؤن پیڈنگ"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown.": [
+            "ایونٹ فلٹرز ڈراپ ڈاؤن کے اندر کے ارد گرد فاصلے کو ایڈجسٹ کریں۔"
+         ],
+         "Filter Layout": [
+            "فلٹر لے آؤٹ"
+         ],
+         "Choose the layout orientation of the filters.": [
+            "فلٹرز کا لے آؤٹ اورینٹیشن منتخب کریں۔"
+         ],
+         "Horizontal": [
+            "افقی"
+         ],
+         "Filters Dropdown Scrollbar Color": [
+            "فلٹر ڈراپ ڈاؤن اسکرول بار رنگ"
+         ],
+         "Set a color for the background of the event filters dropdown scrollbar.": [
+            "ایونٹ فلٹرز ڈراپ ڈاؤن اسکرول بار کے پس منظر کے لیے ایک رنگ سیٹ کریں۔"
+         ],
+         "Filters  Dropdown  Text Background Color": [
+            "فلٹر ڈراپ ڈاؤن متن پس منظر رنگ"
+         ],
+         "Set a color for the background of the event filters dropdown text.": [
+            "ایونٹ فلٹرز ڈراپ ڈاؤن متن کے پس منظر کے لیے ایک رنگ سیٹ کریں۔"
+         ],
+         "Filters Text Dropdown Padding": [
+            "فلٹر متن ڈراپ ڈاؤن پیڈنگ"
+         ],
+         "Adjust the spacing around the inside of the event filters dropdown text.": [
+            "ایونٹ فلٹرز ڈراپ ڈاؤن متن کے اندر کے ارد گرد وقفہ کاری کو ایڈجسٹ کریں۔"
+         ],
+         "Show Option To Collapse Filters": [
+            "فلٹر گرنے کا اختیار دکھائیں"
+         ],
+         "Choose to show or hide the Collapse Filters.": [
+            "گرنے والے فلٹرز دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Collapse Filters By Default": [
+            "گریں فلٹر بمطابق طے شدہ"
+         ],
+         "Set the default open or closed state for the collapse filter option.": [
+            "گرنے کے فلٹر اختیار کے لیے طے شدہ کھلی یا بند حالت سیٹ کریں۔"
+         ],
+         "Collapse Filters Icon Color": [
+            "فلٹر شبیہ رنگ گریں"
+         ],
+         "Set the color for the filter icon.": [
+            "فلٹر شبیہ کے لیے رنگ سیٹ کریں۔"
+         ],
+         "Collapse Filters Icon Font Size": [
+            "فلٹرز شبیہ فانٹ سائز گرائیں"
+         ],
+         "Control the size of the icon by increasing or decreasing the font size.": [
+            "فانٹ سائز بڑھا کر یا کم کرکے شبیہ کے سائز کو کنٹرول کریں۔"
+         ],
+         "Customize and style the event filters with all the standard border settings.": [
+            "تمام معیاری سرحدی ترتیبات کے ساتھ ایونٹ فلٹرز کو اپنی مرضی کے مطابق اور سٹائل کریں۔"
+         ],
+         "Customize and style the active event filters with all the standard border settings.": [
+            "تمام معیاری سرحدی سیٹنگوں کے ساتھ فعال واقعہ فلٹرز کو اپنی مرضی کے مطابق اور طرز پر لائیں۔"
+         ],
+         "Filters Text": [
+            "متن فلٹر کرتا ہے"
+         ],
+         "Filters Box Shadow": [
+            "فلٹر باکس سایہ"
+         ],
+         "Customize and style the event filters with all the standard box shadow settings.": [
+            "تمام معیاری باکس شیڈو سیٹنگوں کے ساتھ ایونٹ فلٹرز کو اپنی مرضی کے مطابق اور سٹائل کریں۔"
+         ],
+         "Active Filters Box Shadow": [
+            "فعال فلٹرز باکس سایہ"
+         ],
+         "Customize and style the active event filters with all the standard box shadow settings.": [
+            "تمام معیاری باکس شیڈو سیٹنگوں کے ساتھ فعال واقعہ فلٹرز کو اپنی مرضی کے مطابق اور سٹائل کریں۔"
+         ],
+         "Filters Dropdown Box Shadow": [
+            "فلٹر ڈراپ ڈاؤن باکس شیڈو"
+         ],
+         "Customize and style the event filters dropdown with all the standard box shadow settings.": [
+            "تمام معیاری باکس شیڈو سیٹنگوں کے ساتھ ایونٹ فلٹرز ڈراپ ڈاؤن کو اپنی مرضی کے مطابق اور سٹائل کریں۔"
+         ],
+         "Filters Dropdown Text Box Shadow": [
+            "فلٹر ڈراپ ڈاؤن ٹیکسٹ باکس شیڈو"
+         ],
+         "Customize and style the event filters dropdown text with all the standard box shadow settings.": [
+            "تمام معیاری باکس شیڈو سیٹنگوں کے ساتھ ایونٹ فلٹر ڈراپ ڈاؤن متن کو اپنی مرضی کے مطابق اور سٹائل کریں۔"
+         ],
+         "Customize and style the event filters dropdown text with all the standard font and text settings.": [
+            "تمام معیاری فانٹ اور متن سیٹنگوں کے ساتھ ایونٹ فلٹر ڈراپ ڈاؤن متن کو اپنی مرضی کے مطابق اور سٹائل کریں۔"
+         ],
+         "Customize and style the event filters label text with all the standard font and text settings.": [
+            "تمام معیاری فانٹ اور متن سیٹنگوں کے ساتھ واقعہ فلٹر متن کو اپنی مرضی کے مطابق اور طرز بنائیں۔"
+         ],
+         "Customize and style the active event filters label text with all the standard font and text settings.": [
+            "فعال واقعہ فلٹرز لیبل متن کو تمام معیاری فانٹ اور متن سیٹنگوں کے ساتھ تخصیص اور طرز بنائیں۔"
+         ],
+         "Customize and style the Placeholder  text with all the standard font and text settings.": [
+            "تمام معیاری فانٹ اور متن سیٹنگوں کے ساتھ پلیس ہولڈر متن کو اپنی مرضی کے مطابق اور طرز بنائیں۔"
+         ],
+         "Filter Search Button": [
+            "تلاش بٹن فلٹر کریں"
+         ],
+         "Enable this feature to customize the appearance of the button.": [
+            "بٹن کی ظاہری شکل کو اپنی مرضی کے مطابق کرنے کے لئے اس خصوصیت کو فعال کریں"
+         ],
+         " Today ": [
+            ""
+         ],
+         " Tomorrow ": [
+            ""
+         ],
+         " Next 7 Days ": [
+            ""
+         ],
+         " Next 30 Days ": [
+            ""
+         ],
+         " Next Month ": [
+            ""
+         ],
+         "Su": [
+            ""
+         ],
+         "Mo": [
+            ""
+         ],
+         "Tu": [
+            ""
+         ],
+         "We": [
+            ""
+         ],
+         "Th": [
+            ""
+         ],
+         "Fr": [
+            ""
+         ],
+         "Sa": [
+            ""
+         ],
+         "Cancel": [
+            ""
+         ],
+         "Apply": [
+            ""
+         ],
+         "Events Page": [
+            "تقریبات صفحہ"
+         ],
+         "Notices": [
+            ""
+         ],
+         "Google Maps": [
+            "Google Maps API کلید"
+         ],
+         "Add To Calendar Buttons": [
+            "کیلنڈر بٹن میں اضافہ کریں"
+         ],
+         "Description Text": [
+            "تفصیل متن"
+         ],
+         "Map": [
+            "نقشہ"
+         ],
+         "Add To Calendar Button": [
+            "کیلنڈر بٹن میں اضافہ کریں"
+         ],
+         "Add To Calendar Links": [
+            "کیلنڈر روابط میں اضافہ کریں"
+         ],
+         "Map Border": [
+            "نقشہ بارڈر"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box border settings.": [
+            "تمام معیاری باکس سرحدی ترتیبات کے ساتھ ایونٹ کے مقام کا نقشہ کے لئے باکس شیڈو شامل کریں اور اپنی مرضی کے مطابق بنائیں."
+         ],
+         "Add and customize the border for the past events message with all the standard border settings.": [
+            "تمام معیاری سرحدی ترتیبات کے ساتھ ماضی کے واقعات کے پیغام کے لئے سرحد کو شامل کریں اور اپنی مرضی کے مطابق کریں۔"
+         ],
+         "Map Box Shadow Settings": [
+            "نقشہ خانہ سایہ سیٹنگیں"
+         ],
+         "Add and customize the box shadow for the event location map with all the standard box shadow settings.": [
+            "تمام معیاری باکس سایہ کی ترتیبات کے ساتھ ایونٹ کے مقام کا نقشہ کے لئے باکس شیڈو شامل کریں اور اپنی مرضی کے مطابق بنائیں."
+         ],
+         "Unordered List": [
+            ""
+         ],
+         "Blockquote": [
+            ""
+         ],
+         "Details Label": [
+            "تفصیلات لیبل"
+         ],
+         "Add To Calendar Link": [
+            "کیلنڈر لنک میں اضافہ کریں"
+         ],
+         "Choose to show or hide the past event notice. If enabled, the notice will show in this module when the event has passed.": [
+            "ماضی کے واقعہ کا نوٹس دکھانے یا چھپانے کا انتخاب کریں۔ اگر فعال کیا جائے تو اس ماڈیول میں نوٹس اس وقت ظاہر ہوگا جب تقریب گزر جائے گی۔"
+         ],
+         "Show Event Description": [
+            "وقوعہ تصریح نمایش کریں"
+         ],
+         "Choose to show or hide the event description. The event description is the text written within the backend text editor of the single event pages using the classic WordPress editor. This Show Event Description setting is intended for simple text descriptions and is not recommended in most cases. Instead, you should use the Divi Post Content module, which is much more suited for showing content from pages build with Gutenberg or the Divi Builder.": [
+            "واقعہ کی تصریح دکھانے یا چھپانے کا انتخاب کریں۔ واقعہ کی تفصیل کلاسیکی ورڈ پریس ایڈیٹر کا استعمال کرتے ہوئے واحد واقعہ صفحات کے بیک اینڈ ٹیکسٹ ایڈیٹر کے اندر لکھا گیا متن ہے۔ یہ نمایش واقعہ تصریح سیٹنگ سادہ متن تصریحات کے لیے مقصود ہے اور زیادہ تر معاملات میں اس کی سفارش نہیں کی جاتی ہے۔ اس کے بجائے، آپ کو ڈیوی پوسٹ مواد ماڈیول استعمال کرنا چاہئے، جو گٹنبرگ یا ڈیوی بلڈر کے ساتھ تعمیر کردہ صفحات سے مواد دکھانے کے لئے بہت زیادہ موزوں ہے۔"
+         ],
+         "Choose to show or hide the description of the event.": [
+            "وقوعہ کی تصریح دکھانے یا چھپانے کے لیے انتخاب کریں ۔"
+         ],
+         "Choose to show or hide the event location street address in the tooltip.": [
+            "ٹول ٹپ میں واقعہ محل وقوع سڑک پتہ دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Choose to show or hide the event location locality in the tooltip.": [
+            "ٹول ٹپ میں واقعہ محل وقوع محل وقوع دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Choose to show or hide the event location postal code in the tooltip.": [
+            "ٹول ٹپ میں واقعہ محل وقوع پوسٹل کوڈ دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show Google Map Link": [
+            "گوگل نقشہ لنک دکھائیں"
+         ],
+         "Choose to show or hide the event location Google Map link.": [
+            "واقعہ محل وقوع گوگل میپ لنک دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show Venue Phone": [
+            "مقام فون نمایش کریں"
+         ],
+         "Show Venue Website": [
+            "مقام ویب سائٹ نمایش کریں"
+         ],
+         "Show Organizer Phone": [
+            "تنظیم کار فون نمایش کریں"
+         ],
+         "Show Organizer Email": [
+            "تنظیم کار ای میل نمایش کریں"
+         ],
+         "Show Add To Calendar Button": [
+            "کیلنڈر بٹن میں اضافہ نمایش کریں"
+         ],
+         "Choose to show or hide the add to calendar button and links.": [
+            "کیلنڈر بٹن اور لنکس میں اضافہ دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show Google Calendar Link": [
+            "گوگل کیلنڈر لنک نمایش کریں"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Google Calendar.": [
+            "وزیٹر کے گوگل کیلنڈر میں واقعہ شامل کرنے کے لیے لنک دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show Apple Calendar Link": [
+            "ایپل کیلنڈر لنک نمایش کریں"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Apple Calendar.": [
+            "وزیٹر کے ایپل کیلنڈر میں واقعہ شامل کرنے کے لیے لنک دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Choose to show or hide the link for adding the event to the the visitor's Outlook calendar.": [
+            "وزیٹر آؤٹ لک کیلنڈر میں واقعہ شامل کرنے کے لیے لنک دکھانے یا چھپانے کا انتخاب کریں۔"
+         ],
+         "Show Export .ics Link": [
+            ""
+         ],
+         "Show Google Map": [
+            "گوگل نقشہ دکھائیں"
+         ],
+         "Choose to show or hide the event location map. Remember to have an active Google Maps API key entered in the Divi Theme Options.": [
+            "واقعہ محل وقوع کا نقشہ دکھانے یا چھپانے کا انتخاب کریں۔ یاد رکھیں کہ ڈیوی تھیم آپشنز میں ایک فعال گوگل میپس اے پی آئی کلید درج کی گئی ہے۔"
+         ],
+         "Show Facebook Live Video": [
+            ""
+         ],
+         "Show YouTube Live Video": [
+            ""
+         ],
+         "All Categories": [
+            "تمام زمرے"
+         ],
+         "Current Category": [
+            "موجودہ زمرہ"
+         ],
+         "Google Maps API Key": [
+            "Google Maps API کلید"
+         ],
+         "Enter your Google Maps API key. Please note that this is not necessary if you are using the default API key provided in The Events Calendar settings.": [
+            "اپنے Google Maps API کی کلید درج کریں. براہ کرم نوٹ کریں کہ یہ ضروری نہیں ہے کہ آپ واقعات کیلنڈر کی ترتیبات میں فراہم کردہ ڈیفالٹ API کلید استعمال کررہے ہیں."
+         ],
+         "Add Custom Api key": [
+            "مخصوص Api کی کلید شامل کریں"
+         ],
+         "Past Events Message Margin": [
+            "ماضی واقعات پیغام حاشیہ"
+         ],
+         "Adjust the spacing around the outside of the past events message.": [
+            "ماضی کے واقعات کے پیغام کے باہر کے ارد گرد فاصلے کو ایڈجسٹ کریں۔"
+         ],
+         "Past Events Message Padding": [
+            "ماضی کے واقعات پیغام پیڈنگ"
+         ],
+         "Adjust the spacing around the inside of the past events message.": [
+            "ماضی کے واقعات کے پیغام کے اندر کے ارد گرد فاصلے کو ایڈجسٹ کریں۔"
+         ],
+         "Add To Calendar Button Text": [
+            "کیلنڈر بٹن متن میں اضافہ کریں"
+         ],
+         "Add To Calendar": [
+            "کیلنڈر میں اضافہ کریں"
+         ],
+         "Watch Now": [
+            ""
+         ],
+         "Add To Calendar Text": [
+            "کیلنڈر متن میں اضافہ کریں"
+         ],
+         "Google Calendar Link Text": [
+            "گوگل کیلنڈر لنک متن"
+         ],
+         "Apple Calendar Link Text": [
+            "ایپل کیلنڈر لنک متن"
+         ],
+         "Apple Calendar": [
+            "سیب کیلنڈر"
+         ],
+         "Export .ics file": [
+            ""
+         ],
+         "Use Grayscale Filter": [
+            "مٹیالا پیمانہ فلٹر استعمال کریں"
+         ],
+         "Apply a grayscale filter to change the event location map to black and white.": [
+            "تقریب کے مقام کا نقشہ سیاہ اور سفید کو تبدیل کرنے کے لئے ایک مٹیالا پیمانہ فلٹر لگائیں ۔"
+         ],
+         "Grayscale Filter Amount (%)": [
+            "مٹیالا پیمانہ فلٹر رقم (%)"
+         ],
+         "Adjust the grayscale filter to change the color saturation of the event location map.": [
+            "مقام محل وقوع نقشہ کے رنگ سنترپتی تبدیل کرنے کے لیے مٹیالا پیمانہ فلٹر مطابق بنائیں ۔"
+         ],
+         "This event has passed.": [
+            "یہ واقعہ گزر چکا ہے۔"
+         ],
+         "Organizer Phone": [
+            "منتظم فون"
+         ],
+         "Organizer Email": [
+            "منتظم ای میل"
+         ],
+         "Organizer Website": [
+            "آرگنائزر ویب سائٹ"
+         ],
+         "Venue Google Map Link": [
+            "مقام گوگل نقشہ لنک"
+         ],
+         "Venue Phone": [
+            "مقام فون"
+         ],
+         "Venue Website": [
+            "مقام ویب سائٹ"
+         ],
+         "Event Subscribe Button": [
+            ""
+         ],
+         "Button Link URL": [
+            ""
+         ],
+         "Input the destination URL for your button.": [
+            ""
+         ],
+         "Here you can choose whether or not your link opens in a new window": [
+            ""
+         ],
+         "Input your desired button text.": [
+            ""
+         ],
+         "Align your button to the left, right or center of the module.": [
+            ""
+         ],
+         "Here you can define the alignment of Button": [
+            ""
+         ],
+         "Export Outlook .ics file": [
+            ""
+         ],
+         "Events Ticket": [
+            "واقعات ٹکٹ"
+         ],
+         "Display the event tickets information.": [
+            ""
+         ],
+         "Display the event RSVP information.": [
+            ""
+         ],
+         "Choose to display a list of events to which a specific user has confirmed attendance.": [
+            ""
+         ],
+         "Show The Checkout": [
+            ""
+         ],
+         "Choose to show the success message after successful checkout.": [
+            ""
+         ],
+         "Easily integrate The Events Calendar plugin into Divi using our custom event modules to display beautiful highly-customizable grids, calendars, lists, and single event pages with incredible options and features for selecting, displaying, and styling events in the Visual Builder.": [
+            ""
+         ],
+         "Pee-Aye Creative": [
+            "پیشاب-ہاں تخلیقی"
+         ],
+         "https://peeayecreative.com": [
+            "https://peeayecreative.com"
+         ]
+      }
+   }
+}

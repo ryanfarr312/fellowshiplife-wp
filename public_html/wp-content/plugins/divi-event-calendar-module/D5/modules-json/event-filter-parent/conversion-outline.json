@@ -1,0 +1,100 @@
+{
+  "_comment": "!!! THIS IS AN AUTOMATICALLY GENERATED FILE - DO NOT EDIT !!!",
+  "advanced": {
+    "admin_label": "module.meta.adminLabel",
+    "animation": "module.decoration.animation",
+    "box_shadow": {
+      "default": "module.decoration.boxShadow",
+      "filter_box_shadow": "Filters.decoration.boxShadow",
+      "active_filter_box_shadow": "ActiveFilters.decoration.boxShadow",
+      "dropdown_filter_box_shadow": "filterDropdown.decoration.boxShadow",
+      "dropdown_filter_text_box_shadow": "filterDropdownText.decoration.boxShadow",
+      "filter_search_button_box_shadow": "FilterSearchButton.decoration.boxShadow"
+    },
+    "borders": {
+      "default": "module.decoration.border",
+      "filter_border": "Filters.decoration.border",
+      "filter_dropdown_border": "filterDropdown.decoration.border",
+      "active_filter_border": "ActiveFilters.decoration.border",
+      "filter_text_border": "filterDropdownText.decoration.border",
+      "filter_search_button_border": "FilterSearchButton.decoration.border"
+    },
+    "fonts": {
+      "reset_button_font": "resetButton.decoration.font",
+      "label": "Filters.decoration.font",
+      "filter_dropdown_label": "filterDropdownText.decoration.font",
+      "filter_active_label": "ActiveFilters.decoration.font",
+      "collapse_icon_text": "collapseFilters.decoration.font"
+    },
+    "disabled_on": "module.decoration.disabledOn",
+    "display_conditions": "module.decoration.conditions",
+    "filters": {
+      "default": "module.decoration.filters"
+    },
+    "margin_padding": "module.decoration.spacing",
+    "module": "module.advanced.htmlAttributes",
+    "overflow": "module.decoration.overflow",
+    "position_fields": "module.decoration.position",
+    "scroll": "module.decoration.scroll",
+    "sticky": "module.decoration.sticky",
+    "text": "module.advanced.text",
+    "transform": "module.decoration.transform",
+    "transition": "module.decoration.transition",
+    "z_index": "module.decoration.zIndex",
+    "interactions": "module.decoration.interactions",
+    "button": {
+      "filter_search_button": "FilterSearchButton.decoration.button"
+    }
+  },
+  "css": {
+    "after": "css.*.after",
+    "free_form": "css.*.freeForm",
+    "before": "css.*.before",
+    "main_element": "css.*.mainElement"
+  },
+  "module": {
+    "module_css_class": "module.advanced.htmlAttributes.class",
+    "align_filter": "Filters.decoration.textAlign.*",
+    "filter_background_color": "Filters.decoration.background.*.color",
+    "filter_margin": "Filters.decoration.spacing.*.margin",
+    "filter_padding": "Filters.decoration.spacing.*.padding",
+    "active_filters_background_color": "ActiveFilters.decoration.background.*.color",
+    "active_filter_margin": "ActiveFilters.decoration.spacing.*.margin",
+    "active_filter_padding": "ActiveFilters.decoration.spacing.*.padding",
+    "dropdown_filters_background_color": "filterDropdown.decoration.background.*.color",
+    "filter_dropdown_padding": "filterDropdown.decoration.spacing.*.padding",
+    "dropdown_text_background_color": "filterDropdownText.decoration.background.*.color",
+    "filter_text_dropdown_padding": "filterDropdownText.decoration.spacing.*.padding",
+    "collapse_filters_background_color": "collapseFiltersIconColor.decoration.font.font.*.color",
+    "collapse_icon_font_size": "collapseFiltersIconSize.innerContent.*",
+    "filter_scroll_background_color": "module.decoration.background.*.color",
+    "events_filter_layouts": "layout.innerContent.*",
+    "filter_combination_logic": "filter_combination_logic.innerContent.*",
+    "show_collapse_options": "show_collapse_options.innerContent.*",
+    "show_collapse_options_default": "show_collapse_options_default.innerContent.*",
+    "show_cdn_link": "show_cdn_link.innerContent.*",
+    "custom_filter_search_button": "FilterSearchButton.decoration.button.*.enable",
+    "filter_search_button_border_width": "FilterSearchButton.decoration.border.*.styles.all.width",
+    "filter_search_button_border_color": "FilterSearchButton.decoration.border.*.styles.all.color",
+    "filter_search_button_border_style": "FilterSearchButton.decoration.border.*.styles.all.style",
+    "filter_search_button_border_radius": "FilterSearchButton.decoration.border.*.radius",
+    "filter_search_button_text": "FilterSearchButton.innerContent.*",
+    "filter_search_button_text_color": "FilterSearchButton.decoration.font.font.*.color",
+    "filter_search_button_font_size": "FilterSearchButton.decoration.font.font.*.size",
+    "filter_search_button_line_height": "FilterSearchButton.decoration.font.font.*.lineHeight",
+    "filter_search_button_letter_spacing": "FilterSearchButton.decoration.font.font.*.letterSpacing",
+    "filter_search_button_font_weight": "FilterSearchButton.decoration.font.font.*.fontWeight",
+    "filter_search_button_font_style": "FilterSearchButton.decoration.font.font.*.fontStyle",
+    "filter_search_button_text_transform": "FilterSearchButton.decoration.font.font.*.textTransform",
+    "filter_search_button_text_decoration": "FilterSearchButton.decoration.font.font.*.textDecoration",
+    "filter_search_button_bg_color": "FilterSearchButton.decoration.background.*.color",
+    "filter_search_button_use_bg_color": "FilterSearchButton.decoration.background.*.enable",
+    "filter_search_button_text_align": "FilterSearchButton.decoration.textAlign.*",
+    "filter_search_button_margin": "FilterSearchButton.decoration.spacing.*.margin",
+    "filter_search_button_padding": "FilterSearchButton.decoration.spacing.*.padding"
+  },
+  "valueExpansionFunctionMap": {
+    "filter_search_button_margin": "convertSpacing",
+    "filter_search_button_padding": "convertSpacing"
+  }
+}
