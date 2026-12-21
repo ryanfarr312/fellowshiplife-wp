@@ -43,3 +43,12 @@ workflow**, and leave "Preview only" ticked.
 `mu-plugins/staging-safety.php` blocks all outgoing email and keeps the sites out of search engines on any
 address other than `fellowshiplifeinc.org` (and the local `.localhost` copy). It switches itself off at
 launch, when `DOMAIN_CURRENT_SITE` becomes the live domain.
+
+## Form email (Postmark)
+
+`mu-plugins/postmark-mail.php` sends all WordPress and form email through Postmark. Two settings live in `wp-config.php` on the server, never in Git:
+
+- `POSTMARK_SERVER_TOKEN`: the Server API token from Postmark. Without it, email is not sent through Postmark.
+- `FL_STAGING_EMAIL_TO` (staging only): sends every email to this one address. Without it, staging blocks all email. It is ignored on the live domain.
+
+Local test (Mailpit only): `./wp eval-file /tools/test-form-email.php --exec='define("POSTMARK_SERVER_TOKEN","fake");'`

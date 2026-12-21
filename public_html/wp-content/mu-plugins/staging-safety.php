@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Staging safety (FellowshipLIFE)
- * Description: On any address other than the live domain, stops all outgoing WordPress email and keeps the site out of search engines. Switches itself off automatically on fellowshiplifeinc.org.
+ * Description: On any address other than the live domain, stops all outgoing WordPress email (or sends it all to one test address) and keeps the site out of search engines. Switches itself off automatically on fellowshiplifeinc.org.
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -14,16 +14,44 @@ if ( defined( 'DOMAIN_CURRENT_SITE' ) && ( DOMAIN_CURRENT_SITE === $fl_live_doma
 	return; // Live site, or the local Docker copy (Mailpit already catches its email): do nothing.
 }
 
-// 1. No email leaves staging. WordPress is told the message was sent, and a line is logged instead.
+// 1. No email leaves staging, unless wp-config.php sets FL_STAGING_EMAIL_TO and the Postmark token.
+//    Then every email goes to that one address only, whoever it was meant for.
+function fl_staging_test_address() {
+	$ready = function_exists( 'fl_postmark_ready' ) && fl_postmark_ready();
+	return ( $ready && defined( 'FL_STAGING_EMAIL_TO' ) && is_email( FL_STAGING_EMAIL_TO ) ) ? FL_STAGING_EMAIL_TO : '';
+}
+
 add_filter(
 	'pre_wp_mail',
 	function ( $null, $atts ) {
+		if ( fl_staging_test_address() ) {
+			return $null; // Redirected below.
+		}
 		$to = is_array( $atts['to'] ) ? implode( ', ', $atts['to'] ) : $atts['to'];
 		error_log( '[staging-safety] Email blocked. To: ' . $to . ' | Subject: ' . $atts['subject'] );
 		return true;
 	},
 	1,
 	2
+);
+
+// Runs last, after every To, Cc and Bcc has been set, so none of them can slip through.
+add_action(
+	'phpmailer_init',
+	function ( $mailer ) {
+		$intended = array_map(
+			function ( $address ) {
+				return $address[0];
+			},
+			array_merge( $mailer->getToAddresses(), $mailer->getCcAddresses(), $mailer->getBccAddresses() )
+		);
+		$mailer->clearAllRecipients();
+		if ( fl_staging_test_address() ) {
+			$mailer->addAddress( fl_staging_test_address() );
+		}
+		$mailer->Subject = '[STAGING, meant for ' . implode( ', ', $intended ) . '] ' . $mailer->Subject;
+	},
+	PHP_INT_MAX
 );
 
 // 2. Keep every site in the network out of search engines.
@@ -38,6 +66,6 @@ add_action( 'send_headers', function () {
 add_action( 'admin_bar_menu', function ( $bar ) {
 	$bar->add_node( array(
 		'id'    => 'fl-staging',
-		'title' => 'STAGING: emails blocked, hidden from Google',
+		'title' => fl_staging_test_address() ? 'STAGING: emails go to the test address only, hidden from Google' : 'STAGING: emails blocked, hidden from Google',
 	) );
 }, 1 );
