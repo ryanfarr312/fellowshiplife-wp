@@ -34,7 +34,7 @@
   <!-- Start of HubSpot Embed Code --> 
   <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/23807751.js"></script> 
   <!-- End of HubSpot Embed Code -->
-  <!-- Start cookieyes banner --> <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/795100498571295dec8f07e9151f7bf4/script.js"></script> <!-- End cookieyes banner -->
+  <?php /* CookieYes banner removed Dec 2026, matching the live site. To restore it, revert this change in git. */ ?>
 </head>
 <body <?php body_class(); ?>>
 	<div id="page-container">
