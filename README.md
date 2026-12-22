@@ -1,7 +1,7 @@
 # FellowshipLIFE — local development
 
-WordPress 7.1.5 multisite (subdirectory), Divi + Divi_Child, PHP 8.3, MariaDB 10.11.
-Built from the cPanel backup dated 2026-11-30.
+WordPress 7.2 multisite (subdirectory), Divi + Divi_Child, PHP 8.3, MariaDB 10.11.
+Files from the cPanel backup dated 2026-11-30; database refreshed from HSS's dump of 2026-12-21.
 
 | What | Where |
 |---|---|
@@ -52,6 +52,7 @@ docker compose stop           # stop
 ```bash
 set -a; . ./.env; set +a
 docker compose exec -T -e MYSQL_PWD="$DB_PASSWORD" db mariadb -u"$DB_USER" "$DB_NAME" < ../fellowshiplife_wp.sql
+./wp eval-file /tools/deactivate-live-plugins.php --skip-plugins --skip-themes   # do this first
 docker compose exec -T -e MYSQL_PWD="$DB_PASSWORD" db mariadb -u"$DB_USER" "$DB_NAME" \
   -e "UPDATE 6j5o5k_blogs SET domain='fellowshiplife.localhost'; UPDATE 6j5o5k_site SET domain='fellowshiplife.localhost';"
 ./wp search-replace 'https?://(www\.)?fellowshiplifeinc\.org' 'http://fellowshiplife.localhost' \
